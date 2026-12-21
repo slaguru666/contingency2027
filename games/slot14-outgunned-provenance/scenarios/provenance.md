@@ -116,9 +116,10 @@ promise true.
 1. **The villains are legally and morally in the right, and that is the game.**
    Every instinct an adventure table has — *they're looting it, get it back* —
    is exactly inverted.
-2. **The 1811 theft was the rescue.** The whole scenario is the players
-   assembling that one sentence out of a provenance file, then having to act on
-   it with twenty minutes and no proof anyone would accept.
+2. **The 1811 theft was meant as a rescue, and it left the lock open.** The
+   players find Fournel's half of that in a provenance file and Rosalía's half in
+   the village, then have to act on it with twenty minutes and no proof anyone
+   would accept.
 3. **Pulp register, real ground.** The valley has a name, the village has
    names, and the people walking north are not scenery.
 4. **No wonder weapon.** The reliquary does nothing for whoever holds it. It has
@@ -177,8 +178,9 @@ length then moved it to 2:40.) **2:40 everywhere below.**
 ## Plot Summary (GM truth — players never see this page)
 
 **The niche in the rock face above the Barranco de Sant Grau is not a shrine.
-It is a fitting.** The reliquary sits in it the way a key sits in a lock, and
-what it opens is not a door.
+It is a fitting.** The reliquary sits in it the way a key sits in a lock. **While
+it is in place the lock is shut. While it is out, the lock is open.** What the
+lock holds is not a door.
 
 For six hundred years the village understood the arrangement well enough to
 keep the thing in it and leave it alone.
@@ -186,20 +188,24 @@ keep the thing in it and leave it alone.
 In **1811** a French quartermaster named **Hilaire Fournel** came through with
 Suchet's army, was told what the niche was by a priest who had no better
 options, and **removed the reliquary deliberately** — writing it up as a
-requisition because there was no form for what he was actually doing. He sent
+requisition because there was no form for what he was actually doing. **He meant
+well and he was wrong.** He thought that a lock with no key could never be opened.
+Taking the key away is what opened it, and **it has stood open since 1811.** He sent
 it north through four sets of hands and it surfaced at a Vienna auction house
 in 1874.
 
 **Dr Albrecht Ritter**, 51, Ahnenerbe, bought it for the Reich in 1932 on the
 strength of a genuinely excellent piece of scholarship: he reconstructed the
 1811 route, matched the reliquary to the niche, and proved the object's origin
-beyond reasonable doubt. **He is about to open the lock, because he believes the
-niche is a reliquary station and the restoration is an act of repair.**
+beyond reasonable doubt. **He is about to shut the lock without knowing it is
+one.** He believes the niche is a reliquary station and the restoration is an act
+of repair.
 
 **What comes out** is the scenario's one piece of restraint. It is **not
 described until Act Three, not statted, not fought, and does not negotiate.**
-The scenario's threat is **the opening**, not the thing — and the thing will go
-north with the retreating army, which is the ending nobody wants.
+The scenario's threat is **a lock that can never be shut again**, not the thing
+behind it. If nobody decides, the reliquary goes north with the retreating army,
+which is the ending nobody wants.
 
 **The village of Sant Grau** has known since 1811 and has said nothing, because
 saying it brought the French. **Forty-one people remain.** **Rosalía Benach**,
@@ -235,7 +241,8 @@ the hardest argument in the game is inside one family.
 7. The restoration is scheduled for **Thursday at first light**.
 8. The niche is not a shrine. **It is a fitting.**
 9. **Fournel's 1811 note, on the reverse: "removed for safety, by order, and
-   not to be returned."** He was not stealing it.
+   not to be returned."** He was not stealing it. He was trying to help, and
+   he had it backwards: with the reliquary gone, the lock stands open.
 10. **The village has known since 1811** and said nothing, because saying it
     brought the French.
 11. **Rosalía wants it back in the niche too** — for the opposite reason — and
@@ -549,7 +556,7 @@ so the table understands what they have done:
 | 9 | The file is three centimetres thick and genuine | `H1` | **Automatic** at the field desk | **No forgery exists** | Essential |
 | 10 | The 1874 auction entry and the 1932 sale | `H1` | **Automatic** | The chain of title holds | Essential |
 | 11 | The 1811 requisition, front | `H2` | **Automatic** | A quartermaster's inventory line | Essential |
-| 12 | **Fournel's note, on the reverse** | `H3` | **Three routes above, plus the Countdown at 2:25** | **The theft was the rescue** | Essential |
+| 12 | **Fournel's note, on the reverse** | `H3` | **Three routes above, plus the Countdown at 2:25** | **The theft was meant as a rescue** | Essential |
 | 13 | The niche is a fitting, not a shrine | Rosalía; the niche itself | **Automatic** from Rosalía; `[OG: Focus+Detect]` at the rock face | **What Thursday is** | Essential |
 | 14 | **The village has known since 1811** | Rosalía | **Automatic** | Why nobody said anything | Essential |
 | 15 | **Rosalía wants it put back** | Rosalía | **Automatic** | **The argument is not Germans vs party** | Essential |
@@ -605,7 +612,10 @@ anybody and she is not going to help.
 *Open question 1, resolved. The reliquary is never fought and the scenario ends
 before the thing is resolved.*
 
-**If the niche is opened**, describe **three effects and nothing else:**
+**The lock already stands open, and has since 1811. Putting the reliquary back
+shuts it.** So the effects below belong to one ending only: **use them if the
+reliquary is destroyed**, because then the lock can never be shut. In the other
+three endings nothing is seen. Describe **three effects and nothing else:**
 
 1. **The engines stop.** All three, at once, and so does everything that was
    making noise.
@@ -621,15 +631,15 @@ that is deliberate (see the audit in the pregens file: no PC carries a
 supernatural edge and no sheet is built to fight it).
 
 **If a player asks what it is, the honest answer is the GM's:** *"Nobody at this
-table finds that out. The scenario is about whether the lock gets turned."*
+table finds that out. The scenario is about whether the lock gets shut."*
 
 ### The four endings — all written, all played straight
 
 | Ending | What it takes | What it reads like |
 |---|---|---|
 | **1. Buried elsewhere** | Take the crate out of the valley and put it somewhere else | **It is now your problem, permanently.** The niche stays open and empty, and somebody will come looking — Ritter's file is in a Berlin archive with a map in it |
-| **2. Destroyed** | Try it. **It can be destroyed** | The scenario does not say what that costs until somebody tries, **and then it says so plainly: it takes everything in the valley that could have been used to close the niche instead.** The lock cannot be opened again and cannot be shut |
-| **3. Restored** | Let Ritter — or Degen — put it back, with the correct ceremony | **Played straight and it is a real ending.** The lock is shut for the first time since 1811. **The epilogue is the village, not a monster** |
+| **2. Destroyed** | Try it. **It can be destroyed** | The scenario does not say what that costs until somebody tries, **and then it says so plainly: it takes everything in the valley that could have been used to close the niche instead.** The lock stays open and can never be shut. Use the three effects above |
+| **3. Restored** | Let Ritter — or Degen — put it back, with the correct ceremony | **Played straight and it is a real ending.** The lock shuts, quietly, and it is shut for the first time since 1811. **The epilogue is the village, not a monster** |
 | **4. Taken north** | Somebody decides the thing is worth more than the valley | **Also written straight.** It goes north with the retreating army and so does the file. No judgement in the narration |
 
 **Ending 3 is the one the table will resist hardest and it is the one Rosalía

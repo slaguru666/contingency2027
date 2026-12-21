@@ -487,7 +487,10 @@ you say so · **(A)** describe what is actually in the frame, not what it means.
 **(B)** if a photo will hurt somebody, show it to them first.
 
 **Redundancy:** *(GM only.)* The Polaroid is the scenario's own staff-photo handout,
-`H1-A`. Sol's sheet adds the unprinted second frame, not the first.
+`H1-A`. Sol's sheet adds the unprinted second frame, not the first. **What the
+second photo shows:** the person whose eyes look shut is Denny. He is looking down
+at the thing behind his leg, and it has slipped into view: the lower edge of
+something flat, in rough plywood, canvas and wire.
 
 ---
 
@@ -577,7 +580,8 @@ forward instead of stalling it.
 ## The handover — designed to put a player back in the game inside 90 seconds
 
 1. **Death lands.** Per the genre rules, it is the *second* failure in the scene;
-   the player saw it coming.
+   the player saw it coming. **The first body, at the end of Act One, is the
+   exception:** a volunteer with no dice, who always takes **Prine** at the break.
 2. **The GM slides the top sheet over immediately**, face up, without comment,
    and keeps running the scene for the others. The player starts reading at once.
 3. **At the next scene transition — never mid-beat, and never more than 90
@@ -964,8 +968,8 @@ The scenario file is the authority; adopt or strike these:
    duller-answer counterpart to the 1972 plywood receipt and sits on Niamh's
    sheet only.
 4. **Sol's unprinted second frame** of the June staff photo, and **a darkroom in
-   the craft shed** (forty minutes to print). Both are sheet-level only and
-   neither replaces the Polaroid handout.
+   the craft shed** (forty minutes to print). **Adopted** as optional clue 17 in
+   the scenario. Neither replaces the Polaroid handout.
 
 ---
 
