@@ -488,8 +488,9 @@ you say so · **(A)** describe what is actually in the frame, not what it means.
 
 **Redundancy:** *(GM only.)* The Polaroid is the scenario's own staff-photo handout,
 `H1-A`. Sol's sheet adds the unprinted second frame, not the first. **What the
-second photo shows:** the person whose eyes look shut is Denny. He is looking down
-at the thing behind his leg, and it has slipped into view: the lower edge of
+second photo shows:** the eyes that are shut are Marcy's. Denny is at the
+edge, cut off by the frame as in the Polaroid: only his arm, hip and leg show,
+never his face. The thing behind his leg has slipped into view: the lower edge of
 something flat, in rough plywood, canvas and wire.
 
 ---
