@@ -35,7 +35,8 @@ addressed, 2026-11-03. **Still needs desk passes 2 and 3.** Previously: v1 — r
   geometry says. Say this to the table in the Introduction so nobody discovers
   it by surprise.
 - **Nobody dies on one failed roll.** Death comes on the **second** failure in
-  a scene; the GM narrates the first as a near miss.
+  a scene; the GM narrates the first as a near miss. **The one exception is the
+  first body, at the end of Act One: a volunteer, with no dice.** See Act One.
 - **Sanity is not the dial in this scenario — the killer is.** Charge the two
   written rolls (1/1D6 at the first body, 1/1D4 at the unmasking) and **nothing
   else.** Do not apply the loss table for witnessed deaths — the book prices a
@@ -278,6 +279,8 @@ player for ninety minutes.** So:
 - **Nobody dies on one failed roll.** Death is the **second** failure inside a
   scene, and the GM narrates the first as the near miss. Players see it coming,
   which is the genre.
+- **The first death is the exception.** It is a volunteer, it happens off-stage
+  at the end of Act One, and no dice are rolled. See *The first body*.
 - **Four prepared second characters**, face-down at the GM's elbow, **handed
   over within two minutes.** The roster carries each one's ARRIVAL box (read at
   the next scene transition, never mid-beat) and ONE FACT box (the player's
@@ -383,9 +386,9 @@ them. Point at each one once in daylight.
    fondly about this place.
 4. **The bonfire at eight.** Beer, stories, the staff Polaroid from June passed
    around.
-5. **Two go into the trees. One comes back.** Nobody panics; it is funny for
-   about four minutes.
-6. **~1:05 — the first body.**
+5. **Two go into the trees. One comes back.** Both are player characters.
+   Nobody panics; it is funny for about four minutes.
+6. **~1:05 — the first body.** It is the one who did not come back.
 
 **Denny is present, visible and helpful all evening**, and fetches more wood
 twice. When the lights go at about 1:00, **he is the one the party sends to
@@ -404,6 +407,21 @@ check the fuse box.**
 | 7 | Denny has been quieter this summer, and nobody minds | Any staff conversation | `[CoC: Psychology]`, or automatic if asked | Planted, and worth nothing yet | Optional |
 
 ### The first body — ~1:05
+
+**It is the player character who did not come back from the trees.** This death
+is a volunteer's, not a failed roll.
+
+- **Choosing the two.** At the bonfire, ask who wants to walk off into the trees,
+  and take the first two players who say yes.
+- **Choosing the one.** Ask those two quietly which of them would like to go
+  first. Tell them: *"You will be back after the break with a new character."* If
+  neither wants it, or both do, they each roll Luck, and the worse result stays
+  in the trees.
+- **When it happens.** Denny has just been sent to the fuse box, at about nine
+  o'clock. Nobody sees it and nobody hears it.
+- **What that player does next.** Hand over **Deputy Carol Prine** at the start
+  of the break. Her headlights sweep across cabin four, where the body is, as
+  Act Two opens. She does not roll Sanity for it.
 
 End the act on it. **Not a jump scare — a discovery**, and it should land in
 the middle of a laugh.
@@ -427,9 +445,10 @@ Polaroid.** **Place the break here**, on the body.
 ## ACT TWO — *The Night* *(~70 minutes)*
 
 **Shape:** survival and investigation, splitting into **Track A (the office)**
-and **Track B (the boathouse)**. First counsellor deaths; second characters
-arrive carrying facts. **The road, the cable and the cars close off one at a
-time**, never all at once.
+and **Track B (the boathouse)**. Prine is in play from the start, for whoever was
+the first body. More counsellors die; more second characters arrive carrying
+facts. **The road, the cable and the cars close off one at a time**, never all at
+once.
 
 ### Track A — the office
 
@@ -476,6 +495,7 @@ time**, never all at once.
 | 14 | **The 1954 clipping: the brother "called to him"** | `H2-B` | **Automatic** on reading it | **The rule. The mask comes off by name** | Essential |
 | 15 | The mask persuades rather than possesses, and can be removed | 1954 clipping + the log's survivors | `[CoC: Psychology or Library Use]` | He is a person, not a monster | Essential |
 | 16 | Denny is not missing — nobody has looked for him | Any roll call | **Automatic** when somebody counts heads | **The turn** | Essential |
+| 17 | **Sol's second photo**, taken a moment after the Polaroid | The negative in Sol's footlocker; forty minutes to print in the craft-shed darkroom | **Automatic** if Sol prints it | Everyone is in the same place. **The eyes that are shut are Marcy's.** Denny is still at the edge, and the frame cuts him off as it does in the Polaroid: **only his arm, hip and leg show, never his face.** Everyone who was there knows Denny stood at that end. The thing has slipped out from behind his leg. It is the lower edge of something flat: rough plywood, canvas and wire. It does not look like a mask yet. **It matches the mask as soon as anybody sees one** | Optional |
 
 **Fallbacks:** Hollis says 8, 14 and 15 outright; Niamh's site file carries 11
 and the flagged void under the boathouse; Peter Okonkwo carries the fact that
