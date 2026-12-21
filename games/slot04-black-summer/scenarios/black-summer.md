@@ -855,23 +855,19 @@ Let them stand in it. Then call time.
 
 ## GM Notes (private)
 
-- **Nobody in this scenario is a villain, including the people who get others
-  killed.** Okonjo, Vasquez, the Tatums, Mrs Adeyemi — all of them are doing
-  the most defensible thing available to them. If the table finds someone to
-  hate, you have played somebody wrong.
-- **Do not let the Runners become the game.** They are the weather. Every time
-  one appears, the question is *what do you leave behind*, never *how do we
-  kill it*. Two rounds of dice at a Runner means you have made a mistake.
-- **The silence of the queue is the scenario's best effect.** Four thousand
-  people being quiet and orderly because they all privately understand that
-  the line only works if everyone pretends it works — say it once in Act Two
-  and never explain it.
-- **Resist the cavalry.** There is no second aircraft, no radio contact, no
-  rescue, and no moment where somebody's sacrifice is repaid. Design intent 3
-  is the hardest one to hold at the table and the one that makes this game what
-  it is.
-- **The ending is small.** Some of them get on a plane. Do not editorialise in
-  the closing read-aloud, and do not tell them whether it was worth it.
+- **Nobody here is a villain.** Okonjo, Vasquez, the Tatums and Mrs Adeyemi are
+  all doing the best they can. If the players start to hate one of them, show
+  them that person's reasons.
+- **Runners are a threat, not the story.** When one appears, ask "what do you
+  leave behind?", not "how do we kill it?" Never spend more than one round of
+  dice on a Runner.
+- **Use the silence of the queue.** Four thousand people are quiet because the
+  line only works if everyone pretends it works. Say it once in Act Two. Don't
+  explain it.
+- **No rescue is coming.** No second plane, no radio contact, and nobody's
+  sacrifice is paid back.
+- **Keep the ending small.** Some of them get on a plane. Don't tell the players
+  whether it was worth it.
 
 ---
 *The Walking Dead Universe RPG © Free League Publishing. Black Summer © its rights holders. Private convention play materials — not for sale or distribution.*

@@ -229,16 +229,12 @@ using her as a reason not to go and look.
 weeks and has never once asked Dana for anything in return — which Dana finds
 much harder than being asked.
 
-**Private (do not share):** *You are not getting on the plane. You worked that
-out on the second day, when you understood that there would be one of something
-and two of you, and you have not said it out loud because the moment you say it
-somebody will argue, and you are not sure you would win.*
+**Private (do not share):** You are not getting on the plane.
 
-*Here is the part that is actually frightening. Mina on an aircraft with no
-mother is a child alone in a country that has stopped working. So if somebody
-puts a chit in your hand tonight — a real one, with a dead woman's face in the
-window, and tells you the soldier at the tent will not look that closely —
-you do not know what you will do. You have been telling yourself you know.*
+- **What you know:** Mina's chit only works for Mina. You worked out on the second day that she goes and you stay.
+- **Why you keep quiet:** If you say it, somebody will argue, and they might win.
+- **What scares you:** Mina would be alone, aged seven, in a country that has stopped working.
+- **Tonight:** If somebody offers you a dead woman's chit and says it will pass, do you take it? You tell yourself you know. You don't.
 
 **Playing Dana:** your hand is on Mina or within reach of Mina, always · answer
 questions about the plan in the fewest words that will end the conversation ·
@@ -290,17 +286,11 @@ Boone saying "ma'am, step back" eleven times until she did.
 never once seen him frightened, which is why Boone ran — because two days ago
 Danny was frightened.
 
-**Private (do not share):** *You did not desert over a principle. On Tuesday the
-detachment was briefed on what to do if the line went: fire into the crowd at
-the fence line, because four thousand people coming through the wire kills
-everyone including the crews. You said "yes, sergeant." You said it out loud, in
-front of eleven other men, and then you went and got your pack.*
+**Private (do not share):** You did not desert because you refused an order. You said yes to it, and then you ran.
 
-*So you are not here because you refused. You are here because you agreed and
-then left, and those are not the same as each other and they are not the same as
-being brave. Tonight you will be standing at that wire again, and the order will
-be available again, and you will be the only person present who already knows
-what you say.*
+- **What you know:** If the line breaks, the soldiers have orders to fire into the crowd at the fence. Four thousand people through the wire would kill everyone, the crews included.
+- **What you did:** On Tuesday you said "yes, sergeant" in front of eleven other men. Then you got your pack and left.
+- **Tonight:** You will be at that wire again, and the order may come again. Do you follow it this time?
 
 **Playing Silas:** give distances and times in numbers, never in words · stand
 where you can see the exit and the crowd at the same time · you do not talk about
@@ -352,16 +342,12 @@ man.
 **Key relationship:** **Dana Rusk.** He watches her with Mina and he does not
 like what it does to him.
 
-**Private (do not share):** *The price of a chit collapsed six hours ago. Not
-drifted — collapsed, by two thirds, in an afternoon. A price only does that when
-somebody inside is selling what they know, and the only thing worth knowing is
-that the chits have stopped being worth anything.*
+**Private (do not share):** You think the chits are worthless, your own included.
 
-*You have worked this out. You have not said it, and you can tell yourself three
-reasons why, and the true one is the fourth: the moment you say it, the clean
-stamped chit in your inside pocket is worth nothing, and you are not the man who
-can get everyone through any more. You are just a forty-one-year-old with a
-revolver. Lia is in that pen. You still have to get to that pen.*
+- **What you know:** Six hours ago the price of a chit fell by two thirds. That only happens when somebody inside is selling the truth.
+- **Why you keep quiet:** The moment you say it, your clean chit is worth nothing. You stop being the man who can get people through.
+- **What you need:** Your niece Lia is in the holding pen inside the wire. You have to reach her.
+- **Tonight:** Do you tell the others, or stay quiet until you have reached Lia?
 
 **Playing Teddy:** price everything out loud, including things that are not for
 sale · greet the stall-holders and the soldiers by name before you say what you
@@ -412,17 +398,11 @@ had stopped looking at faces an hour earlier and had not noticed when.
 fed, warm and quiet. She has not had a patient get better in six weeks. Mina is
 getting better.
 
-**Private (do not share):** *Four days ago a soldier at the wire told you,
-unprompted, that medical personnel are being taken without chits. You do not
-know if it is true. You have not told anyone.*
+**Private (do not share):** You may not need a chit.
 
-*The reason is arithmetic. If it is true and you say so, then there is one
-guaranteed seat among the rest of you instead of two problems, and the group's
-maths improves. But you also stop being a person travelling with them and become
-a person they are escorting — a resource, walked to the wire and handed over.
-You have been a resource before. It was the four nights at Beth Israel and you
-have not been the same since. So you have kept a possible seat in your pocket,
-for four days, and called it uncertainty.*
+- **What you know:** Four days ago a soldier at the wire told you medics are being taken without one. You don't know if it is true.
+- **Why you keep quiet:** If you tell them, you stop being one of the group. You become something they hand over at the wire. You were used like that for four nights at Beth Israel, and it changed you.
+- **Tonight:** Telling them could help everyone's chances. Do you say it, or keep a possible seat to yourself?
 
 **Playing Priya:** ask one clinical question before you ask any human one · you
 are the only person who says the word "dead" instead of a softer one · when
@@ -473,17 +453,11 @@ pleasure, every single time, of being the one who knew which door was unlocked.
 **Key relationship:** **Dr. Raman**, the only person in six weeks who has
 treated him without first working out what he was.
 
-**Private (do not share):** *Hollis Pruitt is not a stranger whose chit you
-found. Nine days ago you and Pruitt were in a stairwell on Rivington and only
-one of you came down it, and it was not because you pushed him — it was because
-you went first, and kept going, and did not look back, and then you went back up
-on the eleventh day for his coat.*
+**Private (do not share):** You left Hollis Pruitt behind, and you are carrying his chit.
 
-*His wife is called Noor. She is in the queue at Floyd Bennett, and she is
-holding the matching family stub, and when a soldier in that tent reads the name
-Hollis Pruitt off a card she will hear it. Tonight you have to decide whether to
-be Hollis Pruitt out loud, in front of his wife, with four thousand people
-watching — or be Cal Mercer, who has no chit at all.*
+- **What you did:** Nine days ago you and Pruitt were in a stairwell on Rivington. You didn't push him. You went first, kept going and never looked back. Later you went back for his coat.
+- **What you know:** His wife, Noor, is in the queue at Floyd Bennett with the matching family stub. If a soldier reads his name out, she will hear it.
+- **Tonight:** Do you say you are Hollis Pruitt in front of his wife? Or do you stay Cal Mercer, who has no chit at all?
 
 **Playing Cal:** volunteer for the scouting job, every time, alone if they let
 you · agree with whatever has just been decided and then do the thing you were
@@ -537,16 +511,12 @@ police officer or not.
 for two days, because she is the only person in four thousand who has not
 stopped asking questions, and he respects that more than he can explain.
 
-**Private (do not share):** *You have a stamped blank. A real chit body, real
-Army stamp, no name, no photograph, taken off the corporal in the service
-doorway. Eleven days. What it needs is the validation die, and the die is inside
-the processing tent, and you have spent eleven days finding out exactly where.*
+**Private (do not share):** You have a blank chit, and nobody else knows.
 
-*You have told nobody, and the reason is not operational security. It is that
-the moment you put it on the table, five people start a conversation about whose
-face goes in the window — and you already know your answer, and it is your own,
-and you have known since the service doorway. You would rather carry it in
-silence for one more night than find out whether you would say that out loud.*
+- **What it is:** A real chit with a real Army stamp, but no name and no photograph. You took it from a dead corporal eleven days ago.
+- **What it needs:** The validation die, which is inside the processing tent. You know exactly where.
+- **Why you keep quiet:** If you show it, everyone will argue about whose face goes on it. You already know your answer: yours.
+- **Tonight:** Do you put it on the table, or keep it for yourself?
 
 **Playing Dez:** watch whoever is talking least · ask the same question twice,
 in different words, a few minutes apart · you hold doorways and count heads
