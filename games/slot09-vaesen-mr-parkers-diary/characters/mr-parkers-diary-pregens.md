@@ -77,7 +77,7 @@ completely and start on the way to the mystery"* (core p. 86). So:
 
 ## 1. HENRIETTA "ETTA" LINDQVIST — Academic · Middle-aged (38) · **Librarian**
 
-*She has read the last twenty pages four times, and she has not yet told anyone that she also copied them out.*
+*She has read the diary's last twenty pages four times, and she wants to see the parish registers before she believes a word.*
 
 | | | | |
 |---|---|---|---|
@@ -98,8 +98,8 @@ start cap 2, except main skill **LEARNING** at 3 ✓)*
 OBSERVATION **5** · MANIPULATION **4** · AGILITY **4**
 
 **Talent — BOOKWORM:** *gain +2 to LEARNING when looking for clues in books or
-libraries.* In the presbytery, the mill's legal file or a dean's transcript that
-is **10 dice**. She is the register.
+libraries.* With parish registers, legal files or church records that is
+**10 dice**.
 *(Academic's other two, if a player prefers: Erudite — pass a LEARNING test to
 establish a truth about a place or phenomenon, never about vaesen. Knowledge is
 Reassuring — ignore Conditions on LEARNING tests.)*
@@ -109,41 +109,42 @@ left."* → +2 dice to one LEARNING or MANIPULATION test, once.
 
 **Gear:** book collection, writing utensils, slide rule · travelling ink and
 blotter · spectacles she cannot read without · her own fair copy of Parker's
-last twenty pages, in her hand, folded into the back of her notebook.
-**Memento — a map with notes in the margin,** of a lake in Jämtland she has
-never been to, annotated by her late brother. *(Interact to heal one Condition.)*
+last twenty pages, in her hand, folded into the back of her notebook *(nobody
+else knows about the copy)*.
+**Memento — a map with notes in the margin,** of a lake in Jämtland. Her late
+brother made the notes. It is not the lake at Hällvattnet, and she has never been
+there. *(Interact to heal one Condition.)*
 
-**Key memory:** Six weeks of her doctoral year spent proving that a parish
-register could not possibly have been destroyed deliberately, because no
-registrar would. She was wrong, and it was published, and she has never been
-wrong in print since because she stopped publishing.
-**Key relationship: Pastor Elias Ström**, who answered her first letter about
-Hällvattnet in eleven pages and her second not at all. She has the eleven pages
-with her. He wrote something in them he should not have, and he knows it.
+**Key memory:** In her doctoral year she spent six weeks proving that nobody
+could have destroyed a missing parish register on purpose, because no registrar
+would do that. (It was another parish, not Hällvattnet.) The paper was published.
+She was wrong: somebody had. She has not published anything since.
+**Key relationship: Pastor Elias Ström**, the pastor of Hällvattnet. They have
+never met. Long before the parcel came, she wrote to him about his parish
+registers and he sent back eleven pages. She wrote again and he did not answer.
+She has the eleven pages with her, and thinks he let something slip in them. *(To
+reread them, ask the GM what they say.)*
 
-**Private (do not share):** *You copied the last twenty pages out longhand
-before you showed the diary to anyone. You told yourself it was scholarship —
-a document this strange should exist in two places. It took you four hours and
-you did not once stop to wonder why you wanted it so badly.*
+**Private (do not share):** You have a secret copy of the last twenty pages of Parker's diary, and nobody else knows.
 
-*The copy is in your notebook. You have read it more times than the original.
-And somewhere in the second hour of copying you noticed that your hand had
-stopped being careful and started being fluent, as though you were taking
-dictation rather than transcribing, and you kept going, and you have not
-written that down anywhere.*
+- **What you did:** On Monday 4 February Teddy brought you the diary. Before you showed it to anyone else, you spent four hours copying the last twenty pages by hand.
+- **What frightened you:** In the second hour your hand began to write quickly and easily, as if someone were dictating. You did not stop. You do not know what caused it.
+- **Why you keep quiet:** You called it scholarship. The truth is that you wanted the pages badly, and you do not know why.
+- **Tonight:** Do you tell the others about the copy, or keep it for yourself?
 
 **Playing Etta:** ask for the document before you ask the person · correct
 people's facts and apologise for it immediately · when the room gets frightening
 you start describing what you see in the past tense, like a footnote.
 
-**The diary has already looked at her.** One of the two blanks on handout `H2-B`
-can be filled with her.
+**The diary has already looked at you.** The last page of Parker's diary has two
+blanks, and the GM fills them in at the table. One may say this about you: "One
+will have copied out these pages by hand, and told nobody."
 
 ---
 
 ## 2. OSKAR THULIN — Private detective · Old (58) · **Shadowmaker**
 
-*Twenty-nine years of being paid to find out, and one job he found out and filed the other answer.*
+*He has been a paid detective for twenty-nine years, and he is the only one of the party who has worked at Hällvattnet before, in 1897.*
 
 | | | | |
 |---|---|---|---|
@@ -164,10 +165,8 @@ main skill **INVESTIGATION** at 3 ✓)*
 OBSERVATION **4** · MANIPULATION **4** · RANGED COMBAT **4** · AGILITY **4**
 
 **Talent — ELEMENTARY:** *once per session you can ask the Gamemaster to explain
-how clues are connected.* **This is the slot's safety valve.** In a 3h30
-archival mystery, one player holding a guaranteed "how does this join up" is
-worth more than any combat ability. Tell him so in Slot Zero, and tell him to
-spend it in Act Two rather than save it.
+how clues are connected.* Use it in Act Two, when the clues have piled up. Do
+not save it for the end.
 *(Other two: Eagle Eye — +2 VIGILANCE interpreting a situation you are not
 involved in. Focused — ignore Conditions on INVESTIGATION tests.)*
 
@@ -178,37 +177,33 @@ involved in. Focused — ignore Conditions on INVESTIGATION tests.)*
 COMBAT)* · lockpicks · binoculars · a dog-eared notebook of other people's
 addresses.
 **Memento — a hip flask with an inscription,** *"To O.T., from the grateful
-parents of Hällvattnet, 1897."* He has never been able to throw it away and he
-has never once drunk from it in company. *(Interact to heal one Condition.)*
+parents of Hällvattnet, 1897."* He cannot throw it away, and he never drinks from
+it in front of anyone. *(Interact to heal one Condition.)*
 
-**Key memory:** March 1897. Four small coffins, and the sawmill company's
-solicitor explaining, perfectly reasonably, that the question of whether the
-ice had been thinned by the outflow of a company works was a question of
-engineering and not of fact, and that an engineer's answer would take months
-the parents did not have.
-**Key relationship: Gustaf Lind**, who shook his hand in 1897 and will recognise
-him in the first hour. Lind is not afraid of him. That is the part that stings.
+**Key memory:** Hällvattnet, March 1897. Four small coffins. The sawmill
+company's solicitor told him that only an engineer could say whether water from
+the works had thinned the ice, and that an engineer would take months.
+**Key relationship: Gustaf Lind**, who owns the sawmill at Hällvattnet. They shook
+hands in 1897 and Lind will recognise him at once. Lind is not afraid of him, and
+that hurts.
 
-**Private (do not share):** *You were hired in 1897 to find out what put four
-children through the ice. You found out. You wrote "accidental," you were paid,
-and the flask arrived three weeks later from the parents, who had been told you
-were on their side.*
+**Private (do not share):** You know why four children drowned at Hällvattnet in 1897, and you kept it out of your report.
 
-*You have told yourself for four years that the finding was defensible, and it
-was — that is the trouble, it was genuinely defensible. Tonight you are going
-back to a parish where some of those parents are still alive, and the only
-question that matters is whether you say it out loud to them, in front of these
-five people, before the case makes you.*
+- **What you did:** The sawmill company hired you to find out why the children went through the ice. You wrote "accidental", and you were paid.
+- **What you know:** Water flowing out of the company's works had thinned the ice. You know nothing about Edmund Parker, who came three years later.
+- **What the others know:** They know you worked there in 1897. They do not know what you left out.
+- **The flask:** The company told the parents you were on their side. Three weeks after your report the parents sent you the flask to thank you.
+- **Tonight:** Some of those parents still live there. Do you tell them the truth yourself, in front of your companions, before somebody else finds out?
 
 **Playing Oskar:** state the physical facts and leave the conclusion to someone
 else · you are courteous to Lind and you hate that it comes so easily ·
-you volunteer last and you go first.
+you are the last to volunteer, but when you do, you lead the way.
 
 ---
 
 ## 3. PASTOR HJALMAR BRANDT — Priest · Middle-aged (44) · **Custodian**
 
-*He is extremely good at telling frightened people the thing that helps, and he no longer trusts himself to know when it is also true.*
+*He is very good at comforting frightened people, and he is on leave from his parish for a reason he does not discuss.*
 
 | | | | |
 |---|---|---|---|
@@ -230,41 +225,35 @@ MEDICINE **5** · LEARNING **5**
 
 **Talent — CONFESSOR:** *you may use OBSERVATION instead of MANIPULATION when
 having a confidential conversation.* **8 dice** to get a frightened person to
-say the thing they have decided not to say. This is the human route to the name:
-**Kerstin Aho, 79**, who heard it as a girl and will not repeat it. Note that
-her refusal is correct, and Confessor does not make her wrong — it makes her
-willing to explain *why*, which is the better scene.
+talk to you in private. It helps them explain themselves. It does not force
+anyone to tell you something they have decided not to say.
 *(Other two: Absolution — a PC who confesses to you as an activity heals three
 Conditions instead of two. Blessing — once per session, bless a PC or object for
-a +2 Advantage on one test; strongly consider this instead if the table is
-nervous about the ice.)*
+a +2 Advantage on one test; a good swap if the table is nervous.)*
 
 **Advantage (pre-chosen):** *"I was blessed at the chapel, and I let myself mean
 it."* → +2 dice to one OBSERVATION or INSPIRATION test, once.
 
 **Gear:** writing utensils · holy water · an old bible *(core p. 123)* ·
 a violin he plays badly and only when alone · communion kit in a tin.
-**Memento — a hymnbook passed down in the family,** his mother's, with a lock of
-somebody's hair pressed at the burial service. *(Interact to heal one Condition.)*
+**Memento — a hymnbook passed down in the family**. It was his mother's. A lock of
+hair is pressed at the page for the burial service, and he never learned whose it
+is. *(Interact to heal one Condition.)*
 
-**Key memory:** A farm kitchen, a dying woman, and the four minutes in which he
-told her exactly where she was going and what it was like there, in detail, with
-complete confidence. She died comforted. He walked out into the yard and was
-violently sick, because he had made all of it up on the spot and it had been the
-most effective thing he had ever done in a parish.
-**Key relationship: Pastor Elias Ström**, who has been praying about the four
-children for four years without telling a soul what about. Brandt will know what
-that is within a minute of meeting him, because he has done it.
+**Key memory:** A dying woman in a farm kitchen asked him what heaven was like. For
+four minutes he told her, in detail and with complete confidence. She died
+comforted. Then he went out into the yard and was sick, because he had made it
+all up.
+**Key relationship: Pastor Elias Ström**, the pastor of Hällvattnet. They have never
+met. A priest may say things to another priest that he will not say to anyone else.
+Brandt keeps a secret of his own, so he knows what that looks like. Watch Ström.
 
-**Private (do not share):** *You are not on leave of absence for a scandal. You
-asked for it, and your bishop granted it, because you wrote him a letter saying
-you had become frightened of how easily people believed you.*
+**Private (do not share):** You are on leave from your parish because you asked to be, and nobody here knows why.
 
-*Tonight the parish will want a comfortable version of what is in their lake,
-and you will be able to give it to them, fluently, and they will sleep. Act
-Three is a hole in the ice and a question with a true answer and a kind one.
-You have known for twenty years that you can tell either. You have never had to
-choose in front of witnesses.*
+- **What people think:** Some of them guess there was a scandal. There was not.
+- **What you did:** You wrote to your bishop that it frightened you how easily people believed you. He gave you leave.
+- **Why it matters:** For twenty years you have been able to tell people either the truth or a comforting story, and make them believe it.
+- **Tonight:** The people of Hällvattnet will want comfort. If the truth is harder than the comforting story, which do you tell them, with your companions listening?
 
 **Playing Brandt:** sit down before you speak · ask the question nobody has
 asked the frightened person yet · never promise anything you have not already
@@ -274,7 +263,7 @@ decided to do.
 
 ## 4. MATS KESKITALO — Hunter · Middle-aged (47) · **Guardian**
 
-*He can hear the difference between ice that holds and ice that is about to stop holding, and he learned it the expensive way.*
+*He can hear when ice is about to break, and he learned how on the night in 1889 when it killed the man walking behind him.*
 
 | | | | |
 |---|---|---|---|
@@ -296,57 +285,49 @@ AGILITY **6** · FORCE **6** · VIGILANCE **5**
 
 **Talent — BLOODHOUND:** *gain +2 to VIGILANCE when tracking your prey.* → **7
 dice** tracking.
-> **GM ruling, flag it in Slot Zero:** printed Bloodhound covers *tracking your
-> prey*. On the crossing to the old inlet the thing keeping pace underneath is
-> arguably his prey, or he is its — either way, **let Bloodhound apply to
-> reading the ice and to following what is under it**. That is a ruling, not
-> rules text, and it is the difference between this sheet mattering in Act Three
-> and not. Decide it before the table does.
+> **GM ruling, flag it in Slot Zero:** the printed Bloodhound only covers *tracking
+> your prey*. In this game **it also covers reading lake ice**. This is a ruling,
+> not rules text, so say it out loud before play starts.
 
-*(Other two: Herbalist — use MEDICINE without medical supplies, which on a
-frozen lake at midnight is not nothing. Marksman — +2 RANGED COMBAT on the first
-turn of a successful ambush, which this scenario will never use. If a player
-wants Herbalist, swap it; the roster does not depend on Bloodhound.)*
+*(Other two: Herbalist — use MEDICINE without medical supplies. Marksman — +2
+RANGED COMBAT on the first turn of a successful ambush. Herbalist is a fair swap
+if a player prefers it.)*
 
-**Advantage (pre-chosen):** *"I walked the inlet in daylight first."* → +2 dice
-to one VIGILANCE or AGILITY test, once.
+**Advantage (pre-chosen):** *"I walked this ice in daylight first."* → +2 dice
+to one VIGILANCE or AGILITY test at Hällvattnet, once.
 
 **Gear:** rifle *(Damage 2, range 1–3, bonus +2, RANGED COMBAT)* · hunting knife
-*(Damage 1, bonus +1, CLOSE COMBAT)* · hunting equipment · ice-chisel, forty feet
-of line and two long poles, carried without being asked · snowshoes.
-**Memento — a seal ring with a secret chamber,** empty. Whatever was in it went
-into a lake in 1889. *(Interact to heal one Condition.)*
+*(Damage 1, bonus +1, CLOSE COMBAT)* · hunting equipment · ice-chisel, twelve
+metres of line and two long poles, carried without being asked · snowshoes.
+**Memento — a seal ring with a secret chamber,** now empty. What it held was lost
+in the lake in 1889. You decide what it was. *(Interact to heal one Condition.)*
 
-**Key memory:** Ice in late March that sounded wrong for about two seconds
-before it sounded like nothing at all. He went flat and spread his weight and
-lived. The man thirty feet behind him, who was carrying the heavier pack
-because Mats had asked him to, did not.
+**Key memory:** A frozen lake at night, late March 1889. The ice sounded wrong for
+about two seconds and then broke. Mats lay flat, spread his weight and lived. The
+man fifty metres behind him went through and died. He had the heavier pack because
+Mats had asked him to carry it. *(You may choose the man's name.)*
 
-**Key relationship: Kerstin Aho, 79.** His mother's people and hers are the same
-people, four parishes apart, and she will speak Meänkieli to him within a minute
-of the door opening. He is the reason she will open the door. He is also the one
-person in the room she will not perform for.
+**Key relationship: Kerstin Aho, 79**, an old woman of Hällvattnet. They have not
+met, but Mats's mother's family and Kerstin's are the same people, four parishes
+apart. Tell her whose son he is and she will open her door. She will speak Meänkieli
+(Torne Valley Finnish) with him, and she will be plain with him.
 
-**Private (do not share):** *You have told the story of 1889 perhaps nine times
-in twelve years, and every time it ends with the ice. It does not end with the
-ice. It ends with you on your belly fifty yards away, in the dark, listening to
-someone knocking on the underside, and making a calculation about weight and
-distance that was completely correct.*
+**Private (do not share):** You left a man to die under the ice in 1889, and you have never told anyone the whole story.
 
-*You have never gone out on night ice since. Tonight five people you met this
-month are going to walk out onto it and look at you to go first, and the
-honest truth is that you do not know whether you are the man who goes, or the
-man who makes the correct calculation again.*
+- **What you tell people:** You have told the story about nine times in twelve years. You always end it when the ice breaks.
+- **What really happened:** You lay on the ice in the dark, fifty metres away, and heard him knocking on the underside. You judged that the ice would not hold you if you went back. You were right, and you did not go.
+- **What you have done since:** You have never walked on ice at night again.
+- **Tonight:** If the others must cross the ice in the dark, they will look to you to lead. Do you go first? If someone falls in, do you go back this time?
 
 **Playing Mats:** say the one useful sentence and stop · test everything with
 your own weight before anyone else moves · you answer questions about the
-wilderness immediately and questions about yourself a day late.
+wilderness at once and avoid questions about yourself.
 
 ---
 
 ## 5. VIVIAN SPARRE — Writer · Middle-aged (41) · **Treasurer**
 
-*Parker wrote to her for nine months about birds, and she is the only person alive who already knows how the lake made its offer, because he told her and she envied him.*
+*Edmund Parker wrote to her for nine months, mostly about birds. She never met him, and she has kept every letter.*
 
 | | | | |
 |---|---|---|---|
@@ -376,16 +357,9 @@ decide what kind) lasting 1D6 hours. Once per gaming session.* **8 dice.**
 *(Other two: Journalist — INSPIRATION instead of MANIPULATION when charming or
 deceiving to gain information. Wordsmith — ignore Conditions on INSPIRATION.)*
 
-> **GM note — the scene the scenario is built to earn.** Automatic Writing is
-> the printed handle on talking to Parker *through* the diary, and this is the
-> only sheet that carries it. **It must not be the only route.** Parker answers
-> anybody who writes in the diary and waits — the talent buys reliability and
-> extra successes, not permission. And read the failure clause again: in *this*
-> scenario, "possessed" and "a personality change you choose, for 1D6 hours" is
-> not a punishment, it is Parker getting a turn at the table. Let it happen.
-> If Vivian is not in play, Brandt's Confessor on Kerstin and Etta's Bookworm on
-> the transcript carry Act Two; the diary conversation becomes a scene the GM
-> offers rather than one a player unlocks.
+> **GM note — this Talent works on the diary.** You can use Automatic Writing with
+> Parker's diary in your hands. It is not the only way to learn from the diary. *(GM:
+> see "Automatic Writing" in the roster section.)*
 
 **Advantage (pre-chosen):** *"I re-read every letter he sent me, on the sledge,
 in order."* → +2 dice to one INSPIRATION or LEARNING test, once.
@@ -393,43 +367,38 @@ in order."* → +2 dice to one INSPIRATION or LEARNING test, once.
 **Gear:** writing utensils and paper · opera glasses · a book collection reduced
 to three volumes for travel · nine months of Parker's letters in a ribboned
 bundle · a fountain pen that leaks.
-**Memento — a well-thumbed novel with a dedication,** her own first book,
-inscribed to a version of herself she has stopped being. *(Interact to heal one
-Condition.)*
+**Memento — a well-thumbed novel with a dedication**. It is her own first book. She
+wrote the dedication to herself when she was young and hopeful. *(Interact to heal
+one Condition.)*
 
-**Key memory:** Parker's letter of 2 October, which spent two pages on the
-courtship display of a goldeneye and one line, at the bottom, on how little he
-would mind if he never went home. She wrote back about the goldeneye.
+**Key memory:** Parker's last letter, dated 2 October 1900. Two pages described how a
+goldeneye duck courts its mate. One line at the bottom said he would not much mind
+if he never went home. She wrote back about the goldeneye.
 
-**Key relationship: Edmund Parker**, 41, drowned, courteous, and still writing.
-She has never met him. She knows the inside of his head better than she knows
-her husband's, and the diary knows that.
+**Key relationship: Edmund Parker**, 41, an English naturalist who drowned at
+Hällvattnet on 12 October 1900. They wrote to each other for nine months and never
+met. She feels she knew his mind better than she knows her husband's.
 
-**Private (do not share):** *You did not answer the line at the bottom of the
-page. You have told yourself it was tact. It was not tact. It was that you
-understood it exactly, and agreeing with it in writing would have made it a
-thing you had said.*
+**Private (do not share):** Parker told you he was tired of his life, and you pretended not to notice.
 
-*So here is what you are carrying north, and you will not be able to put it
-down in Act Three: when the lake made Parker its offer, he took it because he
-was lonely and finished and in love with a place. You are not finished. But you
-are the only person at this table who, hearing the terms, would have to actually
-stop and think — and Parker knows it, because you told him, in your own hand,
-for nine months.*
+- **What he wrote:** On 2 October, ten days before he drowned, he wrote that he would not much mind if he never went home. You do not know how he came to drown.
+- **What you did:** You answered about the birds and ignored that line. You told yourself this was tact.
+- **Why you did it:** You felt the same way about your own life, and you did not want to put that in writing. He may have guessed it from your letters.
+- **Tonight:** If someone offered you a way to leave your life behind, would you refuse at once, or would you stop and think?
 
 **Playing Vivian:** describe what things are like rather than what they are ·
-you are warmer than you intend to be and it gets people talking · when Parker
-writes back, read it out loud in his voice, not yours.
+you are warmer than you intend to be and it gets people talking · when you read
+Parker's words out loud, use his voice, not yours.
 
-**The diary has already looked at her.** One of the two blanks on `H2-B` can be
-filled with her — and she is the strongest fill, because she is the one the
-offer would have to be made seriously to.
+**The diary has already looked at you.** The last page of Parker's diary has two
+blanks, and the GM fills them in at the table. One may say this about you: "One
+will be the kind who is told a sad thing and writes back about birds."
 
 ---
 
 ## 6. TEODOR "TEDDY" MOLIN — Servant · Young (23) · **Castle Master**
 
-*He signed for the parcel, opened it alone in the hall, and read it for an hour before he told anybody, and he has not mentioned that part.*
+*He signed for the parcel, he will carry everybody's bags, and this is the first place where he has ever felt wanted.*
 
 | | | | |
 |---|---|---|---|
@@ -452,56 +421,47 @@ OBSERVATION **5** · VIGILANCE **3**
 **Talent — LOYAL:** *gain +2 to Fear tests in the presence of someone you have
 sworn to protect.* **He has sworn it to Etta Lindqvist**, who was the first
 person in the castle to ask him a question and wait for the answer. Fear test =
-Empathy 4 + up to 3 for PCs present + **2** = up to **9 dice**. On the ice at
-night against Fear 2, he is the sheet that does not break.
+Empathy 4 + up to 3 for PCs present + **2** = up to **9 dice**.
 *(Other two: Robust — ignore physical Condition penalties on one roll per
 session. Tough as Nails — +2 FORCE fighting unarmed.)*
 
-> **At 4 and 5 players, re-point Loyal.** If Etta is at the table, leave it. If
-> not, he swears it to whoever picks up the diary first, which wires the talent
-> straight into the recruitment plot. Do this in Slot Zero, out loud, as a line
-> of play.
+> **At 4 and 5 players.** If nobody is playing Etta, Teddy swears his oath to
+> whoever picks up the diary first instead. Say so out loud in Slot Zero.
 
 **Advantage (pre-chosen):** *"Steward Frisk took me aside before we left."* →
-+2 dice to one FORCE or AGILITY test, once. *(Algot Frisk, the castle's steward,
-core p. 86 — who on many occasions has sported a smile suggesting he knows more
-about the Society and vaesen than he lets on. Whether Frisk told Teddy anything
-useful is the GM's option; the Advantage works either way.)*
++2 dice to one FORCE or AGILITY test, once. *(Algot Frisk is the castle's
+steward, core p. 86. He gave you one piece of practical advice. You decide what it
+was when you spend the dice.)*
 
 **Gear:** revolver *(Damage 2, range 0–1, bonus +2, RANGED COMBAT)* he has never
 fired · hurricane lamp · simple bandages · field kitchen · rope, crowbar and
 the two heaviest bags, because nobody asked anybody else.
-**Memento — a music box from childhood,** three notes of which no longer sound.
+**Memento — a music box from childhood**. Three of its notes no longer sound.
 *(Interact to heal one Condition.)*
 
-**Key memory:** Being hired. Steward Frisk looked at his hands, not his face,
-and said "you'll do," and Teddy has had three employers since he was eleven and
-that is the only one of them who has ever said his name right.
+**Key memory:** The day he was hired at the castle. Steward Frisk looked at his
+hands, not his face, and said "you'll do." Teddy has worked for other people since
+he was eleven, and Frisk is the first employer to say his name right.
 
-**Key relationship: Henrietta Lindqvist.** She asked him, in his second week,
-what *he* thought the ouroboros meant, and then wrote his answer down. He would
-go onto bad ice for her and he has not worked out yet that this is a thing about
-him and not about her.
+**Key relationship: Henrietta "Etta" Lindqvist**. In his second week she asked him
+what *he* thought the ouroboros, the snake that eats its own tail, meant. Then she
+wrote his answer down. He would walk onto bad ice for her.
 
-**Private (do not share):** *You read it first. You signed the book for the
-parcel, you took it into the hall because the light is better there, and you
-opened it and read the last twenty pages twice before you went to find anyone.
-It was about an hour. You have let everyone assume you brought it straight up.*
+**Private (do not share):** You were the first to read Parker's diary, and it has given you dreams.
 
-*Since then you have dreamed about a lake you have never seen, four nights out
-of six, and in the dream you are not frightened, you are being shown around.
-You have said nothing, because the Society is the first place that has ever
-wanted you in it, and a servant who says he is being dreamed at gets sent home
-to his village with a reference. Act Three is where somebody has to be handed
-this, and you already know you are the easiest person in the party to hand it
-to, and that you would say yes to be allowed to stay.*
+- **What you did:** You signed for the parcel on Monday 4 February. You opened it in the hall and read the last twenty pages twice, which took about an hour. Then you took the diary up to Etta. Everyone thinks you took it straight up.
+- **The dreams:** On four of the six nights since, you have dreamed of a lake you have never seen. You are not frightened. Someone is showing you round. You do not know who.
+- **Why you keep quiet:** You are afraid the Society will send you home, and it is the first place that has ever wanted you.
+- **Tonight:** If somebody has to do a dangerous thing that nobody else wants, do you offer, just so that they will let you stay?
 
 **Playing Teddy:** carry it before anyone asks · address the PCs by their
 titles and the NPCs by their names · when something frightening happens you
 move toward it, because that is what the job is.
 
-**The diary has already looked at him.** One of the two blanks on `H2-B` can be
-filled with him, and he is the cruellest fill.
+**The diary has already looked at you.** The last page of Parker's diary has two
+blanks, and the GM fills them in at the table. One may say this about you: "One
+will have read this alone for an hour, and told nobody." Or this: "One will be the
+kind who would say yes to anything, to be allowed to stay."
 
 ---
 
@@ -536,16 +496,25 @@ standing closest to the hole. That is on purpose. Put the line in Teddy's hands.
 
 - **Oskar ↔ Lind, and the parents of 1897.** He wrote the report Lind wanted.
   Lind will be pleased to see him in Act One, in front of everybody.
-- **Etta ↔ Ström.** He wrote something in those eleven pages he should not have.
-  She has them in her bag. Let her find it, don't give it to her.
+- **Etta ↔ Ström.** He let something slip in those eleven pages. She has them in
+  her bag. Let her ask to reread them. The line is: *"The custom at the inlet was
+  kept every Michaelmas until the dam, and I would rather not write about it."*
+  (Clue 4. It says nothing about a name.)
 - **Brandt ↔ Ström.** Two priests who have each decided what to tell the
   bereaved. Put them alone in the presbytery for four minutes.
+- **Brandt ↔ Kerstin.** Confessor gets her to explain *why* she will not say the
+  name. It does not get the name.
 - **Mats ↔ Kerstin.** Shared people, shared language. He is the key to her door
   and the one person she will not perform for.
 - **Vivian ↔ Parker.** The whole scenario. He is courteous, he never threatens,
-  and he will ask her the thing she did not answer in October.
-- **Teddy ↔ the recruitment.** He is already being shown around. He is also
-  22 and sworn to someone. The ending "hand it on" has a volunteer at the table,
+  and he will mention the line in his letter of 2 October that she did not answer.
+- **Automatic Writing.** It is Vivian's handle on talking to Parker through the
+  diary, and **it must not be the only one**: he answers anybody who writes in the
+  diary and waits. The Talent buys reliability and extra successes. On a failure,
+  "possessed" or "a personality change" means Parker gets a turn at the table. Let
+  it happen. If Vivian is not in play, the GM offers the diary conversation.
+- **Teddy ↔ the recruitment.** He is already being shown around, by Parker. He is also
+  23 and sworn to someone. The ending "hand it on" has a volunteer at the table,
   and nobody knows.
 
 ### Split recommendations (nudge, don't force)
@@ -628,9 +597,15 @@ players — be, when pregens are chosen in the Introduction?*
 that safe: three of the six sheets are already marked *the diary has looked at
 you* (Etta copied it, Vivian corresponded with Parker, Teddy read it first and
 alone), and all three survive the drop order to four. Print `H2-B` with two
-gaps in Parker's hand and fill them in ink, at the table, in the ten-minute
-break — **Vivian** first if she is in play, then **Teddy**, then **Etta**.
-Nothing in the handout needs to hedge.
+gaps in Parker's hand and fill them in ink, at the table, in the Introduction — **Vivian** first if she is in play, then **Teddy**, then **Etta**.
+Nothing in the handout needs to hedge. Write exactly these words, which are also
+on the sheets:
+
+| Sheet | First blank: *One will have…* | Second blank: *One will be the kind who…* |
+|---|---|---|
+| **Vivian** | — | is told a sad thing and writes back about birds |
+| **Teddy** | read this alone for an hour, and told nobody | would say yes to anything, to be allowed to stay *(only if Vivian is not in play)* |
+| **Etta** | copied out these pages by hand, and told nobody | — |
 
 ---
 

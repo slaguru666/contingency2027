@@ -1,6 +1,6 @@
 # [Contingency 2027 — Slot 11] — Blade Runner RPG — 2037: PAPER CHILDREN
 
-> *Every suspect has a perfect human identity. One of them was born in 1989 and died in 1990.*
+> *Every suspect has a perfect human identity. One of them was born in 1999 and died in 2000.*
 
 **Status: v1.1 — desk pass 1 fixes applied.** All eight findings in
 [`../playtest/paper-children-desk-1.md`](../playtest/paper-children-desk-1.md)
@@ -12,7 +12,7 @@ addressed, 2026-11-03. **Still needs desk passes 2 and 3.** Previously: v1 — r
 
 > **Companion to AFTERIMAGE (Slot 2) — same unit, same four pregens, a later
 > case. It stands completely alone.** The sheets port from the Continuum 2026
-> AFTERIMAGE package **unchanged**; see
+> AFTERIMAGE package; see
 > [`../characters/paper-children-pregens.md`](../characters/paper-children-pregens.md).
 
 ---
@@ -98,8 +98,9 @@ addressed, 2026-11-03. **Still needs desk passes 2 and 3.** Previously: v1 — r
 ### If the table played AFTERIMAGE on Wednesday
 
 **One line of acknowledgement in the Introduction, and no mechanical
-carry-over.** Say that the unit closed a bad case in the autumn and leave it
-there. A Saturday table must never split into haves and have-nots, and a player
+carry-over.** Say that the unit closed a bad case last month and leave it
+there. **If anyone asks about Commander Bryant:** he still runs the unit.
+Captain Reyes is the officer who collects finished case files for the DA. A Saturday table must never split into haves and have-nots, and a player
 who has not met these four before must not feel late.
 
 ---
@@ -109,7 +110,7 @@ who has not met these four before must not feel late.
 | Time | Section | GM Checkpoint — is this true yet? |
 |---|---|---|
 | 0:00–0:15 | Introduction | Pregens dealt, safety line, the clinic scene |
-| 0:15–1:15 | **Act One — The Clinic** | The business understood; **the ledger known to exist and to be missing**; two clients identified |
+| 0:15–1:15 | **Act One — The Clinic** | The business understood; **the ledger read, and its last page known to be missing**; two clients identified |
 | — | *break, 10 min* | Ends on the first client answering their own front door |
 | 1:15–2:30 | **Act Two — The Four** | All four met; **Teale identified and taken**; the list in the players' hands |
 | 2:30–2:45 | *cushion* | Act Two's overrun lives here, and nowhere else |
@@ -151,7 +152,8 @@ followed the thread for seven months, found Sang, and asked her for the list.
 She refused. He came back on Tuesday with a paper-knife off her own desk —
 **which is why this is a rage killing and not a professional one.**
 
-**He has the ledger page.** He intends to post it. Not for money, not for
+**He has the ledger's last page**, the only place all thirty-one living names are
+written down. He intends to post it. Not for money, not for
 revenge on the clients, but because **he cannot hold alone the fact that the
 dead are being worn.**
 
@@ -176,9 +178,10 @@ hands by 2:45 and will be asked for it by 3:00.
 | 2023 | Sang opens the clinic. First paper child. |
 | 2023–37 | Forty-one records sold. Thirty-one clients still living. |
 | Mar 2037 | Aaron Teale sees his brother's name on a stranger. |
-| T−5 days | Teale finds Sang. **She refuses him the list.** |
-| T−1 day | Teale returns. Sang dies at 19:40. |
-| **T−0, 08:00** | **Play begins.** Rep-Detect catches the call. |
+| T−5 days, a Friday in October 2037 | Teale finds Sang. **She refuses him the list.** |
+| T−1 day, Tuesday | Teale returns. Sang dies at 19:40. He tears out the last page and takes it. |
+| **T−0, Wednesday, 08:00** | **Play begins.** Rep-Detect catches the call. |
+| Wednesday, 16:20 | Captain Reyes telephones. The file is due at 08:00 on Thursday. |
 
 ### Revelations (GM checklist)
 
@@ -188,9 +191,9 @@ hands by 2:45 and will be asked for it by 3:00.
    year.
 3. The gap she exploited is real and administrative: deaths never reconcile
    back to births.
-4. **A ledger exists.** Fourteen years, forty-one names.
-5. **The ledger's last page has been torn out, not taken** — the book is still
-   here.
+4. **A ledger exists.** Fourteen years, forty-one entries.
+5. **The ledger's last page has been torn out and is missing.** The killer left
+   the rest of the book.
 6. The killing was rage, not professional: her own paper-knife, close, messy.
 7. Four clients are locally identifiable from the remaining pages.
 8. **All four are replicants living as human beings, and none of them killed
@@ -286,7 +289,7 @@ is ever forced, which is the sharpest version of the scenario.
 
 Seating; safety line (name the infant-death theme, and that retiring
 sympathetic people is possible); pitch the four sheets off the roster; deal in
-five minutes. **One line about the autumn case if anyone played AFTERIMAGE.**
+five minutes. **One line about last month's case if anyone played AFTERIMAGE.**
 
 ### Opening (read aloud or paraphrase)
 
@@ -295,8 +298,9 @@ five minutes. **One line about the autumn case if anyone played AFTERIMAGE.**
 > fourteen years of filing in steel cabinets with hand-typed labels, a kettle,
 > two chairs for clients, and Dr Mireille Sang on the floor between the desk
 > and the cabinets with her own paper-knife in her neck. Nothing has been
-> ransacked. Nothing has been taken. The only thing out of place in the entire
-> room is a book on the desk with its last page torn out.
+> ransacked. Nothing valuable is missing. The only thing out of place in the
+> entire room is a book lying open on the desk. Its last page has been torn out,
+> and the page is not here.
 
 ### Player Briefing
 
@@ -306,6 +310,7 @@ five minutes. **One line about the autumn case if anyone played AFTERIMAGE.**
   years private.
 - The scene is immaculate. The killing is not.
 - **The book on the desk is a ledger**, and its last page is gone.
+- Sang died at about **19:40 yesterday, Tuesday**. It is now 08:00 on Wednesday.
 
 ---
 
@@ -313,7 +318,7 @@ five minutes. **One line about the autumn case if anyone played AFTERIMAGE.**
 
 **Shape:** a murder scene that is really a filing system. The pleasure is
 **forensic bookkeeping**: what Sang sold, to whom, and the discovery that the
-last page was **torn out rather than taken.**
+last page was **torn out while the rest of the book was left behind.**
 
 ### The filing
 
@@ -321,9 +326,20 @@ Fourteen years, immaculate, cross-referenced, and comprehensible to anyone
 patient. `[BR: Observation or Insight]` opens it; nothing here needs a
 special skill, which is the point — the horror is legible to a clerk.
 
-Each entry: a dead infant's name, date of birth, date of death, county of
-filing, hospital, parents' names — and alongside, in a second column in Sang's
-hand, a **current address, a profession and a date of sale.**
+Each file in the cabinets: a dead infant's name, date of birth, date of death,
+county of filing, hospital, parents' names. There are hundreds, and **nothing in
+the cabinets says which ones were sold.** Only the ledger says that.
+
+> **What the ledger shows, and what it does not. Say this plainly.** It has
+> **forty-one numbered entries**, ten of them marked with a † for a client who
+> has since died. One spread (`H1-A`) is written out in full: six clients, **four
+> living and two dead**, each with an address, a job and a date of sale. **On
+> every other page Sang wrote only the entry number and the date of sale. No
+> names, and nothing that matches an entry to a file in the cabinets.** The names of all thirty-one living clients were together on the last
+> page, and that page is gone. This is why the page matters: without it, the
+> department can find four people, not thirty-one. *(If a player asks why that one
+> spread is complete: Sang had begun copying the old entries out neatly, and it
+> is the only spread she finished.)*
 
 ### Clue Trail — Act One
 
@@ -333,15 +349,16 @@ hand, a **current address, a profession and a date of sale.**
 | 2 | The weapon is Sang's own paper-knife; the wound is close and repeated | The body | `[BR: Medical Aid or Observation]`; automatic for a Blade Runner | **Rage, not profession** | Essential |
 | 3 | The business: dead infants' identities, sold | The cabinets | **Automatic** on reading any file | The whole case | Essential |
 | 4 | The administrative gap is real — deaths never reconcile to births | `[BR: Observation]`, or any county clerk | Automatic | She was not a forger. **Every document she sold is genuine** | Essential |
-| 5 | **The ledger's last page is torn out, not cut, and the book was left** | The desk | **Automatic** | Somebody wanted the names and did not want the money | Essential |
-| 6 | The ledger's remaining pages identify four local clients | The ledger | `[BR: Observation]` | Act Two | Essential |
-| 7 | Forty-one entries over fourteen years; thirty-one not marked deceased | Counting | `[BR: Observation]` | **The scale.** Say the number out loud | Essential |
+| 5 | **The ledger's last page has been torn out and is missing; the rest of the book was left** | The desk | **Automatic** | Somebody wanted the names on that page, and nothing else | Essential |
+| 6 | The one spread written out in full (`H1-A`) names four living local clients | The ledger | `[BR: Observation]` | Act Two | Essential |
+| 7 | Forty-one numbered entries over fourteen years; thirty-one not marked deceased | Counting | `[BR: Observation]` | **The scale.** Say the number out loud | Essential |
 | 8 | A visitor five days ago, not an appointment, argued, left | Appointment book; the neighbour | `[BR: Observation or Connections]` | Teale, unnamed | Optional |
 | 9 | Sang's own vetting notes — she turned clients away | The files | `[BR: Insight]` | She was careful, and she was not kind | Optional |
 
 **Fallbacks:** **clue 6** — if the roll fails, **Sang's own cross-reference
 index is in the top drawer** and does the work for them: she was a records
-officer for nineteen years and she indexed her own ledger. If nobody counts the
+officer for nineteen years and she indexed her own ledger. (The index covers the
+same four living clients and no others.) If nobody counts the
 entries (clue 7), the ledger has a running total in Sang's hand on the inside
 cover. The neighbour volunteers clue 8 when canvassed.
 
@@ -361,16 +378,17 @@ answering their own front door.
 with a cross-team payoff. **Each client is a complete person in six lines, and
 none of them did it.**
 
-**The cross-team payoff:** Track A's two clients both mention a man who came
-asking questions in the spring; Track B's two can place him at a transit stop
+**The cross-team payoff:** Track A's two clients (Adeyemi and Oyelaran) both
+mention a man who came asking questions in the spring; Track B's two (Vicario
+and Lindqvist) can place him at a transit stop, asking about a med-alert band,
 and give a freight company. **Neither pair can name Teale alone.** Alternate in
 ~12-minute segments and end each on a pull.
 
 ### The four
 
 **Noor Adeyemi**, schoolteacher, Glendale. Eleven years in post.
-*Wants to get through the lesson.* Calm, courteous, and lying about her
-morning. She was at a school governors' meeting that did not minute her.
+*Wants to get through the lesson.* Calm, courteous, and lying about where she was
+on Tuesday evening. She was at a school governors' meeting that did not minute her.
 **She has eleven years of other people's children** and she will not say the
 obvious thing about that, and the players will notice she will not.
 
@@ -404,10 +422,10 @@ resist, does not run, and is almost relieved.**
 
 *Essence: wants someone else to know.*
 
-> *"I'm not going to tell you I'm sorry, because I've tried saying it in the
-> car on the way here and it comes out as a lie. I asked her twice. The second
-> time I brought the knife and I'd like to be honest and say I don't know what
-> I brought it for."*
+> *"I'm not going to tell you I'm sorry, because I've tried saying it to
+> myself all day and it comes out as a lie. I asked her for the list twice. The
+> second time I picked the knife up off her desk, and I'd like to be honest and
+> say I don't know what I picked it up for."*
 >
 > *"He was four months old. There is a man walking round Pasadena with his name
 > on a medical band and a job and a life, and he is — by every account I can
@@ -422,8 +440,8 @@ resist, does not run, and is almost relieved.**
 |---|---|---|---|---|---|
 | 10 | All four alibis are almost good enough | The interviews | **Automatic** | They are frightened of something other than a murder charge | Essential |
 | 11 | All four are replicants | Inference, or a V-K, or an ocular-implant scar | **Automatic by inference** from the ledger — the ledger is the proof and it costs nothing. A V-K confirms **one** of them at a Shift and a maybe; the implant scar confirms one at a look and a violation | What they are frightened of | Essential |
-| 12 | A man asked questions in the spring — Track A | Adeyemi, Vicario | **Automatic** | Half of Teale | Essential |
-| 13 | Transit stop, med-alert band, a freight company — Track B | Oyelaran, Lindqvist | **Automatic** | The other half. **Cross-team payoff** | Essential |
+| 12 | A man asked questions in the spring — Track A | Adeyemi, Oyelaran | **Automatic** | Half of Teale | Essential |
+| 13 | Transit stop, med-alert band, a freight company — Track B | Vicario, Lindqvist | **Automatic** | The other half. **Cross-team payoff** | Essential |
 | 14 | **Aaron Teale**, freight dispatcher, Vernon | Both halves together | **Automatic** once the pairs compare | The murderer | Essential |
 | 15 | Teale is human and had a twin who died at four months | Teale; county records | **Automatic** | No retirement will resolve this | Essential |
 | 16 | **Teale has the page and surrenders it** | Teale, in custody | **Automatic** | **The list is now in the players' hands** | Essential |
@@ -453,7 +471,7 @@ Oyelaran into a single scene if you must.
 > wet newspaper. Teale is in an interview room being quiet and cooperative. The
 > ledger is in an evidence bag. The page is not in the bag — it is in somebody's
 > hand — and Captain Reyes is on the line asking, pleasantly, whether the file
-> will be complete by end of shift, because the DA's office opens at eight.
+> will be complete by eight tomorrow morning, when the DA's office opens.
 
 **Capt. Alma Reyes** — *wants the file.* **Not cruel. Not interested.** The
 committee, reduced to a voice on a phone. She asks twice and does not threaten
@@ -474,7 +492,7 @@ once. If pushed, she says the only honest thing available to her:
 
 **Compromise endings players will invent:**
 - **Destroy the page and tell Teale you destroyed it.** He will say, mildly,
-  that he has been reading that page for five days and remembers nine of the
+  that he has been reading that page since last night and remembers nine of the
   names.
 - **File it whole but warn the four first.** Both costs, and the players will
   argue it is the honest version. It is.
@@ -507,7 +525,7 @@ complete?"* — and the answer to that is the whole act.
 
 | Outcome | What it reads like |
 |---|---|
-| **Filed whole** | The warrants take nine days. The department does not hurry and does not need to. A short item runs on the fourth day about a paramedic |
+| **Filed whole** | The warrants take six days. The department does not hurry and does not need to. A short item runs on the fourth day about a paramedic |
 | **Page lost** | The file closes. Nothing happens for eleven months. Then a clerk reconciling Teale's statement against the exhibit list notices a reference to a page, and writes a memo, and the memo goes in a tray |
 | **Defence disclosure** | It is public in eighteen months, in open court, with names read into a record. **Four of the thirty-one are gone by then.** Teale's counsel thanks them, sincerely, which is hard to take |
 | **Told them to run** | Four lives end and four different ones start. The other twenty-seven never know there was a decision |
@@ -543,6 +561,8 @@ anything, in the end, except everything?"** Do not answer it.
 | **Esteban Vicario** | *Wants to finish his shift.* **Better than the people deciding his fate.** | To go back to work | **The hardest interview** | **A (d12)** — runs into fires; the hardest of the four to read |
 | **Tam Oyelaran** | *Wants a lawyer, correctly.* | Due process | The obvious suspect, and wrong | **B (d10)** — has been in a room like this before |
 | **Grace Lindqvist** | *Wants to be there at four o'clock.* | Four o'clock | East LA. **Pilar is never on screen** | **C (d8)** — and she is watching the clock, not you |
+| **Capt. Alma Reyes** | *Wants the file.* Not cruel, not interested. | A complete case by eight | A voice on a phone | — |
+| **Dr Mireille Sang**, dec. | *Wanted to run a tidy office.* | — | **Her ledger is the most humane document in the scenario and is also the kill list** | — |
 
 **The V-K is an opposed roll:** the operator's **INSIGHT** against the
 subject's **Empathy** above, one Base Die each. Those four ratings are the
@@ -550,8 +570,6 @@ whole stat line any of them needs — nobody fights, nobody runs. **Vicario is
 deliberately the hardest to read and the most sympathetic**, so the test most
 likely to burn a Shift for nothing is the one the players will most want to
 believe.
-| **Capt. Alma Reyes** | *Wants the file.* Not cruel, not interested. | A complete case by eight | A voice on a phone |
-| **Dr Mireille Sang**, dec. | *Wanted to run a tidy office.* | — | **Her ledger is the most humane document in the scenario and is also the kill list** |
 
 ---
 
@@ -578,7 +596,7 @@ nothing else.
 |---|---|---|
 | `H1-A` | A ledger spread — six entries, two columns, Sang's hand | A4 |
 | `H1-B` | The county reconciliation gap, explained in one administrative memo | A5. Makes the premise airtight in thirty seconds |
-| `H2-A` | Two birth records, genuine, for infants who died at four months | A5 each |
+| `H2-A` | Two birth records, genuine, for infants who died at four months: Vicario, and Daniel Teale. **Give the Teale record only after Teale is named (clue 14)** | A5 each |
 | `H3-A` | **The torn page — thirty-one living names** | **The prop the whole scenario is for.** Real paper, torn edge, handed over in Act Two |
 
 ---
@@ -589,14 +607,14 @@ nothing else.
 quick-reference unchanged** if a pursuit is wanted instead.*
 
 **The cemetery records annex.** Forty-one infants are buried in nine cemeteries
-across the county, and the annex at Evergreen holds the plot cards.
+across Southern California, and the annex at Evergreen holds the plot cards.
 
 Daniel Teale's card is there: four months, 1997, plot 14-C, and a line in the
 visitor column. **Aaron Teale has visited the grave eleven times since March**,
 and each time he has signed the book, and the signatures get steadier.
 
-The most recent is dated Tuesday. The morning of the day he went back with the
-knife.
+The most recent is dated Tuesday: the morning of the day he went back to the
+clinic and killed Sang.
 
 ---
 

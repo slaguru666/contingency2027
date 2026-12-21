@@ -38,14 +38,14 @@ Each listing links the **16:9** cut; the vertical (`-vertical`) and square
 ## Slot 1 · Wed morning
 ### THE PERPETUAL ORDER
 **Call of Cthulhu — Gaslight** (1895) · 4–6 players · pregens provided
-*One location · quiet horror · no violence · a good last game of the con*
+*One location · quiet horror · no violence · a good first game of the con*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/perpetual-order.mp4](https://web.oneoffgames.com/trailers/contingency-2027/perpetual-order.mp4)
 
 A banker's order has paid the rent on vault 114 at a Wapping bonded wharf every
 quarter since 1794. The wharf was built in 1829. The order has never missed a
-payment, nobody at the bank can say who signs it, and nobody has ever opened the
-door. Between you — wharfinger, bank's clerk, solicitor's searcher, surveyor —
-you have the authority to strike the padlock. Tonight the rent falls due.
+payment, nobody at the bank has ever met the man who signs it, and nobody has ever
+opened the door. Between you — wharfinger, bank's clerk, solicitor's searcher, surveyor —
+you have the authority to strike the padlock. Today it comes off.
 
 **Content warnings:** claustrophobia, loss of identity, a drowning and an implied
 suicide in the backstory, quiet existential dread. No gore, no violence, no jump
@@ -82,8 +82,8 @@ You have done eleven of these for the Society. You know where the reaching-rod
 goes and what muslin looks like under a red lamp, and Mrs Veale will not be
 difficult. She isn't. By seven o'clock you have the cabinet, the thread, the
 confederate and the whole shabby machine. What you do not have is how she knew
-the regimental number, the name of the dog, or the contents of a letter that was
-never posted.
+a dead soldier's regimental number, or the contents of a letter that was never
+posted.
 
 **Content warnings:** bereavement and its exploitation, a son killed on campaign
 in the Sudan discussed at length, total darkness, grief played straight. Safety
@@ -134,8 +134,8 @@ character. Safety tools in use.
 *Victorian · a night hunt across the city · mobile · a deadline at dawn*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/london-particular.mp4](https://web.oneoffgames.com/trailers/contingency-2027/london-particular.mp4)
 
-Four people have died in four weeks, each on a night of thick fog, each found in
-the open street with no wound on them. Nothing connects them — not district, not
+Four people have died in four weeks, each on a night of thick fog, each found
+out of doors with no wound on them. Nothing connects them — not district, not
 trade, not hour, not kin. The only office in London that keeps a record of where
 the fog actually lay is the Meteorological Office, and somebody is about to go
 and ask for it. Tonight's forecast is the worst of the winter, and it will not
@@ -175,9 +175,9 @@ backstory. No combat. Safety tools in use.
 
 The Mythic North, February 1901. The Society sends you north to Hällvattnet, a
 sawmill parish in the fortnight of the year when the lake is at its thickest,
-to collect the effects of an English correspondent. His diary runs to the end of
-January in a steady, careful hand. The last twenty pages are also in his hand.
-He has been dead a month.
+to learn what became of an English correspondent. His diary runs to the middle of
+October in a steady, careful hand. The last twenty pages are also in his hand.
+He has been dead for four months.
 
 **Content warnings:** drowning; dead children; a suicide implied in a journal; a
 community's collective decision to let someone die. One handout addresses the
@@ -256,8 +256,8 @@ alone. Returning players may take their own agent back.*
 Aragón, October 1938. The Ebro front is collapsing and a German survey column
 with Condor Legion papers has spent nine days in a dry riverbed sixty kilometres
 behind the line, doing nothing anyone can see. They are not digging anything up.
-They have brought something with them — a twelfth-century reliquary, bought at
-auction in Vienna in 1932, with an export licence, a bill of sale and a
+They have brought something with them — a twelfth-century reliquary, bought from
+a Vienna auction house in 1932, with an export licence, a bill of sale and a
 provenance file three centimetres thick proving it was looted from this valley
 in 1811. They are putting it back. They are entirely within their rights, and
 you have until Thursday.

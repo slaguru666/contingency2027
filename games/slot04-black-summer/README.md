@@ -1,6 +1,6 @@
 # Slot 4 · Thu 28 Jan, morning — BLACK SUMMER: LAST FLIGHT OUT
 
-*The plane leaves at dawn. You have three chits and five people.*
+*The plane leaves at dawn. There are three chits, and there are more of you than that.*
 
 **System:** The Walking Dead Universe RPG (Free League), house-modified for
 *Black Summer* · **4–6 players** · 4-hour slot (3h30 budget, 3h15 planned) · survival journey with a

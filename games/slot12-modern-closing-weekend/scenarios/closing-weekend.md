@@ -1,6 +1,6 @@
 # [Contingency 2027 — Slot 12] — Call of Cthulhu 7e, modern rules — 1986: CLOSING WEEKEND
 
-> *Camp Loon Point shuts for good on Monday. Eight of you stayed for one more night.*
+> *Camp Loon Point shuts for good on Monday. Some of you stayed for one more night.*
 
 **Status: v1.1 — desk pass 1 fixes applied.** All nine findings in
 [`../playtest/closing-weekend-desk-1.md`](../playtest/closing-weekend-desk-1.md)
@@ -109,7 +109,7 @@ not know who, how, or why. Say it every time.
    heard.** Every instinct the genre has trained into the table says *run*. Act
    Three is six people deciding, in order, whether to walk toward it.
 5. **The decision after that is the real one.** A nineteen-year-old on the
-   ground, two bodies in the lake, and a mask that needs a wearer. The scenario
+   ground, a body in the lake, and a mask that needs a wearer. The scenario
    does not tell the table what to do with any of the three.
 
 ### Slot note — the register question, updated
@@ -134,14 +134,14 @@ be funny and must still be played that way** — that was never about the slot.
   vehicle that will not start — and **recover 1D10 Luck. Once per player per
   act.** This exists to make players volunteer for the genre instead of
   resisting it.
-- **He walks.** No chase rolls. He is placed, not raced.
-- **Second failure kills.** The first failure is the near miss.
+- **The killer walks, and he wins fights.** No chase rolls: the GM says where he is.
+- **The second failure in a scene kills you.** The first one is a near miss.
 - **Pushing is how people die here.** A failed push **is** your second failure.
   If you are already on your near miss, **spend Luck instead — or run.**
 - **Banked Luck is how you survive this scenario. It cannot save your mind,
   only your body** — Luck buys a failed skill roll back, never a Sanity roll,
   and never a roll you have already pushed.
-- **He does not stay down.** Twice. On the third, something else is wrong.
+- **The killer does not stay down.** Twice. On the third, something else is wrong.
 
 ---
 
@@ -154,7 +154,7 @@ be funny and must still be played that way** — that was never about the slot.
 | — | *break, 10 min* | On the body |
 | 1:15–2:25 | **Act Two — The Night** | **The table knows the mask comes off by name, and knows the wearer is Denny** |
 | 2:25–3:05 | **Act Three — The Name** | A decision made out loud by a named player. **Forty minutes, and twenty of them are the argument** |
-| 3:05–3:20 | Epilogue | Per-survivor vignettes; 8 September, the boathouse comes down |
+| 3:05–3:20 | Epilogue | Per-survivor vignettes; Tuesday 9 September, the boathouse comes down |
 | 3:20–3:30 | *cushion* | Ten minutes, and that is all there is |
 
 **Planned content is 3:20 against a 3:30 budget — 15 · 60 · 70 · 40 · 15.**
@@ -183,7 +183,7 @@ Every one of the eleven people who have worn it took it off eventually, and
 then had to go on living.
 
 **Eleven wearers since 1931.** Loon Point's history is a line of bad years at
-seven-to-eleven-year intervals — 1931, 1940, 1947, 1954, 1962, 1971, 1979 —
+seven-to-nine-year intervals — 1931, 1940, 1947, 1954, 1962, 1971, 1979 —
 each written up locally as a drowning, a fire, a runaway, a bear. **The camp
 office keeps every one of them in the incident log because insurance requires
 it.** Read in one sitting it is unmistakable.
@@ -217,14 +217,14 @@ who fetches more wood. **He is the one the party sends to check the fuse box.**
 |---|---|
 | pre-1920s | Something at the point. The mask predates the camp; the scenario does not say by how much. |
 | 1923 | Camp Loon Point opens. **The boathouse is the first permanent building.** |
-| 1931 | Four dead. First entry in the incident log. |
+| 1931 | Four dead. First bad year in the incident log. |
 | 1940 · 1947 · 1954 · 1962 · 1971 · 1979 | Bad years. The mask is burned in '54 and in '71. |
 | June 1986 | Denny clears a dead raccoon out of the boathouse crawlspace. |
-| 18 Jul 1986 | **Marcy Okonkwo.** Filed as a drowning. |
-| 29 Aug 1986 | **Tad Brisbane.** Filed as having quit. |
+| Fri 18 Jul 1986 | **Marcy Okonkwo.** 4.40 pm: she phones her brother Peter, collect, from the camp office. Denny drowns her off the dock just after. 5.00 pm: the waterfront director finds her. Denny types the report and puts the time at "approx. 4:15". Filed as a drowning. |
+| 29 Aug 1986 | **Tad Brisbane**, during the night of 28/29 August. Filed as having quit. |
 | 1 Sep 1986 | Campers go home. Sale to Vanterra Development completes. |
 | **Sat 6 Sep, 4pm** | **Play begins.** |
-| 8 Sep 1986 | Demolition begins with the boathouse. |
+| Tue 9 Sep 1986 | Demolition begins with the boathouse. |
 
 ### Revelations (GM checklist)
 
@@ -234,8 +234,8 @@ who fetches more wood. **He is the one the party sends to check the fuse box.**
    deliberate.
 4. Marcy drowned in July in four feet of water.
 5. Tad "quit" in August, which everyone found plausible.
-6. **Both reports are in the same handwriting.**
-7. **The incident log shows bad years at seven-to-eleven-year intervals since
+6. **The notes at the bottom of both reports are in the same handwriting.**
+7. **The incident log shows bad years at seven-to-nine-year intervals since
    1931.**
 8. The boathouse is the camp's first building, 1923, and something is under it.
 9. The mask was burned in 1954 and in 1971 and is not burned.
@@ -262,7 +262,7 @@ over, and somebody is standing between cabin four and the treeline not doing
 anything at all.
 
 By midnight you will have worked out that this camp has had a bad year every
-seven to eleven years since 1931, that the thing in the boathouse crawlspace is
+seven to nine years since 1931, that the thing in the boathouse crawlspace is
 older than the camp, and that the reason you can't find Denny is that you have
 been looking at him all night.
 
@@ -282,7 +282,7 @@ player for ninety minutes.** So:
   over within two minutes.** The roster carries each one's ARRIVAL box (read at
   the next scene transition, never mid-beat) and ONE FACT box (the player's
   first line). Nothing is left to choose at handover.
-  - **Deputy Carol Prine**, 34 — out on a noise complaint nobody made.
+  - **Deputy Carol Prine**, 34 — out on a noise complaint nobody will admit making.
   - **Hollis Yeardley**, 61 — camp cook, eight summers, has read the log.
   - **Niamh Stoll**, 24 — Vanterra's surveyor, site plans, **the only car that
     starts.**
@@ -324,11 +324,13 @@ the register, which is the whole of Act One.
 > count, and the roster drops the grounds hand at five and the waterfront
 > director at four.
 >
-> **The June Polaroid (`H1-A`) is that number plus two, minus one** — plus
-> Marcy and Tad, who left in June, minus Sol, who is behind the camera. Nine at
-> six players. **Print `H1-A` so the figures are not countable** — middle
-> distance, half of them moving, two cut by the frame — or print the
-> four-player version. The one thing that must stay countable is Denny at the
+> **If a counsellor is not in play, say they went home on Monday with the
+> campers.** Other sheets and the drowning report mention them, so they exist.
+>
+> **The June Polaroid (`H1-A`) shows nine people at every table size**: the six
+> counsellors, Denny, Hollis, Marcy and Tad make ten, minus Sol, who is behind the
+> camera. **Print `H1-A` so the figures are not countable** — middle
+> distance, half of them moving, two cut by the frame. The one thing that must stay countable is Denny at the
 > edge, holding something behind his leg.
 
 ### Player Briefing
@@ -338,6 +340,7 @@ the register, which is the whole of Act One.
 - The job is closing cabins, draining pipes, siphoning the camp's gas.
 - **One last night at the lake**, and everybody has plans for the fall.
 - There are **[Count]** staff left on the point — see the Opening's note.
+- **The camp director left on Monday with the campers.** Nobody is in charge.
 
 ### Hook into Act One
 
@@ -362,17 +365,21 @@ at night must be walked in daylight, for a mundane reason:
 | **The boathouse** | Canoes to stack. **Tuesday's first demolition** |
 | **The fuse box** | Behind the mess, and it trips if you run the walk-in and the pump together |
 | **The pump house** | Draining the pipes |
-| **The station wagon** | **The only vehicle on the point**, and it is temperamental |
+| **The station wagon** | **The only car the camp has**, and it is temperamental. An old camp truck is parked by the pump house; mention it once, because it blocks the road later |
 | **The one road** | Four miles to the county road |
 
 **Establish the phone and the wagon as ordinary objects in Act One.** Both
 matter later and neither should be introduced at the moment it fails.
 
+**The map also marks** the health office, the craft shed (Sol's darkroom), the raft, the
+camp truck, the narrows and the phone pole, because sheets and scenes mention
+them. Point at each one once in daylight.
+
 ### The day's beats
 
 1. **Chores, badly.** Nair in the shampoo. An argument about the radio.
 2. **The dare.** Somebody swims to the raft and back after being told not to.
-3. **Sunset at six**, gold on the water, and the whole table should feel
+3. **Gold light on the water at six**, dark by eight, and the whole table should feel
    fondly about this place.
 4. **The bonfire at eight.** Beer, stories, the staff Polaroid from June passed
    around.
@@ -401,8 +408,8 @@ check the fuse box.**
 End the act on it. **Not a jump scare — a discovery**, and it should land in
 the middle of a laugh.
 
-> He is between cabin four and the treeline, face down, and the first thing
-> anybody says is his name in the tone you use for somebody who is messing
+> Somebody is lying between cabin four and the treeline, face down, and the first
+> thing anybody says is a name, in the tone you use for somebody who is messing
 > about. The second thing anybody says is nothing at all.
 
 **Sanity 1/1D6.**
@@ -430,7 +437,7 @@ time**, never all at once.
   is unmistakable** and needs no roll: 1931, 1940, 1947, 1954, 1962, 1971,
   1979. `[CoC: Accounting, Library Use, or simply reading it]`
 - **Marcy's drowning report and Tad's separation notice** — `H2-C`. Same
-  typewriter, **same handwriting in the signature block.** `[CoC: Spot Hidden,
+  typewriter, **same handwriting in the note at the bottom** ("for the Director — filed"). Nobody signed either one. `[CoC: Spot Hidden,
   or automatic if laid side by side]`
 - **The 1972 plywood receipt** — `H2-D`, for the table that wants the duller
   answer about whether it is the same mask.
@@ -452,14 +459,15 @@ time**, never all at once.
 |---|---|
 | ~1:35 | The phone — **the cable is cut, cleanly, at the pole** |
 | ~2:00 | The wagon — distributor cap gone. Not sabotage anybody can dramatise; just gone |
-| ~2:20 | The road — a camp truck across it at the narrows, keys missing |
-| — | **Niamh's car still works.** It is the Act Three object and it is parked at the gate |
+| ~2:20 | The road — the camp truck is parked across it at the narrows, just inside the gate, keys missing |
+| — | **The other two cars, if they are in play.** Prine's cruiser runs when she arrives; the first time she leaves it, its distributor cap goes the same way as the wagon's. Peter's car has a flat battery: he sat in it from nine o'clock |
+| — | **Niamh's car still works, and it is the only one that does.** It is the Act Three object. It is parked at the gate, on the road side of the truck, so it can leave |
 
 ### Clue Trail — Act Two
 
 | # | Clue | Location / Source | How Found | What It Reveals | Type |
 |---|---|---|---|---|---|
-| 8 | **The log's seven-to-eleven-year pattern since 1931** | `H2-A` | **Automatic** on reading it whole | This has happened before, repeatedly | Essential |
+| 8 | **The log's seven-to-nine-year pattern since 1931** | `H2-A` | **Automatic** on reading it whole | This has happened before, repeatedly | Essential |
 | 9 | Marcy's and Tad's reports are in the same hand | `H2-C` | `[CoC: Spot Hidden]`; automatic side by side | Someone on staff wrote both | Essential |
 | 10 | **That hand is Denny's** | Comparing to anything else he has written | **Automatic** once anyone looks | The wearer | Essential |
 | 11 | The boathouse is the camp's first building, 1923 | Site plans (Niamh) or the log | **Automatic** | It was here first | Essential |
@@ -471,7 +479,8 @@ time**, never all at once.
 
 **Fallbacks:** Hollis says 8, 14 and 15 outright; Niamh's site file carries 11
 and the flagged void under the boathouse; Peter Okonkwo carries the fact that
-the time of death on Marcy's report does not match a phone call she made.
+the time of death on Marcy's report (about 4.15 pm) is earlier than a phone call
+she made to him (4.40 pm).
 
 ### Pacing Note — Act Two
 
@@ -499,8 +508,8 @@ is unfinished.
 > not hiding, about forty feet away, and the flat place where the eyes should
 > be is pointed at you. He is not coming. He has not come for about a minute
 > now. Everything you have ever seen says run, and the only thing that is
-> going to work is to walk up to a nineteen-year-old you have known for three
-> summers, close enough that he can hear you, and say *Denny*.
+> going to work is to walk up to a nineteen-year-old you have known all
+> summer, close enough that he can hear you, and say *Denny*.
 
 ### How to run it
 
@@ -532,7 +541,8 @@ left:
 
 **On the ground:** a boy who has killed three or four people tonight and two in
 the summer, who is nineteen, who is not possessed and never was, and who agreed.
-**In the lake:** Marcy and Tad. **In somebody's hands:** the mask. **At the
+**In the lake:** Tad. (Marcy was
+found in July and taken home to Albany.) **In somebody's hands:** the mask. **At the
 gate:** Niamh's car, which works.
 
 ### The Choices
@@ -587,7 +597,7 @@ and what happened to the mask is decided out loud.
 |---|---|
 | **Said, mask burned** | Third burning. Ash in a steel drum behind the mess hall, and six people watching it who will not talk about it again. **1993 is not their problem** |
 | **Said, mask taken** | It goes out in the boot of a surveyor's car at four in the morning. The scenario does not say whether it works away from the point, and the Epilogue does not either |
-| **Said, mask left** | Tuesday, 8 September. A bulldozer puts a blade through the crawlspace at about nine in the morning, and the operator is a man called Gene who has worked for Vanterra eleven years |
+| **Said, mask left** | Tuesday, 9 September. A bulldozer puts a blade through the crawlspace at about nine in the morning, and the operator is a man called Gene who has worked for Vanterra eleven years |
 | **Worn** | A survivor puts it on with a reason they stated out loud. Their vignette is last and gets the final line of the game |
 | **Nobody said it** | Whoever is left reaches Niamh's car. The camp comes down on schedule. **In the county record, September 1986 is a bad year at Loon Point, and it is the eighth one** |
 
@@ -608,7 +618,7 @@ it better or worse?"** Do not answer it.
 
 ### Closing Scene (read aloud, adapt)
 
-> Tuesday the eighth is clear and bright and about seventy degrees, which is
+> Tuesday the ninth is clear and bright and about seventy degrees, which is
 > the weather this part of the state does in September. The boathouse comes
 > down before ten — it is 1923 timber and it goes easily — and by lunchtime
 > there is a flat place by the water where the first building at Camp Loon
@@ -626,8 +636,8 @@ it better or worse?"** Do not answer it.
 | **Deputy Carol Prine**, 34 | *Wants this to be kids and beer.* | A quiet shift | Second character |
 | **Niamh Stoll**, 24 | *Wants the site signed off by Monday.* | **Has the only car that starts** | Second character. **The Act Three object** |
 | **Peter Okonkwo**, 20 | *Wants to know how his sister drowned in four feet of water.* | An answer | Second character |
-| **Marcy Okonkwo**, 18 | *Wanted out of this town.* | — | Dead since July. In the lake |
-| **Tad Brisbane**, 20 | *Threatened to quit all summer, which is what made it easy.* | — | Dead since August |
+| **Marcy Okonkwo**, 18 | *Wanted out of this town.* | — | Drowned 18 July. Her body was found and taken home |
+| **Tad Brisbane**, 20 | *Threatened to quit all summer, which is what made it easy.* | — | Dead since 29 August. In the lake |
 | **The mask** | *Wants the summer not to end, and will explain to anyone.* | A wearer | **It persuades. It does not possess** |
 
 ---
@@ -654,9 +664,9 @@ camp at the end of the season.** **The mask may be drawn; Denny may not.**
 | `H0-A` | **The camp map** | **Centrepiece. On the table from minute fifteen.** Walked in Act One, fled through in Act Two |
 | `H2-A` | **The Loon Point incident log, 1923–1986** | **The central prop.** The pattern must be visible without a roll if read whole |
 | `H2-B` | Two 1931 clippings and one from 1954 | **The 1954 one carries the rule** — set it so the "called to him" line is not highlighted |
-| `H2-C` | Marcy's drowning report and Tad's separation notice | Same typewriter, same signature hand |
+| `H2-C` | Marcy's drowning report and Tad's separation notice | Same typewriter, same handwriting in the note at the bottom |
 | `H2-D` | The 1972 plywood receipt | A6, for the duller answer |
-| `H1-A` | **The June staff Polaroid** — **[Count] + 2 − 1** people, so nine at six players | **Not countable on purpose**: middle distance, half of them moving, two cut by the frame. **Denny at the edge, holding something behind his leg**, is the one thing that must read clearly. Passed round at the bonfire |
+| `H1-A` | **The June staff Polaroid** — **nine people**, at every table size | **Not countable on purpose**: middle distance, half of them moving, two cut by the frame. **Denny at the edge, holding something behind his leg**, is the one thing that must read clearly. Passed round at the bonfire |
 | — | Genre-rules card | One side of card, per player |
 
 ---

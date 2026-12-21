@@ -51,7 +51,7 @@ is a lie of the useful kind.
 
 Kade's daughter walked out six years ago. Being a memory man, he rebuilt her —
 three identical Nexus-8 units given the same curated childhood, installed in
-three districts, visited once a month, each believing she was human and an only
+three districts, each coming to see him once a month, each believing she was human and an only
 child. One was retired in the street by a patrol sweep in 2036 and he never said
 a word. Then he was given ten weeks to live, consolidated everything he had ever
 stolen and everything he had ever done onto a single drive — and the real

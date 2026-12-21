@@ -1,6 +1,6 @@
 # Slot 11 · Sat 30 Jan, afternoon — PAPER CHILDREN
 
-*Every suspect has a perfect human identity. One of them was born in 1989 and died in 1990.*
+*Every suspect has a perfect human identity. One of them was born in 1999 and died in 2000.*
 
 **System:** Blade Runner RPG · **4 players** · 4-hour slot (3h30 budget, 3h15 planned) ·
 investigation · a list that must not be read · the case is solved by Act Two and

@@ -38,7 +38,7 @@ pre-empt the scenario.
 
 **Statute XI.** The Board of Examination for the degree of Doctor of Philosophy
 comprises a **Chair** and **not fewer than three nor more than five Examiners**.
-The Chair votes last and holds a casting vote on a tie. The **Registrar's clerk**
+The Chair votes only to break a tie. The **Registrar's clerk**
 attends to minute and does not vote. The **Keeper of the Collection** in which
 the deposit copy is lodged attends to receive the deposit and does not vote.
 
@@ -49,7 +49,7 @@ the deposit copy is lodged attends to receive the deposit and does not vote.
 **Who is permitted to speak.** The Chair opens and closes. Examiners question in
 order of seniority of appointment. A junior member does not address the candidate
 until the Chair invites them — and the Chair may simply not get round to it.
-Persons in attendance do not speak unless asked a direct question by the Chair.
+Persons in attendance do not speak unless the Chair or an examiner asks them a direct question.
 *This is era texture and it is also the Act Three obstacle: two of these six have
 no voice in the room and the most dangerous information in the building.*
 
@@ -57,8 +57,8 @@ no voice in the room and the most dangerous information in the building.*
 
 | Players | PC examiners | NPC examiners | PC votes of total | What it costs |
 |---|---|---|---|---|
-| **6** | Keel · Ott · Hallowes · Calloway | Sze | **4 of 5** | Nothing. The table can carry any outcome on its own; Lyle's casting vote only matters if the four split 2–2. |
-| **5** | Keel · Ott · Hallowes | Sze + **Dean Trowbridge** (takes the external seat) | **3 of 5** | The three PC examiners must vote together to carry anything. Lyle has two reliable votes; the table has three and no margin. |
+| **6** | Keel · Ott · Hallowes · Calloway | Sze | **4 of 5** | Nothing. The table can carry any outcome on its own. With five votes there is no tie unless somebody abstains or leaves the room. |
+| **5** | Keel · Ott · Hallowes | Sze + **Dean Trowbridge** (takes the external seat) | **3 of 5** | The three PC examiners must vote together, or win Dr Sze to replace one who will not. The Dean always votes to pass. |
 | **4** | Keel · Ott | Sze + Dean Trowbridge | **2 of 4** | **You must win Dr Sze in Act Two or you cannot carry the vote.** Two PC votes plus Sze beats the Dean 3–1; two PC votes alone tie and Lyle breaks the tie to pass. |
 
 The two non-voting sheets never drop. They are the leverage sheets, and at four
@@ -110,18 +110,18 @@ players they are half the party.
 
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Dr Ambrose Keel**, 44 · Assoc. Professor of Geology & Hydrography | *Knows this valley better than the candidate does — and has known one wrong thing about it since 1921.* | Hark got him his post; he was the man Hark should have called | Argue the hydrology with Pell on its merits, and be believed by the room when he does |
+| 1 | **Dr Ambrose Keel**, 44 · Assoc. Professor of Geology & Hydrography | *Knows this valley better than the candidate does. He was measuring its river himself in 1921.* | Hark got him his post, and never told him anything was wrong | Argue the hydrology with Pell on its merits, and be believed by the room when he does |
 | 2 | **Dr Reuben Ott**, 52 · University Medical Officer | *Signed the paper that put a colleague in the Sanatorium nine days ago, and has not slept properly since.* | His is the second signature on Hark's committal | Get the committee through the Sanatorium door, and say what a collapse looks like from eighteen inches away |
-| 3 | **Miss Verity Hallowes, M.A.**, 29 · Instructor in Mathematics | *The only person in the room who can say what the thesis does — and the last person the room will let finish a sentence.* | Lyle put her name on the Board this morning and expects gratitude | Describe the recursion in chapters nine to fourteen as a *method*, without needing the hydrology at all |
-| 4 | **Mr Elias Crowder**, 38 · Assistant Librarian, Keeper of the Restricted Collection | *Catalogued it on the fourth, in nine minutes, as a matter of routine — and filled in the slip of the sixth himself.* | The two borrowing slips; Amory's uncatalogued notes in the north stack | Produce, withhold or decline to circulate anything in the Restricted Collection — including the deposit copy the degree requires |
-| 5 | **Miss Dorcas Veale**, 34 · Secretary to the Faculty, clerk to the Registrar | *Typed the fair copy in January for eleven dollars. Four hundred and six pages. In order.* | She has read it more attentively than anyone now alive | Write the minute — and name the statute, the form and the deadline each ending actually needs |
-| 6 | **Prof. Hiram Calloway**, 58 · Professor of Hydraulic Engineering (visiting examiner) | *Hark asked him by name to come a day early. He came this morning.* | Hark's letter of 28 February, four lines, in his breast pocket | Check the thesis against the ground, and cast the one vote nobody in Arkham can punish |
+| 3 | **Miss Verity Hallowes, M.A.**, 29 · Instructor in Mathematics | *Can find the weak step in any argument — and is the last person the room will let finish a sentence.* | Lyle put her name on the Board this morning and expects gratitude | Explain how the argument in chapters nine to fourteen works on a reader, without needing the hydrology at all |
+| 4 | **Mr Elias Crowder**, 38 · Assistant Librarian, Keeper of the Restricted Collection | *Catalogued the thesis on 4 March, in nine minutes, as routine. It is his job to know where every copy is.* | The two borrowing slips; Amory's uncatalogued notes in the north stack | Produce, withhold or decline to circulate anything in the Restricted Collection — including the deposit copy the degree requires |
+| 5 | **Miss Dorcas Veale**, 34 · Secretary to the Faculty, clerk to the Registrar | *Typed the whole thesis in January for eleven dollars. Four hundred and six pages. In order.* | She has read it more attentively than anyone now alive | Write the minute — and name the statute, the form and the deadline each ending actually needs |
+| 6 | **Prof. Hiram Calloway**, 58 · Professor of Hydraulic Engineering (visiting examiner) | *A friend of Hark's for forty years, and the one examiner nobody in Arkham can punish.* | Hark's letter of 28 February, in his breast pocket | Check the thesis against the ground, and cast the one vote nobody in Arkham can punish |
 
 ---
 
 ## 1. Dr AMBROSE KEEL — 44 · Associate Professor of Geology & Hydrography · Internal Examiner
 
-*Knows this valley better than the candidate does — and has known one wrong thing about it since 1921.*
+*Knows this valley better than the candidate does. He was measuring its river himself in 1921.*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -148,33 +148,30 @@ Natural World 50 · Credit Rating 45 · Spot Hidden 42 · Navigate 40 · Psychol
 40 · Drive Auto 40 · Swim 40 · First Aid 40 · Science (Meteorology) 31 · History
 30 · Dodge 25 · Other Language (Latin) 20 · Occult 15
 
-**Standing in the vote:** Internal Examiner in the subject. He questions first
+**Standing in the vote:** a full vote, as Internal Examiner in the subject. He questions first
 after the Chair, and his word on the hydrology *is* the room's word on the
 hydrology — if he says the fieldwork is sound, no one in Arkham will reopen it.
 
-**Gear:** the bound copy, read twice, pencilled throughout · a leather
+**Gear:** the examiners' bound copy of the thesis: he has read the measurements, chapters one to eight, twice and pencilled notes on them, and has only glanced at the rest · a leather
 map-case with his own 1921 valley sections · briar pipe, never lit indoors
-**Signature item:** a brass pocket level scratched *A.K. 1921*, used to check
-whether a floor is true — which he does, in rooms, without noticing.
+**Signature item:** a brass pocket level scratched *A.K. 1921*, used to check whether a floor is level. He does it in every room without noticing.
 *(Once per session, with it in hand and said out loud what it means to him, take
 a **bonus die** on one roll.)*
 
-**Key memory:** August 1921, the staff gauge at Dunwich Bend reading a rise with
-no rain in four days. Three times. He went back eleven times after that and it
-never did it again.
-**Key relationship:** **Prof. Josiah Hark** — his sponsor, who got him his post
-and his first paper, and who read four hundred pages in two sittings because
-nobody told him not to.
+**Key memory:** August 1921, at Dunwich Bend on the Miskatonic. The river gauge
+showed the water rising when there had been no rain for four days. He checked it
+three times. He went back on eleven more days and it never happened again.
+**Key relationship:** **Prof. Josiah Hark**, who got him his post and his first
+published paper. Hark was to chair today. He read the whole thesis in two sittings
+on 1 March, broke down, and is now in Arkham Sanatorium.
 
-**Private (do not share):** *You filed 1921 as instrument error. You wrote the
-words "instrument error" in your own field book, in ink, and you have never once
-been able to reread the page without a feeling you decline to name. You did not
-publish. You were twenty-eight and you wanted a career.*
+**Private (do not share):** You saw what Pell saw, six years ago, and you hid it.
 
-*Pell did the same fieldwork sixteen years later, did not flinch, and finished
-the argument. The question the minute will put to you at three o'clock is not
-whether he is right. It is whether you say, in a record that can be read back at
-you for the rest of your working life, that you saw it first and said nothing.*
+- **What you know:** In August 1921 you watched the river at Dunwich Bend rise with no rain. Pell's measurements show the same behaviour across the whole valley.
+- **What you did:** You wrote "instrument error" in your field book and told nobody. You knew the gauge was working.
+- **Why you did it:** You were thirty-eight, and you thought a strange claim would end your career.
+- **What you don't know:** Why the river did it.
+- **Today:** Everything said at the three o'clock viva is written in the minutes. Do you say, on the record, that you saw it first and hid it?
 
 **Playing Keel:** ask for the figure before you offer the opinion · correct
 people gently and completely · put your hand flat on things to see whether they
@@ -217,27 +214,23 @@ appointment. The committal certificate needed two signatures; the second is his.
 
 **Gear:** Gladstone bag · the certificate's carbon copy, folded in four, in his
 breast pocket · Lyle's note asking him to "make up the numbers at three"
-**Signature item:** his father's stethoscope with a cracked bell. He has started
-using it on radiators and standpipes, and tells himself it is a habit.
+**Signature item:** his father's stethoscope with a cracked bell. This week he has started listening to radiators and water pipes with it. He tells himself it is only a habit.
 *(Once per session, with it in hand and said out loud what it means to him, take
 a **bonus die** on one roll.)*
 
-**Key memory:** 2 March, 4.40 in the afternoon. Hark signing nothing, asking for
-nothing, thanking him politely — and then asking, very reasonably, for more
-paper.
-**Key relationship:** **Dr Eleanor Sze**, who stopped him in the Anatomy
-corridor last Tuesday and asked, as though it were a joke, whether deafness could
-be a symptom of reading. He laughed. She did not repeat the question.
+**Key memory:** 2 March, 4.40 in the afternoon, when he signed the certificate
+sending Prof. Hark to Arkham Sanatorium. Hark did not argue. He thanked Ott
+politely, and then asked, very reasonably, for more paper.
+**Key relationship:** **Dr Eleanor Sze**, a fellow examiner. On Tuesday, 8 March,
+she stopped him in the Anatomy corridor and asked, as if joking, whether reading
+could make a person deaf. He laughed. She has not mentioned it again.
 
-**Private (do not share):** *You read the first forty pages to assess Hark's
-state of mind, which is a defensible clinical act. You stopped on page forty-one,
-mid-sentence, and you have not opened it since, which is not.*
+**Private (do not share):** You have not read the thesis, and you are about to vote on it.
 
-*You hold the position — firmly, in faculty meetings, for twenty years — that a
-man who will not look at the evidence has no business voting on it. You intend to
-vote this afternoon. You have also, four times this week, got up to check whether
-a radiator was running. The question is whether you finish the pages before the
-vote, or vote as the only honest man in the room who has not read the exhibit.*
+- **What you did:** After Hark broke down you began reading it to see what had upset him. You stopped on page forty-one, in the middle of a sentence, and have not opened it since.
+- **What you know:** Four times this week you have got out of bed to check whether a radiator was running. You do not know why.
+- **Why you keep quiet:** For twenty years you have told faculty meetings that nobody should vote on evidence he has not looked at.
+- **Today:** Do you read on before three o'clock, vote without reading it, or admit to the room that you stopped?
 
 **Playing Ott:** diagnose before you judge · state the dose, the time and the
 signature · you ask after people's sleep, and you mean it.
@@ -246,7 +239,7 @@ signature · you ask after people's sleep, and you mean it.
 
 ## 3. Miss VERITY HALLOWES, M.A. — 29 · Instructor in Mathematics
 
-*The only person in the room who can say what the thesis does — and the last person the room will let finish a sentence.*
+*Can find the weak step in any argument — and is the last person the room will let finish a sentence.*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -280,33 +273,27 @@ Board at breakfast. **Printed on her sheet:** *You may vote. You may not speak t
 the candidate until the Chair invites you, and the Chair may simply not get round
 to it.*
 
-**Gear:** a soft-covered notebook of worked proofs · the thesis, unbound
-carbon, in a string-tied folder · the key to a shared office she is in alone
+**Gear:** a soft-covered notebook of worked proofs · the department's unbound carbon copy of the thesis, in a string-tied folder, which she has had since February · the key to a shared office she is in alone
 **Signature item:** a propelling pencil worn down to a stub, used for marking
-undergraduate proofs. She has marked the thesis the same way, in margins that
-are not hers to write in.
+undergraduate proofs. She has marked the department's copy of the thesis the same way, without permission.
 *(Once per session, with it in hand and said out loud what it means to her, take
 a **bonus die** on one roll.)*
 
-**Key memory:** her own dissertation referred back twice — 1922 and 1923 — by a
-committee that gave no reason either time. She still carries her supervisor's
-three-line note in her pocketbook, and she can recite it.
-**Key relationship:** **Prof. Bertram Lyle**, who needs a quorum by three
-o'clock, put her name forward this morning, and has already told two colleagues
-how pleased he is to be giving the young woman her chance.
+**Key memory:** Her own doctoral dissertation, referred back (returned for
+rewriting, with no degree) in 1922 and again in 1923. The committee gave no reason
+either time. She still carries her supervisor's three-line note about it and can
+recite it.
+**Key relationship:** **Prof. Bertram Lyle**, today's Chair. He wanted a fifth
+examiner, put her on the Board this morning, and has told two colleagues how
+pleased he is to be giving the young woman her chance. He expects her to vote as
+he wishes, which is to pass.
 
-**Private (do not share):** *You know what chapters nine to fourteen are doing
-because you have done it deliberately, on paper, in a proof that took a reader
-through a negation they had to hold and provisionally accept. It is a real
-technique. Yours was eleven pages. His is four hundred and six.*
+**Private (do not share):** You know how the thesis works on its reader, and you may never be asked.
 
-*Which means you are the one person at that table who can state the mechanism
-plainly, and the one person at that table whose turn to speak may never come. And
-underneath that: if you vote to refer him back, you will have done to a
-twenty-four-year-old exactly what was done to you, for reasons you can prove. If
-you vote to pass him, it will be because of 1922. Both of those are personal. You
-will have to choose which personal thing you are, and you will have to do it in
-public.*
+- **What you know:** You checked chapters nine to fourteen in pieces, like a proof. They make the reader hold an idea and its opposite in mind at the same time, again and again. It is a method for training a mind. You once wrote an eleven-page proof that used the same trick.
+- **What you don't know:** What the thesis trains its reader to do.
+- **Why it is hard to say:** You may not speak to the candidate until Lyle invites you, and he may not.
+- **Today:** If you vote to refer Pell back, you do to him, at twenty-four, what was done to you at twenty-four. If you vote to pass him, is it because he deserves it, or because of 1922?
 
 **Playing Hallowes:** write before you speak · wait to be invited, then do not
 stop · when somebody says "surely", ask them to show the step.
@@ -315,7 +302,7 @@ stop · when somebody says "surely", ask them to show the step.
 
 ## 4. Mr ELIAS CROWDER — 38 · Assistant Librarian, Keeper of the Restricted Collection
 
-*Catalogued it on the fourth, in nine minutes, as a matter of routine — and filled in the slip of the sixth himself.*
+*Catalogued the thesis on 4 March, in nine minutes, as routine. It is his job to know where every copy is.*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -343,35 +330,29 @@ Psychology 35 · Art/Craft (Bookbinding) 31 · Other Language (French) 30 ·
 Stealth 30 · Dodge 27 · Credit Rating 25 · Fast Talk 20 · Persuade 20 ·
 Locksmith 11 · Natural World 11
 
-**Standing in the vote:** none, and that is the point. He attends to **receive
-the deposit copy**, and no degree is conferred until he has received and signed
-for it. Nothing in the Restricted Collection circulates without him. He may be
-asked a question by the Chair; he may not ask one.
+**Standing in the vote:** none, and that is the point. He attends to **receive the deposit copy** (the examiners' bound copy, handed to him after the vote), and no degree is conferred until he has received and signed
+for it. Nothing in the Restricted Collection circulates without him. He may answer a question from the Chair or an examiner; he may not ask one.
 
-**Gear:** the Restricted Collection accession book · the reader's register ·
+**Gear:** the abstract of the thesis, one page, which is all of it he has read · the Restricted Collection accession book · the reader's register ·
 a date stamp, wound forward each morning, today reading **11 MAR 1927** ·
 cotton gloves he does not actually need
-**Signature item:** that date stamp. He winds it before he takes his coat off.
+**Signature item:** the date stamp. He winds it forward every morning before he takes his coat off.
 *(Once per session, with it in hand and said out loud what it means to him, take
 a **bonus die** on one roll.)*
 
-**Key memory:** the 1888 accession boxes in the north stack — a surveyor's hand,
-water damage to the gutter margins, and his own correct professional decision,
-made in under a minute in 1919, that it was not worth a card.
-**Key relationship:** **Ardwin Pell**, who has used the Restricted Collection
-fourteen times in two years, who always says thank you, and whose name is in
-Crowder's own hand on the register for each of those fourteen visits.
+**Key memory:** 1919, the north stack, a box bought by the library in 1888: the field
+notes of a surveyor, Corliss Amory, damaged by water. He decided in under a minute
+that they were not worth a catalogue card. They still do not have one.
+**Key relationship:** **Ardwin Pell**, the candidate, who has used the Restricted
+Collection fourteen times in two years and always says thank you. All fourteen
+visits are in the reader's register in Crowder's handwriting.
 
-**Private (do not share):** *You put it in the world. Not out of malice —
-routine did it. A bound copy arrived on the fourth, you catalogued it in nine
-minutes because that is what nine minutes is for, and on the sixth a reader asked
-for it and you filled in the slip yourself, in your own hand, and passed it
-across the counter.*
+**Private (do not share):** You lent the thesis out under a sick man's name, and it has not come back.
 
-*There are two slips. One of them is you. The question is whether you say so in a
-room where you are not permitted to speak unless spoken to — and whether you say
-the harder half of it: that whatever this committee decides at three o'clock, it
-is deciding nine days too late, and you are the reason.*
+- **What you did:** On 4 March two bound copies arrived and you catalogued them. On Sunday 6 March, when the library opens in the afternoon, a reader asked for one, saying it was for Professor Hark. You wrote J. HARK on the slip yourself and handed the book over.
+- **What you know:** Hark had been in the Sanatorium since 2 March. You did not hear until after you had lent the book. The reader has not returned it. On 9 March a student, Agnes Thurlow, signed for the other copy.
+- **What you don't know:** Who the reader was. You did not ask for a name and you did not look at the face.
+- **Today:** At the viva you may speak only if the Chair or an examiner asks you a question. Do you find a way to tell them that a copy is missing, and that you are the reason?
 
 **Playing Crowder:** answer exactly the question that was asked · know where
 everything is and say so quietly · you cannot stop straightening whatever is in
@@ -381,7 +362,7 @@ front of you.
 
 ## 5. Miss DORCAS VEALE — 34 · Secretary to the Faculty of Science, clerk to the Registrar
 
-*Typed the fair copy in January for eleven dollars. Four hundred and six pages. In order.*
+*Typed the whole thesis in January for eleven dollars. Four hundred and six pages. In order.*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -409,37 +390,32 @@ Language (Latin) +10 · First Aid +9 = 140.)*
 
 **Standing in the vote:** none. She attends to **minute the sitting**, and the
 minute is the only record that will exist of anything said this afternoon. She
-knows which form each ending needs and by when — a referral is **Form 14**, two
-examiners' signatures, lodged before five o'clock — and she has noticed that the
-Board as constituted is one examiner short of what Statute XI requires.
+knows the paperwork: whatever the committee decides goes on **Form 14**, with two
+examiners' signatures, and must reach the Registrar by five o'clock today. She may
+speak only if the Chair or an examiner asks her a question.
 
 **Gear:** minute book and two sharpened pencils · Pell's departmental file,
 including the submitted abstract · a bound copy of the University Statutes,
 1924 revision, thumbed · the Registrar's rubber stamp she is not supposed to
 have in her bag
-**Signature item:** an Underwood ribbon tin, kept because the ribbon she
-finished the fair copy with in January is still inside it.
+**Signature item:** an Underwood ribbon tin, with the used typewriter ribbon from the thesis still inside it.
 *(Once per session, with it in hand and said out loud what it means to her, take
 a **bonus die** on one roll.)*
 
-**Key memory:** the night of 9 January, finishing chapter fourteen at two in the
-morning in an unheated office, and the carriage return beginning to sound — this
-is the part she does not say — like something agreeing with her.
-**Key relationship:** **Prof. Bertram Lyle**, whose lists, trains, flowers and
-apologies she has kept in order for eleven years; and **Ardwin Pell**, who paid
-in cash, apologised for the length, and asked whether she had enjoyed any of it.
+**Key memory:** Two in the morning on 29 January, in an unheated office, typing the
+end of chapter fourteen. The sound of the typewriter began to seem like somebody
+agreeing with her. She has never told anyone that.
+**Key relationship:** **Prof. Bertram Lyle**, whose diary, trains, flowers and
+apologies she has managed for eleven years. And **Ardwin Pell**, who paid her in
+cash, apologised for the length, and asked whether she had enjoyed any of it.
 
-**Private (do not share):** *Typing is the most attentive reading there is. You
-cannot skim; you take every word twice, once with your eyes and once with your
-hands. You did four hundred and six pages, in order, in nineteen days, for eleven
-dollars.*
+**Private (do not share):** Typing the thesis has done something to you, and you have told nobody.
 
-*You have been perfectly well. You have been perfectly well since January, and
-you have the sentence ready, and you have noticed how ready it is. The question
-is whether you raise your hand in a room where you have no vote — because the
-moment you say what you have read, you stop being the clerk who keeps the minute
-and become the exhibit that goes in it, and there is nobody else in this
-university who will type you back out again.*
+- **What you did:** You typed all four hundred and six pages, in order, in nineteen days in January. You read every word.
+- **What is wrong:** You can no longer read your own shorthand. You can write it, and you can see that it says something, but not what. You now take all your notes in longhand.
+- **What you say:** "I have been perfectly well." It is a lie.
+- **Why you keep quiet:** You could lose your post. You would stop being the clerk who writes the minutes and become the evidence in them.
+- **Today:** Do you tell the committee what the thesis did to you, and how, when you may not speak unless asked?
 
 **Playing Veale:** write it down before you react · *"shall I minute that,
 Professor?"* is a weapon — use it · give them the statute number instead of your
@@ -449,7 +425,7 @@ opinion.
 
 ## 6. Prof. HIRAM CALLOWAY — 58 · Professor of Hydraulic Engineering · Visiting Examiner
 
-*Hark asked him by name to come a day early. He came this morning.*
+*A friend of Hark's for forty years, and the one examiner nobody in Arkham can punish.*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -479,35 +455,32 @@ Intimidate +10 · Drive Auto +10 · Swim +10 = 130.)*
 Electrical Repair 20 · Navigate 13 · Operate Heavy Machine 11
 
 **Standing in the vote:** the external examiner's vote — one of five, and the
-only one in the room that no one in Arkham can take anything away from. He has
-no post here, no pension here, and no intention of being invited back.
+only one in the room that no one in Arkham can take anything away from. He has no post here, no pension here, and does not care whether he is
+invited back. (Choose which university he comes from. It is not Miskatonic.)
 
 **Gear:** his own rolled Massachusetts survey sheets, 1911 and 1923 · a folding
-boxwood rule, sixteen inches · Hark's letter of 28 February, four lines, in his
-breast pocket · an overnight bag, unopened, in the porter's lodge
+boxwood rule, sixteen inches · Hark's four-line letter of 28 February, in his breast
+pocket, and the one-page abstract Hark sent with it, which is all he has read of the thesis · an overnight bag, unopened, in the porter's lodge
 **Signature item:** the boxwood rule. He uses it on maps, on gradients, and —
 when a meeting is going badly — on the committee table.
 *(Once per session, with it in hand and said out loud what it means to him, take
 a **bonus die** on one roll.)*
 
-**Key memory:** forty years of Hark: two joint papers, one genuinely bad
-argument in 1911 about weirs, and a standing arrangement that neither of them
-ever has to be polite.
-**Key relationship:** **Prof. Josiah Hark**, who wrote to him on 28 February
-asking him to examine — and whose last line was *come on the tenth if you can.*
-He came on the eleventh, because the tenth was awkward.
+**Key memory:** 1911, a bad-tempered argument with Hark about weirs. They have been
+friends for forty years and have written two papers together, and they agreed long
+ago that neither ever has to be polite to the other.
+**Key relationship:** **Prof. Josiah Hark**, who wrote to him on 28 February asking
+him to be an examiner today. The last line was *Come on the tenth if you can.* The
+tenth was inconvenient, so he came this morning, the eleventh. Hark has been in
+Arkham Sanatorium since 2 March.
 
-**Private (do not share):** *A man you have known for forty years, who has never
-in his life asked you for anything twice, asked you in writing to come a day
-early. You read it as an old man wanting dinner and company. You answered by
-arriving this morning, in time for the sitting and not a minute before.*
+**Private (do not share):** Hark asked you to come a day early, and you did not.
 
-*The letter is in your pocket. It is four lines and it does not say anything
-alarming, which is somehow the worst feature of it. The question is whether you
-put it on the table — whether you tell a room full of people who are deciding
-what to do about a document that the examiner they are replacing asked for help,
-nine days ago, from you, and got it at a time of your convenience. And whether
-you read the fourth line out loud.*
+- **What you have:** His letter of 28 February. Three lines ask you to examine Ardwin Pell at three o'clock on 11 March. The fourth says: *Come on the tenth if you can.* It gives no reason.
+- **What you did:** You decided he only wanted company at dinner. You came this morning instead, and only then learned where he is.
+- **What you don't know:** Why he wanted you here on the tenth. He wrote the letter the day before he read the thesis.
+- **Why you keep quiet:** Hark almost never asks for anything. This time he did, and you ignored it.
+- **Today:** Do you show the others the letter, and read them the fourth line?
 
 **Playing Calloway:** ask for the drawing, never the summary · say the rude true
 thing, then apologise for the manner and not the content · you have nothing to
@@ -518,7 +491,7 @@ lose in this building and everyone can tell.
 ## Party seams (GM reference)
 
 - **Keel ↔ Hark ↔ Calloway.** Three men and one absent fourth. Keel owes Hark
-  his career; Calloway owes him forty years and one unanswered letter. Put them
+  his career; Calloway owes him forty years and a visit he did not make. Put them
   in the Sanatorium corridor together and let them not say it.
 - **Hallowes ↔ Pell.** The referred-back candidate and the candidate about to
   be. She is the mirror. If the table is drifting toward a tidy referral, let her
@@ -529,8 +502,7 @@ lose in this building and everyone can tell.
   scenario should reward.**
 - **Ott ↔ Sze.** He laughed at her question about deafness. She has not
   mentioned it since. Her best scene is with him in the room.
-- **Veale ↔ the thesis.** She is the only PC who has read all of it,
-  attentively, start to finish — which makes her the roster's quiet horror and
+- **Veale ↔ the thesis.** She is the only PC who has read all of it, attentively, start to finish (Keel has only read chapters one to eight closely, Hallowes read nine to fourteen in pieces, Ott stopped on page forty-one, Crowder and Calloway have read only the abstract) — which makes her the roster's quiet horror and
   its single most dangerous Act Three statement.
 
 ## Split recommendations (nudge, don't force)
@@ -588,10 +560,8 @@ outline and should be either adopted or struck:
    error.** This gives the internal examiner a private stake and a confession to
    withhold. It does not change the hydrology or Pell's achievement.
 2. **Crowder filled in the borrowing slip of the 6th himself, and Veale typed
-   the January fair copy.** Both answer the outline's open question *"are the two
-   borrowers named, or blank?"* from the PC side rather than the NPC side. If the
-   scenario names a student borrower for the 6th, make Crowder's slip the **9th**
-   instead and leave the 6th to the student — one word's change on his sheet.
+   the thesis in January.** Adopted by the scenario: the slip of the 6th is in
+   Crowder's hand against Hark's name, and the slip of the 9th is Agnes Thurlow's.
 
 Also assumed and in need of confirmation: **Statute XI**, the composition of the
 Board, **Form 14**, the five o'clock lodging deadline, and the Dean as the

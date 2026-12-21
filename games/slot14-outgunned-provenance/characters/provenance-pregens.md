@@ -127,7 +127,8 @@ where the villains can be punched. The five, as the outline states them:
 > When all twelve are full and you fail again, you do not die. You spin the
 > Death Roulette: **roll one die, and if it comes up higher than the number of
 > bullets in your cylinder, you survive** — and you tell us how. You start with
-> one bullet, so your first spin you survive on a 2 or more. Then you put
+> one bullet, so your first spin you survive on a 2 or more. (Dr Comes is older and
+> starts with two, so she needs a 3 or more.) Then you put
 > another bullet in, for next time.
 >
 > If it comes up equal or lower, you are **Left for Dead** — unless someone at
@@ -140,12 +141,12 @@ where the villains can be punched. The five, as the outline states them:
 
 ## 1. DR ALÍCIA COMES — The Professor + Parental Figure · Old (58)
 
-*She has been signing Spain's art out of Spain for two years, and a German with a better file than hers has just made her wonder what the difference is.*
+*She has spent two years sending Spain's art abroad to save it, and she trusts a good record more than she trusts most people.*
 
-**In Spain because:** she never left. Barcelona archivist, seconded to the
-Republic's cultural-property evacuation; she has crated and shipped two
-cathedrals' worth of it ahead of the front, and the Ebro collapse means she is
-now doing it in a lorry, from a list, at speed.
+**In Spain because:** she never left. She is a Barcelona archivist who runs art
+evacuations for the Republic, moving church treasures out of the way of the war.
+She has come into Aragón, behind Franco's line, with a list of pieces that were
+left behind in the spring.
 
 | Brawn | Nerves | Smooth | Focus | Crime |
 |---|---|---|---|---|
@@ -173,16 +174,13 @@ Heal **6** · Drive **5** · Awareness **5**
   dead languages, or the history, culture and legends of ancient civilisations.
 - **LINGUIST** *(Role)* — Free Re-roll to understand or speak an unknown
   language. ⚡ Spend 1 Luck to be fluent in it until the end of the Session
-  without rolling. *The file is in German, the licence in Austrian legalese and
-  the 1811 receipt in a quartermaster's French.*
+  without rolling. *Useful for old papers in German or French.*
 - **EYE FOR DETAILS** *(Role, the Old extra)* — [Quick Action] come up with a
   detail that helps in a difficult situation, **or ask the Director for a clue
-  or a suggestion.** *This is the slot's safety valve. Tell her in the
-  Introduction to spend it in Act Two, not hoard it.*
+  or a suggestion.** *Use it in Act Two. Do not save it.*
 - **REASSURE** *(Trope)* — grant +1 to another Adventurer about to roll **4 dice
   or fewer**, or let a friend who has filled their Bad Box avoid the Condition.
-  *Baltasar makes the argument of his life on 4 dice. She is the reason he gets
-  5.*
+  *For example, Baltasar rolls only 4 dice when he makes a speech. You make it 5.*
 
 **Age — Old (p. 19):** one extra Feat ✓ · **2 Lethal Bullets** in the Death
 Roulette instead of 1 · may start with one Experience — **declined**, to keep a
@@ -192,50 +190,42 @@ convention sheet to one page. Say so if a player asks.
 **Spotlight 1** · **Cash 1** · **2 Lethal Bullets**
 
 **Gear (Role, p. 20):** diary and pencil · plus the one extra item the Director
-allows (p. 61): **her evacuation file — two hundred numbered crates, signed out
-of Spain in her own hand.** No weapon. She has never carried one and will not.
+allows (p. 61): **her evacuation file, which lists the two hundred numbered crates
+she has signed out of Spain.** No weapon. She has never carried one and will not.
 
 **Catchphrase:** "Write down where it came from. Everything else is opinion."
 **Flaw:** *I would rather be right in the record than useful in the room.*
 *(The Director may call a Flaw into play for −1 on a relevant roll, p. 18.)*
 
-**Key memory:** March 1937, a Romanesque Christ taken off a burning altar by
-four militiamen who had come to burn the church, because she asked them to and
-told them what it was. It is in a bank vault in Geneva. She has not been able
-to find out whose vault.
-**Key relationship: Fr Emili Nogués**, who has no parish left and knows exactly
-one person with a vehicle and a licence to move religious property. He is not
-asking her as a friend. He is asking her as the only official who ever answered
-his letters.
+**Key memory:** Barcelona, August 1936. Four militiamen had come to burn a church.
+She told them how old its carved Christ was and asked them to save it, and they
+carried it off the burning altar for her. It is now in a bank vault in Geneva. She
+does not know whose vault.
+**Key relationship: Fr Emili Nogués**, 60, a priest whose church has gone. He wrote
+to many officials for help and she was the only one who ever answered. That is why
+he has come to her now.
 
-**Private (do not share):** *You have signed two hundred and eleven crates out
-of this country. Fourteen of them you cannot now account for. You know the
-names of the men who collected four of those fourteen and you did not write the
-names down, because the alternative was leaving the contents where the front
-was coming.*
+**Private (do not share):** You have lost fourteen crates of Spain's art, and nobody else knows.
 
-*Ritter has a bill of sale, an export licence, a reconstructed route and a
-provenance file three centimetres thick, and when you read it you will
-recognise the handwriting of your own profession. Act Three is a hole in a rock
-face and six people arguing about who owns a thing. You are the only one of
-them who has done this for a living, and the question you will have to answer
-out loud is whether twenty years of doing it properly makes you different from
-him, or just earlier.*
+- **What you did:** You signed two hundred crates out of Spain. You cannot say where fourteen of them are now.
+- **What you know:** You know the names of the men who collected four of the fourteen. You never wrote those names down. You have no reason to link any of the fourteen to the Germans here.
+- **Why you let them go:** The front was coming, and the crates would have been destroyed. You gave them to whoever could take them.
+- **Tonight:** You always tell people that a thing belongs where the papers say. If somebody asks about your own papers, do you admit the fourteen?
 
 **Playing Alícia:** ask for the paperwork before you ask the person · say the
-object's date and provenance out loud, every time, like a prayer · you are the
-oldest person here and you will not pretend you are not tired.
+object's date and provenance (who has owned it) out loud, every time · you are the
+oldest of the six and you will not pretend you are not tired.
 
 ---
 
 ## 2. BALTASAR "TASAR" ROIG — The Smuggler + Salty Dog · Adult (34)
 
-*He has run the Pyrenees route since '36, and he can tell you to the peseta what the thing in that crate is worth in rifles.*
+*He has smuggled goods over the Pyrenees since before the war, and he can tell you to the peseta how many rifles any church treasure would buy.*
 
-**In Spain because:** he is from Figueres and the border is his trade. Tobacco
-before the war, then rifles, then penicillin, then people. He is in Aragón this
-week because a priest paid him in advance, in cash, which no priest has ever
-done before.
+**In Spain because:** he is from Figueres, near the French border, and smuggling is
+his trade. Tobacco before the war, then rifles, then medicine, then people who could
+pay. He is in Aragón this week because Father Nogués paid him in advance, in cash, to drive.
+No priest has ever done that before.
 
 | Brawn | Nerves | Smooth | Focus | Crime |
 |---|---|---|---|---|
@@ -258,13 +248,11 @@ Streetwise **6** · Know **5**
 **Feats (3 — Adult: 2 Role + 1 Trope):**
 - **ESTIMATE** *(Role)* — Free Re-roll when evaluating or dating precious items,
   jewels and ancient artifacts, **and when recognising fakes.**
-  *This is the roster's second route into the provenance file, and it is on a
-  smuggler rather than a scholar on purpose: he can date the 1811 receipt and
-  tell you the file is genuine, which is the worst news in the scenario.*
+  *This works on old documents too: you can say how old one is and whether it is
+  a fake.*
 - **SUBTERFUGE** *(Role)* — Free Re-roll when lying, deceiving or cheating.
 - **HARDENED** *(Trope)* — Free Re-roll when intimidating others or **resisting
-  fear**. *The only fear-resistance Feat in the party, and Act Three has a thing
-  coming out of a hole in it.*
+  fear**. *Nobody else in the party has a Feat against fear.*
 
 **Resources:** Grit **12** · **Luck 1** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
@@ -278,27 +266,21 @@ with a cracked block and a false floor.**
 arithmetic."
 **Flaw:** *I will not leave money on the table, even when leaving it is the plan.*
 
-**Key memory:** Eleven crates of Mexican Mausers over the Col de Banyuls in
-February '37, and the four days afterwards in a hotel in Perpignan, drinking,
-because a column of men he would never meet had rifles and he had done that.
-Nobody has paid him that well since and nothing has felt like that since.
-**Key relationship: Hauptmann Degen**, 38, who wants to be out of Spain by
-November and does not care what is in the crate. Tasar has not met him yet and
-will recognise him in four minutes: **a man doing a job he has stopped
-believing in, for money, with a deadline.** They will like each other. That is
-the problem.
+**Key memory:** February 1937. He took eleven crates of Mexican Mauser rifles over
+the Col de Banyuls into Spain, then spent four days in a hotel in Perpignan
+celebrating, because men he would never meet now had rifles. He has never been
+paid so well, or felt so useful, since.
+**Key relationship: Hauptmann Degen**, 38, the German captain who guards the survey
+team. They have not met, and Tasar does not know his name until they do, in Act One.
+Degen is a tired professional with a deadline. Tasar knows the type and will like
+him, which is awkward.
 
-**Private (do not share):** *You have fourteen seats in that lorry if you take
-the false floor out, and the north road is full of people walking. You have not
-taken the floor out. You have told yourself it is because the floor is how you
-get paid and the paying is how the rifles happen, and that is true, and it has
-been true for eleven months, and the people are still walking.*
+**Private (do not share):** Your lorry could carry fourteen refugees to France, and you have told nobody.
 
-*On Thursday the lorry carries the crate or it carries people. Not both — you
-have measured, twice, hoping to be wrong. So here is your question, and the
-table will watch you answer it: you have spent two years telling everyone that
-selling the thing to buy rifles is the grown-up answer. Is it the grown-up
-answer, or is it just the only answer that still has you in it?*
+- **What you know:** The lorry has a false floor for hiding goods. With the floor in, it can hide one large crate. With the floor out, it can carry fourteen people. It cannot do both. You have measured it twice.
+- **What you did:** For eleven months you have driven past people walking to France. They could not pay, and you have never taken the floor out for them.
+- **Why you keep quiet:** You say the floor earns the money that buys rifles. That is true. You also like being paid.
+- **Tonight:** If there is a treasure to sell for rifles, do you carry the treasure, or do you carry the people?
 
 **Playing Tasar:** price everything out loud, including the favours · you are
 genuinely funny and you use it to end conversations · you drive, you do not
@@ -308,11 +290,12 @@ discuss driving.
 
 ## 3. SERAFÍN QUIRÓS — The Technician + Indispensable Rogue · Adult (41)
 
-*Twenty-six years of taking rock out of the ground, and he is the only person in the valley who can make the question stop being a question.*
+*He has worked with rock and dynamite for twenty-six years, and he is calmer around explosives than around conversation.*
 
-**In Spain because:** he is Asturian, he was a face-worker at Turón, he was in
-the October '34 rising and he has been a sapper for the Republic since. Dynamite
-is the trade he was raised in, not a skill he acquired for the war.
+**In Spain because:** he is Asturian, a coal miner from Turón who learned dynamite
+at fifteen. He fought in the miners' rising of October 1934 and has been a sapper
+(an explosives man) for the Republic since the war began. He now works in Aragón,
+behind Franco's line.
 
 | Brawn | Nerves | Smooth | Focus | Crime |
 |---|---|---|---|---|
@@ -337,8 +320,8 @@ Drive **5** · Survival **5**
   specialty)* — Free Re-roll for all rolls regarding your chosen specialty.
 - **TRAILBLAZER** *(Role)* — [Full Turn] create a safe path, an alternative
   route, some space, or an opening thanks to your technical or natural
-  knowledge. *The scaffolding, the rock face, the way out of the barranco when
-  the lorries are coming up it.*
+  knowledge. *Good on scaffolding and rock faces, and for getting out of a
+  barranco (a dry, steep-sided valley) in a hurry.*
 - **FIX-IT** *(Trope)* — Free Re-roll when repairing rides or **disarming
   traps**.
 
@@ -348,32 +331,24 @@ Drive **5** · Survival **5**
 **Gear (Role, p. 20 — "Old Rifle or Dynamite", Tool-bag, "Knife or Lighter"):**
 **Dynamite** *(2$, Boom!, Single Shot — tracks individual munitions, not mags,
 p. 134)* · tool-bag · lighter. **He is carrying no firearm.** He has three
-sticks and a tin of detonators and he knows exactly what three sticks do.
+sticks and a tin of detonators, and he knows exactly what three sticks can do.
 
 **Catchphrase:** "There is nothing here that cannot be made into a hole."
 **Flaw:** *Every problem looks like rock to me.*
 
-**Key memory:** A gallery at Turón in 1934 that he brought down on purpose with
-Guardia Civil in it, which worked, and which he has never once called anything
-other than *the gallery*. He can describe the charge placement in detail. He
-cannot describe the men.
-**Key relationship: Fr Emili Nogués.** Serafín does not believe a word of it and
-has carried the old man's bag up two hillsides this week without being asked.
-They have an arrangement: the priest does not pray at him, and he does not
-explain the priest to anyone.
+**Key memory:** Turón, October 1934. He blew up a mine gallery on purpose with
+Civil Guards inside it. It worked and they died. He calls it "the gallery". He will
+describe where he put the charges. He will not talk about the men.
+**Key relationship: Fr Emili Nogués**, 60. Serafín does not believe in God, but he
+has carried the priest's bag up two hills in the past week without being asked. The
+priest does not preach at him, and Serafín does not make jokes about the priest.
 
-**Private (do not share):** *You know you can destroy it. You will know it
-within a minute of seeing the niche — the rock is right, the depth is right,
-and nobody will have to ask you twice. The scenario will not tell you what that
-costs until somebody tries it, and you are the somebody.*
+**Private (do not share):** You blow things up because it saves you from having to decide anything, and you have never told anyone.
 
-*Here is the thing you have never said to anyone, including yourself, in
-anything like these words: destroying it would also be the only outcome in
-which nobody has to decide anything. No argument, no title, no village, no
-Germans, no file. Just a hole, and you, and the thing you are good at. You have
-spent four years calling that courage. On Thursday, in front of five people who
-have read the file, you are going to find out whether it is courage or whether
-it is just the only verb you have left.*
+- **What you know:** Three sticks are enough to destroy a crate, a scaffold or part of a rock face. You can do it alone.
+- **What you have worked out:** Once a thing is destroyed, nobody has to argue about it, and nobody has to choose. That is why you like it.
+- **What you tell yourself:** For four years, since the gallery, you have called this courage. You are not sure that it is.
+- **Tonight:** When the others argue about what to do, do you reach for the dynamite, or do you stay and help them choose?
 
 **Playing Serafín:** touch the rock before you talk about the rock · you say
 "no" first and then do the thing anyway · you are the calmest person in any
@@ -384,11 +359,12 @@ conversation.
 
 ## 4. NURIA BENACH — The Heart + Reluctant Hero · **Young (19)**
 
-*She is from Sant Grau, there are forty-one people left in it, and she has just worked out that her grandmother has been lying to her for nineteen years about why.*
+*She is one of the last forty-one people in the village of Sant Grau, she can name every one of them, and there are Germans in the valley below her home.*
 
-**In Spain because:** it is her village. The schoolhouse has no teacher and no
-children, so she does the work there is: water, wounds, the goats, the list of
-who is left. She has never been further than Alcañiz.
+**In Spain because:** Sant Grau is her village. The school has no teacher any more, so
+she does whatever work there is: water, wounds, the goats, the list of who is left.
+She has never been further than Alcañiz. She came down to the garage with Father
+Nogués because there are Germans in the barranco below her home.
 
 | Brawn | Nerves | Smooth | Focus | Crime |
 |---|---|---|---|---|
@@ -432,51 +408,41 @@ Heal **5** · Drive **5** · Fight **5**
 
 **Gear (Role, p. 20 — one 1$ item and one 2$ item of choice):** **1$:** a knife
 *(Sharp)*. **2$:** a hunting rifle *(Accurate, Slow Reload, shoot at +1)* that
-was her father's and that she has fired at a dog, once, and missed — **2 mags**.
-Plus the schoolhouse slate on which the forty-one names are written, which she
-carries because nobody else will.
+belonged to her late father — **2 mags**. She has fired it once, at a dog, and
+missed. Plus the school slate with the names of all forty-one villagers on it,
+her own included. *(The Director has the full list.)*
 
 **Catchphrase:** "There are forty-one of us. I can name them."
 **Flaw:** *I say the thing in the room that everyone has agreed not to say.*
 
-**Key memory:** Being eleven, and asking her grandmother why the family never
-went up the barranco past the second bend, and being told — pleasantly, without
-hesitation, and in a voice she has heard exactly twice since — that there was
-nothing up there.
-**Key relationship: Rosalía Benach, 74, her grandmother.** Rosalía is the one
-person in Sant Grau who will talk, she wants the reliquary back in the niche,
-she wants it for the opposite reason to Ritter's, and **she will not explain
-herself twice.** She will explain herself once, and she will do it to Nuria, in
-front of the others, and it will be the worst four minutes of Nuria's life.
+**Key memory:** When she was eleven she asked her grandmother why the family never
+went along the barranco past the second bend. Her grandmother smiled and said there
+was nothing up there. Nuria could tell that it was a lie.
+**Key relationship: Rosalía Benach**, 74, her grandmother. Rosalía and her husband
+Josep, 77, are the only family Nuria has left in Sant Grau. Rosalía is kind and
+stubborn, and says a thing once and never repeats it.
 
-**Private (do not share):** *You have believed since you were eleven that the
-village's silence was cowardice — that they said nothing in 1811 and nothing
-since because they were frightened of the French and then of the Guardia and
-then of everybody, and that you are the generation that says things.*
+**Private (do not share):** You think the people of Sant Grau, your own family included, are hiding something, and you think they are cowards for it.
 
-*Tonight you will find out that the silence was the correct instinct, held on
-purpose, for six hundred years, by people who understood the arrangement
-perfectly well. Including your grandmother. Including your father. The question
-Act Three puts to you is not whether the village was right. It is whether,
-having just learned that keeping your mouth shut was the family trade and it
-worked, you are going to keep doing it — or whether you are going to be the
-Benach who tells six strangers and the Germans and the record what is in that
-rock.*
+- **What you know:** Nobody in the village will talk about the barranco past the second bend. When you ask, the old people change the subject. Your father did too.
+- **What you do not know:** You do not know what is up there, what the secret is, or why they keep it.
+- **What you believe:** Yours is the generation that says things out loud.
+- **Tonight:** If you find out the secret, do you tell everyone, or do you keep it, as your family always has?
 
 **Playing Nuria:** use people's names, all of them, every time · you argue by
-telling them what happened to someone · you are the youngest person here and
-you have been up that barranco more times than the other five put together.
+telling them what happened to someone · you are the youngest person here · you know
+the barranco well as far as the second bend, and you have never been past it.
 
 ---
 
 ## 5. CAPT. DERMOT HALE — The Captain + Flying Steamroller · Adult (37)
 
-*He has flown cargo for four governments and never once asked what was in it, because the paperwork was good — and the paperwork on that crate is better than his ever was.*
+*He has flown cargo for four governments, and he will tell anyone that if the paperwork is good, the job is good.*
 
-**In Spain because:** money, and then a thing that happened to the money.
-Flew mail in the Irish Free State, freight in Morocco, and since March '37 a
-clapped-out Potez for the Republic's air arm, officially as a civilian pilot
-under contract. He has not been paid since July and he has not left.
+**In Spain because:** he came for the money. He flew mail in the Irish Free State and
+freight in Morocco. Since March 1937 he has flown a worn-out Potez for the
+Republic, as a civilian under contract. He has not been paid since July, and he
+has stayed anyway.
 
 | Brawn | Nerves | Smooth | Focus | Crime |
 |---|---|---|---|---|
@@ -508,34 +474,28 @@ Fix **5** · Dexterity **5** · Cool **5**
 **1 Lethal Bullet**
 
 **Gear (Role, p. 20):** **pistol** *(1$, allows you to shoot)*, **2 mags** ·
-compass · **Old Ride** — a Potez 25 with a dud magneto, forty minutes' fuel and
-a strip of flat ground near Caspe. It flies on Monday. The Director decides, at
-the first playtest, whether it flies on Thursday.
+compass · **Old Ride** — a Potez 25 biplane with a faulty magneto and forty minutes'
+fuel, hidden on a strip of flat ground near Caspe. It flies when play begins
+(Monday). The Director decides whether it will start again after that.
 
 **Catchphrase:** "Show me the manifest and I'll fly it to hell."
 **Flaw:** *I will believe a document over a person, every time.*
 
-**Key memory:** Casablanca, 1935, four crates marked agricultural machinery and
-a customs stamp he did not look at twice, and the manifest he still has, folded,
-because the manifest is the reason there was never a charge.
-**Key relationship: Dr Albrecht Ritter**, 51, whom he will meet across a
-clipboard in Act One, and who will hand him the export licence to read because
-Ritter is a courteous man who assumes an educated reply. Hale will read it
-properly. **He is the one who tells the table it is good.**
+**Key memory:** Casablanca, 1935. He flew four crates marked "agricultural
+machinery" and did not look closely at the customs stamp. He never found out what
+was in them. He was never charged, because his manifest was in order. He still
+carries that manifest.
+**Key relationship: Dr Albrecht Ritter**, 51, the scholar in charge of the German
+survey team. They have not met, and Hale does not know his name until they do, in Act
+One. Ritter is courteous and trusts documents, and so does Hale. The others will look to Hale to say whether
+Ritter's papers are good.
 
-**Private (do not share):** *Four governments, nine years, and the only thing
-that ever stood between you and a cell was a piece of paper somebody else had
-signed. You have built an entire moral position out of that: the paperwork is
-the deal, and a man who honours the paperwork is honest, and you have never had
-to test it because nobody ever showed you paperwork that was both perfectly
-good and perfectly wrong.*
+**Private (do not share):** You have always suspected that you carried illegal cargo, and you chose not to look.
 
-*Ritter's file is immaculate. The licence is real, issued legally, by Austria,
-in 1932. The bill of sale is clean. The 1874 catalogue entry checks out. You
-will read all of it and you will not be able to find the flaw, because there
-isn't one. And then somebody at this table is going to ask you what you think,
-and the honest answer — the one that costs you the only principle you have —
-is that the file is good and the answer is still no.*
+- **What you did:** In nine years you flew for four governments: the Irish, the French, the Spanish Republic and one more, which you may choose. Whenever a crate worried you, you read the manifest and left the crate shut.
+- **What you tell yourself:** If the papers are good, the job is honest. That rule has kept you out of prison.
+- **What you have never faced:** You have never seen papers that were perfectly in order for a job that was plainly wrong.
+- **Tonight:** If the papers are good and the job is wrong, do you follow the papers, or do you say no out loud?
 
 **Playing Dermot:** read the document, out loud, before you give an opinion ·
 you are charming at speed and it is a tool · when you are wrong you say so once
@@ -545,18 +505,18 @@ and never mention it again.
 
 ## 6. KONRAD WEISS — The Guardian + Gentle Giant · Adult (46)
 
-*He crated it in Vienna in 1932, he signed the docket, and the docket is in the file they are going to show him.*
+*He packed treasures for a Vienna auction house until the Germans came, and now he loads crates for the Republic and keeps himself to himself.*
 
-**In Spain because:** he left Vienna after March 1938 with a suitcase and no
-papers worth the name, came down through France, and has been loading and
-unloading things for the Republic's transport service in exchange for being left
-alone. He is not a soldier and has never been one.
+**In Spain because:** he left Vienna after Germany took over Austria in March 1938,
+with a suitcase and no proper papers. He came through France and now loads crates
+for the Republic, which asks him no questions. He is in Aragón to load for Dr
+Comes. He is not a soldier and has never been one.
 
 > **Constraint-5 handling, for the Director.** Konrad is the sheet that touches
 > the Nazi material. He is not a good German, a secret resister, a redemption
 > arc, or a counterweight to Ritter. He is a packer with his name on a 1932
-> docket. Do not use him to make the column sympathetic, do not give him a
-> speech about his country, and do not let the table use him as permission.
+> packing note (it is at the foot of `H1-A`). Do not use him to make the column
+> sympathetic, do not give him a speech about his country, and do not let the table use him as permission.
 > His whole stake is **his own signature.** See the audit at the head of this
 > file.
 
@@ -583,14 +543,12 @@ Heal **5** · Awareness **5** · Know **5** · Survival **5**
 - **BIG AND STRONG** *(Role)* — your considerable size grants you **Help (+1)**
   whenever you try to lift or break objects, **but a Hindrance (−1)** when you
   try to hide in small spaces or balance your mass in unsteady situations.
-  *Read the second half out loud when he picks the sheet. The scaffolding is
-  unsteady and the camp is full of small spaces.*
+  *Remember the second half on scaffolding and when hiding in a camp.*
 - **PHYSICIAN** *(Role)* — Free Re-roll for all rolls made to find a diagnosis,
   to operate on someone, or to **remove physical Conditions such as Hurt.**
 - **BODYGUARD** *(Trope)* — after another Adventurer fails a roll, **you suffer
   the consequences of their failure in their place** (their Grit loss, their
-  Condition). *This is the single most player-facing Feat on the roster. He is
-  the reason Nuria and Alícia can be in the barranco at all.*
+  Condition). *Use it to protect Nuria and Alícia.*
 
 **Resources:** Grit **12** · **Luck 1** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
@@ -603,29 +561,19 @@ Shoot 1, Drive 1 — he is not the gun and he is not the driver.*
 **Catchphrase:** "Tell me the weight and the corners and I will get it there."
 **Flaw:** *I answer the question I was asked and not the one that was meant.*
 
-**Key memory:** A long room off the Dorotheergasse in October 1932, felt and
-pine shavings, and a reliquary a foot long that he packed in four hours with
-more care than he has given anything since — and the two men who came to
-collect it, one of whom thanked him by name and wrote it down.
-**Key relationship:** the crate. He will know it by the corner-blocks before he
-knows it by the markings, and **the 1932 packing docket in Ritter's file has
-K. Weiss on it in his own hand.** Ritter does not know he is in Spain. Degen
-does not care.
+**Key memory:** Vienna, 22 March 1932, the packing room of the auction house Hollitzer
+& Sohn. He spent four hours packing a reliquary (a gilt box for holy relics) nearly
+a metre across, in felt and pine shavings. It is the best work he ever did. The
+buyer, Dr Albrecht Ritter, thanked him by name.
+**Key relationship:** the crate he built that day. He would know it anywhere by its
+corner-blocks. He has not seen it since 1932.
 
-**Private (do not share):** *You are in that file. Not as a witness — as a step.
-Lot, bill of sale, export licence, packing docket, signed and dated and
-legible, which is the document that proves the object left Vienna in good
-order and lawfully, and which is therefore one of the reasons the chain of
-title is unbroken.*
+**Private (do not share):** You know the man with the clipboard in the photograph, and your signature helps to prove that he owns what is in his crate.
 
-*You can do three things with that, and you have known it since you saw the
-photograph. You can say nothing, and the file is complete without your help.
-You can tell the truth, out loud, in front of Ritter — and you will have
-personally closed the last gap in the Germans' case, in a scenario where that
-case is the enemy. Or you can lie about your own handwriting, which breaks the
-chain, and which would be the first dishonest thing you have done with a crate
-in twenty-two years, and the one that makes you what they already think you
-are. Choose before Thursday. Nobody is going to ask you.*
+- **Who he is:** Dr Albrecht Ritter, a German scholar. In 1932 he bought a reliquary in Vienna and you packed it. He does not know you are in Spain.
+- **What you signed:** When the crate left Vienna you signed for it: "K. Weiss, packer". If Ritter has kept his papers, your name is in them.
+- **What you think:** He has brought that reliquary here. You cannot be sure until you see the crate, and you do not know why he would bring it to this valley.
+- **Tonight:** When the papers come out, do you say nothing, admit that the signature is yours, or lie and call it a forgery?
 
 **Playing Konrad:** check the weight and the corners before you agree to
 anything · you speak Spanish carefully and slowly and people mistake it for
@@ -648,7 +596,7 @@ with nothing to roll. Audited line by line:
 | **Serafín** | Destroy it, and he can. | **Fix 6** · **Force 5** on the crate and the scaffold · **Dexterity 6** on the charge | Specialist (demolition), Trailblazer |
 | **Nuria** | It is a fitting above her village. | **Speech 6 + Free Re-roll** — the argument with Rosalía and with the table | Silver Tongue, That Was Close! |
 | **Dermot** | The title is good and the answer is still no. | **Know 4** on the licence *(Alícia's Reassure makes it 5)* · **Shoot 6** if it goes wrong | Guide, Pilot |
-| **Konrad** | His signature is a link in the chain. | **Know 5** on his own docket · **Force 6** to carry the crate · **Awareness 5** | Big and Strong, Bodyguard |
+| **Konrad** | His signature is a link in the chain. | **Know 5** on his own signature · **Force 6** to carry the crate · **Awareness 5** | Big and Strong, Bodyguard |
 
 **Nobody rolls nothing.** Three of the six have their *best* roll at the climax
 (Nuria, Serafín, Konrad), and the two sheets whose lanes are "talking" are the
@@ -662,8 +610,8 @@ two with the widest pools in the game.
 | The 1811 receipt, front | Alícia · Tasar · Dermot |
 | **The reverse — Fournel's note** (the hinge) | **Alícia** (Linguist, on the French) · **Tasar** (Estimate, recognising what a quartermaster's hand is doing) · **Nuria** (Rosalía tells her, per the Act Two pacing note) · and **Eye for Details**, which can simply buy it |
 | The niche is a fitting, not a shrine | Nuria (family) · Rosalía (NPC, says it straight) · Alícia (Archeology) |
-| The Thursday deadline | the order-of-march handout · Tasar (Streetwise 6 in the camp) · Dermot (Ritter hands it to him) |
-| The 1932 chain of title | Konrad (his own docket) · Alícia (the file) — **two sheets, so the Konrad seam is colour, not load** |
+| The Thursday deadline *(no sheet mentions it: the players find it out)* | the order-of-march handout · Tasar (Streetwise 6 in the camp) · Dermot (Ritter hands it to him) |
+| The 1932 chain of title | Konrad (his own signature) · Alícia (the file) — **two sheets, so the Konrad seam is colour, not load** |
 | Getting the crate off the scaffolding | Konrad (Force 6 + Big and Strong) · Serafín (Force 5) · two PCs assisting (+1) |
 | The thing can be destroyed | Serafín (Specialist) · Tasar's dynamite money · Konrad's crowbar and the rock |
 
@@ -674,8 +622,9 @@ two with the widest pools in the game.
   and do not soften them.
 - **Dermot ↔ Ritter.** Two men who respect documents. Ritter will hand him the
   licence as a courtesy. Let Hale read it out loud to the table.
-- **Konrad ↔ the crate.** He knows it by the corner-blocks. Put the open file in
-  front of him and let him find his own name.
+- **Konrad ↔ the crate, and Ritter.** He recognises Ritter in the photograph and
+  knows the crate by its corner-blocks. Put the open file in front of him and let
+  him find his own name, at the foot of the bill of sale (`H1-A`).
 - **Tasar ↔ Degen.** Two professionals on deadlines who will like each other
   immediately, and should not be allowed to become a buddy scene — Degen does
   not care what is in the crate, which is not better than Ritter, it is worse.
@@ -735,8 +684,8 @@ still four-way: the record / the rifles / destroy it / the village.
   Alícia's Reassure are the only Bad Box mitigation at the table, which is
   enough; (b) **Brawn 3** goes, except Nuria still has it, which is why her
   Trope point went to Brawn and not Nerves; (c) the crate becomes a two-PC lift
-  (Help, +1, p. 128) instead of one man's job; (d) the 1932 docket seam, which
-  becomes what it already is in the file — **a handout Alícia reads**, with a
+  (Help, +1, p. 128) instead of one man's job; (d) the 1932 packing-signature seam, which
+  becomes what it already is in the file — **a line on `H1-A` that Alícia reads**, with a
   name on it belonging to nobody at the table.
 - **Walk-up +1 at seven?** Adventure says two Adventurers should never share a
   Role (p. 20), and four of the ten are unused. A walk-up plays **The Hunter**

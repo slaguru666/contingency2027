@@ -22,7 +22,7 @@ searcher, the surveyor, plus the newspaperman at five — with three goals:
 > **Design notes for this revision.** The roster deliberately runs *five paper
 > people and one waterman*. A game whose horror is clerical needs a table that
 > enjoys paper, but a table of six clerks has no hands — so the sixth seat is a
-> licensed lighterman whose family has worked the Wapping tier since before the
+> licensed lighterman whose family has worked the river at Wapping since before the
 > wharf existed. He is the sheet that can go to Wapping Stairs, carry crate 102
 > to the barge, and knock the padlock off, and he is the only one who grew up
 > with a story about this.
@@ -46,18 +46,18 @@ searcher, the surveyor, plus the newspaperman at five — with three goals:
 
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Mr Josiah Garrow**, 44 — wharfinger | *Eleven years of walking past that door, and lately walking faster.* | The wharf is his name over the gate and his keys on the ring | Open the building, read its men, and say what has always been wrong with the corridor |
-| 2 | **Mr Edwin Alder**, 31 — bank clerk, dormant accounts | *The quietest man in the room is holding the only pen that matters.* | Pethick's sent him to close the account; the order dies or lives on his signature | Trace the order through a century of ledgers — and end it, or assign it |
-| 3 | **Miss Honoria Pledge**, 29 — searcher of records | *She has written every opinion her uncle's firm has issued for two years. None of them bears her name.* | Pledge & Loane act for the dock company; she did the search that authorises today | Follow one vault number back through three demolished buildings |
-| 4 | **Mr Thomas Scarrow**, 38 — surveyor to the dock company | *A man who trusts a measurement more than he trusts a witness, and has stopped trusting one measurement.* | He costed the demolition; the vault is a line item on his own schedule | Measure the vault, date the brickwork, and strike the padlock properly |
-| 5 | **Mrs Lydia Vayle**, 35 — journalist | *Paid by the column, and here for a column, and not only for a column.* | Came for a demolition piece and smelled the account | Read a hundred and one newspapers fast and say which one is wrong |
-| 6 | **Mr Daniel Rew**, 52 — licensed lighterman | *Four generations on this tier. He grew up on a joke about this.* | Garrow's barge is his; the clearance is his contract | Work the river, reach Shadwell in fog, and name the men on the old bills |
+| 1 | **Mr Josiah Garrow**, 44 — wharfinger | *Eleven years of walking past vault 114, always a little too fast.* | His family's name is over the gate, and he runs the wharf | Give anyone access to the building, and say what is odd about the 114 corridor |
+| 2 | **Mr Edwin Alder**, 31 — bank clerk, dormant accounts | *The quietest man in the room is holding the only pen that matters.* | Pethick's Bank sent him to close the account that pays for vault 114; it takes his signature | Trace the order through a century of bank records, and sign to end it or pass it to a new payer |
+| 3 | **Miss Honoria Pledge**, 29 — searcher of records | *She knows more law than most solicitors, and the law will not let her be one.* | Pledge & Loane act for the dock company; she wrote the legal opinion that allows today's clearance | Follow the number 114 back through the two earlier buildings |
+| 4 | **Mr Thomas Scarrow**, 38 — surveyor to the dock company | *He trusts a measurement more than he trusts a witness.* | He costed the demolition for the dock company, and vault 114 is on his list | Measure the vault, date the brickwork, and take the padlock off with his own chisel |
+| 5 | **Mrs Lydia Vayle**, 35 — journalist | *She came to write up a demolition and heard of something better: a rent paid since 1794.* | Came to write about the demolition, and heard about the rent on vault 114 | Read old newspapers fast and spot what does not belong |
+| 6 | **Mr Daniel Rew**, 52 — licensed lighterman | *Four generations on this river. His family tells a joke about Wapping Stairs.* | Garrow hired him and his barge to help empty the wharf | Work the river, reach Shadwell by water in fog, and say which Wapping trades were real |
 
 ---
 
 ## 1. MR JOSIAH GARROW — Wharfinger, Garrow's Bonded Wharf · 44
 
-*Eleven years of walking past that door, and lately walking faster.*
+*Eleven years of walking past vault 114, always a little too fast.*
 
 | | | | |
 |---|---|---|---|
@@ -85,41 +85,43 @@ First Aid +20, Climb +10 = 130.)*
 **Credit Rating 35 — Average.** Four rooms over the counting-house, a girl in by
 day, and nothing put by.
 
-**Gear:** the wharf keyring, forty-one keys, one of them never used · a
-bull's-eye lantern · a tide-table for February · a dog, Nance, a lurcher bitch
-who will not come down the 114 corridor and never has
+**Gear:** the wharf keyring, forty-one keys, none of which fits the padlock on
+vault 114 · a bull's-eye lantern · a tide-table for February · a dog, Nance, a
+lurcher bitch, who will walk the corridor as far as the door of 114 and never
+past it
 
-**Signature item:** His father's wharf book, 1868–1879, which he keeps because it
-is the only thing in the building older than the trouble. Inside the back cover,
-in his father's hand: *114 — do not let.* No explanation, no date.
+**Signature item:** His father's wharf book, 1868–1879. Inside the back cover,
+in his father's hand, are the words: *114 — do not let.* That means do not rent
+it out to anyone else. His father never said why.
 *(Once per game, reading a line of his father's hand restores 1 Sanity point.)*
 
-**Key memory:** Aged fourteen, sent to fetch a ledger, finding the locked drawer
-open and in it eleven years of receipts for a vault his father had never once
-mentioned — and his father in the doorway saying, perfectly pleasantly, *"Shut
-that, Joss, and we'll say nothing."* They said nothing for twenty years, and then
-his father died.
+**Key memory:** When he was fourteen, in 1865, his father sent him to fetch a
+ledger. The desk drawer that was always locked was open. It was full of copies of rent receipts for vault 114, which his father had never mentioned. His father caught
+him looking and said, quite pleasantly, *"Shut that, Joss, and we'll say
+nothing."* They never spoke of it again. His father died in 1884, and Garrow
+took over the wharf.
 
-**Key relationship:** **The dock company's agent**, a man he has never met, who
-writes to him twice a month and signs with a stamp. Garrow has answered every
-letter by hand. He has started to notice that the agent's deadline and his
-father's note are, between them, going to decide what happens to a building his
-family has kept for two generations.
+**Key relationship:** **The dock company's agent**, a man he has never met. The
+agent writes to him twice a month and signs with a rubber stamp; Garrow answers
+every letter by hand. The company bought the wharf in November and wants it
+empty by Lady Day, 25 March. Garrow's family has run it, but never owned it,
+since it was built in 1829.
 
-**Private (do not share):** *You have walked that corridor something like nine
-thousand times. You know the exact number of paces, and you know you have never
-once counted them, and you know the pace changes at the fourth door, and you know
-you do it going both ways.*
+**Private (do not share):** You asked for vault 114 to be opened, and nobody
+else here knows.
 
-*The question you have avoided your whole adult life is not whether there is
-something in 114. It is whether your father knew what it was. You have never
-opened the drawer again. The chisel in the corner means that today somebody is
-going to find out, and it will be you, and you asked for this clearance in
-writing, in November, in your own hand.*
+- **What you did:** In November, when the wharf was sold, you wrote to the dock
+  company's agent and asked for 114 to be cleared with the rest.
+- **What you have noticed:** This week you noticed that you always hurry past doors
+  111 to 114, both going and coming back.
+  You do not know why.
+- **What you don't know:** Whether your father knew what is in the vault. The copies in his drawer showed that the rent was paid, and nothing else.
+- **Today:** The surveyor has brought a chisel. Do you tell the others that you
+  asked for this, and do you want to be the one who opens the door?
 
-**Playing Josiah Garrow:** answer the building's questions, not the people's ·
-put your hand flat on a wall before you say anything about it · the dog is right
-and you know she is right, so watch where she won't go.
+**Playing Josiah Garrow:** answer questions about the building before questions
+about people · put your hand flat on a wall before you say anything about it ·
+trust the dog, and watch where she will not go.
 
 ---
 
@@ -150,51 +152,52 @@ Library Use +40, Listen +25, Persuade +35, Spot Hidden +25, Art/Craft
 Language +10, Charm +25, Appraise +25, Dodge +20 = 140.)*
 
 **Credit Rating 18 — Average**, at the bottom of it. Lodgings in Camberwell, a
-season ticket, and a wife who thinks he is being considered for the sub-agency.
+season ticket, and a wife who thinks he is about to be promoted.
 
-**Gear:** the bank's letter of authority, which is the most powerful object in the
-building · the 1794 order in a japanned tin, with its hundred renewal
-endorsements · a steel pen and a travelling inkwell · the account's day-book
-extract, flagged *dormant* in sixty years of different hands
+**Gear:** the bank's letter of authority, which lets him close the account today
+by signing for it · the 1794 order in a japanned tin, with its hundred yearly
+renewals, each of which came by post · a steel pen and a travelling inkwell · an extract from
+the bank's day-book, showing the account marked *dormant* again and again by
+different clerks, most recently on 24 December 1894, which is why the bank now wants
+it closed
 
 **Signature item:** A small ivory ruler, given to him at sixteen by the chief
-clerk who trained him, for keeping a line straight. He has straightened a line
-with it every working day for fifteen years.
+clerk who trained him. He has ruled his lines with it every working day for
+fifteen years.
 *(Once per game, laying it along a document restores 1 Sanity point.)*
 
-**Key memory:** His first month in dormant accounts, and the chief clerk saying:
-*"We are not the law and we are not the church. We are the memory. Write it
-down even when it is nonsense, especially when it is nonsense."* Alder has
-written down a great deal of nonsense since, and it has all turned out to be
-accountancy.
+**Key memory:** His first month in the dormant accounts department, when the
+chief clerk told him: *"We are not the law and we are not the church. We are the
+memory. Write it down even when it is nonsense, especially when it is
+nonsense."* Alder has written everything down since.
 
-**Key relationship:** **Mrs Hesper Lound** — not present, not involved, a name in
-a file. In 1891 Alder let a dormant account close on the proper notice, correctly,
-and the widow it belonged to lost everything in it. The bank was entirely in the
-right. No one has ever mentioned it to him. He has her file in his bag today and
-he does not know why he brought it.
+**Key relationship:** **Mrs Hesper Lound**, a widow he has never met. In 1891 he
+closed her dormant account after the proper notice, and she lost all the money
+in it. She has nothing to do with this wharf. Her file is in his bag today
+because he feels guilty.
 
-**Private (do not share):** *You did nothing wrong in 1891. You followed the
-notice, the notice was served, the account closed, and a woman you never met was
-ruined by a correct procedure. You have told yourself the whole chain of it so
-many times that you can recite it, and reciting it is not the same as sleeping.*
+**Private (do not share):** You once ruined a woman by following the rules, and
+today you could do it again.
 
-*So you have spent four years being the most careful clerk in Lombard Street,
-and today somebody is going to ask you to stop a payment, and you already know
-you can do it, and you already know what it will feel like to be right again.
-What you do not know is what you will do if somebody asks you to put your own
-name on it instead.*
+- **What you did:** In 1891 you closed Mrs Lound's account. The notice was
+  served and every step was correct. She lost everything.
+- **Why you keep quiet:** The bank says you did nothing wrong, and nobody has
+  ever mentioned it to you. You have slept badly for four years.
+- **What you can do today:** Your signature can close the account that pays for
+  vault 114. The order can also be passed to a new payer, who must give a name,
+  a signature and a bank account.
+- **Today:** Do you close it because the rules say so? And if somebody asks you
+  to become the new payer yourself, what do you say?
 
-**Playing Edwin Alder:** ask for the document before you discuss the thing ·
-never raise your voice and never give way on a figure · when the table wants you
-to decide, say "I should like that in writing" — and mean it, until you don't.
+**Playing Edwin Alder:** ask to see the document before you discuss it · never
+raise your voice and never give way on a figure · when the table wants you to
+decide, say "I should like that in writing."
 
 ---
 
 ## 3. MISS HONORIA PLEDGE — Searcher of records, Pledge & Loane, Chancery Lane · 29
 
-*She has written every opinion her uncle's firm has issued for two years. None of
-them bears her name.*
+*She knows more law than most solicitors, and the law will not let her be one.*
 
 | | | | |
 |---|---|---|---|
@@ -230,46 +233,48 @@ clerk, lives with two other women in Bloomsbury and keeps her own banking
 account, which is unusual and which nobody at the firm knows about.
 
 **Gear:** her search notes for the dock company, in her own hand, signed by her
-uncle · a reader's ticket to three record offices · a magnifying glass · a pocket
-alphabet of court hands, 1600–1800, copied out by herself at nineteen
+uncle · reader's tickets for three record offices · a magnifying glass · a
+pocket guide to old handwriting, 1600–1800, copied out by herself at nineteen
 
-**Signature item:** A worn brass seal-matrix with a crane on it, picked out of a
-box of unidentified exhibits at fourteen and never returned. She has never found
-whose it is. It is the only thing she owns that she did not earn.
+**Signature item:** A worn brass seal with a crane on it (the bird). She took it
+at fourteen from a box of unlabelled odds and ends at her uncle's office and
+never gave it back. She does not know who owned it, and nothing connects it to
+this wharf.
 *(Once per game, turning it over in her hand restores 1 Sanity point.)*
 
-**Key memory:** Her uncle reading her first full search aloud to a client, word
-for word, pausing to say *"as I concluded"* — and the client nodding at him. She
-remembers that she felt proud. She remembers noticing that she felt proud, and
-being frightened of what that meant about her.
+**Key memory:** Two years ago her uncle read her first full search aloud to a
+client, word for word, and said *"as I concluded."* The client nodded at him,
+not at her. She felt proud. Then she was angry with herself for being proud.
 
-**Key relationship:** **Mr Loane**, her uncle's partner, who knows exactly who
-writes the firm's opinions, has known for two years, and says nothing because the
-arrangement is cheap. He is perfectly kind to her. She would rather he were not.
+**Key relationship:** **Mr Loane**, her uncle's partner. He has known for two
+years that she writes the firm's opinions. He says nothing, because she is
+cheaper than a solicitor. He is always kind to her, and she wishes he would be
+honest instead. The firm acts for the dock company, and has sent her today to
+witness that vault 114 is cleared properly.
 
-**Private (do not share):** *The opinion that authorises today's clearance is
-yours. Every word of it. Your uncle read it in the cab and signed it at the door.
-If this goes wrong, it goes wrong in his name, and you have told yourself that
-this is a kind of safety.*
+**Private (do not share):** The legal opinion that allows today's clearance is
+entirely your work, and it has your uncle's name on it.
 
-*And then somebody will say the thing aloud — that the order can be assigned, and
-that assignment needs a name, a signature and an account. You have an account.
-You have a signature nobody has ever let you use on anything that mattered. The
-question tonight is not whether you can do this. It is whether the first thing
-you ever put your name to is going to be a commitment with no end, and whether
-you want it because it is right or because it would finally be yours.*
+- **What happened:** You wrote every word. Your uncle skimmed it in a cab and
+  signed it. If it is wrong, he takes the blame.
+- **What you know:** The bank's order can be passed to a new payer. That person
+  must give a name, a signature and a bank account. The payments would then be
+  theirs to make, with no end date.
+- **Why you keep quiet:** You have your own bank account, and nobody at the firm
+  knows. So you could be that person.
+- **Today:** You have never been allowed to sign anything important. Would you
+  sign this? Is it because it is right, or because it would finally be yours?
 
-**Playing Honoria Pledge:** go to the document, not the argument · when a man
-summarises your search incorrectly, correct the record, not the man · you are
-used to being the most informed person in the room and the least consulted, so
-when someone finally asks you, take a second before you answer.
+**Playing Honoria Pledge:** go to the document, not the argument · when somebody
+sums up your search wrongly, correct them politely and exactly · you are used to
+knowing the most and being asked the least, so when someone finally asks you,
+take a second before you answer.
 
 ---
 
 ## 4. MR THOMAS SCARROW — Surveyor, Thames & Eastern Dock Company · 38
 
-*A man who trusts a measurement more than he trusts a witness, and has stopped
-trusting one measurement.*
+*He trusts a measurement more than he trusts a witness.*
 
 | | | | |
 |---|---|---|---|
@@ -295,49 +300,51 @@ Electrical Repair 25 · Science (Physics) 24 · Science (Geology) 21
 Spot Hidden +30, Climb +25, Science (Geology) +20, Persuade +15 = 140.)*
 
 **Credit Rating 40 — Average**, comfortably. A villa in Walthamstow, a wife, two
-daughters, and a professional reputation that is the whole of his capital.
+daughters, and a good professional name. If he loses the name he loses the rest.
 
 **Gear:** a surveyor's chain and a brass-cased tape · a plumb bob · a boxwood
-folding rule · the 1829 wharf plan, on linen, with vault 114 inked on it · a cold
-chisel and a four-pound hammer, which are in his bag because he is the one who
-brought them
+folding rule · the 1829 plan of the wharf, on linen, with vault 114 marked on it
+· a cold chisel and a four-pound hammer, which he brought to take the padlock
+off
 
 **Signature item:** His father's six-inch ivory scale rule, cracked across the
-three-inch mark, which he has used for twenty years and never replaced because a
-man should know his own instrument's faults.
+three-inch mark. He has used it for twenty years. He knows exactly how far out
+the crack makes it, and he allows for that.
 *(Once per game, checking a dimension against it restores 1 Sanity point.)*
 
-**Key memory:** Pulling down a sugar warehouse in Bermondsey in 1889 and finding,
-behind a false wall, a room with a chair in it and nothing else — no door, no
-window, no reason. He wrote it up in four lines and has thought about it roughly
-once a week for six years.
+**Key memory:** In 1889 he pulled down a sugar warehouse in Bermondsey. Behind a
+false wall was a sealed room, with no door and no window, and one chair in it.
+He never found out why. He gave it four lines in his report and still thinks
+about it every week.
 
-**Key relationship:** **The dock company's agent**, who commissioned his costing,
-paid it, and has already quoted it to the committee. Scarrow's schedule says the
-wharf comes down in March. He has been paid for a number he is no longer certain
-of.
+**Key relationship:** **The dock company's agent**, who hired him, paid him, and
+has already shown his costing to the company's committee. That costing says the
+wharf can start to come down after 25 March. Scarrow is no longer sure of one
+figure in it: the size of vault 114. Today he must also put a value on whatever is
+in the vault.
 
-**Private (do not share):** *You have measured vault 114 three times from the
-plan and twice on the ground, and the five figures do not agree. The worst
-disagreement is eleven inches. Eleven inches is not a mistake you make; it is a
-mistake that ends a surveyor.*
+**Private (do not share):** Your measurements of vault 114 do not agree, and you
+have told nobody.
 
-*So you have not written it down. You have carried it for six weeks instead, and
-you have told yourself that you will remeasure properly when the padlock is off,
-and underneath that you have been quietly hoping somebody else will see it first
-so that it is not only yours. Today the padlock comes off. The question is
-whether the eleven inches goes in the report, over your name, where the committee
-will read it.*
+- **What you did:** You scaled the vault three times from the 1829 plan. You
+  measured it twice at the wharf, from outside, because it was locked. That is
+  five figures, and no two are the same.
+- **How bad it is:** The biggest gap is eleven inches. You checked your work and
+  found no mistake. You do not know the reason.
+- **Why you keep quiet:** You have hidden it for six weeks. An error that size
+  could finish a surveyor.
+- **Today:** Once the padlock is off you can measure inside. Do you tell the
+  others about the eleven inches, and do you put it in your report?
 
 **Playing Thomas Scarrow:** measure first and discuss afterwards · say numbers
-out loud, including the ones that are wrong · you are the most physically useful
-person here and the least willing to guess, so make the table ask you twice.
+out loud, including the ones you do not like · you hate to guess, so make the
+table ask you twice.
 
 ---
 
 ## 5. MRS LYDIA VAYLE — Journalist · 35
 
-*Paid by the column, and here for a column, and not only for a column.*
+*She came to write up a demolition and heard of something better: a rent paid since 1794.*
 
 | | | | |
 |---|---|---|---|
@@ -364,46 +371,48 @@ Stealth +20, Dodge +20 = 150.)*
 **Credit Rating 20 — Average.** Two rooms and a typewriting machine bought on
 instalments. Paid by the column by four papers, none of which employs her.
 
-**Gear:** a notebook, and a second notebook for the things the first one must not
-contain · a Society of Women Journalists card, 1894, the Society's first year ·
-a folding quarter-plate camera she can rarely afford plates for · a letter of
-introduction from an editor who will deny writing it
+**Gear:** a notebook for the story, and a second, private one for things she
+cannot print · a Society of Women Journalists card, 1894, the Society's first
+year · a folding quarter-plate camera, though she can rarely afford plates for
+it · a letter of introduction from an editor, who will deny writing it if she
+causes trouble
 
-**Signature item:** A man's signet ring on a bootlace round her neck — her
-brother Alec's, recovered from a pawnbroker in Poplar eight months after he went
-into the water off Limehouse Reach in 1889, and never recovered himself.
+**Signature item:** Her brother Alec's signet ring, on a bootlace round her
+neck. He went into the Thames off Limehouse Reach in 1889. Eight months later
+the ring turned up in a pawnbroker's in Poplar, and she bought it back. His body
+was never found.
 *(Once per game, closing her hand round it restores 1 Sanity point.)*
 
-**Key memory:** Six weeks of 1889 spent walking the foreshore at low tide between
-Limehouse and Blackwall, because the river gives things back and because walking
-was the only thing left to do. It gave back a ring. It has never given back
-anything else.
+**Key memory:** After Alec was lost in 1889 she walked the river's edge at low
+tide every day for six weeks, from Limehouse to Blackwall, looking for his body.
+She found nothing.
 
-**Key relationship:** **Alec Vayle**, her brother, twenty-six years old in 1889
-and twenty-six years old permanently. Their mother still lays a place. Lydia has
-never once said at home that she thinks he went in on purpose.
+**Key relationship:** **Alec**, her younger brother, who was twenty-six when he
+went into the river in 1889. Their mother still lays a place for him at table.
+Lydia thinks he went in on purpose. She has never said so at home.
 
-**Private (do not share):** *You came here for eight hundred words on a bonded
-wharf and you stayed because of the date on the order. A man drew it on a
-Thursday night in 1794 and a hundred and one years later it is still being paid.
-You are a professional sceptic and you have already done the arithmetic twice.*
+**Private (do not share):** You are here for a story, but the river is personal
+to you.
 
-*Here is the part you will not be saying aloud. If this is what it looks like,
-then there was a way for a man who went into the Thames not to be finished — and
-your brother went into the Thames five years ago. You are not frightened of
-Shearing. You are frightened that somebody is going to offer you a hundred years
-of being somewhere, and that you will want it, and that wanting it will be an
-answer about Alec that you have spent five years not getting.*
+- **What you know:** You were asked for eight hundred words on the demolition.
+  Then you heard Wapping people say that one vault's rent has been paid by the
+  same bank order since 1794. You want to know who is paying.
+- **What you believe:** Your brother Alec drowned himself in the Thames in 1889,
+  more than five years ago. You have no proof, and you have told nobody.
+- **What you fear:** Part of you still hopes he is alive somewhere. Any strange
+  story about the river makes that hope worse.
+- **Today:** If you find such a story here, will you still ask hard questions,
+  or will you believe it because you want to?
 
 **Playing Lydia Vayle:** write while people talk, and let them see you writing ·
-ask the question the room thinks is rude · you read a newspaper the way Scarrow
-reads a wall, so when the crates come out, go to the print.
+ask the question the room thinks is rude · when there is anything printed to
+look at, pick it up first.
 
 ---
 
 ## 6. MR DANIEL REW — Licensed lighterman, Watermen's Company · 52
 
-*Four generations on this tier. He grew up on a joke about this.*
+*Four generations on this river. His family tells a joke about Wapping Stairs.*
 
 | | | | |
 |---|---|---|---|
@@ -428,43 +437,48 @@ Credit Rating 28 · Operate Heavy Machinery 16 · Own Language (English) 70
 Personal interest: Listen +30, Throw +20, Climb +20, Fighting (Brawl) +15, Jump
 +10, Own Language +10, Operate Heavy Machinery +15 = 120.)*
 
-**Credit Rating 28 — Average.** A freeman of the Watermen's Company with his own
-licence and a half-share in a barge, which is more than most and not much.
+**Credit Rating 28 — Average.** A freeman of the Watermen's Company, with his
+own licence and a half-share in a barge.
 
-**Gear:** a lighterman's sweep and a boathook · a hemp line he spliced himself ·
-a hurricane lantern · a shoulder-cape of tarred canvas that smells of the
-foreshore and will be in the vault with him all afternoon
+**Gear:** a lighterman's sweep (a long oar) and a boathook · a hemp line he
+spliced himself · a hurricane lantern · a shoulder-cape of tarred canvas that
+smells of the river
 
-**Signature item:** His great-grandfather's waterman's badge, brass, number worn
-nearly flat. The man is a name on a receipted bill in one of those crates and Rew
-does not know it yet.
+**Signature item:** His great-grandfather's brass waterman's badge, the number
+worn nearly flat. His great-grandfather worked the river at Wapping a hundred
+years ago.
 *(Once per game, thumbing the badge restores 1 Sanity point.)*
 
-**Key memory:** Being eight years old on the tier at slack water and his
-grandfather pointing at Wapping Stairs and saying the family joke — *"Mind you
-don't go down them wrong, Danny, or you'll come back up wrong."* Everybody
-laughed. His grandfather laughed last and least.
+**Key memory:** When he was eight, his grandfather pointed at Wapping Stairs,
+the steps down to the river near the wharf, and told him the family joke: *"Mind
+you don't go down them wrong, Danny, or you'll come back up wrong."* Everybody
+laughed except his grandfather.
 
 **Key relationship:** **Josiah Garrow**, who has hired Rew's barge for eleven
-years, who pays on the day, and who has never once asked him to carry anything
-out of the 114 corridor. Rew has noticed. Rew has never mentioned noticing.
+years and always pays on the day. In all that time Garrow has never asked him to
+carry anything out of the corridor where vault 114 is. Rew has noticed, and has
+never said so. For this clearance, the dock company is sending its own lighter
+for vault 114; Rew is here to help carry.
 
-**Private (do not share):** *You have heard the Stairs story a hundred times and
-told it yourself maybe thirty, as a joke, because it is a joke. A clerk went down
-them one night in the old King's time and came back up the wrong way. Your
-grandfather had a date for it. Your father wouldn't say it after dark.*
+**Private (do not share):** You are afraid of Wapping Stairs at night, and you
+have never told anyone.
 
-*You do not believe it. You have simply never gone down those Stairs at night,
-in fifty-two years, on the river you have worked your whole life, and you have
-never once said that out loud either. Today somebody is going to want to go to
-the Stairs, or to Shadwell by water in the fog, and you are the only one here who
-can take them, and the asking will be the first time anyone has ever made you
-answer the question.*
+- **What you know:** Your family's joke comes from an old story. One night about
+  a hundred years ago, a clerk walked down Wapping Stairs into the river, and he
+  "came back up wrong". That is all the story says.
+- **What you don't know:** The clerk's name, or the date. Your grandfather knew
+  the date. Your father would not talk about it after dark.
+- **Why you keep quiet:** You tell the story as a joke and say you do not
+  believe it. But you have never once gone down those Stairs at night, and a
+  lighterman would be laughed at for that.
+- **Today:** The others may want to go to the Stairs, or out on the river in
+  the fog. You are the one who can take them. Do you go, and do you tell them
+  why you would rather not?
 
-**Playing Daniel Rew:** work while you talk — coil something, make something fast ·
-give the river's version of any fact ("that's two hours before the tide, that
-is") · you are the only one here who grew up with this, so let the clerks get
-there on paper and then say the quiet thing.
+**Playing Daniel Rew:** work while you talk: coil a rope, make something fast ·
+add what the river was doing to any fact ("that's two hours before the tide,
+that is") · let the clerks talk about paper first, then tell them the story of
+the Stairs.
 
 ---
 
@@ -479,19 +493,22 @@ there on paper and then say the quiet thing.
   let Act Three happen between them. If the table assigns the order, these two
   will decide whose name goes on, and that is the best version of the scene.
 - **Garrow ↔ Rew.** Eleven years of the same wharf from two sides, and both of
-  them have been not-saying the same thing. Garrow's dog won't go down the
-  corridor; Rew won't go down the Stairs. Put them on the building together in
+  them have been not-saying the same thing. Garrow's dog won't go past the door of 114; Rew won't go
+  down the Stairs at night. Put them on the building together in
   Act One and let them notice each other noticing.
 - **Scarrow ↔ the fabric.** His eleven inches is the scenario's physical proof
   and should land in Act One, before any crate is opened, so the table has one
-  hard fact that paper cannot explain.
+  hard fact that paper cannot explain. When he measures inside, the vault is eight
+  feet by twelve, as the plan says. The eleven inches is never explained.
 - **Vayle ↔ the drift.** She is the fast reader. Give her crate 3 and crate 70
   side by side (`H2-A`, `H2-B`) and let her be the one who says *the shipping
   lists are right and the court column is wrong.*
-- **Vayle ↔ the Shadwell letter.** She writes for a living and she has a private
-  reason to write to a drowned man. If the table decides to answer Shearing, she
+- **Vayle ↔ the Shadwell letter.** She writes for a living and she has a private reason to write to a drowned man: her brother Alec. If the table decides to answer Shearing, she
   should hold the pen and Rew should carry it.
-- **The hundred crates.** Hand out the inventories and let them sort. Pledge
+- **Rew ↔ the crates.** His great-grandfather worked this river in 1794. If you want
+  a small personal beat, put a Rew's name on a bill in one of crates 1–20. His
+  player's sheet does not mention it.
+- **The hundred and one crates.** Hand out the inventories and let them sort. Pledge
   sequences, Vayle reads, Scarrow dates the timber, Alder reconciles the bills
   against the order, Garrow and Rew name the men and the trades. That is six jobs
   in one room, which is the whole reason the roster is shaped this way.
@@ -521,7 +538,7 @@ seats hang off it in a fixed order.
 
 - **At five, drop Rew (6).** *What it costs:* the river. Wapping Stairs, the
   water route to Shadwell, and the family story about the Stairs. *Recovery:*
-  Garrow has worked this reach for eleven years and knows the Stairs perfectly
+  Garrow has run this wharf for eleven years and knows the Stairs perfectly
   well — move the Stairs beat to him, and let the Shadwell letter go by a hired
   boy, which the receiving-house will take just the same. Give Garrow one extra
   line: his father wouldn't walk the Stairs after dark either.
@@ -532,10 +549,10 @@ seats hang off it in a fixed order.
   would have done aloud. The GM keeps the full drift table and simply answers
   what they ask.
 - **Nothing essential lives on one sheet.** The order can be traced by Alder
-  (Accounting 75) *or* Pledge (Library Use 80, Law 55). The three previous
-  buildings are in Pledge's search *and* on Scarrow's 1829 plan *and* in Garrow's
-  father's wharf book. The drift is readable by Vayle, Pledge or Alder. The vault
-  can be opened by Scarrow (tools), Garrow (keys and authority) or Rew (shoulder).
+  (Accounting 75) *or* Pledge (Library Use 80, Law 55). The two earlier
+  buildings are in Pledge's search *and* written on the order itself (`H1-A`), and
+  Garrow knows the story of the chandler's cellar. The drift is readable by Vayle, Pledge or Alder. The vault
+  can be opened by Scarrow (tools), Garrow (authority; no key on his ring fits) or Rew (shoulder).
   The Shadwell direction is printed on the order itself, which any of them can
   read.
 - **A walk-up seventh.** Do not add a sheet. Seat them as the dock company's

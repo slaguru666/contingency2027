@@ -51,7 +51,7 @@ unverified — **now checked against the printed rulebook, and it was right.**
   - **Nobody dies by accident.** See **THE DEATH ROULETTE SCRIPT** below.
 - **Mechanics inline:** `[OG: Attribute+Skill — what it does]`
 - **The clock counts play time** — pause it for the break.
-- **Hard rule: at 2:45, go to Act Three** whatever is unfinished.
+- **Hard rule: at 2:40, go to Act Three** whatever is unfinished.
 - **The villains are right.** They have better paperwork and a fairer claim
   than anyone at the table, and they must be stopped anyway. Do not give the
   GM's voice to the counter-argument; let the players find it.
@@ -70,7 +70,7 @@ script and it is.*
 > in — one, three, or nine, depending on how hard the thing was. When all twelve
 > are full, you are not dead. You are out of road. The* next *dangerous thing
 > you fail, you spin the Death Roulette: roll one d6 against the number of
-> Lethal Bullets on your sheet. You all start on one. Roll higher than it and
+> Lethal Bullets on your sheet. You start on one; Dr Comes, who is older, starts on two. Roll higher than it and
 > you survive — and you tell us how you cheated death, and you add a bullet.
 > Roll equal or lower and you are Left for Dead — unless another player spends
 > their Spotlight to pull you out, and then they tell us how, and **you still
@@ -78,7 +78,7 @@ script and it is.*
 > Dead: presumed gone, body never found — **and if the moment deserves it, you
 > may tell us it was a death rather than a disappearance. That is yours to
 > choose, not mine.** Bullets never come off. So: you have to fail twelve
-> boxes' worth, then fail again, then lose a coin-flip, and then nobody at this
+> boxes' worth, then fail again, then lose a die roll, and then nobody at this
 > table spends a Spotlight on you. If all of that happens, it will have taken
 > about three hours and you will have earned it."*
 
@@ -214,8 +214,9 @@ the hardest argument in the game is inside one family.
 |---|---|
 | c. 1340 | The reliquary is set in the niche. The village learns the arrangement |
 | **1811** | **Fournel removes it, documented as a requisition.** Writes the real reason on the back |
-| 1874 | Surfaces at a Vienna auction house |
-| 1932 | **Ritter buys it for the Reich.** Export licence issued, legally, by Austria |
+| May 1874 | Surfaces at a Vienna auction house, Hollitzer & Sohn, as lot 211 |
+| March 1932 | **Ritter buys it for the Reich** (bill of sale 14 March). Export licence issued, legally, by Austria (21 March). Konrad Weiss packs it (22 March) |
+| Spring 1938 | Franco's army takes this part of Aragón |
 | Sept 1938 | The survey column enters Spain with Condor Legion papers |
 | 1–9 Oct | Nine days of survey work in the barranco. Scaffolding goes up |
 | **Mon 10 Oct** | **Play begins** |
@@ -224,7 +225,7 @@ the hardest argument in the game is inside one family.
 ### Revelations (GM checklist)
 
 1. A German survey column has spent nine days in a dry riverbed sixty
-   kilometres behind the line, doing nothing anyone can see.
+   kilometres behind Franco's line, doing nothing anyone can see.
 2. They are not digging anything up. **They brought something with them.**
 3. The crate holds a twelfth-century reliquary.
 4. **They have an Austrian export licence, a bill of sale, and a provenance
@@ -241,7 +242,7 @@ the hardest argument in the game is inside one family.
     will not explain herself twice.
 12. **The reliquary does nothing for whoever holds it.** There is no prize.
 
-**Undelivered by 2:45?** Rosalía says 8, 9, 10 and 11 in one speech. **Act
+**Undelivered by 2:35?** Rosalía says 8, 9, 10 and 11 in one speech. **Act
 Three has no new information in it.**
 
 ---
@@ -281,9 +282,9 @@ have heard them in their own voices before the file turns up.
 
 ### Opening (read aloud or paraphrase)
 
-> The Ebro front is coming apart forty kilometres south of here and the north
-> road has been full of people walking for nine days. Father Nogués has no
-> parish left and no vehicle, and he has been waiting outside the garage since
+> Monday the tenth of October 1938. The Ebro front is coming apart forty
+> kilometres south of here and the north road has been full of people walking for
+> nine days. Father Emili Nogués has no parish left and no vehicle, and he has been waiting outside the garage since
 > before it opened with a photograph in his coat.
 >
 > It shows a German lorry parked in a dry riverbed, a scaffold of new timber
@@ -293,12 +294,15 @@ have heard them in their own voices before the file turns up.
 
 ### Player Briefing
 
-- A **German survey column** — Condor Legion papers, entirely in order — has
-  been nine days in the **Barranco de Sant Grau**, sixty kilometres behind the
-  line.
+- Today is **Monday 10 October 1938**. Franco's army has held this part of Aragón
+  since the spring, so you are **behind Franco's line**, and you are here quietly.
+- A **German survey column** has been nine days in the **Barranco de Sant Grau**,
+  sixty kilometres behind that line. A barranco is a dry, steep-sided valley. The
+  Germans are Franco's allies, so **their papers are good here and yours are not**.
 - They are not excavating. **They have brought something with them.**
 - Nogués wants somebody with a vehicle to go and look. That is the whole ask.
-- **Nobody has told you this is dangerous**, and for the first hour it is not.
+- **Nobody has told you the survey team is dangerous**, and for the first hour it
+  is not.
 
 ---
 
@@ -394,7 +398,7 @@ the chase.
 ### Track A — Sant Grau
 
 Forty-one people. A square, a dry fountain, and a church that has not been used
-for anything since July.
+for anything since July 1936.
 
 **Rosalía Benach, 74**, is sitting outside. She knows exactly who the Germans
 are and what Thursday is, and **she wants them to succeed.**
@@ -404,15 +408,16 @@ are and what Thursday is, and **she wants them to succeed.**
 > since 1811. You have seen the valley. Do you think this is what open looks
 > like, or do you think this is a bad year?"*
 >
-> *"I will not say it twice. I have said it once in my life and that was to
-> you."*
+> *"I will not say it twice. I have said it once in my life, just now, and that
+> was to you."*
 
 **She will not explain herself twice** — and she does not argue. She states it
 and goes back to her beans. **The table has to decide whether a 74-year-old
 woman with no proof is the most reliable witness in the scenario**, which she
 is.
 
-**Nuria's seam:** Nuria Benach is her granddaughter. If Nuria is at the table,
+**Nuria's seam:** Nuria Benach is her granddaughter. Rosalía's husband, Josep, 77, is
+also on the village list; Nuria's father is dead. If Nuria is at the table,
 Rosalía talks to her and not to the party, and the argument happens inside one
 family in front of everybody. **This is the best scene in Act Two. Give it
 room.**
@@ -421,7 +426,9 @@ room.**
 
 The provenance file is **three centimetres thick and entirely genuine**: bill of
 sale, 1932 export licence, 1874 auction catalogue entry, and underneath all of
-it the **1811 requisition** (`H2`).
+it the **1811 requisition** (`H2`). It is in French. The line that matters is number
+16: *"Reliquary, gilt copper, crystal, with its oak core. One. By order. Not to go
+to the store."*
 
 **Ritter will let them read it.** Getting it out of the camp is harder, but
 reading it at his field desk with coffee is free, and that is where the
@@ -455,7 +462,7 @@ it: she has never seen the document and does not need to. *"He wrote that he
 was taking it away for safety. I know because it is the only reason anyone
 would."*
 
-**Failure case:** if the table reaches 2:45 without the reverse, **run Act Three
+**Failure case:** if the table reaches 2:40 without the reverse, **run Act Three
 anyway.** Rosalía is in Act Three and will say it over the crate. The decision
 is still available; it is only less earned.
 
@@ -572,8 +579,10 @@ is unfinished.
 
 **First light, Thursday. No new information.**
 
-Five people, a crate, a hole in a rock face, and a column of lorries coming up
-the barranco.
+The party, a crate, a hole in a rock face, and a column of lorries coming up
+the barranco. *(This assumes the party has the crate, so the times on `H5` have
+slipped and the Germans are coming to get it back. If the Germans still have it, the
+crate is in the second lorry.)*
 
 > The scaffold is still up and the light is coming over the eastern rim in a
 > flat grey sheet. The niche is cut into the limestone at the height of a man's
@@ -652,9 +661,9 @@ their character is in November.
 
 | Outcome | What it reads like |
 |---|---|
-| **Buried elsewhere** | Four of you know where it is. By 1942 two of you are dead and one of those two told somebody |
+| **Buried elsewhere** | Only you know where it is. By 1942 two of you are dead, and one of those two told somebody |
 | **Destroyed** | The barranco is quiet and the niche is open and will stay open, and the thing that was supposed to close it is gone. Nobody will know for a generation whether that mattered |
-| **Restored** | The scaffold comes down on the Friday. The column is out of Spain by November, as Degen wanted. **Sant Grau is still there in 1975** |
+| **Restored** | The scaffold comes down the same morning. The column is out of Spain by November, as Degen wanted. **Sant Grau is still there in 1975** |
 | **Taken north** | It crosses the Pyrenees in a staff car in February 1939, with the file, and is catalogued in Berlin in April. **Everything after that is somebody else's scenario** |
 
 ### The second refugee scene — and the last line
@@ -676,7 +685,7 @@ the last thing that happens at Contingency 2027.**
 
 | Who | Essence | Wants | Where |
 |---|---|---|---|
-| **Dr Albrecht Ritter**, 51 | *Ahnenerbe scholar; wants to repair a two-century-old wrong, is correct about every fact, and is sincere.* Delighted to meet someone who can read. | The restoration, Thursday, correctly | First contact onward. **Killable; the schedule survives him** |
+| **Dr Albrecht Ritter**, 51 | *Ahnenerbe scholar; wants to repair a wrong more than a century old, is correct about every fact, and is sincere.* Delighted to meet someone who can read. | The restoration, Thursday, correctly | First contact onward. **Killable; the schedule survives him** |
 | **Rosalía Benach**, 74 | *Wants the reliquary back in the niche, for the opposite reason to Ritter's, and will not explain herself twice.* | The lock shut | Sant Grau; **and the niche at first light** |
 | **Hauptmann Degen**, 38 | *Wants to be out of Spain by November and does not care what is in the crate.* | Twenty minutes and the crate | The camp; the Run; Act Three |
 | **Fr Emili Nogués**, 60 | *No parish left; wants someone with a vehicle to look at a photograph.* | Somebody to go and look | The Introduction |
@@ -707,7 +716,7 @@ that comes out of the niche is ever depicted.**
 
 | ID | What | Print |
 |---|---|---|
-| `H1` | **The provenance file** — bill of sale, 1932 export licence, 1874 auction catalogue entry | A4 ×3. **Immaculate, and entirely genuine.** Make it look expensive |
+| `H1` | **The provenance file** — bill of sale (with K. Weiss's packing note at the foot), 1932 export licence, 1874 auction catalogue entry | A4 ×3. **Immaculate, and entirely genuine.** Make it look expensive |
 | `H2` | **The 1811 requisition, front** — a quartermaster's inventory line | A5 |
 | `H3` | **The same document, reverse — Fournel's note** | A5, printed on the back of `H2`. **The scenario turns here** |
 | `H4` | **Sant Grau's list — forty-one names** | A4. **Read aloud, in full, as the last thing in the game** |

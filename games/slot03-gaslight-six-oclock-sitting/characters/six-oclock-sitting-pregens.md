@@ -30,17 +30,18 @@ goals:
 ## THE SIX PARTICULARS (GM index for Act Two's third detail)
 
 Pick **one** and have it arrive in Mrs Veale's trance patter, unprompted, in the
-sitter's own words. Nothing on this table has ever been spoken to another living
-person, so there is no mundane route by which it could be in that room.
+sitter's own words. Each one is on that player's own sheet, so they will know it. Nothing on this table has ever been spoken to another living
+person, so there is no ordinary way it could be known in that
+room.
 
 | PC | Person, and when | The particular nobody has ever been told | The line, roughly |
 |---|---|---|---|
-| **Kite** | **Leonard Kite**, brother, d. 4 Nov 1871 | He slipped the plain gold ring off Leonard's finger before the undertaker came, and has palmed it in every performance since. It is in his left waistcoat pocket now. | *"He says you may keep the ring. He says you were always quick."* |
+| **Kite** | **Leonard Kite**, brother, d. 4 Nov 1871 | He took the plain gold ring off Leonard's finger before the undertaker came, and has hidden it in his hand in every performance since. It is in his left waistcoat pocket now. | *"He says you may keep the ring. He says you were always quick."* |
 | **Mellis** | **Clara Bowe**, aged 6, d. 19 Mar 1889 | She burned the day-book but kept one page — the dose, in her own hand, three grains where it should have read one. It is folded inside her watch-case. | *"One grain. It was meant to say one grain."* |
-| **Wrenn** | **Samuel Wrenn**, her father, d. 2 Jan 1892 | Notebook fourteen, page thirty-one: his last four words, taken down in her own shorthand and never transcribed, because taking things down is what she does instead of feeling them. | Mrs Veale's hand moves; four shorthand strokes. **Let Wrenn read them aloud herself.** |
-| **Pell** | **Ruth Pell**, his mother, d. 1879 | At nineteen he sat with Mrs Sibbet of Camden and was told: *"she was not frightened at the end, and the window was open."* He found out six months later how it was done. He has never repeated the sentence. | The sentence. Word for word. In Mrs Veale's voice. |
+| **Wrenn** | **Samuel Wrenn**, her father, d. 2 Jan 1892 | Notebook fourteen, page thirty-one: his last four words, taken down in her own shorthand and never written out or told to anyone. Her sheet asks the player to choose the four words in secret. | Mrs Veale's finger draws four shorthand strokes on the cloth. **Let Wrenn read them aloud herself.** You do not need to know the words. |
+| **Pell** | **Ruth Pell**, his mother, d. 1879 | At nineteen he sat with Mrs Sibbet of Camden and was told: *"she was not frightened at the end, and the window was open."* He found out six months later how it was done. He has never repeated the sentence. (Weakest of the six: Mrs Sibbet knew it too. If your table will say mediums swap notes, pick another.) | The sentence. Word for word. In Mrs Veale's voice. |
 | **Carrow** | **Thomas Veck**, her fiancé, drowned off Deal, 14 Sep 1859 | The last thing she ever said to him was unkind — *"then go, and don't write"* — and she has carried his ring on a ribbon for thirty-five years without once receiving anything at a sitting. | *"You may write now, Eustacia."* |
-| **Hoby** | **Ellen Hoby**, his daughter, aged 4, d. 11 Jun 1883 | He exposed a post-mortem plate of her and has never developed it. It is in a japanned box, wrapped in his wife's handkerchief, eleven years on. | *"Her eyes are open in it. You always thought they might be."* |
+| **Hoby** | **Ellen Hoby**, his daughter, aged 4, d. 11 Jun 1883 | He photographed her after she died, could not look at her face, and has never developed the plate. His wife knows about the plate. He has never told anyone what he is afraid of: that her eyes are open in it. | *"Her eyes are open in it. You always thought they might be."* |
 
 > **Keeper's restraint.** One of these, once, at the end of Act Two. Two is a
 > theme; three is a party trick. If the chosen player looks as though they would
@@ -64,8 +65,8 @@ magnesium flash powder. Three reasons.
    still true on Friday. That is what gives the Epilogue teeth — **what is on the
    plates outlives whatever the table decides.**
 3. **The flash is the hard beat a ninety-minute sitting in the dark needs,** and
-   it is not a jump scare. It is a decision with a cost: one charge, and firing it
-   ends the trance. The sitting is the set-piece; the flash is the trigger the
+   it is not a jump scare. It is a decision with a cost: one charge, and firing it breaks
+   the trance for a few minutes. The sitting is the set-piece; the flash is the trigger the
    players hold.
 
 It also solves the practical problem six players create in a conversation game.
@@ -75,8 +76,9 @@ player who does not want to fight for the floor still has a hand on the
 scenario's most consequential object.
 
 **Miss Carrow is promoted from the cast list.** The outline has her as an NPC
-believer. At five she becomes a player character, as written here, and her two
-NPC functions — witness and conscience — are exactly why the seat works. At four
+believer. At five she becomes a player character, as written here, and her two NPC
+functions — witness and conscience — are exactly why the seat works. As a PC she comes
+at five with the investigators and has not sat with Mrs Veale before. At four
 she reverts to being the GM's, which is the clean fallback: see Player-count
 scaling.
 
@@ -97,12 +99,12 @@ per-sheet award. Cut the line if you would rather not.
 
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Mr Absalom Kite**, 46 — conjuror | *He has done every one of these tricks for money, which is why he is unbeatable at them.* | The Society's eleven exposures were all his catches | Name a mechanism out loud, in trade terms, the moment he sees it |
-| 2 | **Dr Harriet Mellis**, 41 — physician | *She will tell you what the body is doing. She is less certain every year what that proves.* | Retained to certify the medium's physical state | Tell a trance from a faint, and keep Mr Rée alive through Act Three |
-| 3 | **Miss Ada Wrenn**, 26 — shorthand writer | *Verbatim. Not the sense of it — the words.* | The Society's recording clerk; the transcript is her hand | Produce, afterwards, exactly what was said and in what order |
-| 4 | **Mr Gideon Pell**, 34 — journalist | *A sceptic in the only way that lasts: he used to believe.* | Writes the column that will publish or bury this | Break a person in conversation without raising his voice |
-| 5 | **Miss Eustacia Carrow**, 63 — the believer | *Forty years of sittings and she has never once been given anything.* | A Member of the Society, and a paying sitter for four decades | Say what the room is for, to people who have forgotten |
-| 6 | **Mr Septimus Hoby**, 37 — photographer | *One plate, one charge of flash powder, and the whole evening to decide when.* | Retained by the Society for the plates | Make a record of the room that nobody present can argue with afterwards |
+| 1 | **Mr Absalom Kite**, 46 — conjuror | *He has done every one of these tricks for money, which is why he is unbeatable at them.* | He found the trick in all eleven of the Society's exposures | Name a mechanism out loud, in trade terms, the moment he sees it |
+| 2 | **Dr Harriet Mellis**, 41 — physician | *She will tell you what the body is doing. She is less certain every year what that proves.* | The Society pays her to examine the medium | Tell a real trance from a false one, and look after anyone taken ill |
+| 3 | **Miss Ada Wrenn**, 26 — shorthand writer | *Verbatim. Not the sense of it — the words.* | The Society's recording clerk; she writes the transcript | Produce, afterwards, exactly what was said and in what order |
+| 4 | **Mr Gideon Pell**, 34 — journalist | *His column has called eleven mediums liars, and he has never softened one word of it.* | Writes the newspaper column that will tell the public | Break a person in conversation without raising his voice |
+| 5 | **Miss Eustacia Carrow**, 63 — the believer | *Nearly forty years of sittings and she has never once had a message.* | A Member of the Society, here tonight with the investigators | Speak up for the people who come to sittings because somebody died |
+| 6 | **Mr Septimus Hoby**, 37 — photographer | *Eleven plates, one charge of flash powder, and the whole evening to decide when.* | The Society pays him to photograph the sitting | Make a record of the room that nobody present can argue with afterwards |
 
 ---
 
@@ -142,36 +144,39 @@ other people's thread · a jeweller's loupe · a cabinet-maker's bradawl for
 sounding panels · his own reaching-rod, telescoping, brought to show the table
 what they are looking for
 
-**Signature item:** A plain gold ring, a man's, worn smooth. It lives in his left
-waistcoat pocket and he palms it in every performance, every night, for
-twenty-three years. He has never told anyone it exists.
+**Signature item:** A plain gold ring, a man's, worn smooth. It was his brother
+Leonard's. It lives in his left waistcoat pocket, and he has hidden it in his
+hand during every performance for twenty-three years. He has never told anyone
+it exists.
 *(Once per game, closing it in his fist restores 1 Sanity point.)*
 
-**Key memory:** Eighteen years old, watching a woman in Islington weep with
-gratitude at a tilt-table he could have built in an afternoon for eleven
-shillings, and understanding two things at once: that the trade was contemptible,
-and that he was going to be very good at it.
+**Key memory:** When he was eighteen he watched a woman in Islington weep with
+gratitude at a séance table that tilted. He could have built that table in an
+afternoon for eleven shillings. He decided the trade was contemptible, and he
+knew he would be very good at it.
 
-**Key relationship:** **Mrs Dorothea Veale.** He has never met her, and he knows
-her act the way one tradesman knows another's — the cabinet is good, the rod is
-old-fashioned, the raps are a knee. He will like her within ten minutes and it
-will make the evening worse.
+**Key relationship:** **Mrs Dorothea Veale**, tonight's medium. He has never met
+her, but he has heard her act described and thinks he knows how it is done: a
+trick cabinet, an old-fashioned reaching-rod, and raps made with a knee. He
+respects anyone who works that hard, and he will still expose her.
 
-**Private (do not share):** *Leonard died on the fourth of November 1871 and you
-were on at the Britannia that night, second house, because the house was sold out
-and the money was the money. You took the ring off his finger before the
-undertaker came. You have never said so.*
+**Private (do not share):** The ring you hide in your hand on stage belonged to
+your dead brother, and nobody knows you have it.
 
-*You have spent twenty-three years proving that nothing survives, and you have
-palmed your brother's ring through every single proof. You have never once let
-yourself ask which of those two facts is the performance. Tonight something in
-this room may be about to tell you, and you are the one man here who will know
-for certain that it cannot be a trick, because you know every trick there is.*
+- **What happened:** Your brother Leonard died on 4 November 1871. You were on
+  stage at the Britannia Theatre that night, because you needed the money. You
+  were not with him.
+- **What you did:** You took the ring off his finger before the undertaker came.
+  You have never told anyone.
+- **Why you keep quiet:** You make your living proving that nothing survives
+  death. You do not want anyone to know that you still carry him with you.
+- **Tonight:** You know every trick there is. If you met something you could not
+  explain, would you say so out loud?
 
-**Playing Absalom Kite:** name the method aloud, in trade words, the instant you
-see it — you cannot help it · be courteous to Mrs Veale and merciless about her
-apparatus · your hands move while you talk; keep them where people can see them,
-because that is the habit of an honest conjuror.
+**Playing Absalom Kite:** name the method aloud, in trade words, the moment you
+see it · be polite to Mrs Veale and merciless about her equipment · your hands
+move while you talk; keep them where people can see them, as an honest conjuror
+does.
 
 ---
 
@@ -208,40 +213,40 @@ with her qualifications would be earning. On the Medical Register. Practises
 among women and children because that is the practice she was permitted to build.
 
 **Gear:** a leather case: stethoscope, thermometer, lancet, laudanum, sal
-volatile · a pocket watch with a second hand, for pulses in the dark · her
-notebook of the evening's observations, which the Society will print over Dr
-Pyne's name
+volatile · her brass pocket watch (see below) · her notebook for the evening's
+observations, which the Society will print under Dr Pyne's name, not hers
 
 **Signature item:** A brass-cased pocket watch with a seconds hand, bought with
-her first fee in 1878. She has taken perhaps forty thousand pulses with it. One
-page of her own handwriting is folded inside the case.
+her first fee in 1878, the year she qualified. She takes pulses with it. One
+folded page in her own handwriting is hidden inside the case.
 *(Once per game, taking her own pulse with it restores 1 Sanity point.)*
 
-**Key memory:** Her qualifying year, and the senior man who told her — kindly,
-meaning well — that she would find the work easier if she thought of herself as a
-nurse who had been allowed to read. She has thought about that sentence roughly
-once a week for twenty years and has never been able to decide whether he was
-being cruel.
+**Key memory:** In 1878, the year she qualified, a senior doctor told her kindly
+that she would find the work easier if she thought of herself as "a nurse who
+had been allowed to read." She has been proving him wrong for sixteen years.
 
-**Key relationship:** **Mr Edmund Rée**, whom she has not yet met and will, within
-the hour, be the only person in the room qualified to look after. Watch her
-decide, somewhere in Act Two, that he matters more than the exposure does.
+**Key relationship:** **Dr Pyne**, the Society's secretary. He pays her to
+examine mediums and prints her findings under his own name. He has never shown
+any interest in the sitters, the people who come because somebody died. She
+thinks of them as patients.
 
-**Private (do not share):** *Clara Bowe, six years old, nineteenth of March 1889.
-You wrote three grains where you should have written one. The inquest found
-nothing, because there was nothing to find unless somebody read your day-book,
-and you burned your day-book.*
+**Private (do not share):** A child died because of your mistake, and you hid
+it.
 
-*You kept one page. It is folded in your watch-case and it has been against your
-ribs every working day for five years, and you take it out at night about four
-times a year. You have never told a soul — not your sister, not a priest, not the
-Society. You came here to measure a woman's pulse in the dark and you are about
-to find out whether a room like this can hold anything that reads.*
+- **What happened:** Clara Bowe, your patient, was six years old. She died on 19
+  March 1889. You wrote three grains for her dose. It should have been one
+  grain.
+- **What you did:** You burned your day-book, so the inquest found nothing
+  wrong. You kept the one page with the dose on it. It is folded inside your
+  watch-case.
+- **Why you keep quiet:** The truth would end your career. You have never told
+  anyone at all.
+- **Tonight:** You are here to report somebody else's deceit. How hard will you
+  be on her?
 
-**Playing Harriet Mellis:** state what you observe and refuse to state what it
-means · put two fingers on a wrist before you form an opinion about a soul · you
-are used to being talked over, so when you interrupt, interrupt with a fact and
-let it sit.
+**Playing Harriet Mellis:** say what you observe and refuse to say what it
+proves · check a pulse before you give an opinion · you are used to being talked
+over, so when you interrupt, interrupt with a fact and then stop.
 
 ---
 
@@ -275,48 +280,48 @@ Persuade +25, Own Language +15, Library Use +30, Psychology +30, Listen +35 =
 **Credit Rating 15 — Average**, barely. A bed-sitting room in Islington, two
 shillings a sitting from the Society and typewriting work by the thousand words.
 
-**Gear:** three notebooks, ruled · six pencils, sharpened before leaving the
-house · the Society's transcript form (`H2-A`), which she will fill in live and in
-the dark · a pencil-sized tin lamp with a shutter, for reading back a stroke
+**Gear:** three ruled notebooks · six pencils, sharpened before leaving the
+house · the Society's transcript form, which you will be handed and will fill in
+during the sitting · a tiny tin lamp with a shutter, for reading your notes
 without lighting the room
 
-**Signature item:** Notebook fourteen, which she carries although it is three
-years full. It opens flat at page thirty-one, which is the only page in nine
-years of notebooks she has never transcribed.
+**Signature item:** Notebook fourteen, which she carries although it has been
+full for nearly three years. It falls open at page thirty-one, the only page in
+nine years of notebooks that she has never written out in full.
 *(Once per game, holding it shut restores 1 Sanity point.)*
 
-**Key memory:** Age seventeen, taking down a coroner's inquest for practice from
-the public gallery, and realising halfway through that she had stopped hearing
-what the words meant — that she could take down anything at all, forever, and be
-perfectly all right.
+**Key memory:** At seventeen she took down a coroner's inquest from the public
+gallery, for practice. Halfway through she noticed that she was writing every
+word and feeling nothing. She has used that trick ever since.
 
-**Key relationship:** **Dr Pyne**, the Society's secretary, who has published
-eleven of her transcripts, has never once printed her name, and calls her "our
-Miss Wrenn" in a way she has decided to find affectionate. His letter is tonight's
-brief and its last line is the trap.
+**Key relationship:** **Dr Pyne**, the Society's secretary, who wrote tonight's
+letter of instruction. He has published eleven of her transcripts and has never
+printed her name. He calls her "our Miss Wrenn". She has decided to believe he
+means it fondly.
 
-**Private (do not share):** *Your father died on the second of January 1892 and
-you took down his last words in shorthand while he said them, because your hands
-do that, because it was the only thing you knew how to do with your hands. Four
-words. Notebook fourteen, page thirty-one.*
+**Private (do not share):** You have your father's last words in shorthand, and
+you have never shown them to anyone.
 
-*You have never transcribed them. You could do it in nine seconds. You have
-carried them around for three years as marks on a page instead of as a sentence,
-and you have told yourself that this is professional and not cowardice. Tonight
-somebody in this room may put those four strokes into the air, and you will be
-the only person present who can read them, and reading them aloud will be a
-choice you make with your own mouth.*
+- **What happened:** Your father, Samuel Wrenn, died on 2 January 1892. You took
+  down his last four words as he spoke them. They are in notebook fourteen, on
+  page thirty-one.
+- **What the words are:** You know them. The choice is yours as the player: pick
+  four words now, and do not tell anyone, not even the Keeper.
+- **Why you keep quiet:** While they are only marks on a page, you do not have
+  to feel them.
+- **Tonight:** Your job is to write down every word that is said. Would you ever
+  leave something out?
 
-**Playing Ada Wrenn:** write continuously; your pencil does not stop for drama ·
-when asked what someone said, give the words and decline the interpretation ·
-you are the quietest person at the table and you have the most complete account
-of it — so when you finally offer an opinion, the table should notice.
+**Playing Ada Wrenn:** keep writing, whatever happens · when asked what someone
+said, give the exact words and do not explain them · you are the quietest person
+at the table and have the fullest record, so when you give an opinion, make it
+count.
 
 ---
 
 ## 4. MR GIDEON PELL — Journalist · 34
 
-*A sceptic in the only way that lasts: he used to believe.*
+*His column has called eleven mediums liars, and he has never softened one word of it.*
 
 | | | | |
 |---|---|---|---|
@@ -344,47 +349,48 @@ Hidden +32 = 288. Personal interest: Listen +30, Persuade +35, Occult +30, Law
 *Humbug*, which is popular, which he is tired of, and which is the only reason
 his name is worth anything.
 
-**Gear:** notebook and two pencils · a sheaf of his own clippings on nine
-mediums, all of them exposed, all of them by him · Dr Pyne's letter of
-instruction, in his coat, which he has read four times and quotes badly on
-purpose
+**Gear:** notebook and two pencils · a bundle of his own columns on the
+eleven mediums the Society has exposed so far · a copy of Dr Pyne's letter of
+instruction
 
-**Signature item:** A cheap tin medal stamped with a dove, sold at the door of
-Mrs Sibbet's rooms in Camden for threepence in 1879. He bought it at nineteen
-and has never thrown it away.
+**Signature item:** A cheap tin medal stamped with a dove, sold for threepence
+at the door of a medium called Mrs Sibbet, in Camden, in 1879. He bought it when
+he was nineteen and has never thrown it away.
 *(Once per game, turning it over restores 1 Sanity point.)*
 
-**Key memory:** The afternoon in 1880 when a stage carpenter showed him, for the
-price of a pint, exactly how Mrs Sibbet had known what she knew — a boy at the
-door, a visitors' book, a churchyard, and four shillings a week. He has never
-written about Mrs Sibbet. He has written about everybody else.
+**Key memory:** In 1880 a stage carpenter told him, for the price of a pint, how
+Mrs Sibbet knew so much about her customers. She paid a boy at the door to
+listen, read the visitors' book, and looked at gravestones. Pell has written
+about many frauds since. He has never written about her.
 
-**Key relationship:** **Mrs Veale**, who is about to be the tenth, and who he has
-already decided to describe as "a widow running a business," because that is both
-generous and true, and because he needs her to be small enough to print.
+**Key relationship:** **Mrs Veale**, tonight's medium, whom he has not met. She
+will be the twelfth medium he has written about. He already has his phrase for
+her, "a widow running a business", and he would rather not learn anything that
+spoils it.
 
-**Private (do not share):** *Your mother died in 1879 and at nineteen you sat
-with Mrs Sibbet of Camden and were told: "she was not frightened at the end, and
-the window was open." You slept for the first time in six weeks. Six months later
-you learned how it was done.*
+**Private (do not share):** A fraud once comforted you, and you have never
+admitted it.
 
-*You have built fifteen years and a reputation on that sentence being a lie, and
-you have never once repeated it to another human being, because saying it out
-loud would mean admitting that the best night's sleep of your adult life was
-bought from a fraud for three shillings. You are not here to catch Mrs Veale. You
-are here because you have been owed an argument for fifteen years, and tonight
-somebody might finally be on the other end of it.*
+- **What happened:** Your mother, Ruth, died in 1879. Six weeks later, aged
+  nineteen, you sat with Mrs Sibbet of Camden. She told you: *"She was not
+  frightened at the end, and the window was open."* That night you slept
+  properly for the first time since the death.
+- **What you learned:** Six months after that you found out Mrs Sibbet was a
+  fraud.
+- **Why you keep quiet:** You have made your name by calling mediums liars. You
+  have never repeated her sentence to anyone, because it still comforts you.
+- **Tonight:** You have been angry about this for fourteen years. Will you be
+  fair to Mrs Veale, or will you make her pay for Mrs Sibbet?
 
-**Playing Gideon Pell:** be the first to ask the unkind question and the last to
-enjoy the answer · take the human side against the apparatus, every time · you
-are the table's engine in Act Three, so make your case properly — you have had
-fifteen years to prepare it.
+**Playing Gideon Pell:** be the first to ask the unkind question, and do not
+enjoy the answer · care more about the people than the equipment · when it is
+time to decide what to publish, argue your side properly.
 
 ---
 
 ## 5. MISS EUSTACIA CARROW — Member of the Society for Psychical Research · 63
 
-*Forty years of sittings and she has never once been given anything.*
+*Nearly forty years of sittings and she has never once had a message.*
 
 | | | | |
 |---|---|---|---|
@@ -411,52 +417,51 @@ German) 21 · Science (Astronomy) 16 · Own Language (English) 95
 340. Personal interest: Listen +35, Persuade +35, Spot Hidden +20, Art/Craft
 (Watercolour) +25, Own Language +10, First Aid +15 = 140.)*
 
-**Credit Rating 60 — Wealthy.** Her late husband's money. A house in Bayswater, a
-cook and a maid, and a subscription to every psychical journal printed in two
-languages.
+**Credit Rating 60 — Wealthy.** Money inherited from her father. She has never
+married. A house in Bayswater, a cook and a maid, and a subscription to every
+psychical journal printed in English or German.
 
-**Gear:** a reticule containing a notebook she rarely writes in · forty years of
-sitting-cards, kept in a box at home, catalogued · a bottle of smelling salts
-offered to everyone and needed by nobody · a stick, which she requires
+**Gear:** a small handbag with a notebook she rarely writes in · a bottle of
+smelling salts, which she offers to everyone · a walking stick, which she needs
+· at home, not with her: a box of cards recording every sitting she has been to
 
-**Signature item:** A man's signet ring on a black ribbon round her neck. Thomas
-Veck's. She has worn it since 1859 and takes it off to bathe and for nothing else.
+**Signature item:** A man's signet ring on a black ribbon round her neck. It
+belonged to Thomas Veck, the man she was going to marry. She has worn it since
+he died in 1859.
 *(Once per game, lifting it to her lips restores 1 Sanity point.)*
 
-**Key memory:** The first sitting, in 1856, in a house in Camberwell, aged
-twenty-five, with a rapping table and a woman who was obviously lying — and the
-extraordinary, unrepeatable sensation of the room being *larger* than the room.
-It has never happened again. She has been back four hundred times.
+**Key memory:** Her first sitting, in 1856, in a house in Camberwell, when she
+was twenty-five. The medium was obviously lying. But for a moment the room felt
+much larger than it was. She has been to about four hundred sittings since and
+has never felt it again.
 
-**Key relationship:** **Dr Pyne**, the Society's secretary, who is scrupulously
-polite to her, has her subscription, and has never in eleven years asked her to
-sit on a committee. She is a Member. Her husband was a Fellow. She knows exactly
-what the difference is.
+**Key relationship:** **Dr Pyne**, the Society's secretary. He is always polite
+to her and glad of her subscription, but he has never asked her to join a
+committee. She asked to come tonight, and he could not think of a reason to
+refuse. She has never sat with Mrs Veale before.
 
-**Private (do not share):** *Thomas Veck drowned off Deal on the fourteenth of
-September 1859 and the last thing you ever said to him was "then go, and don't
-write." You have had thirty-five years to decide whether you meant it and you
-have not managed it.*
+**Private (do not share):** You go to sittings because you want to be forgiven
+by a man who died.
 
-*Four hundred sittings. Not one word, not one rap, not one cold draught that was
-not somebody's knee. You have defended every fraud you ever caught, out of a kind
-of courtesy, and you have never told anybody — not the Society, not your sister,
-not God — that what you are actually doing is waiting to be told you were
-forgiven. If anything speaks to you tonight, you will not be able to tell whether
-it is kind, and you will want it anyway, and that is the thing you are most
-afraid of about yourself.*
+- **What happened:** Thomas Veck, your fiancé, drowned off Deal on 14 September
+  1859. The last thing you ever said to him was *"Then go, and don't write."*
+- **What you have never had:** In about four hundred sittings there has been no
+  message for you, not even a false one.
+- **Why you keep quiet:** The Society thinks you are simply a believer. You have
+  never told anyone about Thomas's last day.
+- **Tonight:** If a message came for you, would you want to know whether it was
+  real?
 
-**Playing Eustacia Carrow:** be unfailingly courteous to the woman everyone else
-is here to destroy · say the thing the sceptics cannot say — that these people
-came here because somebody died · you have seen four hundred of these; nothing in
-Act One will surprise you, and you will be the first to know when Act Two is
-different.
+**Playing Eustacia Carrow:** be polite to Mrs Veale when everyone else is trying
+to catch her out · remind the others that people come to sittings because
+somebody died · you have seen about four hundred of these, so ordinary tricks do
+not surprise you.
 
 ---
 
 ## 6. MR SEPTIMUS HOBY — Photographer, retained by the Society · 37
 
-*One plate, one charge of flash powder, and the whole evening to decide when.*
+*Eleven plates, one charge of flash powder, and the whole evening to decide when.*
 
 | | | | |
 |---|---|---|---|
@@ -485,44 +490,44 @@ Dodge 50 · Own Language (English) 78
 **Credit Rating 20 — Average.** A shop-front studio in Pentonville: portraits,
 weddings, and — because it pays and because somebody must — the dead.
 
-**Gear:** half-plate camera on a mahogany tripod · six prepared dry plates in
-slides · **one charge of magnesium flash powder, in a sealed tin** · a dark
-cloth · a changing-bag · a pocket tape, for measuring where he set the legs
-**The flash:** one charge, no second. It fills the room with white light for
-about a quarter of a second and leaves everyone blind for ten. *Firing it ends
-the trance.* Hoby chooses when. Nobody else can.
+**Gear:** half-plate camera on a mahogany tripod · eleven unused glass plates in
+their holders · **one charge of magnesium flash powder, in a sealed tin** · a
+dark cloth · a changing-bag · a pocket tape, for noting where he set the tripod
+**The flash:** one charge only. It fills the room with white light for about a
+quarter of a second and leaves everyone blind for about ten seconds. *Firing it
+breaks the medium's trance.* Hoby chooses when. Nobody else can. Without it he
+can only take pictures while the lamps are up. No plate can be developed until
+he is back at his studio.
 
-**Signature item:** A japanned tin box, four inches by five, with one exposed and
-undeveloped plate in it, wrapped in a woman's handkerchief. He has carried it to
+**Signature item:** A small japanned tin box holding one glass plate, exposed
+but never developed, wrapped in his wife's handkerchief. He has carried it to
 every job for eleven years.
 *(Once per game, putting his hand on the closed box restores 1 Sanity point.)*
 
-**Key memory:** The first post-mortem portrait he ever took, in 1881, and the
-mother arranging the child's hands herself, twice, to get them right, and saying
-*"thank you"* in a voice he has never been able to forget or describe. He has
-taken ninety-one since.
+**Key memory:** The first time he photographed a dead child, in 1881. The mother
+arranged the child's hands herself, twice, to get them right, and then said
+"thank you". He has taken ninety-one portraits of the dead since then.
 
-**Key relationship:** **His wife, Martha**, who is at home in Pentonville, who
-asks him once a year whether he has developed it yet, who has asked eleven times,
-and who will ask again in June. He has said "not yet" eleven times. She has never
-once said anything else about it.
+**Key relationship:** **Martha, his wife**, at home in Pentonville. Every June
+she asks him whether he has developed the plate in the tin box. She has asked
+eleven times. Each time he has said "not yet", and she has said no more.
 
-**Private (do not share):** *Ellen was four. The eleventh of June 1883. You
-exposed a plate of her because that is your trade and because your hands needed
-something to do, and you have never developed it.*
+**Private (do not share):** The plate in your tin box is a photograph of your
+dead daughter, and you are afraid to look at it.
 
-*Eleven years. Nine minutes of work and a dish of pyrogallol and you would know
-what is on it. You have the chemicals in the shop. You have had them the whole
-time. You tell yourself you are waiting until Martha asks properly, and that is
-not true, and you know exactly what the true answer is: that an undeveloped plate
-is the last place in the world where the thing is not yet decided. Tonight you
-are going to be sitting in a dark room with a plate in a slide, choosing the
-moment to make something permanent. You have done that once before.*
+- **What happened:** Your daughter Ellen died on 11 June 1883. She was four. You
+  photographed her that day, because it is your trade and you did not know what
+  else to do. You could not look at her face while you did it.
+- **What you fear:** That her eyes are open in the picture. You have never told
+  anyone that, not even Martha.
+- **Why you wait:** Developing it would take nine minutes. Until you do, you can
+  hope that it is a gentle picture.
+- **Tonight:** You have one flash, and it will fix one moment for ever. What is
+  worth it?
 
-**Playing Septimus Hoby:** set up before you speak; measure the room with your
-hands · say what the plate will and will not show, flatly, when people ask for
-miracles · you are holding the one object that will still be true on Friday, so
-do not fire it to be helpful — fire it because you decided.
+**Playing Septimus Hoby:** set up before you speak, and measure the room · tell
+people plainly what a photograph can and cannot show · do not fire the flash
+because somebody asks you to; fire it because you have decided.
 
 ---
 
@@ -530,7 +535,8 @@ do not fire it to be helpful — fire it because you decided.
 
 - **Kite ↔ Mrs Veale.** Two professionals. He will catch everything and like her
   anyway. Let him name a mechanism *kindly* once, early, and watch Pell's face.
-- **Mellis ↔ Mr Rée.** The physician is the only one who will treat him as a
+- **Mellis ↔ Mr Rée.** Her sheet does not name him, so that he stays unremarkable in
+  Act One; it says she thinks of all sitters as patients. The physician is the only one who will treat him as a
   patient rather than evidence. When Act Three turns on what to do about Rée,
   Mellis is the sheet that makes the cruel option expensive.
 - **Wrenn ↔ the transcript.** Hand her `H2-A` and make her fill it in live, in the
@@ -543,8 +549,8 @@ do not fire it to be helpful — fire it because you decided.
   the sitters came here because somebody died. That line is the scenario's thesis
   and it should come out of a player's mouth, not the GM's.
 - **Hoby ↔ Act Two's end.** The flash is the hard beat. The plates are the
-  Epilogue: whatever the table decides to publish, develop, bury or burn, there
-  are six plates in Pentonville and the Society has paid for them.
+  Epilogue: whatever the table decides to publish, develop, bury or burn, there are eleven plates in Pentonville and the Society has paid for them.
+  Plate seven is the one that matters.
 - **Hoby ↔ Wrenn.** The two recorders — one in strokes, one in silver — and
   neither of them has ever read their own worst page. If one player seam pays off
   tonight, make it this pair noticing each other.
@@ -587,8 +593,8 @@ conjuror, physician, shorthand writer, journalist — is the spine.
   hard beat from elsewhere: use Kite's reaching-rod, produced and laid on the
   table in the dark.
 - **At four, drop Carrow (5) as well.** *What it costs:* the conscience and the
-  in-room believer. *Recovery:* she reverts to being the NPC the outline already
-  wrote. Play her louder — she is at the table either way, and as an NPC she can
+  in-room believer. *Recovery:* she reverts to being the NPC in the scenario, who has
+  sat with Mrs Veale before. Play her louder — she is at the table either way, and as an NPC she can
   be aimed at whichever player is drifting.
 - **Nothing essential lives on one sheet.** Every mechanism is catchable by Kite
   (Spot Hidden 70, Sleight of Hand 75) *or* Hoby (Spot Hidden 55, Mechanical
