@@ -1,6 +1,6 @@
 # Slot 9 · Fri 29 Jan, evening — THE CURIOUS CASE OF MR PARKER'S DIARY
 
-*The last twenty pages are in his hand. He has been dead a month.*
+*The last twenty pages are in his hand. He has been dead for four months.*
 
 **System:** Vaesen — Nordic Horror Roleplaying · **4–6 players** · 4-hour slot
 (3h30 budget, 3h15 planned — 20·60·70·30·15) · archival mystery · folk horror · a frozen lake at night.

@@ -44,8 +44,7 @@ unverified — now checked against the published rulebook and corrected.**
   relevant Ability.
 - **Each agent has 3 Hits, a D8 Unravelling track, one Fortune token and one
   Favour.**
-- **Unravelling — the ruling for this scenario.** Step the track **once at the
-  exhumation** and **once if anyone stands at the mouth of the adit and
+- **Unravelling — the ruling for this scenario.** Step the track **once at the exhumation** (if the Agents open Anne's grave) and **once if anyone stands at the mouth of the adit and
   speaks**, and **nowhere else.** Those are the two places the dale touches
   something older than itself. Do not step it for the hanging, the ledger or
   the argument — this is a scenario about people, and a track that moves every
@@ -93,7 +92,7 @@ unverified — now checked against the published rulebook and corrected.**
   route, but **know which routes a small table loses:**
   - **Without Henry**, Ending 4 depends on **the teaching** rather than on his
     old courtesies — Garratt asks once in Act Two and *any* agent may answer.
-    Clue 17's third route is Agnes.
+    Clue 17's other route is Agnes Fairweather, if she is in play.
   - **Without Meg**, clue 7 — the hinge — is an Intellectuall roll rather than
     automatic, and a Falter still delivers it.
   - **Without Graves**, clues 5 and 11 are Intellectuall rolls rather than free.
@@ -138,7 +137,7 @@ scoreboard.
 | Time | Section | GM Checkpoint — is this true yet? |
 |---|---|---|
 | 0:00–0:15 | Introduction | Pregens dealt, safety line, **Dee's one-line instruction read aloud**, Garratt on the road with them |
-| 0:15–1:15 | **Act One — Skelthwaite** | The village turned cold; **Anne's grave found**; at least two of the eleven households identified |
+| 0:15–1:15 | **Act One — Skelthwaite** | The village turned cold; **Anne's grave found**; the first three of the eleven households identified |
 | — | *break, 10 min* | Ends on the parish's offer being made |
 | 1:15–2:30 | **Act Two — The Ledger and the Register** | The 1581 evidence reconstructed; **the Quiet Rent understood**; the meadowsweet taught or refused; **the list substantially filled** |
 | 2:30–2:45 | *cushion* | Act Two's overrun lives here, and nowhere else |
@@ -200,19 +199,25 @@ teach him is a choice they make in Act Two, before they know what it is for.**
 |---|---|
 | plague years | The Quiet Rent begins. |
 | ~1520 · ~1551 | Previous payments. Both recorded as lawful. |
-| **1581** | **Anne Suddaby hanged.** Garratt paid £4 6s. **She names eleven households from the ladder.** |
+| **June 1581** | **Anne Suddaby hanged**, about a week after Peacock's deposition of 9 June. Garratt paid £4 6s. **She names eleven households from the ladder.** |
 | Oct 1586 | Faversholme. Garratt sees the treeline light and stops believing his trade. |
 | Nov 1586 | The list reaches Dee. |
-| Feb 1587 | Garratt begins filling in his verdict column, working backwards. |
+| Feb 1587 | Garratt begins filling in his verdict column, oldest entry first. He has stopped at Skelthwaite, in the middle of the sentence. |
 | Mar 1587 | **Garratt calls in the favour.** |
-| **Apr 1587** | **Play begins.** The Agents ride into Skelthwaite with Garratt. |
+| **Apr 1587, a Friday** | **Play begins.** The Agents ride into Skelthwaite with Garratt. Act Two is Saturday. |
 | Sunday, dawn | **The magistrate's visitation** — Garratt's chosen moment to speak. |
+
+**If a player digs into dates:** the Sunday is 23 April 1587, a week after Easter.
+Parish registers began in 1538, so the ~1520 entry was added later from
+memory. History puts Dr Dee in Bohemia in 1587: the letter came by courier, and
+the Agents do not know where he wrote it. The high workings have been shut for
+sixty years. The low level, by the village, is still mined. The Raws and the Peacocks are miners there.
 
 ### Revelations (GM checklist)
 
 1. Garratt wants one name cleared publicly, on the record, before a magistrate.
 2. Dee's instruction forbids exactly that: *let nothing of it be spoken aloud.*
-3. Two of the three commissions on Garratt's list carry Dee's endorsement.
+3. Two of the three commissions on Garratt's list carry Dee's endorsement. **Skelthwaite is one of the two.**
 4. Anne Suddaby was hanged in 1581 on evidence that was **made**.
 5. Garratt made the verdict that paid, and was paid £4 6s for it.
 6. **Anne named eleven households from the ladder instead of cursing.**
@@ -232,21 +237,21 @@ speech when he makes the offer. Act Three has **no new information.**
 
 ## Player Experience
 
-Six months ago you left a witch finder standing at a crossroads shrine with a
-list in his hand. Dee took the list. You assumed that was the end of it.
+Six months ago, at a village called Faversholme, you and a witch finder named
+Garratt worked on the same trial. Riding home, you left him at a crossroads shrine
+with a list in his hand: three villages where the evidence did not add up and the
+verdict came anyway. Dee took the list. You assumed that was the end of it.
 
 Garratt has called in the favour. He does not want money and he cannot be put
-off, and what he wants is one name: **Anne Suddaby**, hanged at Skelthwaite in
-1581 on evidence he now knows was bought, by his own hand, for a fee entered in
-his own ledger. He wants her cleared. Publicly, before a magistrate, on the
+off, and what he wants is one name: **Anne Suddaby**, hanged at Skelthwaite in 1581 on his verdict. The evidence was false. The parish paid him, and the fee is in his own ledger. He wants her cleared. Publicly, before a magistrate, on the
 record.
 
-Dee's instruction is one line and it is impossible: *satisfy Master Garratt,
+Dee's instruction is one line, and it cannot be obeyed: *satisfy Master Garratt,
 and let nothing of it be spoken aloud.*
 
-And Skelthwaite has its own view. Anne Suddaby was not a mistake. She was a
-payment. The village has been six years late with the next one, and something
-in the old lead workings has been extremely patient about it.
+And Skelthwaite has its own view. *(GM only, do not read out: Anne Suddaby was not
+a mistake. She was a payment, and it was spoiled. The village has owed the next one
+for six years, and something in the old lead workings has been very patient.)*
 
 ---
 
@@ -264,8 +269,8 @@ do not make a ceremony of it in front of new players.
 ### Opening (read aloud or paraphrase)
 
 > April in the West Riding and the trees have not come out yet. The dale road
-> climbs between walls of dry lead-grey stone past the spoil heaps of workings
-> nobody has cut in sixty years, and at the top of it is Skelthwaite: a church,
+> climbs between walls of dry lead-grey stone past the spoil heaps of the old high
+> workings, which nobody has cut in sixty years, and at the top of it is Skelthwaite: a church,
 > an alehouse, nineteen houses and a gibbet field with nothing on it. Master
 > Garratt rides at the front because he always does, and he has not spoken for
 > two miles, and when the first man in the village sees his face the man puts
@@ -277,18 +282,21 @@ do not make a ceremony of it in front of new players.
 
 > *Satisfy Master Garratt, and let nothing of it be spoken aloud.*
 
-Then say the arithmetic plainly, because the Agents all know it: **two of the
-three commissions on Garratt's list carry Dee's endorsement, and Dee's credit
-at court is the only thing standing between these five and the rope they were
-pulled off.**
+Then say the arithmetic plainly, because the Agents all know it: **Garratt's list names three villages where he gave a verdict on bad evidence.
+For two of them, Skelthwaite included, Dee had recommended him for the work. If
+that comes out, Dee loses his standing at court, and Dee's standing is the only
+thing that keeps these Agents from the punishments he saved them from.**
+
+**If they ask about the other two villages:** Knaresborough and Thirsk, the two
+other hangings in his ledger (`H2-A`). Dee recommended him for Thirsk. Garratt
+means to clear those names later. They play no part tonight.
 
 ### Player Briefing
 
 - **Garratt is owed.** He gave Dee a list; Dee took it. This is the price.
-- He wants **Anne Suddaby**, hanged here in 1581, **cleared publicly before a
+- He wants **Anne Suddaby**, hanged here six years ago, in 1581, **cleared publicly before a
   magistrate.**
-- **Sir Marmaduke Cave's visitation is Sunday at dawn.** That is Garratt's
-  chosen moment.
+- **It is Friday.** Sir Marmaduke Cave, the magistrate, holds a public hearing here (a *visitation*) at dawn on Sunday. That is Garratt's chosen moment.
 - Dee has forbidden the one thing Garratt wants.
 - Garratt is courteous, unhurried, and **will not accept a private
   absolution.** Offering one insults him.
@@ -308,7 +316,7 @@ as **terrified on a schedule.**
 |---|---|
 | **The gibbet field** | Empty, mown, and maintained. Somebody keeps it tidy |
 | **Anne's grave** | Outside the wall, north side, unmarked — **and there are fresh flowers on it** |
-| **The church and the register chest** | Reverend Rye, and a chest with a good lock |
+| **The church and the register chest** | Reverend Rye, a chest with a good lock, and the small locked cell where Anne was held for six days |
 | **The alehouse** | Where the village stops talking when they walk in |
 | **The workings** | Above the dale. Spoil heaps, a boarded adit, and **nobody goes up** |
 | **Winterbourne's farm** | The churchwarden, and the offer, later |
@@ -329,8 +337,7 @@ man.** He makes the offer, and he is sorry.
 **Reverend Bartholomew Rye** — *wants to have been somewhere else in 1581.*
 Keeps the register with its careful gaps.
 
-**Judith Ollerenshaw, 44** — *wants to say what she saw.* **Nine years old at
-the hanging, close enough to count the names.** The scenario's best clue and
+**Judith Ollerenshaw, 44, widow** — *wants to say what she saw.* **Thirty-eight at the hanging, and standing close enough to count the names.** Nobody has asked her in six years. The scenario's best clue and
 its most fragile witness.
 
 **Sir Marmaduke Cave, magistrate** — *wants a short visitation and a good
@@ -341,13 +348,13 @@ dinner.* Arrives Sunday. **Not corrupt, merely busy, which is worse.**
 | # | Clue | Location / Source | How Found | What It Reveals | Type |
 |---|---|---|---|---|---|
 | 1 | Garratt is recognised within the hour | The village | **Automatic** | The dale closes | Essential |
-| 2 | Anne's grave is unmarked, outside the wall — **with fresh flowers** | North side | **Automatic** on looking | Somebody here has not forgotten, and is afraid to say so | Essential |
+| 2 | Anne's grave is unmarked, outside the wall — **with fresh flowers** | North side | **Automatic** on looking | Somebody here has not forgotten, and is afraid to say so. *(Nobody will admit to it, and it leads to no other clue. Say so if the table keeps digging.)* | Essential |
 | 3 | The gibbet field is empty and carefully maintained | The field | `[DEE: Intellectuall — or no roll at all for an Agent whose Ability covers fieldcraft or the country]` | It is kept ready | Essential |
 | 4 | The village is frightened rather than hostile | The alehouse | `[DEE: Intellectuall, Step-Up if they drink with the dale first]` | Reframes the whole act | Essential |
 | 5 | Three lawful deaths: ~1520, ~1551, 1581 | Rye, or the register | `[DEE: Intellectuall — **no roll for Robert Graves**, whose Ability is making evidence]` | **The pattern** | Essential |
-| 6 | Judith Ollerenshaw was nine and was there | Any gossip | **Automatic** | The witness | Essential |
-| 7 | **Anne named households from the ladder; she did not curse** | Judith | `[DEE: Intellectuall, Step-Up for Meg Alder — widow to widow, and **no roll at all on her seam**]` | **The scenario's hinge** | Essential |
-| 8 | Two of the eleven names can be had at once | Judith | **Automatic** once she talks | **The list starts filling** | Essential |
+| 6 | Judith Ollerenshaw stood near the ladder at Anne's hanging | Any gossip | **Automatic** | The witness | Essential |
+| 7 | **Anne named households from the ladder; she did not curse** | Judith | `[DEE: Intellectuall — **no roll for Meg Alder**, widow to widow]` | **The scenario's hinge** | Essential |
+| 8 | The first three of the eleven names can be had at once | Judith | **Automatic** once she talks | **The list starts filling** | Essential |
 
 ### The offer — end of Act One
 
@@ -358,8 +365,7 @@ Ezra Winterbourne comes to them. He is seventy-one and he has rehearsed it.
 > Sunday, and a man who will not deny what he has already written down."*
 >
 > *"You would be giving us nothing we have not asked of ourselves. And the
-> woman gets her name back, in the only way that does not cost two hundred
-> people who were children at the time."*
+> woman gets her name back, in the only way that does not cost two hundred people who had no say in it."*
 >
 > *"I am sorry. I would be glad if you thought me wicked. It would be easier
 > to answer."*
@@ -369,7 +375,7 @@ Ezra Winterbourne comes to them. He is seventy-one and he has rehearsed it.
 ### Pacing Note — Act One
 
 **Must be true before Act Two:** the village has turned cold; the grave is
-found; **at least two of the eleven households identified.**
+found; **the first three of the eleven households identified.**
 
 **Cuts:** drop the gibbet field and the workings approach; **do not cut
 Judith.**
@@ -386,13 +392,28 @@ around one object that fills up.**
 **Put `H2-D` in the middle of the table now.** Eleven ruled lines, in Anne's
 order, **three filled in** (from Judith, in Act One).
 
-Every scene below fills one or two more. **Fill them in ink, at the table,
-where everyone can see.** When a name goes on, say which household it is and
+Every scene below fills one or two more. **Fill them in ink, at the table, where everyone can see.** When a name goes on, say which household it is and
 what they got out of 1581 — a lease, a debt cancelled, a daughter married, a
 grazing right.
 
-**The eleven are not villains.** Several are dead, two were children, and one
-is Winterbourne. By line eleven the table should have stopped wanting to punish
+**The eleven are not villains.** Several are dead, two were children in 1581, and one is
+Winterbourne. **The full list, GM only:**
+
+| # | Household | What 1581 got them | Found in |
+|---|---|---|---|
+| 1 | Metcalfe, of the low farm | a lease | Act One, Judith |
+| 2 | Dinsdale, the lime kiln | a debt cancelled | Act One, Judith |
+| 3 | Raw, the miners' row | a debt cancelled | Act One, Judith |
+| 4 | Calvert, the high pasture | a grazing right | Scene 2, Judith |
+| 5 | Harker, the alehouse | a lease | Scene 2, Judith |
+| 6 | Sedgwick, the smithy | a daughter married | Scene 2, Judith |
+| 7 | Thwaite, the dale foot | a grazing right | Scene 2, Judith |
+| 8 | Peacock, the miners' row | a debt cancelled | Scene 3, the deposition |
+| 9 | Hird, the beck side | a lease | Scene 5, the register |
+| 10 | Kitching, the church lane | a daughter married | Scene 5, the register |
+| 11 | Winterbourne, the churchwarden | a grazing right | Scene 1, the ledger |
+
+By line eleven the table should have stopped wanting to punish
 anybody and started doing arithmetic, which is exactly where Act Three needs
 them.
 
@@ -401,11 +422,11 @@ them.
 | # | Track | Scene | Fills |
 |---|---|---|---|
 | 1 | Paper | **Garratt's ledger** — `H2-A`. Fees in a steady hand, verdicts in a shaky one. The £4 6s for 1581 | 1 name (who paid him) |
-| 2 | Dale | **Judith Ollerenshaw, properly** — she gets to four more before she stops | 3–4 names |
+| 2 | Dale | **Judith Ollerenshaw, properly** — she gets to four more before she stops | 4 names |
 | 3 | Paper | **The 1581 deposition** — `H2-B`, forged, and **readable as forged.** Robert Graves recognises the workmanship at a glance | 1 name (the deponent) |
 | 4 | Dale | **The workings** — spoil heaps, a boarded adit, and the boards are new. Somebody re-boards it. **Nobody goes up.** *This is the scene to spend a Favour in, and the only one; see GM Essentials* | 0, but delivers Revelation 10 |
-| 5 | Paper | **The register chest** — `H2-C`, the page with the careful gap, and ~1520 and ~1551 in two earlier hands | 2 names |
-| 6 | Dale | **Rye, or Winterbourne, breaks** — whichever the Agents have worked on. The Quiet Rent said out loud | the rest |
+| 5 | Paper | **The register chest** — `H2-C`, the page with the careful gap, and ~1520 and ~1551 in two other hands. Rye confirms Hird and Kitching if they point to those names on the page | 2 names |
+| 6 | Dale | **Rye, or Winterbourne, breaks** — whichever the Agents have worked on. The Quiet Rent said out loud | any still missing |
 
 **At six players run two tracks of three.** At four, run all six in sequence
 and cut scene 4 to a description from the road.
@@ -418,8 +439,7 @@ Garratt will go through the 1581 deposition with them, line by line, *as
 professionals* — and will point out the forgery himself, politely, the way a
 man shows an apprentice a bad joint.
 
-> *"There. He has made her say 'thereupon' twice, and no woman of this parish
-> says 'thereupon' once. I should have had that in 1581. I want to be exact
+> *"There. Whoever wrote this has made a miner say 'thereupon' twice, and no miner of this parish says 'thereupon' once. I should have had that in 1581. I want to be exact
 > with you: I did have it. I read this paper in that room and I saw that word
 > and I went on."*
 
@@ -428,12 +448,17 @@ it, courteously, and the refusal should land harder than an accusation.
 
 ### "What the meadowsweet meant" — the teaching
 
-**Garratt asks once, in Act Two, at a quiet moment**, exactly as he asked at
-the crossroads. He does not press.
+**Garratt asks once, in Act Two, at a quiet moment**, exactly as he asked at the
+crossroads. He does not press. What he means: at Faversholme last October, fresh
+meadowsweet appeared on the window sill of a locked cell, months out of season. He
+says: *"I should like to know what the meadowsweet meant. And how a man ought to
+speak to whatever left it."*
 
-Teaching him takes about four minutes of table time: the old courtesies — what
-you say at a threshold, what you leave, what you do not promise, and why you
-never give a name.
+Teaching him takes about four minutes of table time. **The old courtesies are four
+rules:** never say thank you; never take a gift without giving something real in
+return; never give your true name; and every bargain must cost you something real.
+Henry Poter's sheet has the first two. Agnes Fairweather's sheet has the others. At
+Faversholme every Agent saw or heard of them, so anyone may teach him.
 
 **The Agents do not know what it is for.** Do not hint. **Ending 4 does not
 exist unless somebody teaches him**, and that choice is made here, blind. If
@@ -451,7 +476,7 @@ nobody does, Act Three has three endings and the scenario is still complete.
 | 14 | **The deaths are a payment** | Winterbourne or Rye | **Automatic** when either breaks | The Quiet Rent, named | Essential |
 | 15 | **The 1581 payment was spoiled by the naming** | Winterbourne | **Automatic** with 14 | Why it is six years outstanding | Essential |
 | 16 | **Clearing Anne publicly calls the debt in full** | Winterbourne, flatly | **Automatic** | **The trap, explained by the man who set it** | Essential |
-| 17 | The old courtesies would let it be treated with | Henry Poter's insert; Agnes; the teaching | **Automatic** if anyone thinks of it | **Ending 4** | Optional but load-bearing |
+| 17 | The old courtesies would let it be treated with | Henry Poter's sheet; Agnes Fairweather's sheet; the teaching | **Automatic** if anyone thinks of it | **Ending 4** | Optional but load-bearing |
 
 ### Pacing Note — Act Two
 
@@ -486,7 +511,7 @@ front, with his ledger under his arm. **Cave wants to be away by nine.**
 |---|---|
 | **1. The presentments** | Routine parish business. **Anything raised here is heard as ordinary**, which is the cheapest way to get a fact in front of a magistrate |
 | **2. Winterbourne's moment** | He will make the accusation against Garratt here if the Agents have not pre-empted it. **Pre-empting is possible and costs something** |
-| **3. Garratt speaks** | He stands up and says it, whatever the Agents have done — **unless they have given him a reason not to that he respects.** Money, threats and pleading are not such reasons |
+| **3. Garratt speaks** | He stands up and says that he hanged Anne Suddaby on false evidence, whatever the Agents have done — **unless they have given him a reason not to that he respects.** Money, threats and pleading are not such reasons |
 | **4. Cave's ruling** | Short, busy, and final |
 
 **The Agents may not be seen to act.** Dee's instruction holds all act: anything
@@ -517,8 +542,7 @@ Winterbourne to withdraw; hand Garratt a reason; or speak and accept the cost.
 ### If someone draws
 
 Cave has four men. Garratt will not fight. **Violence at the visitation ends
-with Agents in the cell that Anne was held in**, which is a specific and
-written place, and Nell Hawthorn's seam says what that is like.
+with Agents in the cell that Anne was held in**, which is the locked room beside the church. Nell Hawthorn has been in cells like it and can say what it is like.
 
 ### Pacing Note — Act Three
 
@@ -532,18 +556,17 @@ the table's reaction to that.
 
 ## Epilogue — *The Rhymes* *(~15 minutes)*
 
-**Per-PC vignettes keyed to each agent's Sanction rhyme** — the sheets carry
-them, and this is what they are for.
+**Per-PC vignettes keyed to each agent's Sanction rhyme** — the list is in the pregens file.
 
 ### Outcomes
 
 | Outcome | What it reads like |
 |---|---|
 | **1. Garratt hanged** | Sunday, before noon, in a field that was already mown. He does not make a speech and does not look at the Agents, which is worse than if he had. The parish is quiet and kind to them afterwards and feeds them before they ride out. **The rent is paid.** Nothing comes down from the workings for another thirty years |
-| **2. Anne cleared** | Her name is read out and entered, and an old woman at the back of the churchyard sits down on a stone. Within a month Dee's credit is questioned in two places it had never been questioned before. **And the debt is called in** — the Epilogue does not say on whom, only that by August the dale is short of three households |
+| **2. Anne cleared** | Her name is read out and entered, and Judith Ollerenshaw, at the back of the churchyard, sits down on a stone. Within a month Dee's credit is questioned in two places it had never been questioned before. **And the debt is called in** — the Epilogue does not say on whom, only that by August the dale is short of three households |
 | **3. The creditors named** | The Agents did arithmetic with eleven names and gave the workings the ones who earned it. It works. **They are now the sort of people who do that**, and the scenario leaves that where it falls |
 | **4. Spoken to correctly** | Garratt goes up at first light with nothing in his hands, and says the words at the mouth of the adit, and is a long time. He comes back. He is not harmed and he will not say what was said. **He goes back to York and finishes his ledger** |
-| **Pyrrhic** | Violence, or Garratt dead by an Agent's hand | Anne is not cleared, the rent is not paid, and the Agents are in a cell with a list in somebody's pocket |
+| **Pyrrhic** | Violence, or Garratt dead by an Agent's hand. Anne is not cleared, the rent is not paid, and the Agents are in a cell with a list in somebody's pocket |
 
 ### Table debrief
 
@@ -552,8 +575,8 @@ Was he wrong to ask?"** Do not answer it.
 
 ### Closing Scene (read aloud, adapt)
 
-> The dale road goes south between walls of lead-grey stone, past spoil heaps
-> that nobody has cut in sixty years, and the trees still have not come out.
+> The dale road goes south between walls of lead-grey stone, past the
+> spoil heaps of the old high workings, and the trees still have not come out.
 > Behind you Skelthwaite is nineteen houses, a church, an alehouse and a mown
 > field. Somebody in it put flowers on an unmarked grave outside the wall this
 > spring, and will again next spring, and has never once said who they were
@@ -568,7 +591,7 @@ Was he wrong to ask?"** Do not answer it.
 | **Witch Finder Garratt**, 53 | *Wants one name off his ledger, and will not accept a private absolution.* Unhurried, courteous, shares method and never conclusion. | Anne cleared, publicly, on the record | With the Agents throughout. **Never repentant in a warm way** |
 | **Ezra Winterbourne**, 71 | *Wants the rent paid before he dies, so his son never has to know.* **The parish's decency and its horror in one man.** | The offer accepted | Makes the offer at the end of Act One |
 | **Rev. Bartholomew Rye** | *Wants to have been somewhere else in 1581.* | Not to be asked | The register chest |
-| **Judith Ollerenshaw**, 44 | *Wants to say what she saw.* Nine years old at the hanging. | To be allowed to say it | **The best clue and the most fragile witness** |
+| **Judith Ollerenshaw**, 44, widow | *Wants to say what she saw.* Thirty-eight at the hanging, standing near the ladder. | To be allowed to say it | **The best clue and the most fragile witness** |
 | **Sir Marmaduke Cave** | *Wants a short visitation and a good dinner.* **Not corrupt, merely busy, which is worse.** | To be away by nine | Sunday, dawn |
 | **Anne Suddaby**, hanged 1581 | *Wanted to be counted.* | — | Paper, a grave, and **eleven names in order** |
 | **The thing in the workings** | *Owed, and patient.* | The rent | **Never named, never seen, never depicted** |
@@ -596,7 +619,7 @@ no leaves yet.** **The thing in the workings is never depicted.**
 |---|---|---|
 | `H1-A` | **Dee's one-line instruction** | A6, secretary hand. Read aloud in the Introduction |
 | `H2-A` | **A spread from Garratt's ledger** | **Fees in a steady hand, verdicts in a shaky one.** The central handout |
-| `H2-B` | A 1581 deposition — forged, and readable as forged | A4. *"Thereupon"* twice |
+| `H2-B` | A 1581 deposition by Christopher Peacock, miner — forged, and readable as forged | A4. *"Thereupon"* twice |
 | `H2-C` | The parish register page with the gap | A4 |
 | `H2-D` | **The eleven names, in Anne's order** | **Eleven ruled lines, three filled.** The act's engine — filled in ink at the table |
 
@@ -606,8 +629,7 @@ no leaves yet.** **The thing in the workings is never depicted.**
 
 *For a table that finishes early.*
 
-**The two earlier payments.** The register gives ~1520 and ~1551 in two earlier
-hands, and the 1551 entry has a marginal note nobody has explained.
+**The two earlier payments.** The register gives ~1520 and ~1551 in two other hands, and both entries end with a note nobody has explained: *pd.*, for *paid*.
 
 In the church chest, under the register, is a smaller book: the churchwardens'
 accounts. The entry for 1551 records a payment of **four pounds six shillings**

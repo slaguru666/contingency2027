@@ -121,7 +121,7 @@ If a player opens one, see *If someone shoots*.
 
 | Time | Section | GM Checkpoint — is this true yet? |
 |---|---|---|
-| 0:00–0:15 | Introduction | Safety + lethality line; pregens dealt; **every player has stated the public half of their agenda out loud**; contract briefing given |
+| 0:00–0:15 | Introduction | Safety + lethality line; pregens dealt; **every player has read their character's essence line out loud; agendas stay hidden**; contract briefing given |
 | 0:15–1:15 | **Act One — The Walk** | The roster terminal read; the payroll understood; **the table knows somebody is filing.** First contact is a noise and a closed door, never a creature |
 | — | *break, 10 min* | Ends on the first door that opens by itself |
 | 1:15–2:30 | **Act Two — The Ship** | Vos met; Banks found or heard; the containers located; **the table knows why the payroll runs and that the tow is the danger** |
@@ -140,7 +140,8 @@ In 2175 the *Keelson* took on a sealed survey consignment at a contractor's
 waypoint — **nine containers**, documented as mineral samples, loaded without
 the crew's usual inspection because the contract paid for speed.
 
-What came out of the consignment killed thirty-eight people in nine days.
+What came out of the consignment killed thirty-nine of the forty-one crew in
+nine days.
 
 **Purser Ileana Vos**, 61, survived, because the purser's office is behind a
 pressure door and she had the authority codes to lock it. From there she did
@@ -157,8 +158,10 @@ come and check — and **the Company sent a salvage tug rather than a science
 team**, because a salvage tug is cheaper and asks fewer questions.
 
 **The second survivor is Deck Chief Aurelio Banks**, 44, who did not get behind
-a door. He has been alive in a maintenance crawl for most of a year, which is
-its own horror and is the scenario's hardest scene. He knows where the
+a door. On the last of the nine days he shut himself in a hypersleep pod in the
+med bay and slept for ten years. In May 2185 the creature pulled him out of it
+alive. He got away, and he has been in a maintenance crawl for the eleven months
+since, which is its own horror and is the scenario's hardest scene. He knows where the
 containers went. **He is not entirely wrong about anything**, which makes him
 very hard to refuse.
 
@@ -166,12 +169,14 @@ very hard to refuse.
 
 | When | What |
 |---|---|
-| Mar 2175 | The *Keelson* loads nine sealed containers at a contractor waypoint. The inspection clause is struck out and initialled. |
-| Apr 2175 | Nine days. Thirty-eight dead. Vos seals the purser's office. |
+| 22 Mar 2175 | The *Keelson* loads nine sealed containers at a contractor waypoint. The inspection clause is struck out and initialled. |
+| 31 Mar 2175, nine days after loading | Captain Kessler, the ship's master, opens containers 1 and 4 aboard. Nobody has died yet. **Only Vos knows who did it.** |
+| 5 to 13 Apr 2175 | Nine days of killing. Thirty-nine dead of forty-one, Kessler among them. Vos seals the purser's office. Banks shuts himself in a hypersleep pod in the med bay. |
 | Jun 2175 → | Vos begins the ninety-day cycle: wake, file, sleep. |
 | 2179 · 2183 | Two automated Company audits pass. **Neither queries a crewed ship.** |
-| 2185 | Banks is taken alive rather than killed. |
-| **2186** | **The tug arrives with the salvage contract.** |
+| May 2185 | The creature pulls Banks from the pod alive rather than killing him. He escapes into the crawls. |
+| 17 Jan 2186 | Vos's last wake, Cycle 44. Cycle 45 is due on 17 April. |
+| **4 Apr 2186** | **Tonight. The tug arrives with the salvage contract**, eleven weeks after Vos's last wake and eleven years after the deaths. |
 
 ### Revelations (GM checklist)
 
@@ -181,12 +186,12 @@ very hard to refuse.
 4. Every one of those forty-one has been paid, on time, since 2175.
 5. The accrued payroll total is enormous and nobody has drawn a penny.
 6. The wake logs show one person waking every ninety days for forty minutes.
-7. **That person is filing timesheets, and nothing else.**
-8. Thirty-eight people died in nine days in April 2175.
+7. **That person is filing timesheets.** The log shows no other work.
+8. Thirty-nine people died in nine days in April 2175.
 9. The nine containers were loaded uninspected, and the clause was initialled.
 10. **Vos is keeping the ship crewed so it cannot be salvaged and towed.**
 11. A tow ends at a dock with eleven thousand people on it.
-12. Banks is alive, and has been for a year, in a crawlspace.
+12. Banks is alive, and has been in a crawlspace for eleven months.
 13. Seven containers are still sealed.
 14. **Filing the deaths is what makes the tow legal.**
 
@@ -224,10 +229,15 @@ walk most of it.
 | **Aft lock & tug umbilical** | Where they cut in. Their way home, and it is a long way from everything | The umbilical itself — one at a time |
 | **Engineering** | Reactor on standby, the reason the lights are on. Hot, loud, lit | The shaft ladder: no running, no carrying |
 | **The spine** | Four hundred metres of cargo corridor connecting everything. Grating underfoot, crawls above | **The spine is the scenario's killing floor.** Long sightlines, no cover, doors at both ends |
-| **Habitation** | Galley, bunks, med bay. Tidy. Made beds | The galley's two doors, which is why the galley feels safe and is not |
+| **Habitation** | Galley, bunks, med bay with hypersleep pods, all empty. Tidy. Made beds | The galley's two doors, which is why the galley feels safe and is not |
+| **Bridge** | Cold, empty, on standby. Nothing to find: the ship's records are on the roster terminal in block 3 | One door |
 | **Purser's office** | Pressure door, authority codes, Vos's cryopod | **One door. It holds.** This is the only genuinely safe room |
 | **Cargo spine & holds** | Nine container cradles. Two open, seven sealed | The cradle gantry — exposed, and the only route to the holds |
 | **Maintenance crawls** | Above and below everything. Banks lives here | Crawls are a *route the creature also uses*. Say so once |
+
+**How many minutes to the *Hawser*?** Halabi will ask. Allow two minutes on foot for
+each block on the plan: engineering 2, cargo spine 4 to 6, purser's office and
+roster terminal 8, habitation 10, bridge 12.
 
 **Every door is a decision about who is on which side of it.** Make the players
 state who is through a door before you describe what is beyond it.
@@ -257,9 +267,9 @@ state who is through a door before you describe what is beyond it.
    > yours dies you will be handed somebody else within two minutes and you
    > will not be sitting out. There's body horror in here and some very
    > confined spaces. X-card and the door, as always."*
-2. Deal the pregens and **have every player read the public half of their
-   agenda aloud.** The private half stays private. This is not optional — it
-   is the act of setting the clock.
+2. Deal the pregens and **have every player read their character's essence line
+   aloud**, the line in italics under the name. Then hand out the Act One agenda
+   cards face down. **Agendas and Private notes are never read aloud.**
 3. The contract briefing (below).
 4. Open on the cut.
 
@@ -275,13 +285,20 @@ state who is through a door before you describe what is beyond it.
 
 ### Player Briefing
 
-- Salvage contract, filed and paid. **Board, verify the manifest, rig the tow.**
+- Salvage contract, filed by Weyland-Yutani, who own the *Keelson*. **Board,
+  verify the manifest, rig the tow.** The crew are paid when she is towed.
+- **The contract sets an hour for the *Hawser* to undock.** The GM will announce
+  it at the start of Act Three.
 - The *Keelson* stopped answering eleven years ago.
 - The tug is small, the crew is the people at this table, and home is a long
   umbilical away at the aft end.
 - **Verification means paperwork.** The manifest, the roster, the payroll. That
   is literally the job and it is where the scenario begins.
 - Nobody expects anybody to be alive aboard.
+- **Tonight's date is 4 April 2186.**
+- **Who is who, if asked:** the ICC (Interstellar Commerce Commission) licenses
+  ships and their officers. The Colonial Administration is the government; Cobb
+  signs for it. Lasalle Bionational only leases out the tug.
 
 ### Atmosphere Notes
 
@@ -294,7 +311,9 @@ state who is through a door before you describe what is beyond it.
 
 ### Hook into Act One
 
-The aft lock's maintenance log has an entry from **eleven weeks ago.**
+The aft lock's maintenance log has an entry from **eleven weeks ago**:
+*17 JAN 2186 · 03:00 · SEAL CHECK · OK.* The ship writes one automatically each
+time Vos's pod wakes her, so the date and time match the last line of `H2-B`.
 
 ---
 
@@ -318,7 +337,25 @@ it be long. Let the players get bored enough to start reading things, because
 ### The terminal — the act's centre
 
 `H1-A` and `H1-B` together are the scenario. **Hand both over.** Forty-one
-names, all ON SHIFT. Eleven years of wages, paid on time, untouched.
+names, all ON SHIFT. Eleven years of wages, paid on time, untouched. The same
+terminal shows the ship's cargo manifest: **nine containers, all listed as
+mineral samples.**
+
+**If someone counts the crew or asks for bodies:** there are none on the route.
+Nobody aboard knows where they went. They were gone when Vos first came out to
+tidy.
+
+**If someone tries the purser's office or the holds now:** the plan shows both on
+the route. Both are shut and locked, and nobody answers. They open in Act Two.
+
+**If the captain orders the tow rig attached:** it can be done in this act, at the
+aft lock, by anyone who can work the machinery. It does not make the tow legal.
+Cobb may say what he thinks, but he cannot sign for the salvage while any name is
+listed as on shift.
+
+**If someone asks early about the contract:** the undocking hour is later tonight
+and you will announce it. The tow goes to a Company dock with eleven thousand people
+on it; that is in the contract, for anyone who asks.
 
 Let the table do the arithmetic themselves. Do not help. The moment one player
 says *"wait — who's filing these?"* out loud, Act One has done its job and you
@@ -345,13 +382,12 @@ bulkhead, warm to the touch on the handle, and the corridor beyond it dark.
 | 4 | All forty-one paid on time since 2175 | Payroll, `H1-B` | **Automatic** | The Company has paid eleven years of wages to the dead | Essential |
 | 5 | Nobody has drawn any of it | `H1-B`, account column | `[ALIEN: Comtech]` | Nobody is doing this for money | Essential |
 | 6 | The aft lock maintenance log, eleven weeks old | Aft lock | `[ALIEN: Observation]`, or automatic if they check the lock they cut | Ninety-day cycle, first evidence | Essential |
-| 7 | Thirty-eight personal effects boxed and labelled in a store | Habitation | `[ALIEN: Observation]` | Somebody tidied up after thirty-eight deaths. One at a time | Optional |
+| 7 | Thirty-nine sets of personal effects, boxed and labelled, in a store | Habitation | `[ALIEN: Observation]` | Somebody tidied up after thirty-nine deaths. One at a time | Optional |
 | 8 | A door cycles and locks, forward | 0:50 | **Automatic** | Somebody is aboard and is not hiding well | Essential |
 
 **Fallbacks:** if the players ignore the terminal entirely, the tug's own
 contract requires manifest verification before tow — their employer's software
-will not accept the job without it, and the medic or the pilot is obliged to
-say so.
+will not accept the job without it, and the GM can tell any player so.
 
 ### Pacing Note — Act One
 
@@ -441,23 +477,25 @@ Nine cradles. **Two are open and empty.** Seven are still sealed, and the seals
 are 2175 contractor seals, and `H2-A` says what is supposed to be inside them.
 
 `[ALIEN: Comtech — the cradle manifest logs: containers 1 and 4 were opened
-aboard, on the ninth day, by someone with cargo authority]`
+aboard, on the ninth day after loading, with a cargo authority code. The log does
+not give a name]`
 `[ALIEN: Observation — the deck around cradle 4 has been cleaned. Thoroughly.
 Eleven years ago]`
 
 ### Deck Chief Aurelio Banks — the scenario's hardest scene
 
-Forty-four. Alive in a maintenance crawl above the cargo spine for most of a
-year. **Treat this scene with care and give the table warning** — it is the
+Forty-four. Alive in a maintenance crawl above the cargo spine for eleven
+months. **Treat this scene with care and give the table warning** — it is the
 strongest body-horror beat in the game and the safety line was for this.
 
-He is not well. He has water, because a condensation line runs through his
+He slept in a med bay pod from April 2175 until the creature pulled him out
+eleven months ago. He is not well. He has water, because a condensation line runs through his
 crawl, and he has been eating what the ship's stores had, and he has not stood
 upright in eleven months. He talks a great deal, quickly, because he has had
 nobody.
 
-*Essence: alive in a crawlspace for a year; wants off, and is not wrong about
-anything.*
+*Essence: alive in a crawlspace for eleven months; wants off, and is not wrong
+about anything.*
 
 **His crawl is directly above the cradle gantry, which is the only route to
 the holds** — so any table that goes for the containers passes under him, and
@@ -478,7 +516,7 @@ anything, which makes him very hard to refuse.**
 
 > *"She did right. I'd have done the same, I'd have done it faster. You can't
 > open a door on this ship, that's just — that's the rule, that's the only
-> rule. I've had a year to be angry about it and I got about four days in and
+> rule. I've had eleven months to be angry about it and I got about four days in and
 > couldn't keep it going."*
 
 **This scene is not a roll.** Keeping Banks alive is easy and the scenario
@@ -497,9 +535,9 @@ himself; he has worked it out and tells them.
 | # | Clue | Location / Source | How Found | What It Reveals | Type |
 |---|---|---|---|---|---|
 | 9 | Eleven years of wake logs: the same forty minutes | `H2-B`, purser's systems | `[ALIEN: Comtech]`; **automatic** in the office | One person, a ninety-day cycle, filing | Essential |
-| 10 | Thirty-eight died in nine days, April 2175 | Medical log, or Vos, or Banks | **Automatic** from any survivor | What happened | Essential |
+| 10 | Thirty-nine died in nine days, April 2175 | Medical log, or Vos, or Banks | **Automatic** from any survivor | What happened | Essential |
 | 11 | Nine containers loaded uninspected; the clause struck out and initialled | `H2-A` | **Automatic** on reaching the holds | The Company bought the speed and someone signed for it | Essential |
-| 12 | Containers 1 and 4 were opened aboard on the ninth day | Cradle manifest | `[ALIEN: Comtech]` | Where it came from | Essential |
+| 12 | Containers 1 and 4 were opened aboard on the ninth day after loading | Cradle manifest | `[ALIEN: Comtech]` | Where it came from | Essential |
 | 13 | **Vos keeps the ship crewed so it cannot be salvaged and towed** | Vos, plainly | **Automatic** when she is met | The scenario's centre | Essential |
 | 14 | A tow ends at a dock with eleven thousand people on it | Vos; the tug's own contract | **Automatic** — it is in their own paperwork | Why she is right | Essential |
 | 15 | **Banks is alive** | The crawls above the cargo spine | `[ALIEN: Observation or Survival]`; he calls out if they pass twice | The second survivor, and the hardest scene | Essential |
@@ -529,7 +567,7 @@ schedule.**
 
 | When | Do this |
 |---|---|
-| **0:05** | Hand out **Act One agendas**, face down, one per player, **during Slot Zero** — step 2 asks every player to read their public half aloud, so the cards have to be in their hands before it. The *public* half is read out; the agenda itself stays hidden |
+| **0:05** | Hand out **Act One agendas**, face down, one per player, **during Slot Zero**, straight after the essence lines are read out. The agenda itself stays hidden |
 | **End of Act One** (the break) | Evaluate privately. Award a Story Point to anyone who advanced theirs at real cost. **Say nothing about why** |
 | **1:15** | Hand out **Act Two agendas.** These are the ones that collide — the roster names which pairs |
 | **~2:00** | **The collision.** Put two players whose Act Two agendas are incompatible on the same side of a door, with a decision only one of them can have |
@@ -578,7 +616,14 @@ allowed, and it is not the climax.]`
 > decides, and the tow computer is asking now.
 
 **Hand over `H3-A`:** forty-one blank death certificates, and one blank
-timesheet. Put them on the table. Let somebody pick up a pen.
+timesheet. Put them on the table. Let somebody pick up a pen. `H3-A` is the
+Company's own form. Cobb's Form 11-C is the Colonial Administration's, and he has
+only forty. **Either form files a death.** One signature and one date can cover
+the whole stack.
+
+**Announce the contract hour now, to everyone:** *"The contract says the* Hawser
+*undocks in thirty minutes."* That is 3:15 on the session clock. Give a warning at
+ten minutes.
 
 ### The Choices
 
@@ -593,6 +638,10 @@ timesheet. Put them on the table. Let somebody pick up a pen.
 - **File the deaths and cut the tow.** Register them, refuse the salvage, leave
   her in orbit. Legally incoherent and emotionally the most popular answer; the
   Company sends someone else inside a year.
+- **File thirty-nine, and list Vos and Banks as alive.** This is Pruitt's answer,
+  and it is true. The terminal will not take it, but the paper forms will. With two
+  of the crew alive the tow is not legal tonight. Thirty-nine deaths do bring a
+  Company ship to look, which is why Vos never did it.
 - **Take Banks, leave Vos, file nothing.** Entirely available. Banks will go.
   He will also never stop talking about her.
 - **Take the cycle on themselves.** A PC accepts the ninety-day wake. This is
@@ -681,7 +730,7 @@ Do not answer it.
 | Who | Essence (one line) | Wants | Where |
 |---|---|---|---|
 | **Ileana Vos**, 61, purser | *Awake forty minutes every ninety days for eleven years; wants the ship to stay crewed, and is right.* | File nothing, leave, let her keep working | Purser's office. **Playable on a PC death** |
-| **Aurelio Banks**, 44, deck chief | *Alive in a crawlspace for a year; wants off, and is not wrong about anything.* | Off this ship | Crawls above the cargo spine. **Playable on a PC death** |
+| **Aurelio Banks**, 44, deck chief | *Alive in a crawlspace for eleven months; wants off, and is not wrong about anything.* | Off this ship | Crawls above the cargo spine. **Playable on a PC death** |
 | **The creature** | *Resident, not hunting. It has had eleven years.* | — | **Never depicted.** Track it on the deck plan |
 | **The consignment** | *Nine containers. Seven still sealed.* | — | Cargo spine |
 | **Weyland-Yutani payroll** | *Has paid every shift without once asking.* | — | **Not a villain. Worse.** `H1-B` |
@@ -746,7 +795,8 @@ Let the players read all four hundred. Then call time.
    points mean something. **Seven sealed containers are the threat the ending
    carries, not a spawn table.**
 3. **Is the Company a presence or an absence?** → **An absence.** No comms
-   delay, no standing order, no representative. The payroll speaks for it, and
+   delay, no standing order, and no representative except Marchetti, who knows
+   nothing about the creature. The payroll speaks for it, and
    the Epilogue's auto-generated advisory is the only voice it gets.
 4. **Thursday's register — zombies at 9am and this at 2pm.** → Addressed
    directly in a *Register* block at the top of this file: Black Summer is wet,
@@ -756,7 +806,7 @@ Let the players read all four hundred. Then call time.
 
 **Also corrected:** the outline's phase table started Act Three at 2:55 while
 its own hard rule said 2:45. **2:45 is correct** and this file uses the house
-budget throughout (15 / 60 / 90 / 30 / 15).
+budget throughout (15 / 60 / 75 / 30 / 15, plus the 15-minute cushion).
 
 ### New open questions, raised by writing v1
 
@@ -787,10 +837,10 @@ budget throughout (15 / 60 / 90 / 30 / 15).
   the slow realisation that she did the arithmetic eleven years ago and nobody
   has been able to fault it since.
 - **Banks forgives her.** That is the detail that makes the scene land. He has
-  had a year to be angry and could not sustain it.
+  had eleven months to be angry and could not sustain it.
 - **The Company is not watching.** There is no conspiracy, no agenda, no
-  special order. A payroll system paid forty-one dead people for eleven years
-  because nobody wrote a rule telling it to stop. That is the horror and it
+  special order. A payroll system paid forty-one people, thirty-nine of them dead,
+  for eleven years because nobody wrote a rule telling it to stop. That is the horror and it
   must not be upgraded into a plot.
 - **Do not fudge a death.** Cinematic ALIEN promises lethality in the safety
   line and the survivors are written specifically so that a dead player is back

@@ -33,17 +33,17 @@
     "where": "Act Two: at the market board when they arrive; asks the doctor directly for insulin",
     "play": [
       "Opens with her need, not her chit: asks the doctor, directly, for insulin for her sister.",
-      "Will trade her own good chit only for insulin, and she will not come with them.",
+      "Will trade her own chit only for insulin, and she will not come with them.",
       "Not a villain: doing the most defensible thing she can. Offer her; never steer to her."
     ],
     "knows": [
-      "Clue 14: her own good chit, a genuine fourth seat, traded only for her sister's insulin.",
+      "Clue 14: her own chit is real but has her face on it. She trades it only for her sister's insulin.",
       "Her husband died on Tuesday: his chit has his face, so it is another chit C unless forged."
     ],
     "stats": "STR 2, AGI 2, WITS 3, EMP 3. Manipulation 2, Endure 1, Survival 1. Health 3.",
     "stats_source": "draft",
     "stats_note": "Drafted as an ordinary civilian survivor. No stats in file; her scenes are purely social.",
-    "check": "No first name or age given. Unclear whether handout H2-B ('the fourth chit', serial in the wrong range) is her chit or the forgery. Line 473 says a named diabetic woman goes without if they buy; lines 488-493 say the price is insulin for her sister: the two readings do not obviously agree."
+    "check": "No first name or age given. Handout H2-B is her dead husband's chit: real, with a much higher serial. The sister is the diabetic, not Mrs Adeyemi."
   },
   {
     "id": "S5-NPC-01",
@@ -61,12 +61,12 @@
     ],
     "knows": [
       "Clues 13, 14, 17: a crewed ship is not towed to a dock of 11,000; filing makes the tow legal.",
-      "Containers 1 and 4 were opened aboard on the ninth day; she knows who. Banks is alive."
+      "Captain Kessler opened containers 1 and 4, nine days after loading. Banks is alive."
     ],
     "stats": "STR 2, AGI 2, WITS 4 (key), EMP 3. Health 2, Stress 3. Comtech 3, Observation 2, Manipulation 2, Survival 1; all others 0.",
     "stats_source": "scenario",
-    "stats_note": "characters/continuous-service-pregens.md lines 572-578. Scenario line 607: shot, she dies easily.",
-    "check": "Stats come from the pregens file (survivor seats), not the scenario file itself. Her three per-Act agenda cards are at pregens lines 594-603. The scenario file heads its title '2186: CONTINUOUS SERVICE'; the year is omitted here."
+    "stats_note": "characters/continuous-service-pregens.md lines 573-581. Scenario line 656: shot, she dies easily.",
+    "check": "Stats come from the pregens file (survivor seats), not the scenario file itself. Her three per-Act agenda cards are at pregens lines 595-606. The scenario file heads its title '2186: CONTINUOUS SERVICE'; the year is omitted here."
   },
   {
     "id": "S5-NPC-02",
@@ -74,7 +74,7 @@
     "system": "ALIEN RPG (cinematic)",
     "name": "Aurelio Banks",
     "role": "44, deck chief of the Keelson",
-    "essence": "Alive in a crawlspace for a year; wants off, and is not wrong about anything.",
+    "essence": "Alive in a crawlspace for eleven months; wants off, and is not wrong about anything.",
     "wants": "Off this ship. That is all.",
     "where": "Act Two, Track B: crawl above the cradle gantry; calls out on the party's second pass",
     "play": [
@@ -88,8 +88,8 @@
     ],
     "stats": "STR 2 (was 4), AGI 2, WITS 3, EMP 4 (key). Health 2, Stress 4. Heavy Machinery 2, Survival 3, Observation 2, Comtech 1; all others 0.",
     "stats_source": "scenario",
-    "stats_note": "characters/continuous-service-pregens.md lines 618-623. Scenario line 484: this scene is not a roll.",
-    "check": "Stats come from the pregens file (survivor seats), not the scenario file itself. Strongest body-horror beat: the scenario says give the table warning. Time in the crawl is given variously as 'a year', 'most of a year' and 'eleven months'. Playable on the second PC death; carries a master key for every hatch on the cargo spine."
+    "stats_note": "characters/continuous-service-pregens.md lines 619-626. Scenario line 522: this scene is not a roll.",
+    "check": "Stats come from the pregens file (survivor seats), not the scenario file itself. Strongest body-horror beat: the scenario says give the table warning. He slept in a med bay pod from April 2175 to May 2185, then eleven months in the crawl. Playable on the second PC death; carries a master key for every hatch on the cargo spine."
   },
   {
     "id": "S6-NPC-01",
@@ -124,12 +124,12 @@
     "wants": "To go home",
     "where": "Act One: the Met Office, Victoria Street, before six; a fallback for clue 17 in Act Two",
     "play": [
-      "Comic and obstructive. Will not be fobbed off; he stands between the party and the register.",
-      "Eats lunch with Peck, who must steal from his own office or talk him into breaking a rule.",
+      "Comic and obstructive. Will not be fobbed off; he wants the register in Peck's satchel back.",
+      "Eats lunch with Peck, who must copy it, keep it or talk him into breaking a rule.",
       "Wants to go home more than he wants the ledger: gives way to be rid of them."
     ],
     "knows": [
-      "H2-A, the fog register (clue 5). If they cannot get it he reads the relevant nights out loud.",
+      "H2-A, the fog register (clue 5). If it goes back unread he reads the relevant nights out loud.",
       "Clue 17: tonight's wind is ENE, light, backing north before dawn. Given to be rid of them."
     ],
     "stats": "STR 50 CON 50 SIZ 55 DEX 50 APP 45 INT 60 POW 45 EDU 65; HP 10; Library Use 50, Accounting 40, Science (Meteorology) 40, Fast Talk 30",
@@ -176,7 +176,7 @@
     ],
     "knows": [
       "Cannot hear running water (tap or river demo); read it over a fortnight with breaks, so intact",
-      "The thesis is a method; reading it in order performs it. A copy was catalogued on the 4th"
+      "The thesis is a method; reading it in order performs it. Two copies were catalogued on the 4th"
     ],
     "stats": "STR 45 CON 50 SIZ 50 DEX 55 APP 55 INT 80 POW 70 EDU 90; HP 10; Science (Geology) 75%, Library Use 70%, Psychology 50%, Persuade 45%",
     "stats_source": "draft",
@@ -222,7 +222,7 @@
     ],
     "knows": [
       "Volunteers the lapsed Michaelmas rite at the old inlet; shows the 1893 gap in the registers",
-      "Pressed: Lind burned the 1893 register in 1895; he watched, said nothing, has prayed since"
+      "Pressed: Lind burned the 1893 register in 1895; he watched, said nothing, ashamed since"
     ],
     "stats": "Physique 3, Precision 2, Logic 3, Empathy 4; Inspiration 3, Learning 2, Observation 2; Physical Toughness 2, Mental Toughness 2",
     "stats_source": "draft",
@@ -247,7 +247,7 @@
       "Hands over the torn ledger page unasked: H3-A, thirty-one living names",
       "Human; twin Daniel died at four months, 1997. Asked Sang twice; remembers nine of the names"
     ],
-    "stats": "STR C, AGI C, INT B, EMP C; Observation C, Connections C, Driving C, Hand-to-Hand Combat D; Health 4, Resolve 5",
+    "stats": "STR C, AGI C, INT B, EMP C; Observation C, Connections C, Driving C, Close Combat D; Health 4, Resolve 5",
     "stats_source": "draft",
     "stats_note": "Draft: ordinary human civilian. Roster line 541 gives no EMP; unarmed and cooperative (line 489).",
     "check": "Human, so no V-K Empathy rating in the roster. Infant death is never depicted; no child in any art."
@@ -260,20 +260,20 @@
     "role": "Decorated paramedic; Nexus-8 paper child",
     "essence": "Wants to finish his shift. Better than the people deciding his fate.",
     "wants": "To go back to work",
-    "where": "Act Two interview (Track A), on shift; the hardest interview",
+    "where": "Act Two interview (Track B), on shift; the hardest interview",
     "play": [
       "Not frightened and not defiant; he is busy. Tired and procedural, never shouts",
       "If tested, he puts his arm out without being asked",
       "Decorated; pulled nine people out of the Sector 9 fire in 2035 and has the burns"
     ],
     "knows": [
-      "With Adeyemi: a man came asking questions in the spring, half of Teale's identity (automatic)",
+      "With Lindqvist: a man at a transit stop asked about a med-alert band and gave a freight company (automatic)",
       "Alibi almost good enough; a replicant on Sang's ledger who did not kill her"
     ],
     "stats": "STR B, AGI B, INT C, EMP A (d12, for V-K); Medical Aid A, Stamina B, Observation C; Health 5, Resolve 5",
     "stats_source": "mixed",
     "stats_note": "EMP A (d12) from roster line 543; rest drafted. Lines 548-549: EMP is all he needs, nobody fights.",
-    "check": "No age or district given in the scenario. V-K is INSIGHT vs his EMP d12; a failed roll is inconclusive and burns a Shift."
+    "check": "Ledger: birth record 17.01.2001, lives in Boyle Heights. V-K is INSIGHT vs his EMP d12; a failed roll is inconclusive and burns a Shift."
   },
   {
     "id": "S12-NPC-01",
@@ -296,7 +296,7 @@
     "stats": "STR 55 CON 55 SIZ 65 DEX 45 APP 40 POW 60 INT 55 EDU 63. HP 12, MOV 4, SAN 60, Luck 40. Cooking 70, Listen 50, Psychology 50, Spot Hidden 45, Brawl 35 (carving knife 1D4+2), Dodge 22.",
     "stats_source": "scenario",
     "stats_note": "Sheet S2 in characters/closing-weekend-pregens.md, lines 705-736. Playable second character.",
-    "check": "Sheet's Private box says he was at the camp in 1954 and 1962, which conflicts with 'eight summers'. Roster calls him the cook, not a caretaker."
+    "check": "First summer was 1979, so eight summers. Roster calls him the cook, not a caretaker."
   },
   {
     "id": "S12-NPC-02",
@@ -319,7 +319,7 @@
     "stats": "STR 60 CON 60 SIZ 55 DEX 60 APP 50 POW 60 INT 60 EDU 60. HP 11, MOV 9, SAN 60, Luck 50. Brawl 55, Handgun 50 (.38 revolver 1D10), Spot Hidden 50, Psychology 45, Dodge 45. Maglite as club 1D6.",
     "stats_source": "scenario",
     "stats_note": "Sheet S1 in characters/closing-weekend-pregens.md, lines 637-668. Playable second character.",
-    "check": "Sheet gives Dodge 30 in the derived line (641) but Dodge 45 in the skill list (659, 30 base + 15); card uses 45."
+    "check": "Dodge is 45 (30 base + 15 bought) everywhere on the sheet."
   },
   {
     "id": "S13-NPC-01",
@@ -373,7 +373,7 @@
     "system": "Outgunned Adventure",
     "name": "Dr Albrecht Ritter",
     "role": "51, Ahnenerbe scholar with the survey column",
-    "essence": "Ahnenerbe scholar; wants to repair a two-century-old wrong, is correct about every fact, and is sincere.",
+    "essence": "Ahnenerbe scholar; wants to repair a wrong more than a century old, is correct about every fact, and is sincere.",
     "wants": "The restoration, Thursday at first light, done correctly",
     "where": "The camp in the barranco, from first contact in Act One; he invites the party in",
     "play": [

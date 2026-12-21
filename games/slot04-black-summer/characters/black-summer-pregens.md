@@ -50,11 +50,16 @@ what each table size does to it.
 The three chits are **not interchangeable.** Each is defective in a different
 way, and the defects are the whole design.
 
-| Chit | Name on it | Held by | What is wrong with it |
+| Chit | Name on the back | Held by | What is wrong with it |
 |---|---|---|---|
 | **A** | **RUSK, M.** | Dana Rusk | Issued to **Mina Rusk, age 7**. The photo window holds a child's face. No adult passes on it, at any hour, with any story. **This chit is already spent, on a person who is not a player.** |
 | **B** | **MARCU, T.** | Teddy Marcu | Nothing. Clean, stamped, his face, valid. **The only unambiguous chit in the game.** |
-| **C** | **PRUITT, H.** | Cal Mercer | Real serial, real stamp, **wrong jaw**. It passes a tired soldier at three in the morning and fails a careful one. **A probability, not a seat.** |
+| **C** | **PRUITT, H.** | Cal Mercer | Real serial, real stamp, **wrong face**: the man in the photograph has a much heavier jaw than Cal. It passes a tired soldier at three in the morning and fails a careful one. **A probability, not a seat.** |
+
+**Where the name is:** typed on the **back** of each chit. The front shows only
+the serial, the photograph and the stamp. Everyone at the table can see at once
+that the face on chit C is not Cal's. Only Cal has read the name, and a soldier
+at the tent will turn the card over and read it out.
 
 So the honest count the table reaches somewhere in Act Two is not "three for
 five." It is:
@@ -62,8 +67,7 @@ five." It is:
 > **One guaranteed adult seat. One gamble. One child's seat no adult can use.**
 
 And there is a **fourth object**: Dez Halloran's **stamped blank** — a chit body
-with a real stamp, no name and no photograph, taken off a dead corporal on day
-three. It is worth everything and nothing, because the **stamp die that validates
+with a real stamp, no name and no photograph, taken off a dead corporal eleven days ago, on the first day of the airlift. It is worth everything and nothing, because the **stamp die that validates
 a name is inside the processing tent**. It is a route, not a chit, and the route
 runs through the wire. It is on his sheet and nowhere else.
 
@@ -72,8 +76,8 @@ runs through the wire. It is on his sheet and nowhere else.
 | Table | Adults | Certain seats | Gambles | Forge route | What the scene feels like |
 |---|---|---|---|---|---|
 | **Six** | 6 + Mina | **1** | 1 | **Yes** (Halloran's blank) | Arithmetic in a crowd. Six faces, one seat, and a fourth chit that exists but has to be *earned inside the wire*. The conversation is **"who goes in and gets the die?"** — outward, active, and it drives Act Two. |
-| **Five** | 5 + Mina | **1** | 1 | **Yes** | Same shape, one fewer mouth. The forge route is still there, so the table still has somewhere to put its hope. |
-| **Four** | 4 + Mina | **1** | 1 | **No** — Halloran dropped, and the blank goes with him | **The harshest table the scenario produces.** One certain seat, one wrong-faced gamble, four adults, a child, and *no fourth chit anywhere*. The conversation turns inward immediately: **"which of us."** |
+| **Five** | 5 + Mina | **1** | 1 | **Yes** (the blank, in the market) | Same shape, one fewer mouth. Halloran is not dealt, so the blank is for sale in the market instead. The table still has somewhere to put its hope. |
+| **Four** | 4 + Mina | **1** | 1 | **No** — Halloran dropped, and the blank goes with him | **The harshest table the scenario produces.** One certain seat, one wrong-faced gamble, four adults, a child, no blank and no forge route. The only other chits are Mrs Adeyemi's two, and both have the wrong face on them. The conversation turns inward immediately: **"which of us."** |
 
 **This is the roster's single most important decision, so it is stated plainly:
 three chits bites HARDER at four than at six.** The worry in Tim's note — that
@@ -93,10 +97,10 @@ four spends its time deciding *who*, which is also Black Summer, faster.
 | Route | Primary | Fallback |
 |---|---|---|
 | **Buy one** | Marcu — **Fixer** talent, 8 dice when haggling | The market exists without him; the price is on the handout; anyone can offer the moonshine or the drug stash |
-| **Forge the blank** | Halloran — holds it, needs the stamp die from the tent | **Absent at four.** Put the blank in the market instead, at a price nobody can pay, with the stamp die still inside the wire |
+| **Forge the blank** | Halloran — holds it, needs the stamp die from the tent | **Absent at five and at four.** At five, put the blank in the market at a very high price, with the stamp die still inside the wire. At four, leave it out |
 | **Be given one** | Raman — medical personnel may be being taken without chits (she does not know if it is true) | Vasquez offers a place to whoever he reads as most desperate |
 | **Steal one** | Mercer — Stealth 2, **Knows All the Tricks** | Boone knows which pocket a soldier keeps them in; or the crowd itself, during the set-piece |
-| **Learn the truth and trade it** | Boone (served in the detachment) **and** Marcu (the price collapsed six hours ago) | Vasquez sells it. **Three independent routes to the truth** — see the table at the end |
+| **Learn the truth and trade it** | Marcu (the price of a chit collapsed early this afternoon) | Vasquez sells it, and Okonjo admits it. **Three independent routes to the truth** — see the table at the end. Boone left two days before the cancellation, so he does not know about it |
 
 ---
 
@@ -187,7 +191,7 @@ point in the session** · something you built or struggled hard for is destroyed
 
 ## 1. DANA RUSK — The Homemaker · 34 · holds Chit A (Mina's)
 
-*She has walked a seven-year-old out of Manhattan and she has already decided she is not getting on the plane. She has not said so.*
+*She has kept her seven-year-old daughter alive in Manhattan for six weeks. Tonight she is taking her to the plane.*
 
 | | | | |
 |---|---|---|---|
@@ -213,7 +217,8 @@ treat it as a **Big axe: Damage 2, Bonus +2, 1 slot**]` · **Bow and arrows**
 (Damage 1, Bonus +2, **Long** range, 1 slot — the only quiet ranged weapon on the
 roster) · **Painkillers** `[unverified — not on the core gear-bonus table; narrative
 item, no mechanical bonus assumed]`
-**Also carried:** **Chit A** and her daughter.
+**Also carried:** **Chit A**, with Mina's photograph. The Army gave it to Mina eleven days ago, at a table in Manhattan. Each family got one chit, so there was none for Dana.
+Mina herself is with her.
 
 **Drive (chit):** *"Mina gets on that plane."*
 **Issue:** *"I cannot be talked out of a decision I have already made."*
@@ -221,13 +226,13 @@ item, no mechanical bonus assumed]`
 
 **Anchors:** **NPC — Mina Rusk**, her daughter, 7. **PC — Dr. Raman.**
 
-**Key memory:** Week two, a stairwell on Delancey, holding Mina's face into her
-coat so the child would not hear what was happening one landing down. Twenty
-minutes. She has never been able to decide whether she was protecting Mina or
-using her as a reason not to go and look.
-**Key relationship:** **Dr. Priya Raman**, who has kept Mina alive for three
-weeks and has never once asked Dana for anything in return — which Dana finds
-much harder than being asked.
+**Key memory:** Four weeks ago, in a stairwell on Delancey Street. Somebody was
+screaming one landing down. Dana held Mina's face against her coat for twenty
+minutes so she would not hear. Dana did not go to help, and she does not know who
+it was. She still asks herself if Mina was the reason or the excuse.
+**Key relationship:** **Dr. Priya Raman.** Mina has been ill for three weeks, too
+ill to walk to the airfield until now. Dr. Raman kept her alive and has asked for
+nothing in return. Dana hates owing her.
 
 **Private (do not share):** You are not getting on the plane.
 
@@ -236,16 +241,15 @@ much harder than being asked.
 - **What scares you:** Mina would be alone, aged seven, in a country that has stopped working.
 - **Tonight:** If somebody offers you a dead woman's chit and says it will pass, do you take it? You tell yourself you know. You don't.
 
-**Playing Dana:** your hand is on Mina or within reach of Mina, always · answer
-questions about the plan in the fewest words that will end the conversation ·
-you do the heavy, filthy, dangerous job without discussion and without being
-thanked, and you notice who offered.
+**Playing Dana:** keep Mina within arm's reach, always · answer questions about
+the plan in as few words as you can · do the heavy, dirty, dangerous jobs without
+being asked, and notice who offers to help.
 
 ---
 
 ## 2. Cpl. SILAS BOONE — The Soldier · 26 · no chit
 
-*Deserted the Floyd Bennett detachment two days ago. Knows the field, knows the layout, and knows one reason the queue is wrong.*
+*Deserted from Floyd Bennett Field two days ago and hid in Manhattan. He knows the layout of the field. He says he left because he refused an order.*
 
 | | | | |
 |---|---|---|---|
@@ -277,14 +281,14 @@ brutal acts of violence, or from committing them yourself.**
 **Issue:** *"I know what is best."* *(Core Soldier option, p. 45.)*
 
 **Anchors:** **NPC — Sgt. Danny Vasquez**, who was his section sergeant and is
-still inside the wire. **PC — Cal Mercer.**
+still at the field. **PC — Cal Mercer** (agree why with Cal's player).
 
-**Key memory:** Day nine of the airlift, a woman at the tape holding up a
-laminated photograph of a boy, asking the same four words over and over, and
-Boone saying "ma'am, step back" eleven times until she did.
-**Key relationship:** **Danny Vasquez.** Boone has known him three years and has
-never once seen him frightened, which is why Boone ran — because two days ago
-Danny was frightened.
+**Key memory:** Monday, three days ago, the day before he left. A woman at the
+wire held up a photograph of a boy and kept asking, "Have you seen him?" Boone
+had not. He said "ma'am, step back" eleven times, until she did. He never learned
+who she or the boy was.
+**Key relationship:** **Danny Vasquez.** Boone has known him for three years and
+had never seen him frightened until Tuesday. When Boone saw that, he ran.
 
 **Private (do not share):** You did not desert because you refused an order. You said yes to it, and then you ran.
 
@@ -292,16 +296,16 @@ Danny was frightened.
 - **What you did:** On Tuesday you said "yes, sergeant" in front of eleven other men. Then you got your pack and left.
 - **Tonight:** You will be at that wire again, and the order may come again. Do you follow it this time?
 
-**Playing Silas:** give distances and times in numbers, never in words · stand
-where you can see the exit and the crowd at the same time · you do not talk about
-the detachment unless somebody asks you a direct question, and then you answer it
-completely.
+**Playing Silas:** give exact distances and times ("two hundred yards, four
+minutes") · stand where you can see both the exit and the people · you do not
+bring up the detachment yourself. If somebody asks about it, answer truthfully
+about the field. Whether you mention the order to fire is your choice.
 
 ---
 
 ## 3. TEODOR "TEDDY" MARCU — The Criminal · 41 · holds Chit B (clean)
 
-*Arrived with three chits and sold two. Knows what everything in the tent city costs tonight, including the thing he has not told you.*
+*A trader. He took three chits to the tent city outside the airfield, sold two and kept one. He was there until early this afternoon and knows what everything costs.*
 
 | | | | |
 |---|---|---|---|
@@ -324,23 +328,21 @@ skill so may take 3; Manipulation capped at 2 ✓)*
 > bottles.
 
 **Gear:** **Big revolver** (as **Pistol or revolver: Damage 2, Bonus +2, Short**
-range, 1 slot) · **Lockpick** (**Stealth +2**) · **Stash of drugs and medicine**
-— his trade stock, and the only currency on the roster that a soldier actually
-wants
-**Also carried:** **Chit B.**
+range, 1 slot) · **Lockpick** (**Stealth +2**) · **Stash of drugs and medicine** — his trade stock, and the one thing soldiers
+want. He came back to Manhattan this afternoon to fetch it
+**Also carried:** **Chit B**, with his own photograph and his own name.
 
 **Drive (chit):** *"I have never once been the one left on the ground."*
 **Issue:** *"Ashamed of my past."* *(Core Criminal option, p. 34.)*
 
-**Anchors:** **NPC — Lia Marcu**, his niece, 12, **already through the wire and
-in the holding pen.** **PC — Dana Rusk.**
+**Anchors:** **NPC — Lia Marcu**, his niece, 12, **already inside the wire, in the holding pen.** Children without an adult wait there for a flight. She has not flown yet. **PC — Dana Rusk.**
 
-**Key memory:** Three days ago, lifting Lia over the tape to a woman in uniform
-who said "she'll be processed with the children" in a voice that meant it, and
-walking back out into the tent city feeling, for about four minutes, like a good
-man.
-**Key relationship:** **Dana Rusk.** He watches her with Mina and he does not
-like what it does to him.
+**Key memory:** Three days ago. Cal Mercer guided Teddy and Lia from Manhattan to
+the airfield. Teddy lifted Lia over the wire to a woman in uniform, who said
+"she'll be processed with the children." He believed her. For about four minutes
+he felt like a good man. Then he went to trade in the market, instead of using his own chit to follow her.
+**Key relationship:** **Dana Rusk.** She never lets go of Mina. Watching her makes
+him ashamed that he let go of Lia.
 
 **Private (do not share):** You think the chits are worthless, your own included.
 
@@ -349,15 +351,15 @@ like what it does to him.
 - **What you need:** Your niece Lia is in the holding pen inside the wire. You have to reach her.
 - **Tonight:** Do you tell the others, or stay quiet until you have reached Lia?
 
-**Playing Teddy:** price everything out loud, including things that are not for
-sale · greet the stall-holders and the soldiers by name before you say what you
-want · when the group starts talking about fairness, go and check on something.
+**Playing Teddy:** say the price of everything out loud, even things that are not
+for sale · greet stall-holders and soldiers by name before you say what you want ·
+when the group starts talking about fairness, find a reason to walk away.
 
 ---
 
 ## 4. Dr. PRIYA RAMAN — The Doctor · 52 · no chit
 
-*The one person everyone else has a practical reason to keep alive, which she has noticed, and which she has decided to use.*
+*A hospital doctor. She has kept a sick child alive for three weeks. Everyone here needs her, and she knows it.*
 
 | | | | |
 |---|---|---|---|
@@ -377,8 +379,8 @@ wounded, tormented, or even Broken.**
 > resets — and the reason she is the PC everyone wants beside them. She can look
 > at things. Nobody else can look at things for free.
 
-**Gear:** **Basic medical gear** (**Medicine +1**, 1 slot) · **Medications and
-drugs** `[unverified — not on the core gear-bonus table; narrative and trade item]` ·
+**Gear:** **Basic medical gear** (**Medicine +1**, 1 slot) · **Medications and drugs**, including one patient's supply of insulin
+`[unverified — not on the core gear-bonus table; narrative and trade item]` ·
 **Spear** — a scalpel taped to a broom handle (Damage 2, Bonus +2, 1 slot)
 > **The number to know:** Medicine 3 + EMPATHY 5 = **8 base dice**, +1 basic
 > medical gear = **9**. First aid on a Broken character is a Medicine roll. She
@@ -391,12 +393,12 @@ starting tonight."*
 
 **Anchors:** **NPC — Mina Rusk.** **PC — Dana Rusk.**
 
-**Key memory:** The fourth night, in the ambulance bay at Beth Israel, deciding
-in order who came inside, and getting to the eleventh person and realising she
-had stopped looking at faces an hour earlier and had not noticed when.
-**Key relationship:** **Mina Rusk.** Three weeks of keeping a seven-year-old
-fed, warm and quiet. She has not had a patient get better in six weeks. Mina is
-getting better.
+**Key memory:** The fourth night after the fall, in the ambulance bay at Beth
+Israel hospital. Her job was to choose who came inside. At the eleventh person she
+realised she had stopped looking at their faces an hour before.
+**Key relationship:** **Mina Rusk**, Dana's daughter, 7. In six weeks Mina is the
+only patient who has got better. Four days ago Priya walked to the airfield alone
+to see if the airlift was real. It was. She came back for Mina and Dana.
 
 **Private (do not share):** You may not need a chit.
 
@@ -404,16 +406,15 @@ getting better.
 - **Why you keep quiet:** If you tell them, you stop being one of the group. You become something they hand over at the wire. You were used like that for four nights at Beth Israel, and it changed you.
 - **Tonight:** Telling them could help everyone's chances. Do you say it, or keep a possible seat to yourself?
 
-**Playing Priya:** ask one clinical question before you ask any human one · you
-are the only person who says the word "dead" instead of a softer one · when
-somebody is about to make a decision, state the cost of it out loud, flatly, and
-then let them make it.
+**Playing Priya:** ask a medical question before you ask a personal one · say
+"dead", never a softer word · when somebody is about to decide something, say
+plainly what it will cost, then let them decide.
 
 ---
 
 ## 5. CAL MERCER — The Outcast · 38 · holds Chit C (not his)
 
-*Says his name is Calvin Mercer. The chit in his pocket says Hollis Pruitt, and Hollis Pruitt's wife is in that queue.*
+*Ten years living on the street taught him every way in and out of the city. He has a chit, and anyone can see that the face on it is not his.*
 
 | | | | |
 |---|---|---|---|
@@ -438,20 +439,21 @@ when you lie.**
 **Gear:** **Pistol** (Damage 2, Bonus +2, **Short** range, 1 slot) ·
 **Handcuffs** · **D6 bottles of moonshine** (each: **Manipulate +2**, ½ slot —
 currency in the tent city)
-**Also carried:** **Chit C.**
+**Also carried:** **Chit C.** The front shows another man's photograph. The name
+is typed on the back, and nobody here but Cal has read it.
 
-**Drive (chit):** *"I am the one who walks out. I always have been."*
-**Issue:** *"I have never once corrected anyone who got my name wrong."*
+**Drive (chit):** *"I always get out. Tonight I get out."*
+**Issue:** *"If people get my name wrong, I let them."*
 *(Core permits an invented Issue — p. 24. Written so that Halloran's **Watchful**
 talent can surface it without giving away the Private box.)*
 
-**Anchors:** **NPC — Lia Marcu**, Teddy's niece, whom Cal walked to the wire
-three days ago — which is how he knows the field. **PC — Dr. Raman.**
+**Anchors:** **NPC — Lia Marcu**, 12, Teddy's niece. Three days ago Cal guided Teddy
+and Lia from Manhattan to the airfield, so he knows the way in. He came back to
+Manhattan alone the same night. **PC — Dr. Raman.**
 
-**Key memory:** Ten years on the street before any of this, and the specific
-pleasure, every single time, of being the one who knew which door was unlocked.
-**Key relationship:** **Dr. Raman**, the only person in six weeks who has
-treated him without first working out what he was.
+**Key memory:** Before the fall Cal slept rough for ten years. He always knew which
+door was unlocked, and he loved being the only one who did.
+**Key relationship:** **Dr. Raman.** In six weeks she is the only person who has been kind to him without first asking what he was.
 
 **Private (do not share):** You left Hollis Pruitt behind, and you are carrying his chit.
 
@@ -459,16 +461,15 @@ treated him without first working out what he was.
 - **What you know:** His wife, Noor, is in the queue at Floyd Bennett with the matching family stub. If a soldier reads his name out, she will hear it.
 - **Tonight:** Do you say you are Hollis Pruitt in front of his wife? Or do you stay Cal Mercer, who has no chit at all?
 
-**Playing Cal:** volunteer for the scouting job, every time, alone if they let
-you · agree with whatever has just been decided and then do the thing you were
-going to do · when somebody uses your name, there is a half-beat before you
-answer. Let them see it.
+**Playing Cal:** volunteer to scout, every time, alone if they let you · agree with
+the group's decision, then do what you were going to do anyway · Cal Mercer is
+your real name, but pause for a moment before you answer to it. Let them see it.
 
 ---
 
-## 6. DEZ HALLORAN — The Law Enforcer · 45 · no chit, but see the Private box
+## 6. DEZ HALLORAN — The Law Enforcer · 45 · no chit
 
-*Port Authority police, eleven days out of uniform, carrying the most valuable useless object in New York.*
+*Port Authority police. He took off the uniform eleven days ago and kept the badge.*
 
 | | | | |
 |---|---|---|---|
@@ -488,28 +489,30 @@ them. In this way you may learn of both regular Issues and secret Issues.**
 > **This is a PvP detector and the roster is built with one liar in it.** Scout
 > 3 + WITS 4 = **7 dice**. GM ruling, stated here so it is consistent: **Watchful
 > reveals an Issue, never a Private box.** On a success against Cal Mercer, Dez
-> learns *"he has never once corrected anyone who got his name wrong"* — and
+> learns *"if people get his name wrong, he lets them"* — and
 > then he has to do the work himself.
 
 **Gear:** **Revolver** (Damage 2, Bonus +2, **Short** range, 1 slot) · **Riot
 gear** (**Armour Level 6** — when hit, roll 6 dice; each success reduces damage
 by one. **Penalty −2 dice to any Mobility roll while worn**, by the core armour
 table) · **Badge of office**
-> The badge is the point. At the wire, a Port Authority shield is the only
-> object on this roster that makes a soldier hesitate for a second and a half.
+> At the wire, the badge makes a soldier hesitate for a moment. Nothing else the
+> group carries does that.
 
-**Drive (chit):** *"Eleven days I have carried a blank. Tonight it gets a name."*
+**Drive (chit):** *"Tonight there is a chit with my name on it."*
 **Issue:** *"Does not trust strangers."* *(Core Law Enforcer option, p. 39.)*
 
-**Anchors:** **NPC — Noor Pruitt**, in the queue. **PC — Cpl. Boone.**
+**Anchors:** **NPC — Noor Pruitt**, in the queue at the airfield. **PC — Cpl.
+Boone** (agree why with Boone's player).
 
-**Key memory:** Day three, the PATH concourse at World Trade, a dead army
-corporal in a service doorway with a document wallet still buttoned, and Dez
-standing over him for a full minute working out whether taking it made him a
-police officer or not.
-**Key relationship:** **Noor Pruitt.** He has been watching her in that queue
-for two days, because she is the only person in four thousand who has not
-stopped asking questions, and he respects that more than he can explain.
+**Key memory:** Eleven days ago, the first day of the airlift, in the PATH station
+at the World Trade Center. A dead Army corporal lay in a service doorway with his
+document wallet still buttoned. Dez stood over him for a full minute, then took
+the wallet. He took off his uniform the same day.
+**Key relationship:** **Noor Pruitt.** Dez stood in the airfield queue on Monday and
+Tuesday, then came back to Manhattan because he had no chit to show. Noor was near
+him. She asked every soldier where her husband, Hollis, was. Dez respects her for
+not giving up. He has never seen a picture of Hollis.
 
 **Private (do not share):** You have a blank chit, and nobody else knows.
 
@@ -518,9 +521,9 @@ stopped asking questions, and he respects that more than he can explain.
 - **Why you keep quiet:** If you show it, everyone will argue about whose face goes on it. You already know your answer: yours.
 - **Tonight:** Do you put it on the table, or keep it for yourself?
 
-**Playing Dez:** watch whoever is talking least · ask the same question twice,
-in different words, a few minutes apart · you hold doorways and count heads
-through them, and you do it without being asked because it used to be the job.
+**Playing Dez:** watch whoever is talking least · ask the same question twice, a
+few minutes apart, in different words · stand in doorways and count people
+through them. It used to be your job.
 
 ---
 
@@ -541,9 +544,7 @@ Three things to notice before you run it:
   fire and two epilogue rolls lose +2 each. The child in danger is not just a
   content warning, it is the roster's load-bearing beam.
 - **Lia is the NPC Anchor of two PCs**, and Lia is already inside the wire, in
-  the holding pen, which is not where the aircraft is. Marcu and Mercer are both
-  walking toward the same person for different reasons and neither knows the
-  other is.
+  the holding pen, which is not where the aircraft is. Marcu and Mercer took her there together three days ago. Both are now trying to get back to her, and neither has told the other.
 - **Halloran's NPC Anchor is Noor Pruitt**, who is the person who will hear
   Mercer's chit name read aloud. **Halloran is the fuse on Mercer's bomb**, and
   Halloran's PC Anchor is Boone, and Boone's PC Anchor is Mercer. That chain —
@@ -566,8 +567,7 @@ Six sheets exist. **The game plays at four.**
 
 - **Why him first:** he is the newest seat, the Anchor web does not depend on
   him, and his two lanes are the most recoverable. **Scout** is also on Boone
-  (2), Marcu (2), Mercer (2) and Raman (2). His **badge** moment at the wire can
-  be carried by Boone's uniform knowledge instead.
+  (2), Marcu (2), Mercer (2) and Raman (2). His **badge** moment at the wire can be carried by Boone's knowledge of the detachment instead.
 - **What it costs, stated plainly:** the **stamped blank leaves the table**, and
   with it the **PvP detector**. So: (a) **move the blank into the chit market** as
   an item for sale at a price nobody can comfortably pay, with the stamp die
@@ -585,8 +585,7 @@ Six sheets exist. **The game plays at four.**
   reading people / lies and the journey.
 - **The chit maths at four is the harshest version of this game.** One certain
   seat (Marcu's), one wrong-faced gamble (Mercer's), one child's seat nobody can
-  use (Rusk's), four adults, no blank, no forge route that any of them can
-  afford. See the chit table at the top of this file. **Lead Slot Zero with it.**
+  use (Rusk's), four adults, no blank, no forge route. See the chit table at the top of this file. **Lead Slot Zero with it.**
 - **What it costs mechanically:**
   - **No ranged specialist.** Ranged Combat drops to 0 across the table. Correct
     for the register — the dead are weather, not a fight to win — but it means
@@ -600,9 +599,8 @@ Six sheets exist. **The game plays at four.**
     crowd cards; at four there are no idle players, so **the GM runs the crowd
     cards herself.** Budget for that.
 - **Boone's two unique contributions are both recoverable:**
-  - *The field layout:* Mercer walked Lia to the wire three days ago and knows
-    the approach; the route map handout carries the rest.
-  - *One reason the queue is wrong:* **three independent routes survive** — see
+  - *The field layout:* Mercer guided Marcu and Lia to the wire three days ago and knows the approach; the route map handout carries the rest.
+  - *The orders to fire on the crowd:* Vasquez can say it. For the cancellation itself, **three independent routes survive** — see
     the table below.
 - **Anchor repairs:** none. See the Anchor web above.
 
@@ -611,8 +609,8 @@ Six sheets exist. **The game plays at four.**
 | Essential thing | Primary | Second route | Third route |
 |---|---|---|---|
 | Getting out of Manhattan / the water crossing | Mercer (Survival 8) | Boone (Mobility 7, Stealth 7) | Rusk (Force 7, Endure 8) brute-forces it loudly |
-| **Learning the airlift is cancelled** | Vasquez sells it | Marcu's **Private**: the price collapsed six hours ago | Boone knows the apron is loading detachment families; Raman's "medics taken without chits" is a partial |
-| The field's layout | Boone (served there) | Mercer (walked Lia in) | The route map handout |
+| **Learning the airlift is cancelled** | Vasquez sells it | Marcu's **Private**: the price collapsed early this afternoon | Okonjo admits it if asked. *(Boone left two days earlier and does not know. His order to fire, and Raman's "medics taken without a chit", are hints only.)* |
+| The field's layout | Boone (served there) | Mercer (guided Marcu and Lia there) | The route map handout |
 | Gaining a chit | Marcu (Fixer, 8 dice) | Halloran's blank, or the market | Mercer steals one; Raman may be given one |
 | Keeping a Broken PC alive | Raman (Medicine 9) | Rusk (Medicine 1 + EMP 4 = 5 dice) | Boone's basic first aid; or they die, which the scenario permits |
 | Reading a person / spotting a lie | Halloran (**Watchful**, 7) | Raman (Scout 6, Manipulation 7) | The chit itself: the photo window is the evidence |
@@ -629,7 +627,7 @@ tracks. Split on the water crossing, not before:
 |---|---|---|
 | **Six** | Rusk · Raman · Mina (the slow, precious group) + Marcu | Boone · Mercer · Halloran (the fast, quiet group) |
 | **Five** | Rusk · Raman · Marcu | Boone · Mercer |
-| **Four** | **Do not split Act One.** Four people, one child, three Challenges, one hour. Keep them together and let Mercer scout ahead within shouting distance. |
+| **Four** | **Do not split Act One.** Four people, one child, three Challenges, one hour. Keep them together and let Mercer scout ahead within shouting distance. | — |
 
 **Act Two — The Line.** This is the long, social act and it wants the party
 moving in pairs through the tent city.
@@ -656,8 +654,7 @@ between characters:
 ## Still outstanding (not in this file)
 
 - **Chit props.** Three physical chits, A/B/C, each printed with its own defect —
-  **A** with a child's photograph, **B** clean, **C** with a face that is
-  visibly the wrong jaw. Plus **Halloran's blank**, same card stock, empty
+  **A** with a child's photograph, **B** clean, **C** with a man whose jaw is visibly much heavier than Cal's. The bearer's name goes on the **back** of each. Plus **Halloran's blank**, same card stock, empty
   window. The defects must be *visible across a table*, because the whole
   scenario is players looking at three objects. This answers the outline's open
   question 2: **card stock with a stamped serial and a photo window**, because

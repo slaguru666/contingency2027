@@ -146,7 +146,7 @@ from each entry in [the Warhorn blurbs](docs/warhorn-blurbs.md).
 ### THE PERPETUAL ORDER
 *Cthulhu by Gaslight (1895) · Wed morning · 4-6 players*
 
-A banker's order has paid the rent on vault 114 at a Wapping bonded wharf every quarter since 1794. The wharf was built in 1829. The order has never missed a payment, nobody at the bank can say who signs it, and nobody has ever opened the door. Tonight the rent falls due.
+A banker's order has paid the rent on vault 114 at a Wapping bonded wharf every quarter since 1794. The wharf was built in 1829. The order has never missed a payment, nobody at the bank has ever met the man who signs it, and nobody has ever opened the door. Today the padlock comes off.
 
 ### AFTERIMAGE
 *Blade Runner RPG · Wed afternoon · 4 players*
@@ -171,7 +171,7 @@ The ore hauler Keelson stopped answering eleven years ago. Your tug has the salv
 ### THE LONDON PARTICULAR
 *Cthulhu by Gaslight (1896) · Thu evening · 4-6 players*
 
-Four people have died in four weeks, each on a night of thick fog, each found in the open street with no wound on them. Nothing connects them - not trade, not street, not parish, not kin - and the only office in London that keeps a record of where the fog lay is the Meteorological Office. Tonight's forecast is the worst of the winter, and it will not lift before dawn.
+Four people have died in four weeks, each on a night of thick fog, each found out of doors with no wound on them. Nothing connects them - not trade, not street, not parish, not kin - and the only office in London that keeps a record of where the fog lay is the Meteorological Office. Tonight's forecast is the worst of the winter, and it will not lift before dawn.
 
 ### VIVA VOCE
 *Call of Cthulhu, 1920s · Fri afternoon · 4-6 players*
@@ -181,7 +181,7 @@ Miskatonic University, March 1927. A doctoral thesis of four hundred and six pag
 ### THE CURIOUS CASE OF MR PARKER'S DIARY
 *Vaesen · Fri evening · 4-6 players*
 
-The Mythic North, February 1901. A sawmill parish in northern Sweden, in the fortnight of the year when the lake is thickest, and a diary whose last twenty pages are in Mr Parker's hand. He has been dead a month.
+The Mythic North, February 1901. A sawmill parish in northern Sweden, in the fortnight of the year when the lake is thickest, and a diary whose last twenty pages are in Mr Parker's hand. He has been dead for four months.
 
 ### PAPER CHILDREN
 *Blade Runner RPG · Sat afternoon · 4 players*
@@ -201,7 +201,7 @@ Six months ago you left a witch finder at a crossroads with a list in his hand: 
 ### PROVENANCE
 *Outgunned · Sun afternoon · 4-6 players*
 
-Aragon, Spain, October 1938. The Ebro front is collapsing, and a German survey column with Condor Legion papers has spent nine days in a dry riverbed sixty kilometres behind the line. They are not digging anything up. They have brought something with them - a twelfth-century reliquary, bought at auction in Vienna in 1932, with an export licence, a bill of sale, and a provenance file proving it was looted from this valley by Napoleon's quartermasters in 1811. They are putting it back, and they are entirely within their rights.
+Aragon, Spain, October 1938. The Ebro front is collapsing, and a German survey column with Condor Legion papers has spent nine days in a dry riverbed sixty kilometres behind the line. They are not digging anything up. They have brought something with them - a twelfth-century reliquary, bought from a Vienna auction house in 1932, with an export licence, a bill of sale, and a provenance file proving it was looted from this valley by Napoleon's quartermasters in 1811. They are putting it back, and they are entirely within their rights.
 
 <!-- one-pager:end -->
 

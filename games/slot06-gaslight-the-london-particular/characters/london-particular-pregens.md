@@ -60,19 +60,18 @@ not: **mobility**. Three goals:
 
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Mr Ambrose Peck**, 33 — Meteorological Office | *He has the only document in London that makes four unconnected deaths into one shape.* | The fog register is in his satchel and due back by six | Do the Act Three sum — where the air will be thin at first light |
-| 2 | **Dr Aurelia Shand**, 44 — police surgeon (locum) | *She signed three of these. She is not signing a fourth.* | Three certificates in her hand, all of them wrong | Say what is in four pairs of lungs, and that it is not soot |
-| 3 | **Sergeant Josiah Mull**, 38 — Thames Division | *Nineteen years on the river and he has never once been afraid of the water.* | Pulled the lighterman out himself off Wapping Stairs | Open a door in any district, and put the party on the water |
-| 4 | **Mr Wilfred Crale**, 29 — newspaperman | *Four dead strangers, and he is the only one here who knows all their names.* | Has been following the deaths since Bow because nobody else would | Make the four dead into four people, and get Pargeter to talk |
-| 5 | **Miss Verity Nunn**, 35 — works chemist | *Four years trying to reproduce a process that killed two men, and she is good at it.* | She has been chasing Hollis's 1893 retort run since 1892 | Read the process sheet, and know what the reagent actually is |
-| 6 | **Mr Tobias Larke**, 41 — cabman | *In a particular, the horse goes at a walk and a man goes at the bridle. Tonight he is the man.* | Drove the clerk to Blackfriars Bridge four nights ago | Get six people across London in a fog that has stopped the buses |
+| 1 | **Mr Ambrose Peck**, 33 — Meteorological Office | *He can tell you where the fog lay on any night this winter, and how thick it was.* | The fog register is in his satchel, due back at the office by six this evening | Do the Act Three sum — where the air will be thin at first light |
+| 2 | **Dr Aurelia Shand**, 44 — police surgeon (locum) | *She signed three of these. She is not signing a fourth.* | She signed the first three death certificates, and all three are wrong | Say what is in the lungs of all four dead, and that it is not soot |
+| 3 | **Sergeant Josiah Mull**, 38 — Thames Division | *Nineteen years on the river and he has never once been afraid of the water.* | He lifted the second victim, the lighterman, out of his own boat off Wapping Stairs | Open a door in any district, and put the party on the water |
+| 4 | **Mr Wilfred Crale**, 29 — newspaperman | *Four dead strangers, and he is the only one here who knows all their names.* | Has followed the deaths since the first one, in Bow, because nobody else would | Make the four dead into four people, and get Pargeter to talk |
+| 5 | **Miss Verity Nunn**, 35 — works chemist | *Two men died at a chemical works three years ago, and she has wanted to know how ever since.* | She has been trying to repeat Hollis & Son's fatal 1893 experiment for three years | Read the process sheet, and know what the reagent actually is |
+| 6 | **Mr Tobias Larke**, 41 — cabman | *In a London particular, the thickest fog there is, a man must walk and lead the horse. Tonight he is that man.* | Drove the clerk to Blackfriars Bridge last night | Get six people across London in a fog that has stopped the buses |
 
 ---
 
 ## 1. MR AMBROSE PECK — Scientific assistant, Meteorological Office, Victoria Street · 33
 
-*He has the only document in London that makes four unconnected deaths into one
-shape.*
+*He can tell you where the fog lay on any night this winter, and how thick it was.*
 
 | | | | |
 |---|---|---|---|
@@ -102,43 +101,36 @@ Persuade +25, Spot Hidden +36 = 312. Personal interest: Navigate +50, Accounting
 salary that assumes a man lives with his mother, which he does.
 
 **Gear:** the **Meteorological Office fog register** for November and December
-(`H2-A`), signed out in his name and due back by six — the single most important
-document in the game, and he is personally liable for it · a pocket aneroid
+(`H2-A`), signed out in his name at seven this morning with last night's fog
+already entered, and due back at the office by six this evening. If it is lost,
+he is the one blamed · a pocket aneroid
 barometer · a sling psychrometer in a case · squared paper and a hard pencil
 
-**Signature item:** A brass pocket aneroid, his father's, which reads two
-tenths low and which he corrects in his head automatically after nineteen years
-of doing it.
+**Signature item:** A brass pocket aneroid, his father's, which reads two tenths of an inch low. He corrects it in his head without thinking.
 *(Once per game, tapping the glass and reading it restores 1 Sanity point.)*
 
-**Key memory:** The night of the Tay Bridge, aged sixteen, reading the next day's
-figures in the paper and understanding, with a physical jolt, that somebody
-somewhere had had those numbers *beforehand* and that having them had not been
-enough. He has worked in forecasting ever since and has never quite stopped being
-angry about it.
+**Key memory:** December 1879, the week the Tay Bridge blew down in a gale with a
+train on it. He was sixteen. He read the storm warnings printed in the
+newspaper afterwards and saw that somebody had known the gale was coming, and
+that nobody had stopped the train. He went into forecasting because of it, and he
+is still angry.
 
-**Key relationship:** **The duty clerk** at Victoria Street, who wants his
-register back by six, who will not be fobbed off, and who is the obstacle
-standing between the party and the only document that matters. Peck has to steal
-from his own office or talk a man he eats lunch with into breaking a rule.
+**Key relationship:** **The duty clerk** at the Meteorological Office in Victoria
+Street. They eat lunch together. He wants the register back by six this evening
+and will not accept excuses. To keep it longer, Peck must talk him into breaking
+the rules, copy out the pages, or simply not return it.
 
-**Private (do not share):** *You put the four deaths against the fog register on
-Tuesday evening, alone, and you have known since about half past seven that
-night. You have not told the Office. You have not written a memorandum. You have
-told yourself you are waiting for a fifth point to be sure, which is not what a
-man who believes his own arithmetic does.*
+**Private (do not share):** You saw the pattern three days ago, and you told nobody.
 
-*Here is the truth of it: you have spent eleven years producing forecasts that
-nobody acts on, and you have never once been the man whose figures mattered.
-Tonight your sum decides where six people stand at dawn. If you are right you
-will have been right about something at last, and if you are wrong somebody at
-this table dies of it, and you have not decided which of those two you are more
-frightened of.*
+- **What you know:** On Tuesday evening, 8 December, you checked the first three deaths against the fog register. Each person died where the fog was thickest that night. This morning's death at Blackfriars fits too.
+- **What you did:** Nothing. You wrote no report. You told yourself you needed a fourth death to be sure.
+- **What you don't know:** Why the fog kills some people and not others.
+- **Why you keep quiet:** If you had spoken on Tuesday, the man on the bridge might be alive.
+- **Tonight:** In eleven years nobody has ever acted on one of your forecasts. Tonight these people will. If you are wrong, one of them could die. Do you admit how unsure you are?
 
-**Playing Ambrose Peck:** ask for the number before you discuss the theory ·
-write on the map, out loud, and let everyone see the working · you are the only
-person here who can do the sum, so when they rush you, say how long it will
-actually take.
+**Playing Ambrose Peck:** ask for the figures before you discuss the theory ·
+write on the map and say your working out loud · you know fog and wind better than
+anyone here, so when they rush you, say how long the answer will take.
 
 ---
 
@@ -175,40 +167,37 @@ Rooms and a surgery in Bow, a practice of women and children, and the divisional
 fees while Maudely is ill.
 
 **Gear:** a post-mortem case: scalpels, bone saw, specimen jars, a glass slide
-box · **the mortuary report on the fourth body** (`H1-B`), in her own hand,
-unsigned · a sealed jar containing a sample she took from the clerk's lungs on
-Blackfriars Bridge and has not shown anyone · an oilskin cape
+box · **the mortuary report on the fourth body** (`H1-B`), which she
+writes after examining him this morning and leaves unsigned · a sealed jar of
+brown residue she wiped from the dead clerk's mouth on Blackfriars Bridge this
+morning, which she has not shown anyone yet · an oilskin cape
 
-**Signature item:** Her own certificate of registration, folded small in a
-pocketbook, carried for nineteen years. There were fewer than three hundred names
-like hers on the Register when it was issued.
+**Signature item:** Her own certificate of registration as a doctor, dated 1877, folded
+small in a pocketbook. She was one of the first dozen women on the Medical
+Register.
 *(Once per game, unfolding it restores 1 Sanity point.)*
 
-**Key memory:** The second body, the lighterman, in the shed at Wapping, and the
-coroner's officer saying — not unkindly, just arranging the afternoon — *"bronchitis
-will do, doctor, it's a shocking winter."* And her hearing herself say "yes."
+**Key memory:** The second body, the lighterman (a barge man), in the shed at
+Wapping on 23 November. The coroner's officer, not unkindly, just wanting to
+finish for the day: *"Bronchitis will do, doctor, it's a shocking winter."* And
+she heard herself say "yes."
 
-**Key relationship:** **Mr Pargeter**, whose wife was the first. He has written to
-her twice. She has answered neither letter, because the honest answer is that she
-wrote *bronchitis* on his wife's certificate and does not know how to put that in
-a letter. He is in Act One. He will be in the room.
+**Key relationship:** **Mr Pargeter** of Bow, whose wife Mary was the first to die.
+He has written to her twice asking what killed Mary. She has not answered, because
+she wrote *bronchitis* on Mary's certificate and knows it is wrong. She expects to
+meet him today.
 
-**Private (do not share):** *Mary Pargeter, the lighterman, the boy of nine. You
-wrote bronchitis three times and you signed it three times, lawfully, and every
-one of them was wrong, and you knew it was wrong by the second one because the
-lungs were identical.*
+**Private (do not share):** You signed three death certificates that you now know are false.
 
-*You did it because the appointment is a locum's appointment, it ends in February
-when Maudely is well, and a woman who makes trouble for a coroner's officer does
-not get the next one. You have told yourself it was three certificates against a
-career you spent nineteen years building. Tonight there is a fourth, and the
-question is not whether you will sign it — you have already decided that — it is
-whether you are going to say out loud, in front of Pargeter, what you put on his
-wife's.*
+- **What you did:** You wrote *bronchitis* for Mary Pargeter, for the lighterman and for the boy of nine, and signed all three.
+- **What you know:** By the second body you knew *bronchitis* was wrong, because the lungs were the same as the first: coated with a brown residue that is not soot. The boy's were the same again.
+- **Why you did it:** You are only standing in for Dr Maudely, who is ill. The post ends in February, and a woman who makes trouble for the coroner's officer will not be given another.
+- **What you don't know:** What really killed them.
+- **Today:** You will not sign the fourth. Do you tell Mr Pargeter, to his face, that what you wrote about his wife was false?
 
 **Playing Aurelia Shand:** describe the body, precisely, and let the room draw
-the conclusion · you are the senior professional present and you expect to be
-listened to, having spent twenty years not being · when somebody suggests a tidy
+the conclusion · you are the senior professional here, you have been
+talked over for twenty years, and you now expect to be listened to · when somebody suggests a tidy
 explanation, ask them what they would write on the certificate.
 
 ---
@@ -246,41 +235,36 @@ Personal interest: Pilot (Boat) +50, Swim +30, Listen +20, Navigate +15, Climb +
 Highway, a wife and three boys.
 
 **Gear:** truncheon · bull's-eye lantern · handcuffs · a whistle · a Thames
-Division duty revolver, drawn for night work and never fired — **and worth
-nothing at all tonight, which is the point** · the key to the Wapping station
-launch and four men who will crew it if he asks
+Division duty revolver, issued for night work and never fired. **You cannot shoot fog** · the
+key to the Wapping station launch, and four men who will crew it if he asks
 
 **Signature item:** A pocket tide-table interleaved with blank pages, in which he
-has written the date and place of every body he has taken out of the river. There
-are sixty-one entries. The lighterman is number sixty.
+has written the date and place of every body he has taken out of the river. There are sixty-one entries. The lighterman is the last.
 *(Once per game, writing or reading a line in it restores 1 Sanity point.)*
 
-**Key memory:** Wapping Stairs, the twenty-third of November, getting a hand
-under the lighterman's arm and finding him dry. Not wet. In the open street, two
-hundred yards from the water, dry, and drowned. Mull has spent nineteen years
-knowing exactly what a drowned man looks like.
+**Key memory:** Off Wapping Stairs, before dawn on 23 November. The lighterman was
+lying in his own boat, moored, with the oars shipped. Mull got a hand under his
+arm to lift him out and found him dry. His clothes were dry, there was no water in
+the boat, and he looked exactly like a drowned man. Mull has seen sixty others, so
+he knows.
 
-**Key relationship:** **Dr Shand**, who came out to that body at four in the
-morning and told him plainly what she thought, and then wrote something else.
-Mull saw the certificate. He has never mentioned it. He has also never quite
-forgiven it, and he is not sure whether he is entitled to.
+**Key relationship:** **Dr Shand**, who came out to the lighterman at four that
+morning and told Mull it was not a natural death. Then she wrote *bronchitis* on
+the certificate. Mull has seen it. He has never mentioned it to her, and he has not
+forgiven it.
 
-**Private (do not share):** *You can swim, you have pulled sixty-one people out,
-and you have never been frightened of the river for one second of nineteen years.
-What you are frightened of, since the twenty-third of November, is the air.*
+**Private (do not share):** You are afraid of the fog, and nobody knows.
 
-*A man in the open street with no water near him and his lungs full. You have
-stood at the window three nights running watching it come up off the Lea and
-you have had to make yourself go out into it. You have told nobody — not your
-wife, not the inspector — because a Thames Division sergeant who is afraid of fog
-is a Thames Division sergeant on a desk. Tonight you are going out into the
-thickest of it with a lantern that makes it worse, and sometime before dawn
-somebody is going to ask you to lead.*
+- **What happened:** On 23 November you lifted a dead man out of a dry boat. He looked drowned, but he had not been in the water. The river has never frightened you. Since that morning, the fog does.
+- **What you do:** On every foggy night since, you have had to force yourself to go out of the door.
+- **What you don't know:** What killed him.
+- **Why you keep quiet:** A river sergeant who is afraid of fog will be given a desk. You have not told your wife or your inspector.
+- **Tonight:** The fog will be the worst of the winter, and these people will expect you to lead. Do you tell them you are afraid?
 
 **Playing Josiah Mull:** take the front, take the door, take the bow of the boat ·
-state what is lawful and then say what you are going to do anyway · you cannot
-hit this thing and you know it, so spend your weight on the living: get people
-indoors, get people off the street.
+say what the law is, then say what you are going to do anyway · there is nobody to
+hit in a fog, so use your strength to help the living: get people indoors and off
+the street.
 
 ---
 
@@ -314,50 +298,44 @@ Language (English) 80
 **Credit Rating 16 — Average.** A room in Clerkenwell, paid by the column, and a
 standing debt to a man in Fleet Street who buys him dinner on account.
 
-**Gear:** notebook, pencils, and a **folder of his own clippings on all four
-deaths** — the only place in London where the four appear together in print ·
-a press card that means nothing · a quarter-plate camera he cannot afford plates
+**Gear:** notebook, pencils, and a **folder on all four deaths**: his own clippings on the
+first three, and this morning's notes on the fourth. No newspaper has yet
+connected them ·
+a press card that opens no doors · a quarter-plate camera he cannot afford plates
 for · a cheap dark lantern
 
-**Signature item:** The galley proof of his first printed piece, Bow, the
-fifteenth of November — *A WOMAN DEAD IN THE FOG* — eleven lines, spiked to four,
-and the four lines left out were the ones that said she was the first.
-*(Once per game, reading the spiked lines restores 1 Sanity point.)*
+**Signature item:** The printer's proof of his piece on Mary Pargeter, dated Monday 16
+November: *A WOMAN DEAD IN THE FOG*. He wrote eleven lines and his editor cut four.
+The four cut lines said that no doctor could explain her death.
+*(Once per game, reading the four cut lines restores 1 Sanity point.)*
 
-**Key memory:** Standing in the Pargeters' kitchen in Bow four weeks ago, taking
-notes on a dead woman, being given tea by her husband, and hearing himself ask
-whether she had been troubled with her chest — because that was the sentence that
-would get the piece printed.
+**Key memory:** The Pargeters' kitchen in Bow, 14 November, the day Mary Pargeter
+died. Her husband gave him tea. Crale asked whether she had been troubled with her
+chest, because a bad chest would get the piece printed. She had not been. He wrote
+it anyway.
 
-**Key relationship:** **Mr Pargeter**, who trusts him, writes to him, keeps the
-clippings in a drawer, and believes — because Crale let him believe it — that
-*The Star* is pursuing this. *The Star* is not pursuing this. Crale is pursuing
-this, on his own time, and Pargeter's trust is the thing he has been spending.
+**Key relationship:** **Mr Pargeter**, Mary's husband, who trusts him, writes to him
+and keeps his clippings in a drawer. Pargeter believes *The Star* is investigating
+the deaths. It is not. Crale is doing it alone, in his own time, and has let
+Pargeter go on believing it.
 
-**Private (do not share):** *You have the four of them in a folder, and you can
-say all four names without looking: Mary Pargeter, Samuel Adey, Thomas Wicks who
-was nine, Mr Coyne on Blackfriars Bridge. Nobody else in London can. You have
-made the four of them into one story, which is the best piece of work you have
-ever done.*
+**Private (do not share):** You lied to a widower, and you printed something false about his wife.
 
-*And you got there by letting a widower think a newspaper cared, and by writing
-"troubled with her chest" about a woman who was not, to get eleven lines in. You
-know exactly what this story is worth now. You also know that the version that
-sells is the one where a mill-owner killed four people for money, which is not
-true, and you will be the one who decides whether to print it anyway. You have
-not told anyone that you are the only reason Pargeter still hopes.*
+- **What you know:** All four names. Mary Pargeter, in Bow. Samuel Adey, the lighterman, at Wapping. Thomas Wicks, aged nine, in Limehouse. Mr Coyne, the clerk on Blackfriars Bridge; the constable there told you his name this morning.
+- **What you did:** You wrote that Mary Pargeter was "troubled with her chest". She was not. You wrote it to get your piece printed.
+- **What you hide:** You told Mr Pargeter that *The Star* cares about his wife. It does not. Only you do.
+- **What you don't know:** What killed the four, or whether anybody is to blame.
+- **Tonight:** This is the best story you have ever had. A version with a villain in it will sell, true or not. Do you print what sells, or what happened?
 
-**Playing Wilfred Crale:** use the names — never "the fourth body", always
-"Coyne" · get in: windows, back areas, the mortuary yard, anywhere not locked ·
-you are warmest to the people you are using, and you know it; let the table see
-you notice.
+**Playing Wilfred Crale:** use the names: never "the fourth body", always "Mr
+Coyne" · get into places: windows, back yards, anywhere not locked · you are
+kindest to the people you are using, and you know it. Let the table see that.
 
 ---
 
 ## 5. MISS VERITY NUNN — Works chemist, Thames Aniline Company, Silvertown · 35
 
-*Four years trying to reproduce a process that killed two men, and she is good at
-it.*
+*Two men died at a chemical works three years ago, and she has wanted to know how ever since.*
 
 | | | | |
 |---|---|---|---|
@@ -392,47 +370,41 @@ firm that knows it.
 
 **Gear:** a field case: reagent bottles, litmus, a spirit lamp, test tubes in a
 roll · a respirator of her own making — wet flannel and charcoal in a wire frame,
-which works, somewhat · her four-year notebook on the 1893 Lea run, eleven
-attempts, all failed · leather gloves burned through at the left thumb
+which works, somewhat · her notebook of three years' attempts to repeat the 1893
+Hollis & Son experiment: eleven attempts, all failed · leather gloves burned through at the left thumb
 
-**Signature item:** A sealed glass ampoule of the nearest she has come — attempt
-nine, 1895, which went the wrong colour and took the skin off her thumb. She
-carries it because it is the only physical evidence that she was close.
+**Signature item:** A sealed glass ampoule from attempt nine, in 1895, the nearest she
+has come. It went the wrong colour and burned the skin off her left thumb. She
+carries it because it proves she was close.
 *(Once per game, holding it up to a light restores 1 Sanity point.)*
 
-**Key memory:** November 1893, standing on the Lea towpath at six in the morning
-with half of Silvertown, watching the sheds at Hollis & Son with the gates shut
-and a smell on the air that she has never been able to put a name to, and
-thinking — before she thought anything about the two dead men — *what was that?*
+**Key memory:** Six in the morning, 4 November 1893, on the towpath of the River
+Lea, in a crowd outside the shut gates of Hollis & Son. Two men had died inside in
+the night. There was a smell in the air that she, a chemist, could not name. Her
+first thought was not for the two men. It was: *what was that?*
 
-**Key relationship:** **Benjamin Hollis**, whom she has written to nine times in
-four years. He has replied twice, both times in two courteous lines declining to
-discuss the 1893 process. She has both letters. She can recognise his hand. She
-will recognise it on the process sheet (`H2-C`) at sight.
+**Key relationship:** **Benjamin Hollis** of Hollis & Son, the coal-tar works on the
+River Lea. She has written to him nine times in three years about the 1893
+experiment. He has replied twice, two polite lines each time, refusing to discuss
+it. She has both letters and knows his handwriting at sight.
 
-**Private (do not share):** *You have wanted that process sheet for four years.
-Not the reagent — the process. The thing that came off those retorts in November
-1893 has never been made again by anybody, and you are the only chemist in London
-who has spent four years trying, and you are perhaps two experiments away.*
+**Private (do not share):** You want the secret of the 1893 experiment for yourself.
 
-*So understand what you are walking into tonight. There will be a moment when
-Benjamin Hollis offers a deal — his reagent, his silence, his works kept open —
-and the thing he can put on the table that nobody else at this table wants is the
-method. You have not told them you want it. You have not told them that part of
-you has been hoping, since Tuesday, that this ends with the works still standing
-and the papers in your hands.*
+- **What you know:** In November 1893 Hollis & Son tried a new process. It made something no chemist has ever made before or since, and two men died. You have spent three years trying to repeat it. You think you are about two attempts away.
+- **What you want:** Benjamin Hollis's written method, so that you can finish the work.
+- **What you don't know:** What the process made, or whether it has anything to do with these four deaths.
+- **Why you keep quiet:** The others will not trust a chemist who wants to make it again.
+- **Tonight:** If Hollis offers you the method, what will you give him for it, and will you tell the others?
 
 **Playing Verity Nunn:** ask what was in it before you ask who did it · say the
-dangerous thing plainly, with the quantities · you are used to being the cleverest
-person in a room where your name is not on the patent, so take credit out loud
-when you are right.
+dangerous thing plainly, with the quantities · your name is never the one on the patent, so when you are right, take
+the credit out loud.
 
 ---
 
 ## 6. MR TOBIAS LARKE — Cabman, badge 4,112 · 41
 
-*In a particular, the horse goes at a walk and a man goes at the bridle. Tonight
-he is the man.*
+*In a London particular, the thickest fog there is, a man must walk and lead the horse. Tonight he is that man.*
 
 | | | | |
 |---|---|---|---|
@@ -465,53 +437,44 @@ children, and a four-wheeler and a horse he is buying off the yard at eighteen
 shillings a week.
 
 **Gear:** **a four-wheeled growler and a sixteen-year-old mare called Dorcas** —
-the party's base, map table and only way across London tonight · two side lamps
+the party's base, map table and way across London tonight · two side lamps
 and a hand lantern · a nosebag and a horse-cloth · a knee-rug · a loaded
-handle-end whip he has used twice in twenty years, both times on men
+handle-end whip he has used only twice, both times on men
 
-**Signature item:** His licence plate, number 4,112, which by law he must wear
-and which he has worn for nineteen years. It is the only thing he owns with his
-number on it instead of his name, and he is proud of it in a way he cannot
-explain.
-*(Once per game, thumbing the plate restores 1 Sanity point.)*
+**Signature item:** His cabman's badge, number 4,112, which he must wear by law. He has
+worn it since he was twenty-two and he is proud of it.
+*(Once per game, rubbing the badge with his thumb restores 1 Sanity point.)*
 
-**Key memory:** The eleventh of December, taking a fare from Ludgate Hill to
-Blackfriars, a quiet man with a music case, setting him down on the bridge
-because the horse would not go another yard in it — and reading the name Coyne in
-the paper two days later.
+**Key memory:** About one o'clock this morning, Friday 11 December. He took a fare
+from Ludgate Hill, a quiet man with a music case who wanted to cross Blackfriars
+Bridge. The horse stopped at the north end and would not go on, so he set the man
+down there. This morning the same man is lying dead on the same spot.
 
-**Key relationship:** **Dorcas**, the mare, who will not go into thick air and
-whose refusal has saved his neck four times in nineteen years. He trusts her
-judgement over his own, has said so to other cabmen, and is right.
+**Key relationship:** **Dorcas**, his mare, who sometimes stops dead in thick fog and will
+not go on. Stopping has saved his neck four times in the ten years he has driven her. He trusts her judgement over his own.
 
-**Private (do not share):** *You set Coyne down on that bridge. He paid you one
-and six and said thank you and you turned the cab and went home, and he was dead
-inside the hour. You have not told anyone — not your wife, not the yard, not the
-police — because a cabman who sets a fare down short of his destination in a
-particular is a cabman who gets his licence looked at.*
+**Private (do not share):** The dead man on the bridge was your passenger last night, and nobody else knows.
 
-*You have been out every night since, in it, on purpose, which you have not
-explained to yourself. Tonight the mare is going to stop. She always does, and
-she is always right, and the whole of this night is going to come down to a moment
-when five educated people tell you to drive on and the horse says no. You already
-know whose side you are on. What you do not know is whether you will say it out
-loud to a doctor and a police sergeant.*
+- **What you did:** At about one this morning Dorcas stopped at the north end of Blackfriars Bridge. You set him down there, short of where he was going. He paid you one and six and said thank you. You turned the cab and went home to Kennington by Waterloo Bridge. He was found dead at about six.
+- **What you don't know:** What killed him. You saw and heard nothing.
+- **Why you keep quiet:** A cabman who leaves a passenger short of his destination in a fog can lose his licence. You have not told your wife, the yard or the police.
+- **Tonight:** Do you tell the others he was your passenger? And when Dorcas stops and they tell you to drive on, do you say no to a doctor and a police sergeant?
 
 **Playing Tobias Larke:** talk to the horse before you answer the passengers ·
-give distances in minutes and fares, not in streets · you are the only one here
-who is paid by the hour and the only one who will say "no further" — so when you
-say it, mean it, and let them argue.
+give
+distances in minutes and fares, not in streets · when the horse stops, say "no
+further", mean it, and let them argue.
 
 ---
 
 ## Party seams (GM reference)
 
-- **Peck ↔ the register.** `H2-A` is signed out in his name and due back at six.
-  Put the duty clerk in his way in Act One and make the party's single most
-  important document a thing Peck has to choose to steal.
+- **Peck ↔ the register.** `H2-A` is in his satchel, signed out in his name and due
+  back at six this evening. Put the duty clerk in his way in Act One and make Peck
+  choose: copy it, talk him round, or keep it.
 - **Shand ↔ Pargeter ↔ Crale.** The best scene in Act One is all three of them in
-  one kitchen in Bow: the doctor who wrote *bronchitis*, the reporter who wrote
-  *troubled with her chest*, and the man who believed both of them. Neither
+  one kitchen in Bow: the doctor who wrote *bronchitis*, the reporter who wrote *troubled with her chest*, and the
+  husband who trusted both of them. Neither
   player knows the other's Private box. Let it land.
 - **Mull ↔ the fog.** He is the party's muscle and the party's authority, and he
   is privately terrified of the medium the whole scenario takes place in. The
@@ -521,8 +484,7 @@ say it, mean it, and let them argue.
   name. Act Two's works track should open with Hollis recognising her before she
   introduces herself, and Act Three's deal should be offered *to her*, because
   she is the one person at the table who wants something he has.
-- **Nunn ↔ Edward Hollis.** She has been doing properly, for four years, what he
-  has been doing carelessly for four months. Put them in the same room and let
+- **Nunn ↔ Edward Hollis.** She has been doing properly, for three years, what he has been doing carelessly since September. Put them in the same room at the reunion and let
   her take him apart.
 - **Larke ↔ the mare.** Dorcas is the scenario's best instrument: she refuses
   thick air. The GM can use her as a detector, a brake and an argument, and she
@@ -535,15 +497,15 @@ say it, mean it, and let them argue.
 - **Act One — Four Deaths (brisk, four districts).** Do not split; the act is a
   convoy and Larke's growler is the room. Rotate the lead: Crale at the
   Pargeters', Shand at the mortuary, Peck at Victoria Street, Mull at Wapping,
-  Larke on Blackfriars Bridge saying "I set him down just here."
+  Larke on Blackfriars Bridge deciding whether to say "I set him down just here."
 - **Act Two — The Running Night (the outline's 3 + 2, run as 3 + 3 at six).**
-  **Works track: Nunn + Shand + Crale** — Hollis, Edward, the process, the
+  **Works track: Nunn + Shand + Crale** — Benjamin Hollis, the process, the
   reagent, and a reporter to notice what is being hidden. **River-and-air track:
-  Peck + Mull + Larke** — the Met readings, the stacks' plume, the night's
-  movement, and the two men who can actually move through it.
+  Peck + Mull + Larke** — the Met readings, the stacks' plume, Edward Hollis at
+  the wharf with the firing schedule, and the two men who can actually move through the fog.
   *Neither half can do the Act Three sum alone,* which is the point: the works
-  track brings back the firing schedule, the river track brings back the wind and
-  the readings, and the sum needs both.
+  track brings back the rule and the reagent, the river track brings back the wind, the
+  readings and the firing schedule, and the sum needs both.
 - **Act Three — First Light.** Never split. One place, whichever place their
   arithmetic named.
 - **At five, Act Two is 3 + 2.** At four it is **2 + 2** — Nunn + Shand on the
@@ -564,10 +526,9 @@ is honoured.
   provides a hired growler and a silent driver. **Keep Dorcas's refusal** as a
   GM-run beat — the hired horse stops too — because that beat is worth more than
   the sheet it came on.
-- **At four, drop Crale (5) as well**, exactly as the outline says. *What it
+- **At four, drop Crale (4) as well**, exactly as the outline says. *What it
   costs:* the four dead as people, and the Pargeter scene's warmth. *Recovery:*
-  fold the clippings onto Mull — a Thames Division sergeant has the station's
-  copies of all four inquests, and Pargeter has written to *him* as well. Shand's
+  fold the clippings onto Mull — a Thames Division sergeant has the station's papers on the first three deaths, and Pargeter has written to *him* as well. Shand's
   Private box already carries the Pargeter weight, so Act One loses a voice but
   not a thread.
 - **Nothing essential lives on one sheet.** The pattern (four deaths against the
@@ -580,11 +541,11 @@ is honoured.
   and will hand it over as part of a deal**, so the chemist is a shortcut, never a
   gate. The Act Three sum has the outline's stated fallback: if the table is stuck
   at 2:40, Benjamin tells them.
-- **A walk-up seventh.** Do not add a sheet — the growler seats six and a driver.
+- **A walk-up seventh.** Do not add a sheet — the growler takes four inside and two on the box, with the driver walking at the horse's head.
   Seat a latecomer as a second *Star* man or a constable of Mull's and hand them
   Larke's or Crale's sheet if a booked player has not appeared by ten past.
-- **Essence lines for Slot Zero**, in pitch order — this is a 9am game and the
-  outline says pitch in one sentence and open on a body, so pitch fast: Shand,
+- **Essence lines for Slot Zero**, in pitch order — one sentence
+  each, then open on the body, so pitch fast: Shand,
   Mull, Crale, Nunn, Peck, Larke. Six lines, forty seconds, deal, body.
 
 ---

@@ -1,6 +1,6 @@
 # Slot 12 · Sat 30 Jan, evening — CLOSING WEEKEND
 
-*Camp Loon Point shuts for good on Monday. Eight of you stayed for one more night.*
+*Camp Loon Point shuts for good on Monday. Some of you stayed for one more night.*
 
 **System:** Call of Cthulhu 7e — **modern rules, set September 1986** ·
 **4–6 players** · 4-hour slot (3h30 budget, 3h20 planned — 15·60·70·40·15, the

@@ -50,8 +50,8 @@ sheet, held for a walk-up.**
 
 | Dropped | What stops being free |
 |---|---|
-| **Lynton** | Nothing in this case. His lane was the *Princes Bride* trial |
-| **Henry Poter** (not dealt below seven) | **Ending 4's first named route.** Without him it depends on **the teaching** — Garratt asks once in Act Two and *any* agent may answer — and clue 17's third route is Agnes |
+| **Lynton** | The free reading of Anne's grave, if the Agents open it. Anyone else rolls Intellectuall |
+| **Henry Poter** (not dealt below seven) | **Ending 4's first named route.** Without him it depends on **the teaching** — Garratt asks once in Act Two and *any* agent may answer — and clue 17's other route is Agnes Fairweather, if she is dealt |
 | **Meg Alder** | Clue 7, the hinge, becomes an Intellectuall roll instead of automatic. **A Falter still delivers it**, so it cannot be lost |
 | **Robert Graves** | Clues 5 and 11 become Intellectuall rolls instead of free |
 
@@ -67,19 +67,19 @@ Read the tagline aloud in Slot Zero. The seam is private.
 
 | Agent | Slot Zero tagline (speak this) | Seam in THE FAVOUR |
 |---|---|---|
-| **Robert Graves**, scribe | "The forger who knows exactly how evidence is made." | **The 1581 deposition** — `H2-B`. He recognises the workmanship at a glance and needs no roll for clues 5 or 11. The man who made Anne's evidence did his job, and Graves can say how long it took |
-| **Margaret "Meg" Alder**, miller's widow | "The widow who knows what grief makes people do." | **Judith Ollerenshaw**, and clue 7 — the scenario's hinge. Widow to widow, no roll. Judith was nine years old and has waited forty-six years for somebody to ask her properly |
-| **Agnes Fairweather**, herbalist | "The herbalist they almost hanged, sent to save another." | **What would have saved Anne.** She stood in a cell like that one. The second named route to clue 17, and the one that costs her something to give |
-| **Eleanor "Nell" Hawthorn**, unperson | "The unperson who can get into anywhere. Including a church cell." | **The cell Anne was held in**, which is still there, and the lock on the register chest. She can tell the table what six days in it is like without being asked |
-| **Father Ambrose Whitlock**, parish priest | "The priest who knows how faith curdles." | **Reverend Bartholomew Rye** — priest to priest, and Rye wants to have been somewhere else in 1581. The route into scene 6 that does not require breaking him |
-| **Thomas Lynton**, barber-surgeon | "The surgeon who can tell despair from devilry." | **The exhumation.** He is the one who can say what the grave does and does not prove, and the one who can say it gently. *(Step Unravelling once here — see GM Essentials.)* |
-| **Henry Poter**, harbour porter | "The dockhand who stole the wrong book — and learned the old rules." | **The old courtesies**, two of which are on his insert. The first named route to clue 17 and the reason Ending 4 is possible at all. **Seventh sheet; held for a walk-up** |
+| **Robert Graves**, scribe | "The forger who knows exactly how evidence is made." | **The 1581 deposition** — `H2-B`. He sees at once that it is false. No roll for clues 5 or 11. He can say how it was done and how long it took. He does not know who wrote it |
+| **Margaret "Meg" Alder**, miller's widow | "The widow who knows what grief makes people do." | **Judith Ollerenshaw**, and clue 7 — the scenario's hinge. Widow to widow, no roll. Judith was thirty-eight and stood near the ladder. She has waited six years for somebody to ask her what she saw |
+| **Agnes Fairweather**, herbalist | "The herbalist they almost hanged, sent to save another." | **What would have saved Anne.** Agnes was once held in a cell like Anne's, condemned as a witch. She lived because somebody the crowd could not ignore spoke up for her. Nobody spoke for Anne. Agnes also knows two of the old courtesies, and they are on her sheet: never give your true name, and every bargain must cost you something real. The second named route to clue 17 |
+| **Eleanor "Nell" Hawthorn**, unperson | "The unperson who can get into anywhere. Including a church cell." | **The cell Anne was held in**, beside the church, for six days, and the lock on the register chest. Nell has been locked in cells like it and can say what six days would be like |
+| **Father Ambrose Whitlock**, parish priest | "The priest who knows how faith curdles." | **Reverend Bartholomew Rye.** Rye signed the false deposition as a witness and wishes he had not. He will tell another priest what he would not tell anyone else. This opens scene 6 without threats |
+| **Thomas Lynton**, barber-surgeon | "The surgeon who can tell despair from devilry." | **Anne's grave**, if the Agents open it. He can say, gently, how she died and how she was buried. The body cannot show whether she was guilty. *(Step Unravelling once here — see GM Essentials.)* |
+| **Henry Poter**, harbour porter | "The dockhand who stole the wrong book — and learned the old rules." | **The old courtesies.** The Druids taught him two, and they are on his sheet: never say thank you, and never take a gift without giving something real in return. The first named route to clue 17, and to Ending 4. **Seventh sheet; held for a walk-up** |
 
 ---
 
 ## Sanction rhyme — keyed to *this* cast
 
-Each agent was condemned for something tonight's cast is living. Key each
+Each agent was condemned, or nearly condemned, for something tonight's cast is living. Key each
 Epilogue vignette to its rhyme:
 
 - **Graves / Garratt** — *evidence-makers.* The central pairing of the
@@ -87,7 +87,8 @@ Epilogue vignette to its rhyme:
 - **Meg / Judith** — women who have been waiting to be asked.
 - **Agnes / Anne Suddaby** — the accused who had nobody.
 - **Nell / Anne in the cell** — people held where nobody looked.
-- **Whitlock / Rye** — priests who signed something.
+- **Whitlock / Rye** — priests with a secret in the church. Whitlock's was a
+  forbidden book. Rye's is a false paper he signed.
 - **Lynton / the grave** — bodies read too late.
 - **Henry / the workings** — those who touched the old things and were not
   destroyed by it.

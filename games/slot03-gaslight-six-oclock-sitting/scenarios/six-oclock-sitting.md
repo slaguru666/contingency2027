@@ -57,7 +57,7 @@ applied 2026-11-03. **Still needs desk passes 2 and 3.**
 - **Event:** Contingency 2027 — Wednesday 27 January, Slot 3, evening,
   Searles Leisure Resort, Hunstanton. The last game of the convention's first
   day.
-- **System:** Call of Cthulhu 7e — Cthulhu by Gaslight, **November 1894**
+- **System:** Call of Cthulhu 7e — Cthulhu by Gaslight, **Wednesday 14 November 1894**
 - **Setting:** A first-floor drawing room in Pimlico, London. One room, one
   evening, and fictional time running almost in step with the table's.
 - **Tone:** Shabby, warm, humane, and then very quiet. A competent fraud
@@ -91,7 +91,7 @@ applied 2026-11-03. **Still needs desk passes 2 and 3.**
    idea.
 4. **No monster, no violence, no roll that ends it.** The climax is four
    people deciding what to do about two frightened strangers.
-5. **Cheap on purpose.** Three handouts, no art budget required, no set-piece
+5. **Cheap on purpose.** Four handouts, no art budget required, no set-piece
    page. It is the Wednesday evening game at the end of a three-slot day and
    the slate needs one that costs almost nothing to build and almost nothing
    to run.
@@ -127,7 +127,7 @@ hesitates, keep the lights up. The scenario does not depend on it.
 | — | — | *break, 10 min* | Ends as the lamps go down |
 | 1:15–2:30 | 6:00–8:10 pm | **Act Two — The Sitting** | Tricks caught and *named on the ledger*; three true details delivered; Rée's question asked at 8:03 |
 | 2:30–2:45 | — | *cushion* | Act Two's overrun lives here, and nowhere else |
-| 2:45–3:15 | 8:30 pm | **Act Three — After** | The decision made out loud, in front of both Veale and Rée |
+| 2:45–3:15 | from 8:10 pm | **Act Three — After** | The decision made out loud, in front of both Veale and Rée |
 | 3:15–3:30 | — | Epilogue | Per-PC vignettes; what the Society published; what was on the plates |
 
 **Planned content is 3:15 against a 3:30 budget — 15 · 60 · 75 · 30 · 15 — and
@@ -159,10 +159,12 @@ would end the arrangement.
 
 **The source is a sitter.** **Mr Edmund Rée**, 58, lost his son Arthur at Abu
 Klea in January 1885 — twenty-one years old, and the body never came home.
-Edmund had got the boy his commission through a friend at the Horse Guards, to
-make a man of him, and against the boy's own wish. They parted badly. Since his
-wife died in 1892, Edmund has attended **forty-one sittings** with nine
-different mediums, always asking the same question, always in the same words,
+Edmund had got the boy
+a place in the ranks of a regiment through a friend at the Horse Guards, to make a
+man of him, and against the boy's own wish. (He was a trooper, not an officer, which
+is why he had a regimental number.) They parted badly. Since his
+wife died in 1892, Edmund has attended **forty-one sittings**: twenty-one with
+nine other mediums, then twenty with Mrs Veale since May. He is always asking the same question, always in the same words,
 always at the same hour. He has, by sheer unvarying repetition, worn a groove.
 He has made a place for something to sit, and something has.
 
@@ -197,14 +199,14 @@ says something else.
 
 | When | What |
 |---|---|
-| Nov 1884 | Edmund secures Arthur's commission. They quarrel. Arthur sails. |
+| Aug 1884 | Edmund gets Arthur a place in the ranks. They quarrel. Arthur sails. |
 | 17 Jan 1885 | Arthur Rée killed at Abu Klea. He had written a letter home the night before and had not posted it. |
 | Apr 1885 | The letter returns to Pimlico with his effects. **Edmund reads it once** and has never shown it to a living soul. |
 | 1892 | Mrs Rée dies. Edmund attends his first sitting six weeks later. |
-| May 1894 | Mrs Veale's act begins producing true details. Sitting twenty-two. |
-| Sep 1894 | Hobbs tries to quit and is talked round. |
+| May 1894 | Mrs Veale's act begins producing true details. It is Rée's first sitting with her, and his twenty-second in all. |
+| Sep 1894 | Hobbs tries to quit for the second time and is talked round. |
 | Nov 1894 | Dr Pyne of the Society receives two complaints and commissions an exposure. |
-| **Tonight** | Sitting forty-two. **Play begins at five o'clock.** |
+| **Tonight, Wed 14 Nov 1894** | Sitting forty-two, his twenty-first here. **Play begins at five o'clock.** |
 
 ### Revelations (GM checklist — tick them off)
 
@@ -217,10 +219,11 @@ says something else.
    thinks they are Hobbs's research.
 6. **Hobbs thinks they are hers, and he is frightened of her.** Either of them
    alone looks like a liar; the two of them together prove neither is doing it.
-7. Mr Rée has attended forty-one sittings with nine mediums.
+7. Mr Rée has attended forty-one sittings: twenty-one with nine other mediums, then
+   twenty here since May.
 8. He asks the same question, in the same words, at the same hour.
-9. The true details are all drawn from *Rée's* life and losses — never from any
-   other sitter's, and never from the investigators' until tonight.
+9. The true details are all drawn from *Rée's* life and losses — never
+   from any other sitter's, and never from the investigators' until tonight.
 10. One true detail quotes a document only Edmund Rée has ever read.
 11. The phenomenon has only ever spoken through a medium **Rée was sitting
     with**. It follows him, not her.
@@ -242,9 +245,9 @@ from the table-rap. Mrs Veale will not be difficult.
 
 And she isn't. By seven o'clock you have the cabinet, the thread, the
 confederate and the whole shabby machine. What you do not have is an
-explanation for how a woman who has never left Pimlico knew the regimental
-number, or the name of the dog, or exactly what was in the last letter — which
-was never posted, and which only one man in this room has ever read.
+explanation for how a woman who has never left Pimlico knew a dead
+soldier's regimental number, or that his last letter had a second page. The letter
+was never posted, and only one man in this room has ever read it.
 
 He is sitting opposite you. He has been to forty-one of these in two years. He
 is perfectly ordinary, perfectly polite, and at three minutes past eight he is
@@ -260,7 +263,7 @@ delay it, because her sitters have paid.
 
 | Clock | Fiction | What happens |
 |---|---|---|
-| 0:45 | 5:30 | The other sitters arrive together: Rée, Miss Carrow, and two who do not matter. Tea. This is the only chance to interview them unhurried |
+| 0:45 | 5:30 | The other sitters arrive together: Rée, Miss Carrow, and two who do not matter. Tea. (If Miss Carrow is a PC she came at five with the investigators.) This is the only chance to interview them unhurried |
 | 1:10 | 5:55 | Mrs Veale asks everyone to take a seat, whether the search is finished or not |
 | 1:15 | 6:00 | **The lamps go down.** Act Two begins on the hour and will not wait |
 | 1:38 | 6:40 | Hobbs, under the floor, is cramped and getting careless. Every trick from here is one step easier to catch |
@@ -281,7 +284,7 @@ noticing she is rescuing the pacing.
 | `H1-A` | **The Society's standard exposure checklist** — doubles as the players' list of what to look for, and as the Trick Ledger scoresheet | Act One, with the brief |
 | `H1-B` | **Dr Pyne's letter of instruction.** The brief. Its last line is the trap: *"A clean exposure by Friday, if you please — the Society has no interest in the sitters."* | Introduction |
 | `H2-A` | **The shorthand writer's transcript form**, filled in live at the table | Act Two |
-| `H3-A` | **Arthur Rée's unsent letter**, 16 January 1885 | Act Three only — see below |
+| `H3-A` | **Arthur Rée's unsent letter**, second page, 16 January 1885 | Act Three only — see below |
 
 ---
 
@@ -311,7 +314,8 @@ noticing she is rescuing the pacing.
   have a checklist (`H1-A`) and the Society's authority to search the room.
 - Mrs Veale has agreed to the examination because refusing looks worse. She is
   being a good sport about it, which is unsettling.
-- Tonight's sitting is at six. There will be four other sitters.
+- Tonight's sitting is at six. There will be four other sitters (three if Miss
+  Carrow is a player character).
 - **The brief's last line matters:** *the Society has no interest in the
   sitters.* Read it aloud. It will be wrong by half past eight.
 
@@ -342,7 +346,7 @@ more than they meant to.
 ### The room
 
 A first-floor drawing room, eighteen feet by fourteen. A round table with a
-baize cloth. Eight chairs. A **cabinet** in the corner — a curtained closet
+baize cloth and a chair for everyone (she has borrowed some from downstairs). A **cabinet** in the corner — a curtained closet
 on castors, the standard apparatus. A red glass lamp on a bracket. A
 harmonium. A fire. Two windows, curtained and shuttered. A worn patch of
 carpet by the cabinet, and under the carpet a section of floorboard that lifts.
@@ -357,7 +361,8 @@ enough; she has been waiting years for someone to make her stop]`. She will
 true details, she says Hobbs has been doing better research, and she says it
 with relief, and she is lying to herself in front of them.
 
-**Hobbs, 31** — *wants out.* Under the floor from 5:45. Cramped, sweating,
+**Hobbs, 31** — *wants out.* Under the floor from 5:45, lying on a
+platform above the false ceiling of the room below; he climbs in from there. Cramped, sweating,
 and will talk to anyone who finds him. **The fastest route to Revelation 6:**
 he thinks Mrs Veale has gone genuine and it has been frightening him for six
 months. He has tried to quit twice.
@@ -370,7 +375,9 @@ in the room for the whole of Act One.** If a player asks why he comes, he says
 
 **Miss Carrow, 60s** — *wants it all to be true.* The believer. Useful as a
 witness, as a conscience, and as the person who says the unsayable thing in Act
-Three. *(A PC at five players.)*
+Three. *(A PC at five players. The PC has never sat
+with Mrs Veale before tonight. When she is a PC, give every line this file scripts
+for Miss Carrow, in all three acts, to Mr Tasker's sister.)*
 
 **Dr Pyne, Society secretary** — *wants a publishable exposure by Friday.* Not
 present. `H1-B` is his entire appearance.
@@ -390,9 +397,9 @@ sitter.
 | 4 | The lifting floorboard under the worn carpet | Floor by the cabinet | **Automatic** if anyone rolls back the carpet; `[CoC: Spot Hidden]` otherwise | There is a confederate | Essential |
 | 5 | A gas tap spur serving the room from below | Under the floor | `[CoC: Mechanical Repair or Spot Hidden]` | The lamp can be dimmed and raised from beneath | Essential |
 | 6 | Hobbs himself | Under the floor, from 5:45 | **Automatic** if the board is lifted after 5:45 | Revelations 2, 3 and — if interviewed — 6 | Essential |
-| 7 | Mrs Veale's ledger of sitters, and the fees | Writing desk | `[CoC: Accounting or Library Use]` | **Rée has paid for forty-one sittings.** Nine other mediums are named in her notes as competitors he has used | Essential |
+| 7 | Mrs Veale's ledger of sitters, and the fees | Writing desk | `[CoC: Accounting or Library Use]` | **Rée has paid for twenty sittings here since May. Her notes add twenty-one more with nine other mediums, all named: forty-one in all** | Essential |
 | 8 | Her own notes on Rée: *"knows his business, no trouble, asks the one thing"* | The same ledger | `[CoC: Spot Hidden — hard success]`, or automatic if clue 7 is read closely | She finds him restful. She has no idea | Optional |
-| 9 | Rée's unvarying hour: he arrives at 5:30 and leaves at 8:40, every time | Interviewing him, Miss Carrow, or the ledger | **Automatic** from any of three sources | The groove. The repetition is the mechanism | Essential |
+| 9 | Rée's unvarying hour: he arrives at 5:30, asks his question at 8:03 and leaves at 8:40, every time | Interviewing him, Miss Carrow (or Mr Tasker's sister), or the ledger | **Automatic** from any of three sources | The groove. The repetition is the mechanism | Essential |
 | 10 | Miss Carrow has heard Mrs Veale "come true" and thinks it is wonderful | Interviewing Miss Carrow | **Automatic** — she volunteers it in her first thirty seconds | Six months ago something changed, and a witness dates it | Essential |
 
 **Fallbacks:**
@@ -492,9 +499,9 @@ not happen. Say so. The absence is better than the effect.
 **These are the three things that must happen, and here is when.** Detail one
 **~1:45**, detail two **~2:07**, detail three **~2:20**, Rée's question
 **~2:25**, lamps up **2:30**. The fiction times below are the clock in the
-room; the session figures are the ones to run by. **If you are at 2:10 with
-only one detail delivered, merge two and three** — cut 2 in the Pacing Note
-tells you how — and do not drop detail three to save detail two.
+room; the session figures are the ones to run by. **If you are at 2:07 and detail one has not landed, merge one
+and two** (cut 2 in the Pacing Note tells you how). Do not drop detail three to save
+detail two.
 
 They arrive **inside her ordinary patter**, in her
 ordinary voice, with no effect attached and no theatre around them — that is
@@ -533,21 +540,24 @@ feel him go rigid. **Sanity 1/1D2** for every investigator who understands what
 has just been said.
 
 Rée asks, for the first time in forty-two sittings, a second question:
-*"Which second page?"* And the medium's patter rolls straight past it, because
+*"What about the second page?"* And the medium's patter rolls straight past it, because
 **the thing answering is not having a conversation. It is practising.**
 
 ---
 
 **THE FLASH — prompted, never scheduled.** *(session ~2:10, between details two
-and three)* The photographer's magnesium flash is the one piece of hard theatre
+and three. Skip it if nobody is playing the photographer.)* The photographer's magnesium flash is the one piece of hard theatre
 in a dark room, and the scenario does not fire it for him. **Put the choice in
-front of him once, in Miss Carrow's voice, and then leave it alone:**
+front of him once, in the voice of Mr Tasker's sister (with six players Miss Carrow is
+a PC), and then leave it alone:**
 
 > *"Are you going to use the thing, young man? Only I should like to be looking
 > the right way."*
 
 He may fire it, refuse it, or save it for Act Three. All three are good. If he
-fires it, describe the flash and the after-image and **nothing on the plate** —
+fires it, the trance breaks. Mrs Veale needs a few minutes, then insists on going on,
+because her sitters have paid, and detail three still comes. Describe the flash and
+the after-image and **nothing on the plate** —
 what it caught is not known until the Epilogue, and that is the point.
 
 ---
@@ -558,8 +568,8 @@ what it caught is not known until the Epilogue, and that is the point.
 [`../characters/six-oclock-sitting-pregens.md`](../characters/six-oclock-sitting-pregens.md)
 to the private-grief table at its head, pick **one** player character — by
 preference the most sceptical player at the table, not the most invested — and
-have the medium name **their** particular. The named date. The kept object. The
-thing not said at a bedside. Whatever the sheet carries.
+have the medium name **their** particular. Use the words
+in the table's last column. Say nothing that is not on that player's sheet.
 
 Deliver it exactly as the first two: flat, mid-patter, no theatre, and then
 carry on talking about something else.
@@ -567,8 +577,9 @@ carry on talking about something else.
 > *"— and there's another one here, standing a bit back, and this one's not for
 > the gentleman, this one's for you, dear —"*
 
-Then the particular. Then: *"— she says it wasn't your fault, and she says you
-know that it was."*
+Then the particular. **If you chose the physician**, add: *"— she says it wasn't your
+fault, and she says you know that it was."* For anyone else, stop at the particular.
+That line only fits the physician's sheet. Change "dear", "he" and "she" to fit.
 
 **Sanity 1/1D3** for the named investigator; **0/1** for everyone who hears it
 and knows the sheet.
@@ -576,7 +587,7 @@ and knows the sheet.
 **Why this beat exists:** up to now the phenomenon has only ever spoken to Rée,
 through whichever medium Rée sat with. Revelation 11 says it follows him. **This
 is the moment that stops being true.** It has learned the room, and the room now
-contains six other people. Do not explain that at the table. Let the player who
+contains other people with griefs of their own. Do not explain that at the table. Let the player who
 was named explain it, in Act Three, to the others.
 
 **If the roster's grief table is thin or a player has opted out of personal
@@ -613,7 +624,7 @@ clues, numbered on from Act One.
 | 11 | Arthur's service number, 19741 | Detail One, in her patter | **Automatic** — it is simply said | A fact Mrs Veale has no route to | Essential |
 | 12 | Service numbers of the Sudan campaign were never published | Afterwards | `[CoC: Library Use]`, or the journalist knows | Closes the research explanation | Essential |
 | 13 | "He never posted it, and he's sorry about the second page" | Detail Two | **Automatic** | A document only Edmund Rée has read | Essential |
-| 14 | Rée's second question — *"Which second page?"* — is ignored | Detail Two, immediately after | **Automatic** if anyone is listening to him rather than to her | **It is not conversing. It is practising** | Essential |
+| 14 | Rée's second question — *"What about the second page?"* — is ignored | Detail Two, immediately after | **Automatic** if anyone is listening to him rather than to her | **It is not conversing. It is practising** | Essential |
 | 15 | Hobbs goes rigid when the letter is mentioned | Under the floor | Automatic if a PC is down there; `[CoC: Listen]` from above | He knows it is not him, and now he knows it is not research | Optional |
 | 16 | Detail Three names a player character's own particular | Detail Three, from the roster's grief table | **Automatic** | It is no longer confined to Rée. **This is the scenario's turn** | Essential |
 | 17 | The answer to Rée's question is given, and it is kind | 8:03 | **Automatic** | He has what he came for, after forty-two attempts | Essential |
@@ -652,8 +663,8 @@ delivered**; Rée's question asked and answered.
 
 ### Opening (read aloud)
 
-> The gas comes up and the room is just a room again: a baize cloth, eight
-> chairs, a curtain on castors and a woman of fifty-four with her hair come
+> The gas comes up and the room is just a room again: a baize cloth, a ring
+> of chairs, a curtain on castors and a woman of fifty-four with her hair come
 > down, sitting very still with her hands in her lap. Somebody's sherry has gone
 > over. Under the floor, something shifts its weight. And Mr Rée is putting on
 > his gloves, carefully, one finger at a time, because he has what he came for
@@ -682,17 +693,18 @@ made on. If the players have not found Hobbs, Mrs Veale calls him up herself.
 he takes it out. He has carried it for nine years. **Sanity 0/1** for any
 investigator who reads it beside what the dark said.
 
-**Hand over `H3-A`.** Do not read it aloud.
+**Hand over `H3-A`.** Do not read it aloud. It is the second page. Rée keeps the first
+page in his hand; if asked, he says it is cheerful and about horses.
 
-> **`H3-A` — Arthur Rée to his father, 16 January 1885, not posted**
+> **`H3-A` — Arthur Rée to his father, 16 January 1885, not posted. This is the second page.**
 >
 > *Father,*
 >
 > *We go up to the wells tomorrow and there is a chance this reaches you late,
 > so I shall say it badly rather than not at all.*
 >
-> *I did mind. I minded it very much, and I mind it still, and I have not been
-> able to write this page four times now for fear of how it would look beside
+> *I did mind. I minded it very much, and I mind it still, and I have
+> begun this page four times and stopped, for fear of how it would look beside
 > the first one, which is all about the horses and is quite cheerful and is
 > perfectly true as well.*
 >
@@ -780,8 +792,8 @@ One each, second person, three sentences.
 - **The conjuror.** He caught every trick in the room, named them in order, and
   was right about all ten. He has started doing a thing with his hands when he
   cannot sleep: counting them off, and getting to ten, and starting again.
-- **The physician.** He examined her person, her pulse and her pupils and found
-  a tired woman of fifty-four in good health. He has written to two colleagues
+- **The physician.** She examined Mrs Veale, her pulse and her pupils, and found
+  a tired woman of fifty-four in good health. She has written to two colleagues
   about the regimental number and neither has replied.
 - **The shorthand writer.** The transcript is verbatim and complete, which was
   the job. **Whether it was filed complete is the only decision that will
@@ -791,7 +803,8 @@ One each, second person, three sentences.
   exactly how much is missing.
 - **The believer** *(if played)*. She was right, and nobody will ever say so,
   and being right has not been what she expected it to be.
-- **The photographer** *(if played)*. Eleven plates. Ten show a curtain, a
+- **The photographer** *(if played)*. Eleven plates. Ten, taken
+  while the lamps were up, show a curtain, a
   rod, a woman's wrist and a quantity of cheesecloth — a clean exposure, all
   of it. **Plate seven is the one he develops last**, and it shows the circle
   in the dark, and it shows one more pair of hands flat on the cloth than there
@@ -811,9 +824,9 @@ answer. Was that a mercy?"** Do not answer it.
 
 ### Closing Scene (read aloud, adapt to outcome)
 
-> Cambridge Street at half past eight on a November evening: wet railings, a
+> Cambridge Street at a quarter to nine on a November evening: wet railings, a
 > smell of coal, a cab going up towards Victoria with one lamp out. Behind one
-> first-floor window the gas is full up and a woman is putting eight chairs
+> first-floor window the gas is full up and a woman is putting the chairs
 > back against the wall, the way she does every Wednesday. And a grey, polite,
 > entirely ordinary man walks down to the corner with his hat in his hand,
 > because he has been told what he came to be told, and it has made him so
@@ -857,13 +870,13 @@ the players' heads before Act Two.
 
 | ID | What | Print |
 |---|---|---|
-| `H1-A` | The Society's exposure checklist — **doubles as the Trick Ledger scoresheet** | A4, **seven** numbered items with tick boxes **and three blank write-in lines**. Print seven, not ten: tricks 8–10 are the first cut, and a printed row nobody can reach reads as the table's failure. The blanks invite them to name mechanisms the Society did not anticipate. Players will write on it |
+| `H1-A` | The Society's exposure checklist — **doubles as the Trick Ledger scoresheet** | A4, **seven** items with tick boxes **and three blank write-in lines**. Print seven, not ten: tricks 8–10 are the first cut, and a printed row nobody can reach reads as the table's failure. The blanks invite them to name mechanisms the Society did not anticipate. Players will write on it |
 | `H1-B` | Dr Pyne's letter of instruction | A5, Society letterhead. The last line must be on its own |
 | `H2-A` | Shorthand transcript form | A4, ruled, filled in live by the player |
-| `H3-A` | Arthur Rée's unsent letter, two pages | A5, soft-creased, two separate sheets. **Page one is cheerful and about horses** — print it, so the second page has something to sit beside |
+| `H3-A` | Arthur Rée's unsent letter, the second page | A5, soft-creased. Page one is cheerful and about horses; it is described, not printed |
 
 **Prop worth the money:** a red glass lamp or a red bulb for the actual table,
-and `H3-A` printed as two real pages so a player can hold them apart.
+and `H3-A` on soft, folded paper.
 
 ---
 
@@ -877,9 +890,9 @@ twenty minutes away and still awake, and will see them for a shilling.
 
 Seddon is a fraud of a much lower order and admits it in forty seconds, because
 he is drunk and lonely and has been wanting to tell someone. Rée sat with him
-nine times in 1893. Seddon stopped doing sittings in April. Asked why, he says
+nine times in 1893. Seddon stopped doing sittings in April 1894. Asked why, he says
 his act started being right, and he did not care for it, and he now sells
-gramophones.
+sewing machines.
 
 He also says — and this is the Tangent's whole purpose — that he was not the
 first. That there was an old woman in Deptford before him who said the same
@@ -914,14 +927,14 @@ getting better. Then call time.
 ### New open questions, raised by writing v1
 
 1. **Does the flash fire in Act Two?** **Answered in v1.1.** It is prompted
-   once, at ~2:10, in Miss Carrow's voice, and never scheduled — so the quiet
+   once, at ~2:10, in the voice of Mr Tasker's sister, and never scheduled — so the quiet
    details keep the room — and plate seven now has a written route to the
    Epilogue that does not require a photographer at the table at all. The
    player still chooses; the image no longer depends on the choice.
 2. **Is Mrs Veale too likeable to expose?** **Desk pass 1 position: no, and do
    not add the unlikeable beat yet.** At four players the brief's "the Society
-   has no interest in the sitters" plus a ledger showing forty-one paid
-   sittings off a bereaved man carries enough edge on its own. Keep the
+   has no interest in the sitters" plus a ledger showing twenty paid
+   sittings off a bereaved man since May carries enough edge on its own. Keep the
    bereaved-mother beat in reserve and re-test it in pass 3.
 3. **Six in a circle of eight.** With six investigators, the circle is almost
    all professionals and the sitters stop being people. Watch whether Rée

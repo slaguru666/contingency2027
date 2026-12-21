@@ -72,9 +72,7 @@ applied 2026-11-03. **Still needs desk passes 2 and 3.**
 - **Tone:** Exhausted. Wet. Procedural. The show's register is tiredness, not
   defiance — nobody here makes a speech.
 - **Maximum Runtime:** 3 hours 30 minutes play + 10 minute break
-- **Players:** 4–6. Six sheets exist; the game runs at four. At four, drop the
-  Soldier and the Liar — see the roster for what that costs and how it is
-  recovered. At six, Act One's Journey splits into two tracks.
+- **Players:** 4–6. Six sheets exist; the game runs at four. At five, drop the Law Enforcer (Halloran); at four, drop the Soldier (Boone) as well — see the roster for what that costs and how it is recovered. At six, Act One's Journey splits into two tracks.
 - **Content warnings:** graphic violence; gore; **a child in danger**; summary
   execution; crowd crush and suffocation; **betrayal between player characters
   as a supported outcome**. Safety tools stated in the first 30 seconds.
@@ -113,7 +111,7 @@ negotiate over:
 |---|---|---|
 | **A** | Issued to a seven-year-old. The photo window holds a child's face | **Already spent, on a person who is not a player.** No adult passes on it at any hour |
 | **B** | Clean, stamped, matching face | **The only unambiguous adult seat in the game** |
-| **C** | Real serial, real stamp, **wrong jaw** | **A probability, not a seat.** Passes a tired soldier at 3am and fails a careful one |
+| **C** | Real serial, real stamp, **wrong face**: the man in the photograph has a much heavier jaw than Cal Mercer. The name on the back is Hollis Pruitt | **A probability, not a seat.** Passes a tired soldier at 3am and fails a careful one |
 
 So the honest count the table reaches in Act Two is never "three for five". It
 is **one certain adult seat, one gamble, and a child's seat no adult can use.**
@@ -124,8 +122,8 @@ important part.** Three-of-four is *not* the gentler table:
 | Players | The scene |
 |---|---|
 | **6** | Six adults looking at one certain seat, and a **forge route** on the table (a stamped blank needing the validation die, which is inside the wire). The act is spent **trying to make more seats** — outward, active, hopeful, and it fails or half-succeeds. That is the register |
-| **5** | The same shape, one fewer mouth. Hope still has somewhere to go |
-| **4** | **The harshest table this scenario produces.** The sheet carrying the blank is the first to drop, so **the forge route leaves with it** — and the only remaining route to a fourth seat is Mrs Adeyemi's: a named woman's sister's insulin. **There is no route that costs nothing.** The conversation turns inward in the first ten minutes: *which of us* |
+| **5** | The same shape, one fewer mouth. Halloran is not dealt, so the stamped blank is for sale in the market. Hope still has somewhere to go |
+| **4** | **The harshest table this scenario produces.** The blank is not in play at all, so **there is no forge route** — and the only remaining route to a fourth seat is Mrs Adeyemi's: a named woman gives up her own seat for her sister's insulin. **There is no route that costs nothing.** The conversation turns inward in the first ten minutes: *which of us* |
 
 **So do not change the chit count and do not change the advert.** The scaling
 does the work by itself. Earlier drafts of this section said the opposite and
@@ -134,9 +132,7 @@ and it was wrong because it treated the chits as interchangeable tokens.
 
 **Mrs Adeyemi's chits (Act Two, clue 14) still exist and are still worth
 playing**, but they are not a fix for a soft table — they are two more defective
-objects. She has her dead husband's, which has his face on it and is therefore
-another chit C, and her own good one, which she will trade only for insulin her
-sister needs. **Every route to a fourth seat costs something with a name on
+objects. She has her dead husband's, which has his face on it, and her own, which has hers and which she will trade only for insulin her sister needs. Both are real. Both are another chit C: a gamble for whoever carries them. **Every route to a fourth seat costs something with a name on
 it.** That is true at four, five and six.
 
 ---
@@ -161,10 +157,11 @@ and social and will try to eat Act Three. It does not get to.
 
 ## Plot Summary (GM truth — players never see this page)
 
-The **airlift was cancelled eighteen hours ago.** The order reached the Floyd
-Bennett Field detachment at midday, and its commanding officer, **Major Ruth
-Okonjo**, made a decision she has not shared with anyone below her: she kept
-the processing tents open and kept stamping chits.
+The **airlift was cancelled at midday today, Thursday** — about seven hours
+before play begins, and eighteen hours before dawn. The order reached the Floyd
+Bennett Field detachment at 12:14, and its commanding officer, **Major Ruth
+Okonjo**, made a decision she has not explained to anyone below her: she kept the
+processing tents open and kept stamping chits.
 
 Four thousand people are queued on the field's grass runways — orderly,
 hopeful and quiet, because they believe they are in a line that leads
@@ -179,7 +176,7 @@ and nobody else. It leaves at first light.
 
 Two things can break it before dawn:
 
-- **Sergeant Danny Vasquez** knows, and has started selling the truth in
+- **Sergeant Danny Vasquez** knows — he was in the command office when the order came in, and he kept a copy — and has started selling the truth in
   exchange for places on the aircraft. He is why the players can find out.
 - A **runner incursion** through the field's northern fence line, already
   building in the marsh, on a timetable the players cannot stop.
@@ -195,13 +192,31 @@ will agree with them. She will not change course. Ask her why and she says:
 
 | When | What |
 |---|---|
-| T−6 weeks | The fall. New York goes dark in nine days. |
-| T−11 days | Floyd Bennett Field airlift begins. The chit system is introduced. |
-| T−4 days | The chit black market establishes itself in the tent city. |
-| T−18 hours | **Cancellation order received. Okonjo suppresses it.** |
-| T−6 hours | Vasquez begins selling the truth. |
-| **T−0** | **Play begins**, in a flooded basement on the Lower East Side. |
-| Dawn | The last aircraft lifts, loaded or not. |
+| Six weeks ago | The fall. New York goes dark in nine days. |
+| Eleven days ago (Sunday) | Floyd Bennett Field airlift begins. The chit system is introduced. For the first days the Army also issues chits from tables in Manhattan: that is where Mina, Teddy Marcu and Hollis Pruitt got theirs, and where Halloran's dead corporal was working. |
+| Nine days ago (Tuesday) | Cal Mercer leaves Hollis Pruitt behind on Rivington Street. |
+| Four days ago (Sunday) | The Army stops giving out new chits. The black market in chits establishes itself in the tent city the same day. |
+| Three days ago (Monday) | Cal guides Teddy and Lia Marcu to the field. Lia goes inside the wire. |
+| Two days ago (Tuesday) | Boone is given the order to fire on the crowd if the line breaks, and deserts. |
+| **Today, Thursday, 12:14** | **Cancellation order received. Okonjo suppresses it.** |
+| Today, about 12:45 | Vasquez begins selling the truth. The price of a chit falls by two thirds. |
+| **Today, 18:45** | **Play begins**, in a flooded basement on the Lower East Side. |
+| Friday, 05:20 | Act Three opens. |
+| Friday, 06:14 | The last aircraft lifts at first light, loaded or not. |
+
+**If a player asks for the date:** it is Thursday 21 November. The sun set at
+about half past four.
+
+**If a player asks about the chits:**
+
+- **Can we be given a new one?** No. The Army gave out the last new chits on
+  Sunday. The processing tent only checks and stamps chits people already have.
+- **Why has Dana not got one?** The tables in Manhattan gave one chit to each
+  family, and only for the first few days. Most people in Manhattan missed them.
+  At the field, until Sunday, each adult could get one. That is why the Adeyemis
+  have two.
+- **What is a family stub?** Proof that you belong to the person on the chit. It
+  is not a seat. Dana has one for Mina's chit, and it does not get her on board.
 
 ### Revelations (GM checklist)
 
@@ -211,7 +226,7 @@ will agree with them. She will not change course. Ask her why and she says:
 4. The tent city has a working market in chits, places and information.
 5. Soldiers are selling things they should not be selling.
 6. **Sergeant Vasquez is selling the truth, not goods.**
-7. **The airlift was cancelled eighteen hours ago.**
+7. **The airlift was cancelled at midday on Thursday.**
 8. **The queue is the containment** — it exists to keep four thousand people
    still.
 9. The aircraft is loading detachment families, not chit-holders.
@@ -228,9 +243,8 @@ Three has **no new information**.
 ## Player Experience
 
 Six weeks ago you had a life. Now you are in a flooded basement on the Lower
-East Side with four strangers and a rumour: the army is still flying people out
-of an old airfield in Brooklyn, and they stop at dawn. To board you need a
-stamped transit chit with a face on it. Between you, you have three.
+East Side with a few people you barely know. The army is flying people out of an
+old airfield in Brooklyn, and it stops at dawn. To board you need a stamped transit chit with your face on it. Between you, you have three.
 
 Ten miles of dead city lie between here and there, the rain is turning to
 sleet, and every hour you spend deciding is an hour of the night gone.
@@ -288,11 +302,11 @@ Black Summer night is one-way.
 
 | ID | What it is | When |
 |---|---|---|
-| `H0-A` | **The three transit chits.** Card stock, stamped serial, a photo window with a face in it, an issuing officer's initials. **Physical props, handed out in the Introduction.** | Slot Zero |
+| `H0-A` | **The three transit chits.** Card stock, stamped serial, a photo window with a face in it, an issuing clerk's initials (J.M., who does not appear). **Type the bearer's name on the back:** A RUSK, M. · B MARCU, T. · C PRUITT, H. The front carries no name; only Cal's player knows what is on the back of C. **Physical props, handed out in the Introduction.** | Slot Zero |
 | `H1-A` | A page torn from a street atlas, Lower East Side to Flatbush, with three routes pencilled on and two crossed out | Act One |
 | `H2-A` | **The tent city market board** — what is being traded and for what | Act Two |
-| `H2-B` | A fourth chit, if obtained. **Visibly different**: the serial is in the wrong range | Act Two |
-| `H3-A` | The cancellation order, 18 hours old, signed and counter-signed | Act Three, or Act Two if taken from Vasquez |
+| `H2-B` | A fourth chit, if obtained: **Mr Adeyemi's**, with his photograph. **Visibly different**: the serial is much higher, because it was one of the last issued. It is real. *For a forgery or Halloran's blank, use a plain card* | Act Two |
+| `H3-A` | The cancellation order, received 12:14 on Thursday, signed by the general and by Okonjo | Act Three, or Act Two if taken from Vasquez |
 
 **Prop worth the money, and it is the whole game:** make the chits real.
 Card stock, a stamped serial, a photo window. Three of them on a table in front
@@ -328,9 +342,14 @@ scenario has started.
 > The basement has four inches of standing water in it and has had for a week,
 > and you have all stopped noticing. Somewhere above, rain is coming through
 > the lobby ceiling in a steady column onto what used to be a reception desk.
-> It is a quarter to seven in the evening, it is going dark, and a man none of
-> you knew well enough to miss has left behind three stamped transit chits, a
-> street atlas, and the information that the army stops flying at dawn.
+> It is a quarter to seven in
+> the evening and it has been dark for two hours. A man none of you knew well
+> enough to miss has gone, and has left behind a street atlas and the news that
+> the army stops flying at dawn. Between you, you have three transit chits.
+
+**If they ask who the man was:** he lived upstairs. A soldier walking inland told
+him this afternoon that the last flight goes at dawn. He is not a clue and he is
+not coming back.
 
 ### Player Briefing
 
@@ -338,6 +357,8 @@ scenario has started.
   They stop at dawn.
 - Boarding needs a **stamped transit chit with your face on it.**
 - **There are three.** Say the number. Let the silence happen.
+- **The Army stopped giving out new chits on Sunday.** The only ones left are the
+  ones people already hold.
 - Runners are fast and quiet and you do not fight them, you avoid them, and
   avoiding them costs you things.
 - Nobody is coming to help, and the sentence *"we'll figure it out on the way"*
@@ -417,9 +438,9 @@ outside, and they will not come.
 |---|---|---|---|---|---|
 | 1 | The airlift is real; chits are genuine issue | The three chits themselves | **Automatic** — they are in the players' hands | The goal exists | Essential |
 | 2 | A chit without a matching face is refused at the gate | Stamped photo window | **Automatic** on inspection | The maths cannot be solved by sharing | Essential |
-| 3 | The family's radio has heard nothing from the field since midday | Flatbush porch | **Automatic** if they talk to the family at all | First crack. Dated to midday — which is when the order arrived | Essential |
+| 3 | The family's radio has heard nothing from the field since midday today | Flatbush porch | **Automatic** if they talk to the family at all | First crack. Dated to midday — which is when the order arrived | Essential |
 | 4 | Chits are being bought and sold outside the wire | The family, or any corpse with a pocket | `[TWDU: Manipulation]`, or automatic from the family | There is a market. There may be a fourth chit | Essential |
-| 5 | The field's northern side backs onto marsh and the fence there is old | The street atlas `H1-A` | `[TWDU: Survival or Scout]` | Act Three's timer, planted an hour early | Optional |
+| 5 | The field's northern side backs onto marsh, so the fence there is the weak one | The street atlas `H1-A` | `[TWDU: Survival or Scout]` | Act Three's timer, planted an hour early | Optional |
 | 6 | Soldiers have been seen *leaving* the field, walking inland | The family | `[TWDU: Manipulation — two or more successes]` | Somebody has already decided it is over | Optional |
 
 **Fallbacks:** clue 3 is volunteered by the family's child through a window if
@@ -456,11 +477,15 @@ is.
 > thousand people have worked out, without anybody telling them, that the line
 > only works if everyone behaves as though it works.
 
-**The tent city** is outside the wire: tarpaulins, cooking fires under sheet
-metal, a hand-painted market board. **The line** is inside, on the runways,
-four abreast and nine hundred yards long. **The processing tent** is at its
-head, lit, with two soldiers checking faces. **The apron** is beyond that, and
-you cannot see it from the line, and that is not an accident.
+**The wire** runs across the field and keeps the crowd away from the aircraft.
+**On the crowd's side:** the tent city (tarpaulins, cooking fires under sheet
+metal, a hand-painted market board) and **the line**, on the runway, four abreast
+and nine hundred yards long. **The processing tent** stands in the gate through
+the wire, at the head of the line, lit, with two soldiers checking faces.
+**Inside the wire:** the holding pen, Okonjo's office in the old hangar, and **the
+apron**, which you cannot see from the line, and that is not an accident. **The
+northern fence** is a different fence: the outer edge of the field, between the
+crowd and the marsh.
 
 ### THE CHIT MARKET — GM quick-reference
 
@@ -470,12 +495,14 @@ things that can be done to people.
 
 | Route to a chit | What it takes | What it costs — name this before they commit |
 |---|---|---|
-| **Buy** from Mrs Adeyemi, who has two and needs insulin | Medicine the doctor is carrying | A named diabetic woman goes without, in front of them, and she thanks them |
+| **Buy** from Mrs Adeyemi, who has two and needs insulin | Medicine the doctor is carrying | Mrs Adeyemi gives up her own seat for her diabetic sister, in front of them, and she thanks them. The doctor's insulin is gone |
 | **Buy** from the Tatum brothers, who deal properly | Fuel, weapons, or a favour at the wire | The favour is collected in Act Three at the worst possible moment |
 | **Steal** from a sleeping family | `[TWDU: Mobility, opposed]` | It works. The family is still there in Act Three, at the fence, and the child recognises a face |
 | **Forge** | `[TWDU: Tech — two or more successes]`, and a blank | The serial is in the wrong range. It passes a tired soldier and fails Okonjo |
 | **Be given** one by Vasquez | Telling him something true about the crowd | He uses it. See below |
 | **Take** one from another PC | PvP, if the table said yes at Slot Zero | Written below. Not punished, not rewarded |
+
+**Every chit they buy, steal or take has somebody else's photograph on it.** It is a gamble, like chit C, unless the photograph is changed, and that is a forgery.
 
 ### The fourth chit *(clue 14 — offer it; never steer to it)*
 
@@ -485,13 +512,10 @@ matches anything. She will trade the dead man's chit, which is useless to
 anybody whose face is not his — **unless the photo window is opened**, which
 is a forgery, which is clue 11's problem.
 
-She will trade her *own* chit, the good one, for insulin for her sister. And
-she will not come with them.
+She will trade her *own* chit for insulin for her sister. It has her own face on it: a woman could try to pass on it, or its photograph can be changed, which is also a forgery. Dr Raman's sheet lists enough insulin for this one trade. And she will not come with them.
 
 **This is not the four-player safety valve** an earlier draft called it — see
-*The chit maths*. At any table size it is the same thing: a fourth seat that
-costs a named woman her sister's medicine, or a second chit with a dead man's
-face on it. Offer it; do not steer to it.
+*The chit maths*. At any table size it is the same thing: a fourth seat that a named woman gives up for her sister's medicine, or a chit with a dead man's face on it. Offer it; do not steer to it.
 
 ### Sergeant Danny Vasquez
 
@@ -499,8 +523,7 @@ face on it. Offer it; do not steer to it.
 for a seat.*
 
 Twenty-six, chain-smoking, visibly unwell with it. He is at the wire's eastern
-end between rotations and he is **selling the truth**: he will tell anyone who
-can offer him something that the airlift was cancelled at midday, that the
+end between rotations and he is **selling the truth**: he will tell anyone who can offer him something that the airlift was cancelled at midday on Thursday, that the
 tents are still stamping, that the aircraft is loading soldiers' families, and
 that he intends to be on it.
 
@@ -547,11 +570,11 @@ her office to tell the crowd, she lets them go, and she watches them do it.
 | # | Clue | Location / Source | How Found | What It Reveals | Type |
 |---|---|---|---|---|---|
 | 7 | The market is open and chits have a price | `H2-A`, the board | **Automatic** on entering the tent city | Routes exist | Essential |
-| 8 | No aircraft has taken off since midday | Anyone who has been here a day; the sky | **Automatic** if anyone asks or looks up | Something stopped at midday | Essential |
+| 8 | No aircraft has taken off since midday on Thursday | Anyone who has been here a day; the sky | **Automatic** if anyone asks or looks up | Something stopped at midday | Essential |
 | 9 | The line has not advanced in four hours, but it is still being processed | Watching, or asking anyone in it | `[TWDU: Scout]`, or automatic after 20 minutes in the tent city | They are stamping chits and nothing is moving | Essential |
 | 10 | Soldiers' families are being walked to the apron separately, after dark | The eastern wire | `[TWDU: Scout — two or more successes]`, or Vasquez | Who is actually boarding | Essential |
 | 11 | A forged or dead man's chit passes a tired corporal and fails an officer | The market, or trying it | **Automatic** once a forgery exists | The forgery is a trap with a delay on it | Essential |
-| 12 | **The airlift was cancelled eighteen hours ago** | Vasquez; or `H3-A` taken from him | **Automatic** from Vasquez, who is trying to tell them | The floor of the scenario | Essential |
+| 12 | **The airlift was cancelled at midday on Thursday** | Vasquez; or `H3-A` taken from him | **Automatic** from Vasquez, who is trying to tell them | The floor of the scenario | Essential |
 | 13 | **The queue is the containment** | Okonjo, stated plainly; or deduced from 9 + 10 | Automatic if they reach Okonjo; `[TWDU: Scout]` to deduce | Why nobody has been told | Essential |
 | 14 | **Mrs Adeyemi's two chits** — her own, and her dead husband's | The market | **Automatic** if they work the market at all | A fourth seat at a price with a name on it, and a second wrong-face chit | Optional at every table size |
 | 15 | The northern fence is unwatched and the marsh is moving | The wire's north end | `[TWDU: Survival or Scout]`; Vasquez volunteers it | Act Three's clock, visible in advance | Essential |
@@ -604,8 +627,8 @@ set-piece is on a clock.
 > people in a hurry, and the floodlight on the north tower swings round and
 > stops, and does not move again.
 >
-> It is twenty past five in the morning. The sky over Jamaica Bay has gone the
-> colour of a dirty window. On the apron, out of sight beyond the processing
+> It is twenty past five in the morning. The edge of the sky over Jamaica
+> Bay has just begun to go the colour of a dirty window. On the apron, out of sight beyond the processing
 > tent, an engine turns over, catches, and settles into a note that four
 > thousand people in a wet field recognise immediately.
 
@@ -658,7 +681,7 @@ with six people at a table.**
 
 | Choice | What happens | What it costs |
 |---|---|---|
-| **Say nothing and board** | Three (or four) of them walk to the processing tent, show their faces, and are passed through. It works | They are on the apron when THE LINE hits 5. They hear it. The aircraft lifts at first light with the detachment, their families, and whoever had a chit and kept their mouth shut |
+| **Say nothing and board** | Everyone with a chit walks to the processing tent, shows their face and hears their name read out. If the face passes, they are let through. It works | They are on the apron when THE LINE hits 5. They hear it. The aircraft lifts at first light with the detachment, their families, and whoever had a chit and kept their mouth shut |
 | **Tell the crowd** | THE LINE +2. The fence is already going. Several hundred people reach the marsh in the dark | The window closes. Nobody at this table boards. **Okonjo does not stop them, and afterwards she says it was the braver arithmetic and still the wrong one** |
 | **Force the wire** | PvP-adjacent and fully written. A chit taken, a gate rushed, a soldier put down | It can succeed. Vasquez's seat, the Tatums' favour, and the stolen family's child all arrive in the same ninety seconds |
 | **Go north instead** | Abandon the field entirely and walk into the marsh. **Cheap before 2:45, expensive after** — and Act Three begins after. Now it means going out **through the breach, in the dark, past whatever came through it**: one `[TWDU: Scout]` or `[TWDU: Mobility]` roll, and on a failure the party reaches the marsh having left something behind, GM's choice from what they are carrying | The ending in which the party survives **together**, and the only one in which nobody gets on a plane. **It is not a trick, and it is not a free pass either.** If nobody raised it in Act Two, offer it here once, flatly, as a fourth column — do not sell it |
@@ -722,17 +745,17 @@ One each, second person, three sentences. **Name what they did with the chit.**
   face on it was always going to be used by somebody. *If the child boarded
   alone:* she stands at the wire, and the soldier is kind to her, and that is
   worse.
-- **The soldier.** He knew the layout and he knew one of the reasons the queue
-  was wrong, and he said so, or he didn't. Either way he is the only person at
+- **The soldier.** He knew the layout and he knew the soldiers had orders to fire on the crowd, and he said so, or he didn't. Either way he is the only person at
   that table who understood the arithmetic before Okonjo said it out loud.
-- **The broker.** He arrived with three and sold two and has spent the night
+- **The broker.** He came to the field with three chits and sold two and has spent the night
   with his own prices quoted back at him by frightened people. He knows, to the
   unit, what every decision tonight was worth.
 - **The doctor.** Somebody went without medicine so that somebody else could
-  hold a piece of card. He made that trade, or he refused it, and both are
-  defensible, and he will do this again in a week.
-- **The liar** *(if played)*. The face on the chit is not theirs and it held up
-  all night — or it didn't, at the worst moment, in front of an officer.
+  hold a piece of card. She made that trade, or she refused it, and both are defensible, and she will do this again in a week.
+- **The liar.** The face on the chit is not his and it held up all night — or it
+  didn't, at the worst moment, in front of an officer.
+- **The policeman** *(if played)*. He carried a blank chit for eleven days. It has
+  a name on it now, or it doesn't. Say whose.
 - **A PC who lost their chit to another PC** *(if PvP)*. Three sentences, no
   judgement, and give them the last line of their own vignette.
 
@@ -756,8 +779,12 @@ One question, then stop: **"Was Okonjo right?"** Do not answer it.
 |---|---|---|---|
 | **Major Ruth Okonjo** | *Counted it both ways and is holding four thousand people still with a lie.* Courteous, exhausted, will not perform guilt. | The last aircraft loaded before the field finds out | Processing tent / old hangar |
 | **Sgt Danny Vasquez**, 26 | *A soldier guarding a lie, selling it for a seat.* | Out — and to be told it is not his fault | Eastern wire, between rotations |
-| **Mrs Adeyemi** | *Has two chits and a dead husband's face on one of them.* | Insulin for her sister | The market board. **The fourth chit** |
+| **Mrs Adeyemi** | *Has two chits: her own, and her dead husband's.* | Insulin for her sister | The market board. **The fourth chit** |
 | **The Tatum brothers** | *Deal properly, and collect properly.* | Fuel, weapons, favours | The market. Collect in Act Three |
+| **Mina Rusk**, 7 | *Dana's daughter. Getting better after three weeks ill.* | To stay with her mother | With the party. Chit A is hers |
+| **Lia Marcu**, 12 | *Teddy's niece. Waiting, and counting the soldiers.* | Her uncle | The holding pen, inside the wire, behind the processing tent. Children without an adult were to go on the last flights, so she has not flown, and she is not on the list for the final aircraft |
+| **Noor Pruitt** | *Asks every soldier where her husband is.* | Hollis, her husband | In the line, near the front. She holds a family stub with the same serial as chit C. It is not a seat. Cal saw and heard her there on Monday, when he brought Teddy and Lia |
+| **Hollis Pruitt** | *The man in the photograph on chit C.* | — | Dead on Rivington Street, nine days ago. Cal Mercer took his coat, and the chit was in it. Noor does not know |
 | **The Flatbush family** | *Have a radio and a reason to fear soldiers.* | To be left alone | Act One, Challenge Three |
 | **The crowd** | *Four thousand people behaving as though the line works.* | To board | **Crowd cards. Hand them out** |
 
@@ -786,8 +813,8 @@ water, queue barriers, tarpaulins. **No gore** — the violence is in the text.
 | `H0-A` | **Three transit chits** | **Card stock, stamped serial, photo window.** The most important prop in the game. Make them real |
 | `H1-A` | Street atlas page, LES to Flatbush, routes pencilled | A4, folded, wet-looking |
 | `H2-A` | The tent city market board | A4, hand-painted look |
-| `H2-B` | The fourth chit | Same stock as `H0-A`, **serial visibly in the wrong range** |
-| `H3-A` | The cancellation order, 18 hours old | A5, signed and counter-signed, creased from a pocket |
+| `H2-B` | The fourth chit (Mr Adeyemi's) | Same stock as `H0-A`, his photograph, **serial visibly much higher** |
+| `H3-A` | The cancellation order, received 12:14 on Thursday | A5, signed twice, creased from a pocket |
 | — | **Crowd cards** ×5 | Business-card size: one person in the line each. Handed to every player not at the processing tent in Act Three. The boy with a chit and no adult, and the two sisters with one chit, are the two that never get cut |
 
 ---

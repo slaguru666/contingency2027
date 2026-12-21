@@ -60,7 +60,7 @@ longer says anything about a PC being the killer.
 1. **The killer is an NPC.** Denny Vasquez is not on any sheet, no sheet carries
    a secret identity, and no sheet instructs a player to conceal anything from
    the table. Nothing below becomes a hidden-traitor game.
-2. **No sheet names the wearer.** Four of the six carry a warm, ordinary Denny
+2. **No sheet names the wearer.** All six carry a warm, ordinary Denny
    relationship, written so it reads as friendship in Option A and as an asset
    in Option B. Nothing on a sheet points at him as the killer; the pointing is
    Act Two's job, from the log and the two reports.
@@ -162,11 +162,11 @@ Nothing else changes — not a stat, not a relationship, not a piece of gear.
 
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Russ Kowalczyk**, 21 · grounds & maintenance, 3rd summer | *Keeps this place running with a toolbox and spite, and knows every door that doesn't lock.* | He and Denny cleared the boathouse crawlspace together in June — and Russ left him to finish it | Make the camp's machinery work or stop working: wagon, generator, pump house, fuse box, locks |
-| 2 | **Bobbie Ferrante**, 19 · waterfront director, 2nd summer | *Owns the lake. Pulled four kids out of it this summer and lost one in July.* | She went in for Marcy on 18 July; she signed the waterfront log "clear" for that hour | Get into and under the water — the boathouse crawlspace, the boats, the thing in four feet of lake |
-| 3 | **Darla Quist**, 22 · senior counsellor, nursing student, camp health office | *Did the first aid on Marcy in July and wrote a letter to her brother in August that she never mailed.* | She dictated the drowning report; Denny typed it, and corrected her once, about the time | Read a body and say what actually happened to it, and work the health office drugs cabinet |
+| 1 | **Russ Kowalczyk**, 21 · grounds & maintenance, 3rd summer | *Keeps this place running with a toolbox and spite, and knows every door that doesn't lock.* | He and Denny were sent to clear the boathouse crawlspace in June — and Russ left him to finish it alone | Make the camp's machinery work or stop working: wagon, generator, pump house, fuse box, locks |
+| 2 | **Bobbie Ferrante**, 19 · waterfront director, 2nd summer | *Owns the lake. Pulled four kids out of it alive this summer, and pulled Marcy out dead in July.* | She pulled Marcy out of the lake on 18 July; she signed the waterfront log "clear" for the hour Marcy died | Get into and under the water — the boathouse crawlspace, the boats, the thing in four feet of lake |
+| 3 | **Darla Quist**, 22 · senior counsellor, nursing student, camp health office | *The nearest thing this camp has to a doctor. She did the first aid on Marcy in July.* | She dictated the drowning report; Denny typed it, and suggested the time she put in it | Read a body and say what actually happened to it, and work the health office drugs cabinet |
 | 4 | **Jonah Prye**, 20 · camp office assistant, 3rd summer | *Files everything, reads everything, and has never once been asked what he thinks.* | He read the incident log cover to cover in June, out of boredom, and saw nothing | Work the office: the log, the reports, the handwriting, the files, the keys, the Apple IIe |
-| 5 | **Marisol "Sol" Reyes**, 18 · arts & crafts and photography, 1st summer | *Took the June staff photo. Nine people. One of them is holding something behind his leg.* | She has the second frame of that photo, never printed | Produce an image — the Polaroid, the contact sheets, the craft-shed darkroom — and notice what is in a frame |
+| 5 | **Marisol "Sol" Reyes**, 18 · arts & crafts and photography, 1st summer | *Took the June staff photo. Nine people. One of them is holding something behind his leg.* | She took a second photo a moment later, never printed | Produce an image — the Polaroid, the contact sheets, the craft-shed darkroom — and notice what is in a frame |
 | 6 | **Dougie Vanzetti**, 19 · mess hall, drives the wagon, 2nd summer | *Put Nair in the shampoo on Thursday and will absolutely say "I'll be right back."* | In August he dared Tad to quit in front of everyone. Nine days later Tad quit | Hold the table's mood up for ninety minutes, drive the wagon, and talk anybody into anything |
 
 ---
@@ -209,49 +209,47 @@ own are filed on.
 *(Once per session, with it in hand and said out loud what it means to him, take
 a **bonus die** on one roll.)*
 
-**Key memory:** June, on his back in the dirt under the boathouse with a dead
-raccoon eighteen inches from his face, gagging — and Denny saying *go on, I'll
-finish it.*
-**Who you knew before June:** **Hollis Yeardley**, the cook, who taught him to
-braze a pipe and feeds him before anyone else. **Denny Vasquez**, who does the
-jobs nobody else will and never mentions it afterwards.
+**Key memory:** One day in June, you and Denny were sent to clear a dead raccoon
+from the crawlspace under the boathouse. You gagged and climbed out. Denny said,
+*"Go on, I'll finish it."*
+**Who you knew before June:** **Hollis Yeardley**, the camp cook, who taught you
+to braze a pipe and feeds you before anyone else. **Denny Vasquez**, 19, a
+counsellor. This is the third summer for both of you. He does the jobs nobody
+else will and never mentions it afterwards.
 
-**Private (do not share):** *You left him under there. You gagged, you came out,
-you said something funny, and he stayed and finished it, and you have told that
-story twice tonight already because it makes you look like someone who nearly
-threw up, which is a good story.*
+**Private (do not share):** You left Denny to finish the raccoon job alone.
 
-*Whatever happens tonight, there is going to be a moment where somebody asks what
-is under the boathouse, and you are going to know that the honest answer starts
-with you handing a nineteen-year-old a flashlight in June. The question is
-whether you tell the true version while it still sounds like nothing.*
+- **What you did:** You gave him your flashlight, climbed out and did not go back under.
+- **What you tell people:** A funny story about nearly throwing up. You leave out that Denny stayed under there by himself. Dougie was watching, so he knows too.
+- **What you do not know:** What else is under the boathouse. You never looked and you never asked him.
+- **Tonight:** If anybody asks about the boathouse, do you tell them the whole story?
 
 **Playing Russ:** fix it before anybody asks you to · volunteer for the errand
 nobody wants · **(A)** say the obvious thing out loud, cheerfully, at the worst
 possible moment. **(B)** you keep doing the jobs alone, and tonight somebody has
 to tell you not to.
 
-**Redundancy:** the June crawlspace job is also on Dougie's sheet (he watched and
-laughed) and in **Hollis Yeardley's** *what you walk in with* box (he kept the
-work rota). Russ is the first drop and this fact cannot drop with him.
+**Redundancy:** *(GM only.)* The June crawlspace job is also on **Dougie's** sheet
+(he watched) and on **Hollis Yeardley's** (he kept the work rota).
+Russ is the first drop and this fact cannot drop with him.
 
 ---
 
 ## 2. BOBBIE FERRANTE — 19 · waterfront director, second summer
 
-*Owns the lake. Pulled four kids out of it this summer and lost one in July.*
+*Owns the lake. Pulled four kids out of it alive this summer, and pulled Marcy out dead in July.*
 **Your line:** *"It's totally safe — I checked it myself."*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
 | 60 | 65 | 50 | 70 | 60 | 50 | 55 | 40 |
 
-**HP 11** · **MOV 9** · **DB none, Build 0** · **Sanity 50** · **MP 10** · **Luck 70** · **Dodge 35**
+**HP 11** · **MOV 9** · **DB none, Build 0** · **Sanity 50** · **MP 10** · **Luck 70** · **Dodge 60**
 
 *(Point buy: 60/65/55/70/60/50/55/45 = 460 ✓. Age 19 → 15–19 band: −5 among STR
 and SIZ taken from SIZ → 50; EDU −5 → 40; Luck rolled twice, 45 and 70, higher
 kept → 70. Derived: HP (65+50)÷10 = 11 ✓; STR+SIZ 110 → DB none, Build 0 ✓; STR
-60 and DEX 70 both > SIZ 50 → MOV 9 ✓; SAN 50 ✓; MP 10 ✓; Dodge = half DEX 35 ✓.)*
+60 and DEX 70 both > SIZ 50 → MOV 9 ✓; SAN 50 ✓; MP 10 ✓; Dodge = half DEX 35, +25 bought = 60 ✓.)*
 
 **Occupation: Athlete** — EDU×2 + DEX×2 = 80 + 140 = **220 occupation points,
 spent 220 ✓**
@@ -269,40 +267,40 @@ Fast Talk 15 · Ride 05
 
 **Gear:** rescue tube and a coiled throw line · the boathouse key on a cork
 float · a canoe paddle, which is a large club *(Fighting (Brawl) 1D8+DB)* ·
-somebody's Walkman
-**Signature item:** a brass lifeguard whistle on a bootlace. It was Marcy's.
-Bobbie re-strung it in August and has worn it since.
+your Walkman
+**Signature item:** a brass counsellor's whistle on a bootlace. It was Marcy's.
+Bobbie put it on a new lace in August and has worn it since.
 *(Once per session, with it in hand and said out loud what it means to her, take
 a **bonus die** on one roll.)*
 
-**Key memory:** 18 July. Going in off the dock for a girl in four feet of water,
-and the whistle still around Marcy's own neck when she got there.
-**Who you knew before June:** **Marcy Okonkwo**, who she taught to swim properly
-in June and who drowned in July. **Denny Vasquez**, who carried the backboard
-down the dock and whose hands did not shake at all.
+**Key memory:** Friday 18 July, five o'clock in the afternoon. You found Marcy in
+four feet of water off the dock and jumped in to pull her out. She was already
+dead. Her whistle was still round her neck.
+**Who you knew before June:** **Denny Vasquez**, 19, a counsellor you have known
+since last summer. On 18 July he carried the backboard down the dock to you, and
+his hands did not shake at all. **Marcy Okonkwo**, 18, a counsellor, was new this
+June. You taught her to swim properly.
 
-**Private (do not share):** *You signed the waterfront log "clear" for the four
-o'clock hour on 18 July, which is the hour Marcy went in the water, because you
-were behind the boathouse with somebody and not on the dock.*
+**Private (do not share):** You were not on the dock when Marcy died, and you should have been.
 
-*Nobody has ever asked. Not the sheriff's deputy, not the camp director, not
-Marcy's brother. The question is not whether you say where you were — you will,
-tonight, you already know you will. The question is whether you say who you were
-with, because that is the half that makes it matter.*
+- **What you did:** You were the lifeguard on duty from four to five o'clock on 18 July. You spent that hour behind the boathouse, meeting Tad Brisbane in secret. At five you signed the waterfront log "clear" for the hour. A moment later you saw Marcy in the water.
+- **What you do not know:** How Marcy got into the water. You and Tad saw and heard nothing.
+- **Why you keep quiet:** Nobody has asked. Only Tad knew, and he is gone. He was a counsellor here until 29 August.
+- **Tonight:** Do you tell the others where you were, and that you were with Tad?
 
 **Playing Bobbie:** get in the water first · count heads out loud, every time ·
-**(A)** you do not ask permission for anything. **(B)** you go toward it, because
-going toward it is the only thing you have ever been good at.
+**(A)** you do not ask permission for anything. **(B)** when there is danger, you
+walk towards it.
 
-**Redundancy:** the 18 July timing discrepancy is also on **Darla's** sheet (she
-gave the time of death) and in **Peter Okonkwo's** *what you walk in with* box.
-Bobbie is the second drop.
+**Redundancy:** *(GM only.)* The wrong time for 18 July is also on **Darla's** sheet
+(she let 4.15 go on the report) and in **Peter Okonkwo's** ONE FACT box. Bobbie is
+the second drop.
 
 ---
 
 ## 3. DARLA QUIST — 22 · senior counsellor, nursing student, camp health office
 
-*Did the first aid on Marcy in July and wrote a letter to her brother in August that she never mailed.*
+*The nearest thing this camp has to a doctor. She did the first aid on Marcy in July.*
 **Your line:** *"She's not breathing — somebody get to the phone."*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
@@ -329,38 +327,38 @@ Psychology 50 · Spot Hidden 50 · Library Use 45 · Medicine 41 · Listen 40 ·
 40 · Stealth 40 · Science (Biology) 31 · Charm 30 · Dodge 30 · Persuade 23 ·
 Credit Rating 20 · Fast Talk 20 · Natural World 25 · Science (Chemistry) 12
 
-**Gear:** the health office keys · a Lifepak-era orange first aid box, heavy ·
-the camp's health log in her own handwriting since June · a stamped,
-unmailed four-page letter in her duffel
-**Signature item:** that letter. Addressed to *P. Okonkwo, Albany NY*. Written
-29 August, stamped the same day, never posted.
+**Gear:** the health office keys · a heavy orange first aid box · the
+camp's health log, in her own handwriting since June · a stamped, unmailed
+four-page letter in her duffel
+**Signature item:** that letter. Addressed to *P. Okonkwo, Albany NY*, who is
+Marcy's brother Peter. Written and stamped on 29 August, never posted. It says she
+is sorry, and that she does not believe the drowning report.
 *(Once per session, with it in hand and said out loud what it means to her, take
 a **bonus die** on one roll.)*
 
-**Key memory:** the health office floor, 18 July, and the state of Marcy's
-fingernails, which she has not told anybody about and which do not fit a
-drowning.
-**Who you knew before June:** **Marcy Okonkwo** — one summer, two months, and
-the one body she has ever worked on. **Denny Vasquez**, who sat at the office
-typewriter while she dictated the report, and who was kind about it.
+**Key memory:** Friday 18 July, on the health office floor, trying to revive
+Marcy. Her fingernails were broken, as if she had been fighting somebody off.
+You have told nobody.
+**Who you knew before June:** **Denny Vasquez**, 19, a counsellor. This July he typed
+the drowning report while you dictated it, and he was kind about it. **Marcy
+Okonkwo**, 18, a counsellor, was new this June. Hers is the only dead body you
+have ever worked on.
 
-**Private (do not share):** *You gave the time of death as 4.15. You gave it
-because Denny said 4.15 while he was typing, gently, as though reminding you —
-and your own watch said something else, and you were twenty-one and shaken and
-he was being helpful, and you let it go.*
+**Private (do not share):** The report on Marcy's drowning is wrong, and you helped to write it.
 
-*You have thought about the fingernails every week since. The question tonight is
-whose version goes on the second report — because there is going to be a second
-report, and this time you are the senior counsellor in the room, and nobody is
-going to type it for you.*
+- **What you did:** The report says Marcy drowned at about 4.15. You did not know the time. Denny suggested 4.15 while he was typing, and you agreed.
+- **Why it is wrong:** By your watch she was brought to you at 5.05, and you thought she had died only a few minutes before. The report does not mention her broken fingernails. You did not write the time or the fingernails in the health log either.
+- **What you do not know:** What happened to her, or who was there.
+- **Tonight:** Do you tell the others that the report is wrong?
 
 **Playing Darla:** triage first, feelings afterwards · say the actual word —
 dead, bleeding, broken · **(A)** you keep a list and you check it out loud.
-**(B)** you have let one kind person fill in a blank for you already; decide
-tonight whether you ever do it again.
+**(B)** you once let somebody else decide what went in your report; do not let it
+happen again.
 
-**Redundancy:** the fingernails and the 4.15 discrepancy are also reachable from
-**Jonah's** reports (same typewriter, same hand) and **Peter Okonkwo's** box.
+**Redundancy:** *(GM only.)* The report itself is in **Jonah's** office files (same
+typewriter and same hand as Tad's notice), and the 4.15 problem is in **Peter
+Okonkwo's** ONE FACT box. The fingernails are on this sheet only.
 
 ---
 
@@ -395,38 +393,37 @@ Art/Craft (Typing) 50 · Spot Hidden 50 *(25 base + 15 + 10)* · Computer Use 45
 Listen 45 · Psychology 45 · Fast Talk 35 · Charm 35 · Drive Auto 35 · History 30
 · Stealth 30 · Dodge 27 · Law 20 · Credit Rating 15 · Electronics 11
 
-**Gear:** the office keyring — eleven keys, two unlabelled · an Apple IIe with
-the camp inventory on two floppies · a box of carbons · the office's only
-typewriter ribbon
-**Signature item:** that keyring. He knows what nine of them open.
+**Gear:** the office keyring, eleven keys · an Apple IIe with the camp inventory
+on two floppies · a box of unused carbon paper · an unused ribbon for the office's
+only typewriter
+**Signature item:** that keyring. Nine of the keys are labelled. The other two are old
+and fit nothing he has found.
 *(Once per session, with it in hand and said out loud what it means to him, take
 a **bonus die** on one roll.)*
 
-**Key memory:** late August, filing Tad's separation notice and noticing the
-typeface matched Marcy's drowning report. He concluded, correctly, that it was
-the same typewriter, and filed them both.
-**Who you knew before June:** **Niamh Stoll** of Vanterra, two days in his
-office doing the walk-through, who talks to him like a colleague and is the first
-adult who ever has. **Denny Vasquez**, who holds the other office key.
+**Key memory:** Saturday 30 August. You filed the notice saying Tad Brisbane, a
+counsellor, had quit. You saw it was typed on the same typewriter as the report on Marcy's
+drowning. The office has only one typewriter, so you thought nothing of it.
+**Who you knew before June:** **Denny Vasquez**, 19, a counsellor, who holds the
+other office key. This is the third summer for both of you. You met **Niamh
+Stoll** only this week. She is a surveyor for Vanterra, the company that bought
+the camp. She spent two days in your office and is the first adult who has ever
+talked to you like a colleague.
 
-**Private (do not share):** *You read the incident log cover to cover in June,
-in one sitting, because it was raining and you were bored. 1931, 1940, 1947,
-1954, 1962, 1971, 1979. You read it as history — as the kind of thing old camps
-have — and you put it back in the drawer.*
+**Private (do not share):** You have read the camp's whole incident log, and you have told nobody what is in it.
 
-*You are the one person here who already had every fact and did nothing with it,
-and the reason is not stupidity: it is that nothing in your life has ever
-suggested that the file in your hands might be about tonight. The question is
-whether you say that out loud, to people who are going to die, while there is
-still time for it to be useful.*
+- **What you know:** Seven years have deaths or missing people in them: 1931, 1940, 1947, 1954, 1962, 1971 and 1979. You read it in June, on a rainy day, because you were bored.
+- **Why you said nothing:** You thought it was old camp history.
+- **What you do not know:** Who wrote the two reports about Marcy and Tad. They were left in your filing tray, already typed, with a handwritten note at the bottom of each. The typing and the handwriting are not yours. You were not in the office on the afternoon Marcy drowned.
+- **Tonight:** Do you tell the others about the log, or wait until somebody asks?
 
-**Playing Jonah:** cite the document · answer questions nobody asked you ·
+**Playing Jonah:** quote the document · answer questions nobody asked you ·
 **(A)** when it gets loud, go and get the file. **(B)** you have been right and
-silent all summer; tonight, be right out loud, early, before anybody asks.
+silent all summer; tonight, say it out loud, early, before anybody asks.
 
-**Redundancy:** the log's seven-year pattern is also carried by **Hollis
-Yeardley** (eight summers, has read it) and the handwriting match by **Darla**.
-Jonah never drops — he is in the 4-player core.
+**Redundancy:** *(GM only.)* The log's pattern is also carried by **Hollis
+Yeardley** (eight summers, has read it). **Darla** knows Denny typed the drowning
+report. Jonah never drops — he is in the 4-player core.
 
 ---
 
@@ -439,12 +436,12 @@ Jonah never drops — he is in the 4-player core.
 |---|---|---|---|---|---|---|---|
 | 40 | 55 | 50 | 65 | 55 | 65 | 70 | 50 |
 
-**HP 10** · **MOV 8** · **DB none, Build 0** · **Sanity 65** · **MP 13** · **Luck 65** · **Dodge 32**
+**HP 10** · **MOV 8** · **DB none, Build 0** · **Sanity 65** · **MP 13** · **Luck 65** · **Dodge 47**
 
 *(Point buy: 45/55/50/65/55/65/70/55 = 460 ✓. Age 18 → 15–19 band: −5 among STR
 and SIZ taken from STR → 40; EDU −5 → 50; Luck rolled twice, 40 and 65, higher
 kept → 65. Derived: HP (55+50)÷10 = 10 ✓; STR+SIZ 90 → 85–124 band → DB none,
-Build 0 ✓; DEX 65 > SIZ 50, STR 40 below → MOV 8 ✓; SAN 65 ✓; MP 13 ✓; Dodge 32 ✓.)*
+Build 0 ✓; DEX 65 > SIZ 50, STR 40 below → MOV 8 ✓; SAN 65 ✓; MP 13 ✓; Dodge 32, +15 bought = 47 ✓.)*
 
 **Occupation: Photographer** — EDU×4 = **200 occupation points, spent 200 ✓**
 *(Credit Rating 12 [range 9–30 ✓] +12 · Art/Craft (Photography) +55 · Spot Hidden
@@ -462,38 +459,35 @@ World 30 · Drive Auto 30 · Jump 30 · Climb 28 · Science (Chemistry) 21 · Cr
 Rating 12 · Fast Talk 10
 
 **Gear:** a Polaroid SX-70 with **eight shots left** · a Pentax K1000 with half
-a roll · the craft shed, which is also a darkroom · a contact sheet of the June
-staff in her footlocker
+a roll · the key to the craft shed, which is also a darkroom · a strip of June
+negatives in her footlocker
 **Signature item:** the SX-70. **A Polaroid takes ninety seconds to develop and
-you have to hold it while it does** — which is the longest ninety seconds
-available to this scenario, and the GM should spend it.
+you have to hold it while it does.**
 *(Once per session, with it in hand and said out loud what it means to her, take
 a **bonus die** on one roll.)*
 
-**Key memory:** June, the staff photo on the mess steps, counting to three twice
-because somebody moved.
-**Who you knew before June:** nobody, which is the whole problem — she is the
-first-year. **Bobbie**, who is in half her contact sheets and who taught her the
-dock rules. **Denny Vasquez**, who asked her twice for a copy of the staff photo
-and never came to collect it.
+**Key memory:** June, the staff photo on the dock. You counted to three
+twice, because somebody moved.
+**Who you knew before June:** Nobody. This is your first summer, and you met
+everyone here in June. **Bobbie**, the waterfront director, taught you the dock
+rules and is in half your pictures. **Denny Vasquez**, 19, a counsellor, asked you
+twice for a copy of the staff photo and never came to collect it. This week
+**Niamh Stoll** of Vanterra, the company that bought the camp, paid you ten
+dollars to photograph the buildings.
 
-**Private (do not share):** *You took two frames on the mess steps. The second
-one — a beat later, when whoever it was had finished moving — you never printed,
-because somebody's eyes were shut in it and it was a worse picture.*
+**Private (do not share):** There is a second staff photo from June, and nobody else knows.
 
-*It is in your footlocker, on the strip, unprinted. You can print it in forty
-minutes in the craft shed. The question is whether you do — because you are the
-youngest person here, you have been here eleven weeks, and you are about to find
-out that a photograph is the one kind of statement nobody argues with, including
-about somebody they love.*
+- **What it is:** You took the first one on the Polaroid. That is the one everybody has seen. A moment later you took one more on the Pentax. It is still only a negative, in your footlocker.
+- **Why you never printed it:** Somebody's eyes were shut, so it was the worse picture.
+- **What you do not know:** What is behind one person's leg in the Polaroid, or whether the second photo shows it better. You have never checked. You will see who it is when the Polaroid is passed round.
+- **Tonight:** Do you print it? It takes forty minutes in the craft shed.
 
 **Playing Sol:** photograph it before you touch it · you are the youngest and
 you say so · **(A)** describe what is actually in the frame, not what it means.
-**(B)** you print it, and you hand it to the person it will hurt most, because
-they are the one who has to see it.
+**(B)** if a photo will hurt somebody, show it to them first.
 
-**Redundancy:** the Polaroid's content is also in the scenario's own staff-photo
-handout; Sol's sheet adds the unprinted second frame, not the first.
+**Redundancy:** *(GM only.)* The Polaroid is the scenario's own staff-photo handout,
+`H1-A`. Sol's sheet adds the unprinted second frame, not the first.
 
 ---
 
@@ -506,12 +500,12 @@ handout; Sol's sheet adds the unprinted second frame, not the first.
 |---|---|---|---|---|---|---|---|
 | 55 | 60 | 55 | 60 | 70 | 50 | 55 | 45 |
 
-**HP 11** · **MOV 8** · **DB none, Build 0** · **Sanity 50** · **MP 10** · **Luck 75** · **Dodge 30**
+**HP 11** · **MOV 8** · **DB none, Build 0** · **Sanity 50** · **MP 10** · **Luck 75** · **Dodge 50**
 
 *(Point buy: 55/60/60/60/70/50/55/50 = 460 ✓. Age 19 → 15–19 band: −5 among STR
 and SIZ taken from SIZ → 55; EDU −5 → 45; Luck rolled twice, 50 and 75, higher
 kept → 75. Derived: HP (60+55)÷10 = 11 ✓; STR+SIZ 110 → DB none, Build 0 ✓; STR
-55 equal to SIZ 55 → MOV 8 ✓; SAN 50 ✓; MP 10 ✓; Dodge 30 ✓.)*
+55 equal to SIZ 55 → MOV 8 ✓; SAN 50 ✓; MP 10 ✓; Dodge 30, +20 bought = 50 ✓.)*
 
 **Occupation: Waiter** — EDU×2 + APP×2 = 90 + 140 = **230 occupation points,
 spent 230 ✓**
@@ -536,31 +530,29 @@ including people who can drive better than he can.
 *(Once per session, with them in hand and said out loud what they mean to him,
 take a **bonus die** on one roll.)*
 
-**Key memory:** Thursday, the Nair, the screaming from cabin two — and Denny
-laughing harder than anybody and then quietly washing all the bottles out
-afterwards without being asked.
-**Who you knew before June:** **Russ**, co-conspirator in everything since last
-summer. **Denny Vasquez**, the only person on staff who has never once got him
-back for anything.
+**Key memory:** This Thursday, 4 September. You put Nair in the staff shampoo and
+there was screaming from cabin two. Denny laughed harder than anybody, then
+quietly washed all the bottles out without being asked.
+**Who you knew before June:** **Russ**, the grounds hand, your partner in every
+prank since last summer. **Denny Vasquez**, 19, a counsellor, the only person on
+staff who has never pranked you back. In June the two of them were sent under the
+boathouse to clear out a dead raccoon. You watched Russ climb out gagging, and
+laughed. Denny stayed under and finished the job alone.
 
-**Private (do not share):** *You have run this camp's dare economy all summer and
-it has been funny every single time. In August you dared Tad Brisbane to quit —
-in the mess, out loud, in front of everybody, with the whole table going — and
-Tad said he would, and nine days later Tad quit and drove off and nobody has
-heard from him.*
+**Private (do not share):** You think it is your fault that Tad left.
 
-*You tell it as a win. You have told it as a win eleven times. The question is
-how far into tonight you keep telling it that way, and who you tell the other
-version to first — because there is exactly one person here you would say it to
-straight, and tonight they might not make it to the end of the conversation.*
+- **What you did:** On 20 August, in the mess hall, you dared Tad Brisbane, a counsellor, to quit in front of everybody. He said he would. Nine days later he was gone.
+- **What you tell people:** That you won the dare. You do not feel like you won.
+- **What you do not know:** Where Tad went. Nobody has heard from him since.
+- **Tonight:** Do you admit that you feel bad about Tad, and who do you tell first?
 
 **Playing Dougie:** say it before you think it · you are the one who makes the
-plan and does not execute it · **(A)** when it stops being funny, keep going for
-exactly one beat too long. **(B)** you are the loudest person here; find out
-tonight whether that is the same thing as the bravest.
+plan and does not carry it out · **(A)** when it stops being funny, keep going for
+exactly one beat too long. **(B)** you are the loudest person here; tonight, find
+out if you are brave as well.
 
-**Redundancy:** Tad's "quitting" is also on **Jonah's** sheet (he filed the
-separation notice) and the two reports are a scenario handout.
+**Redundancy:** *(GM only.)* Tad's "quitting" is also on **Jonah's** sheet (he filed
+the separation notice), and the two reports are a scenario handout.
 
 ---
 
@@ -572,10 +564,10 @@ pressure:
 
 | # | Name | Essence | Why they are here tonight | Tied to |
 |---|------|---------|---------------------------|--------|
-| 1 | **Deputy Carol Prine**, 34 · county sheriff's office | *Came out on a noise complaint that nobody made, and wants tonight to be kids and beer.* | Dispatch logged a complaint from this camp — and the camp office phone is the only phone on the point | **Bobbie** (taught her lifesaving at the county pool in '81; pulled her over twice this summer and let her off both times) · *alt:* **Dougie** (she knows that wagon and whose name is not on it) |
-| 2 | **Hollis Yeardley**, 61 · camp cook, eight summers | *Has read the log, said nothing for eight years, and needs somebody to make him say it.* | He never left — he has been closing the kitchen since Monday and sleeps over the mess | **Russ** (taught him the trade; keeps the work rota) · *alt:* **Darla** (he fed her through the week after July) |
+| 1 | **Deputy Carol Prine**, 34 · county sheriff's office | *Came out on a noise complaint that nobody will admit making, and wants tonight to be kids and beer.* | Dispatch logged a complaint from this camp — and the camp office phone is the only phone on the point | **Bobbie** (taught her lifesaving at the county pool in 1981; stopped her for speeding twice this summer and let her off both times) · *alt:* **Dougie** (she has seen him driving the camp's wagon all summer) |
+| 2 | **Hollis Yeardley**, 61 · camp cook, eight summers | *Has read the camp log, said nothing for eight summers, and needs somebody to make him say it.* | He never left — he has been closing the kitchen since Monday and sleeps over the mess | **Russ** (taught him the trade; keeps the work rota) · *alt:* **Darla** (he carried every meal over to her for a week after Marcy drowned) |
 | 3 | **Niamh Stoll**, 24 · Vanterra Development, land surveyor | *Needs the site signed off by Monday and has the only car on this point that starts.* | Two days of walk-through inventory; demolition begins Tuesday with the boathouse | **Jonah** (two days in his office; the first adult to treat him as a colleague) · *alt:* **Sol** (photographing the buildings for Vanterra's file) |
-| 4 | **Peter Okonkwo**, 20 · Albany, Marcy's brother | *Drove up to find out how his sister drowned in four feet of water.* | He got here at nine o'clock, parked at the gate, and has been sitting in the car working out what to say | **Darla** (she wrote him a letter in August and never sent it) · *alt:* **Bobbie** (she is the one who went in the water) |
+| 4 | **Peter Okonkwo**, 20 · Albany, Marcy's brother | *Drove up to find out how his sister drowned in four feet of water.* | He got here at nine o'clock, parked at the gate, and has been sitting in the car working out what to say | **Darla** (she wrote him a letter in August and never sent it) · *alt:* **Bobbie** (she is the one who found Marcy) |
 
 **Each one arrives knowing something the dead counsellor did not.** That fact is
 printed on the sheet in a box, in the player's own words, to be said inside their
@@ -622,7 +614,7 @@ hand a player a surviving NPC"; this is that rule, written.)*
 
 ## S1. Deputy CAROL PRINE — 34 · county sheriff's office
 
-*Came out on a noise complaint that nobody made, and wants tonight to be kids and beer.*
+*Came out on a noise complaint that nobody will admit making, and wants tonight to be kids and beer.*
 
 > **ARRIVAL (read aloud).** Headlights swing across cabin four and stop. A brown
 > county cruiser, one occupant, engine running, spotlight coming on. The door
@@ -630,19 +622,19 @@ hand a player a surviving NPC"; this is that rule, written.)*
 > called it in?"*
 
 > **ONE FACT (say this inside your first two sentences).** *"Dispatch logged a
-> complaint from this number at eight-fifty. Your number. There's one phone on
-> this whole point and it's in the office — so one of you called me, and now none
-> of you did."*
+> noise complaint from this camp's own phone at eight-fifty tonight. There's one
+> phone on this whole point and it's in your office. So one of you called me.
+> Which one?"*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
 | 60 | 60 | 55 | 60 | 50 | 60 | 60 | 60 |
 
-**HP 11** · **MOV 9** · **DB none, Build 0** · **Sanity 60** · **MP 12** · **Luck 50** · **Dodge 30**
+**HP 11** · **MOV 9** · **DB none, Build 0** · **Sanity 60** · **MP 12** · **Luck 50** · **Dodge 45**
 
 *(Point buy: 60/60/55/60/50/60/60/55 = 460 ✓. Age 34 → one EDU improvement
 check, +5 → EDU 60. Derived: HP (60+55)÷10 = 11 ✓; STR+SIZ 115 → DB none, Build
-0 ✓; STR 60 and DEX 60 both > SIZ 55 → MOV 9 ✓; SAN 60 ✓; MP 12 ✓; Dodge 30 ✓.)*
+0 ✓; STR 60 and DEX 60 both > SIZ 55 → MOV 9 ✓; SAN 60 ✓; MP 12 ✓; Dodge 30, +15 bought = 45 ✓.)*
 
 **Occupation: Uniformed Police Officer** — EDU×2 + DEX×2 = 120 + 120 = **240
 occupation points, spent 240 ✓**
@@ -663,25 +655,24 @@ Intimidate 25 · Swim 35 · Natural World 25 · Track 25 · Mechanical Repair 20
 round, 6 rounds, malfunction 100)* · six spare rounds loose in a pocket · a
 four-cell Maglite that is also a club *(1D6+DB as a small club)* · handcuffs ·
 **a cruiser with a radio that will not raise the county from this side of the
-ridge** · the keys to it
-**Signature item:** the Maglite. Eleven years and she has never fired the
-revolver at anything.
+ridge** · the cruiser's keys
+**Signature item:** the Maglite. In eleven years as a deputy she has never fired the
+revolver at anybody.
 *(Once per session, in hand and said aloud what it means to her, take a **bonus
 die** on one roll.)*
 
-**Tied to:** **Bobbie Ferrante** — Carol taught the county pool lifesaving course
-Bobbie passed in '81, and has pulled her over twice this summer and let her off
-both times. *ALT (if Bobbie is alive or unplayed):* **Dougie Vanzetti** — she
-knows that station wagon, and she knows it is not registered to him.
+**Tied to:** **Bobbie Ferrante** — you taught the county pool lifesaving course
+that Bobbie passed in 1981. You have stopped her twice this summer for speeding in
+a borrowed car, and let her off both times. *ALT (if Bobbie is alive or unplayed):*
+**Dougie Vanzetti** — you have seen him driving the station wagon all summer, and
+you know it is registered to the camp and not to him.
 
-**Private (do not share):** *You came out because the complaint came from the
-camp's own phone, and in eleven years nobody has ever called the county on
-themselves. You did not tell dispatch that. You did not tell dispatch you were
-coming, either.*
+**Private (do not share):** Nobody knows you are here tonight.
 
-*The question tonight is whether you can hold the line you have held your whole
-career — that this is kids and beer and somebody's idea of funny — long enough to
-be useful, and what you do in the minute after you can't.*
+- **What you did:** You did not tell dispatch that you were driving out. No other deputy is coming.
+- **Why you came:** The complaint came from the camp's own phone. In eleven years, nobody has ever called the county to complain about themselves.
+- **What you do not know:** Who made the call. You also know nothing about the drowning here in July except that it was ruled an accident. Another deputy handled it.
+- **Tonight:** You want this to be kids and beer. What do you do when you can see that it is not?
 
 **Playing Carol:** take names and write them down · you ask the boring question
 first, twice · you are not frightened yet, and when you are, you will not say so.
@@ -690,17 +681,17 @@ first, twice · you are not frightened yet, and when you are, you will not say s
 
 ## S2. HOLLIS YEARDLEY — 61 · camp cook, eight summers
 
-*Has read the log, said nothing for eight years, and needs somebody to make him say it.*
+*Has read the camp log, said nothing for eight summers, and needs somebody to make him say it.*
 
 > **ARRIVAL (read aloud).** The mess-hall screen door bangs. There is a light on
-> over the stove that nobody put on, and an old man in an apron standing in it
-> with a pot of coffee in one hand, looking at you the way you look at weather.
+> over the stove, and Hollis the cook is standing under it in his apron with a pot
+> of coffee in one hand, looking at you the way you look at bad weather.
 > *"Sit down,"* he says. *"You'll want to be sitting down."*
 
 > **ONE FACT (say this inside your first two sentences).** *"Thirty-one. Forty.
-> Forty-seven. Fifty-four. Sixty-two. Seventy-one. Seventy-nine. It's in the
-> book in the office and it has been for sixty years, and I was here for the last
-> one, and I have never said that out loud to a living soul."*
+> Forty-seven. Fifty-four. Sixty-two. Seventy-one. Seventy-nine. Those are the
+> years people died or went missing at this camp. It's all in the log in the office. I was here
+> for the last one, in seventy-nine, and I have never said so to a living soul."*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -735,25 +726,21 @@ with a door that latches from inside, and a service hatch · a medium carving
 knife *(Fighting (Brawl) 1D4+2+DB)* · the keys to the walk-in · **MOV 4: he
 cannot run, and he knows it**
 **Signature item:** a tin of camp coffee he has filled, emptied and refilled for
-eight years and will not replace.
+eight summers and will not replace.
 *(Once per session, in hand and said aloud what it means to him, take a **bonus
 die** on one roll.)*
 
-**Tied to:** **Russ Kowalczyk** — taught him to braze a pipe, feeds him first,
-keeps the work rota in the kitchen drawer **and knows who was sent under the
-boathouse in June.** *ALT (if Russ is alive or unplayed):* **Darla Quist** — he
-cooked for her, specifically, every day of the week after Marcy, and she never
-asked him to.
+**Tied to:** **Russ Kowalczyk** — you taught him to braze a pipe and you feed him
+first. Your work rota shows that he and Denny Vasquez were sent under the
+boathouse in June. *ALT (if Russ is alive or unplayed):* **Darla Quist** — for a week after Marcy
+drowned you carried every meal over to her, and she never asked you to.
 
-**Private (do not share):** *You were twenty-nine in 1954 and you were here, and
-you were thirty-four in 1962 and you were here, and you have been here for every
-one since. You have never once said the thing you know, which is that it comes
-back and it comes back wearing somebody you have fed.*
+**Private (do not share):** The deaths in the log were not accidents. You have known since 1979, and told nobody.
 
-*You have told yourself for thirty years that nobody asked. Somebody is about to
-ask. The question is whether you tell them all of it — including which of them
-you have been watching since June, and why you did not say so last week when it
-would have cost nothing.*
+- **What you know:** You believe that in each bad year the killer was somebody from the camp, wearing a mask from under the boathouse. In 1979, your first summer here, you know it was. The killer was a staff member called R. Keeler.
+- **What you do not know:** Who is wearing it this year. Russ and Denny were both sent under the boathouse in June, so you have been watching them both since. You have no proof.
+- **How it ended in 1954:** There is a newspaper clipping about it in the office files. You have read it. If nobody finds it, ask the GM what you remember.
+- **Tonight:** Do you tell them everything, including that you could have warned them last week?
 
 **Playing Hollis:** feed people before you tell them anything · you have seen
 this before and you say so flatly, once · you cannot run, so you choose a room
@@ -766,16 +753,15 @@ and you stay in it.
 *Needs the site signed off by Monday and has the only car on this point that starts.*
 
 > **ARRIVAL (read aloud).** A hatchback is parked nose-out by the gate with its
-> interior light on and a clipboard on the dash. The woman in it has a site
-> jacket, a theodolite case on the back seat, and the expression of somebody who
-> has been told that the phone in the office does not work and does not believe
-> it. *"Right,"* she says. *"Which one of you is in charge, and why is the cable
+> interior light on and a clipboard on the dash. A theodolite case is on the back
+> seat. A woman in a site jacket gets out and points a flashlight at the phone
+> pole, where the cable has been cut. *"Right,"* she says. *"Which one of you is in charge, and why is the cable
 > cut?"*
 
-> **ONE FACT (say this inside your first two sentences).** *"There's a structure
-> under your boathouse. It's on the 1923 build survey as an existing feature —
-> existing, as in it was there before the camp was — and our demolition pre-check
-> flagged a void under it that nobody has opened."*
+> **ONE FACT (say this inside your first two sentences).** *"There's a hollow space
+> under your boathouse. The 1923 building survey lists it as already there, which
+> means it's older than the camp. I flagged it on Thursday, and nobody from my
+> company has looked inside."*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -802,32 +788,29 @@ Credit Rating 45 · Persuade 40 · Mechanical Repair 40 · First Aid 40 · Libra
 Use 39 · Listen 35 · Dodge 30 · Electrical Repair 30 · Natural World 25 ·
 Computer Use 15 · Science (Physics) 01 · Operate Heavy Machine 01
 
-**Gear:** **a Volkswagen that starts** — and its keys, which are now the single
-most argued-about object in the scenario · the full Vanterra site file,
-including the 1923 build survey and the demolition pre-check · a theodolite and
+**Gear:** **a Volkswagen that starts**, parked at the gate, and its keys, which
+everybody here is going to want · the full Vanterra site file,
+including the 1923 building survey and the demolition pre-check · a theodolite and
 tripod · a 30-metre tape · two road flares · a hard hat
 **Signature item:** the site file, in a red ring binder, with her own pencil
 annotations on every sheet.
 *(Once per session, in hand and said aloud what it means to her, take a **bonus
 die** on one roll.)*
 
-**Tied to:** **Jonah Prye** — two days in his office doing the inventory; she
-has been treating him as a colleague and he has noticed. *ALT (if Jonah is alive
-or unplayed):* **Marisol Reyes** — Niamh paid her ten dollars to photograph the
-buildings for the Vanterra file, which means Sol's camera has been everywhere
-Niamh's survey has.
+**Tied to:** **Jonah Prye** — you spent two days in his office this week doing the
+inventory, and you treated him as a colleague. *ALT (if Jonah is alive or
+unplayed):* **Marisol "Sol" Reyes** — you paid her ten dollars this week to
+photograph the buildings for the Vanterra file.
 
-**Private (do not share):** *You flagged the void under the boathouse on
-Thursday and your site manager told you to sign the pre-check anyway, because the
-blade goes in on Tuesday and a void is a Tuesday problem. You signed it.*
+**Private (do not share):** You signed a safety check on Thursday that you should not have signed.
 
-*You came back out tonight to look at it yourself before Monday, which is not
-something anyone asked you to do. The question is what you are willing to put
-your name to by Monday morning — and whether you would hand over the car keys to
-somebody who intends to drive away with the thing you have been sent to bury.*
+- **What you did:** You found a hollow space under the boathouse. Your site manager told you to sign the demolition pre-check anyway and leave the problem until Tuesday. You signed it.
+- **Why you are here:** Demolition starts on Tuesday, with the boathouse. You came back tonight to look under it yourself. Nobody sent you.
+- **What you do not know:** What is in there.
+- **Tonight:** You must sign off the whole site by Monday. Do you still sign it? And who, if anybody, do you give your car keys to?
 
-**Playing Niamh:** measure it, then say the number · you are the only adult here
-with a working vehicle and you know exactly what that is worth · you keep asking
+**Playing Niamh:** measure it, then say the number · you are the only person here
+with a working car and you know exactly what that is worth · you keep asking
 for the thing in writing.
 
 ---
@@ -838,14 +821,14 @@ for the thing in writing.
 
 > **ARRIVAL (read aloud).** There has been a car at the gate since nine o'clock
 > with somebody sitting in it. He gets out when you get close: twenty, tall,
-> good coat, a folder under his arm, and the specific stillness of a person who
-> has rehearsed a conversation for six weeks. *"I'm Marcy's brother,"* he says.
+> good coat, a folder under his arm, and the stillness of a person who has
+> rehearsed a conversation for seven weeks. *"I'm Marcy's brother,"* he says.
 > *"I wrote. Nobody wrote back."*
 
-> **ONE FACT (say this inside your first two sentences).** *"Your report says she
-> went in the water at four-fifteen. I have the phone bill. She called me, from
-> the office phone, at four-forty. So either your report is wrong, or somebody
-> made that call after she was dead."*
+> **ONE FACT (say this inside your first two sentences).** *"Your report says my
+> sister Marcy drowned at about four-fifteen. I have our phone bill. She called me
+> collect, from your office phone, at four-forty that same afternoon. I talked to
+> her. So your report is wrong."*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
 |---|---|---|---|---|---|---|---|
@@ -871,31 +854,28 @@ Track +15 · Fighting (Brawl) +10 = 130.)*
 · Law 35 · Fighting (Brawl) 35 · Psychology 30 · Intimidate 30 · Dodge 27 ·
 Fast Talk 20 · Track 25 · Credit Rating 08
 
-**Gear:** a folder — the drowning report (a photocopy the camp sent him), the
-July phone bill, and three unanswered letters · his car, which works and is
-pointed down the only road · a tyre iron from the boot *(as a small club,
+**Gear:** a folder holding the drowning report (a photocopy the camp mailed to his
+family), the July phone bill from home, and copies of the three letters he wrote to
+the camp director, who never answered · his car, parked at the gate, which will not
+start: he ran the battery flat sitting in it · a tyre iron from the boot *(as a small club,
 Fighting (Brawl) 1D6+DB)*
 **Signature item:** the phone bill, folded into eighths, soft at the creases
 from being opened.
 *(Once per session, in hand and said aloud what it means to him, take a **bonus
 die** on one roll.)*
 
-**Tied to:** **Darla Quist** — she did the first aid on his sister, and she wrote
-him four pages in August and never posted them; it is in her duffel thirty feet
-from where he is standing. *ALT (if Darla is alive or unplayed):* **Bobbie
-Ferrante** — she is the one who went in the water, and her name is on the
-waterfront log for that hour.
+**Tied to:** **Darla Quist** — she runs the camp health office and did the first aid on Marcy. You
+do not know this yet, but she wrote you a four-page letter in August and never
+posted it. It is in her duffel bag. *ALT (if Darla is alive or unplayed):* **Bobbie
+Ferrante** — the waterfront director. The report says she is the one who found
+Marcy.
 
-**Private (do not share):** *You are not here for an explanation. You came up
-with a folder and a rehearsed sentence because that is what a reasonable person
-brings, but you know perfectly well what you actually drove four hours for, and
-it is not paperwork.*
+**Private (do not share):** You did not come here for paperwork. You came to find out who lied about Marcy, and to hear them admit it.
 
-*You have the one document that proves somebody lied, and you have worked out
-that it probably means somebody here is a coward rather than a murderer, and you
-have decided in advance to be fair about it. The question is how long that lasts
-once you are standing in front of them — and whether being fair survives the
-first person who says your sister's name wrong.*
+- **What you know:** Marcy was alive at 4.40 on 18 July. The call lasted four minutes and was ordinary family talk. She was not upset, and she did not say where she was going next.
+- **What you believe:** Somebody here was careless and lied to cover it up. You do not think it was murder.
+- **What you do not know:** Who wrote the report. Nobody has signed it.
+- **Tonight:** You have promised yourself you will be fair. Can you be, once you know who it was?
 
 **Playing Peter:** state the document, then wait · you are polite until you are
 not · you do not leave, whatever anybody offers you.
@@ -905,11 +885,13 @@ not · you do not leave, whatever anybody offers you.
 ## Roster-level checks
 
 ### Party seams (GM reference)
-- **Russ ↔ the boathouse ↔ Hollis.** Russ sent Denny under there; Hollis has the
-  rota that proves it. If Russ is in play, Hollis's arrival is an accusation. If
+- **Russ ↔ the boathouse ↔ Hollis.** Russ left Denny alone under there; Hollis
+  has the rota that sent them both. If Russ is in play, Hollis's arrival is an accusation. If
   Russ is dead, it is a eulogy. Either works.
-- **Bobbie ↔ Darla ↔ Peter.** Three people with three different wrong times for
-  18 July. Put any two of them in a room and the drowning comes apart.
+- **Bobbie ↔ Darla ↔ Peter.** Three people, three accounts of 18 July: Bobbie's
+  log says four to five o'clock was clear, Darla's report says Marcy drowned at
+  about 4.15, and Peter spoke to Marcy at 4.40. Put any two of them in a room and
+  the drowning comes apart.
 - **Jonah ↔ Niamh.** The kid with the log and the woman with the survey. Their
   two documents are the same document from opposite ends. **This is the pairing
   the office track should reward.**
@@ -933,10 +915,13 @@ not · you do not leave, whatever anybody offers you.
 - **Act Three — nobody splits.** One approach, in order, by nerve.
 
 ### Player-count scaling
+- **A dropped counsellor still exists.** Other sheets and the drowning report
+  mention them. Tell the table: *"Russ (or Russ and Bobbie) went home on Monday
+  with the campers."*
 - **At five, drop Russ** (the outline's instruction). *Cost:* the machinery lane
   goes. Re-home it: Dougie has Mechanical Repair 20 and the wagon keys, Hollis
   has Mechanical Repair 30 and the kitchen, Niamh has 40 and a working car. The
-  June crawlspace fact moves to Hollis's ONE FACT box and Dougie's Private box.
+  June crawlspace fact survives on Hollis's and Dougie's sheets.
 - **At four, also drop Bobbie, and cut the Track B boathouse split** (the
   outline's instruction). The core four are **Darla, Jonah, Sol, Dougie** —
   bodies, paper, images, people. *Cost:* nobody can swim competently or get
@@ -949,8 +934,8 @@ not · you do not leave, whatever anybody offers you.
   segment to its next pull, bring the second character in on the transition, and
   you are back to 2+2. Never start a new split with a handover pending.
 - **At seven (a walk-up).** Seat them as a second character from minute one —
-  **Niamh Stoll**, arriving at the gate in Act One with a clipboard, which the
-  scenario supports without any rewriting. *Cost:* the replacement pile drops to
+  **Niamh Stoll**, arriving at the gate in Act One with a clipboard. Leave the cut
+  phone cable out of her ARRIVAL box, because it has not been cut yet. *Cost:* the replacement pile drops to
   three, so the surviving-NPC rule above comes into force one death earlier. Say
   so to the table during Slot Zero, because that player is the only one at the
   table who will not die.
@@ -968,13 +953,14 @@ The scenario file is the authority; adopt or strike these:
 1. **The noise complaint was called in from the camp's own office phone.** Gives
    Prine a reason to be here that points at the office and at Denny's paperwork
    habit rather than at a coincidence.
-2. **Peter has the July phone bill showing Marcy called him at 4.40**, against a
-   report that says 4.15. One document, two sheets wired to it (Darla, Bobbie).
+2. **Peter has his July phone bill showing Marcy called him collect at 4.40 pm**,
+   against a report that says about 4.15 pm. One document, two sheets wired to it (Darla, Bobbie).
    If the scenario would rather not fix a time, cut the bill and leave Peter the
    three unanswered letters — his ONE FACT box then becomes *"Nobody wrote back,
    and somebody here wrote the report."*
-3. **The 1923 build survey marks a structure under the boathouse as an existing
-   feature, and Vanterra's pre-check flagged an unopened void.** This is the
+3. **The 1923 building survey lists the hollow space under the boathouse as already
+   there, and Vanterra's pre-check flagged it.** It is the crawlspace of Track B;
+   there is no second, deeper space. This is the
    duller-answer counterpart to the 1972 plywood receipt and sits on Niamh's
    sheet only.
 4. **Sol's unprinted second frame** of the June staff photo, and **a darkroom in

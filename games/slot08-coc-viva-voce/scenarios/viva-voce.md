@@ -101,7 +101,7 @@ table has to out-number, and the only way to out-number him is Dr Sze.
 | Players | PC examiner votes | Of | What it means |
 |---|---|---|---|
 | **6** | 4 | 5 | The PCs can carry any outcome by themselves. Sze is the fifth and the Dean is not needed |
-| **5** | 3 | 5 | The three PC examiners must vote together to carry anything. Sze **and the Dean** are the other two — a majority with no margin, and one defection decides it |
+| **5** | 3 | 5 | The three PC examiners must vote together, or win Dr Sze to replace one who will not. Sze **and the Dean** are the other two — a majority with no margin, and one defection decides it |
 | **4** | 2 | 4 | PCs: Keel and Ott. Non-PCs: Sze **and the Dean**. **Two PC votes plus Sze beats the Dean 3–1; two PC votes alone tie it, and Lyle breaks the tie to pass.** So **winning Dr Sze in Act Two is mandatory, not optional** — and that is the designed tension, not an unfairness |
 
 **Two sheets never drop** — the Keeper and the secretary — because they hold
@@ -147,8 +147,7 @@ attentively, by someone trained to follow an argument, **it installs a way of
 looking at moving water.** After that, the valley looks back.
 
 Pell did not invent it. He found it in the **field notes of a surveyor named
-Corliss Amory**, who walked the valley in 1851 and drowned in nine inches of
-it. Pell's real achievement — and he is quietly proud of it — is that he worked
+Corliss Amory**, who walked the valley from 1849 to 1851 and drowned in nine inches of it. Pell's real achievement — and he is quietly proud of it — is that he worked
 out what Amory's notes were *for*, and completed the argument Amory could not
 finish.
 
@@ -159,14 +158,12 @@ finish.
   sentences.** He is the warning, he is beyond help, and **the scenario must
   not offer a cure.**
 - **Dr Eleanor Sze**, 41 — read it over a fortnight, with breaks. She has lost
-  one sound: **she cannot hear running water, at all**, and has not noticed
-  that this is a mercy. The scenario's best source and most reliable witness.
+  one sound: **she cannot hear running water, at all**, and she believes it is a mercy. The scenario's best source and most reliable witness.
 - **Prof. Bertram Lyle**, 63 — skimmed it, as he skims everything. He is fine.
   He intends to vote to pass, because the hydrology is sound, Hark's collapse
   is obviously unrelated, and the department needs a doctorate this year.
 
-**The library has already catalogued it.** A bound copy went to the Restricted
-Collection on the 4th as a matter of routine, and **two borrowing slips have
+**The library has already catalogued it.** Two bound copies went to the Restricted Collection on the 4th as a matter of routine, and **two borrowing slips have
 been filled in since.** That is the Countdown: this stopped being a question
 about one document a week ago.
 
@@ -178,12 +175,13 @@ about one document a week ago.
 | 1851 | Amory drowns in nine inches of water. |
 | 1888 | The notes are acquired by the university library, and not catalogued. |
 | Oct 1925 | Pell finds them while looking for something else. |
-| Jan 1927 | Thesis submitted. 406 pages. |
+| Jan 1927 | Miss Veale types it, 12–30 January. Thesis submitted on the 31st. 406 pages. |
+| Feb 1927 | Pell re-orders the chapters and has three copies bound. |
 | 1 Mar | Hark reads it in two sittings. |
 | 2 Mar | **Hark committed to Arkham Sanatorium.** |
-| 4 Mar | A bound copy is catalogued into the Restricted Collection. |
-| **6 Mar** | **A borrowing slip, in the Keeper's own hand, against the name J. HARK** — four days after Hark was committed. |
-| **9 Mar** | **A second slip: Miss Agnes Thurlow**, graduate student, who signed for it herself. |
+| 4 Mar | Two bound copies are catalogued into the Restricted Collection, on one card. The third bound copy is the examiners', on the department table. |
+| **Sun 6 Mar** | **A borrowing slip (copy 1), in the Keeper's own hand, against the name J. HARK** — four days after Hark was committed. |
+| **9 Mar** | **A second slip (copy 2): Miss Agnes Thurlow**, graduate student, who signed for it herself. |
 | **11 Mar, 3pm** | **The viva.** |
 
 ### Revelations (GM checklist)
@@ -194,15 +192,14 @@ about one document a week ago.
 3. Two works in the bibliography do not exist — **and one of them is dated
    1928.**
 4. Hark read it in two sittings and was committed the next day.
-5. Hark has written the same four sentences one hundred and ten times.
+5. Hark has filled one hundred and ten pages with the same four sentences.
 6. Sze read it slowly, with breaks, and is largely intact.
-7. **Sze cannot hear running water**, and has not worked out that this is a
-   mercy.
+7. **Sze cannot hear running water**, and thinks it is a mercy.
 8. The thesis is not about drainage. **It is a method, and reading it in order
    is performing it.**
 9. The method came from Amory's 1851 field notes.
 10. Amory drowned in nine inches of water.
-11. **A copy was catalogued into the Restricted Collection on the 4th.**
+11. **Two copies were catalogued into the Restricted Collection on the 4th.**
 12. **Two slips since.** One in the Keeper's hand against a committed man's
     name; one signed by a living student who is reading it now.
 13. Pell knows exactly what he has and is proud of it — **and is not wrong that
@@ -216,17 +213,16 @@ pacing lever. Act Three has **no new information.**
 ## Player Experience
 
 You have a free afternoon and a favour to do: sit on a viva for a colleague who
-is unwell. You read the thesis the night before, because that is what one does,
-and it is good — tight, patient, almost beautiful about silt.
+is unwell. The thesis has been in the department since January, and what you have read of it is good — tight, patient, almost beautiful about silt.
 
 By lunchtime you have found that the bibliography cites two works that do not
 exist, that one of them is dated next year, and that the chapter order in the
 bound copy is not the chapter order in the submitted abstract. By two you have
-spoken to a man who cannot stop writing and a woman who cannot hear a bell.
+seen a man who cannot stop writing and a woman who cannot hear running water.
 
 At three you sit down opposite a polite, nervous, entirely likeable young man
 who answers every question you have correctly, and at some point in the next
-hour the five of you have to raise your hands.
+hour the committee has to vote.
 
 ---
 
@@ -280,6 +276,9 @@ real and uncatalogued, which is itself a finding. Neither Hark 1928 nor Pell
 *Completion* exists in any catalogue anywhere.]`
 
 **The dating error is the Act One checkpoint.** It is 11 March 1927.
+
+**The printed handout shows five of the fifty-one entries.** If a player asks, the
+other forty-six are real and ordinary.
 
 ---
 
@@ -347,8 +346,8 @@ Nothing hunts anybody. The pressure is a timetable and a catalogue.
 |---|---|---|
 | 0:30 | 10:30am | The Registrar's office sends up Form 14 — the committee's voting record — **to be returned by five** |
 | 1:00 | 11:45am | A message from the Sanatorium: Hark has begun again on a fresh quire |
-| 1:40 | 1:15pm | **The Keeper notices the slip of the 6th** — or is made to notice it |
-| 2:10 | 2:00pm | **Miss Agnes Thurlow is in the reading room with the Restricted copy**, and has been since eleven |
+| 1:40 | 1:15pm | **The slip of the 6th comes to light** — the Keeper tells somebody, or somebody finds it |
+| 2:10 | 2:00pm | **Miss Agnes Thurlow is in the reading room with Restricted copy 2**, and has been since eleven |
 | 2:30 | 2:40pm | Lyle collects everyone. *"Shall we? He's been outside since half past."* |
 | 2:45 | 3:00pm | **The viva. It happens.** |
 | — | 5:00pm | Form 14 is due back, signed |
@@ -369,9 +368,9 @@ essence pitches off the roster, deal in five minutes.
 > It is a clear cold Friday in March and the Miskatonic runs high and brown
 > under the bridge at the bottom of College Street. You have each been asked,
 > separately and politely, to do the same small favour: Josiah Hark is unwell,
-> the Pell viva is at three, and a committee must be three to five. You read
-> the thesis last night, because that is what one does. It is good. It is
-> genuinely good.
+> the examination of a student, Ardwin Pell, is at three, and the committee
+> needs people. Each of you has read some of the thesis, even if only the
+> abstract. What you have read is good. It is genuinely good.
 
 ### Player Briefing
 
@@ -380,8 +379,8 @@ essence pitches off the roster, deal in five minutes.
 - The committee must vote. **Form 14 goes back to the Registrar by five.**
 - Prof. Hark, who was to chair, is in the Sanatorium. Prof. Lyle chairs
   instead.
-- **Everyone at this table has read it**, or has had it long enough to say they
-  have. Let the players decide which, out loud, now — it matters later.
+- **Ask each player, out loud, now, how much of it they have read.** The true answer
+  is on their sheet, and they may lie. It matters later.
 - The manners of the room are real: seniority order, the Chair's invitation,
   and persons in attendance do not speak unless asked.
 
@@ -401,7 +400,7 @@ two bibliography entries that do not exist, and Hark's pages. **Brisk.**
 
 | # | Clue | Location / Source | How Found | What It Reveals | Type |
 |---|---|---|---|---|---|
-| 1 | The chapter order in the bound copy is not the abstract's order | Extract One vs the bound thesis | **Automatic** on any comparison | Somebody re-ordered it after submission, deliberately | Essential |
+| 1 | The chapter order in the bound copy is not the abstract's order | Extract One vs the bound thesis | **Automatic** on any comparison | Somebody re-ordered it after submission, deliberately. **If asked how:** the bound copy runs 1–8, then 15, then 9–14, with the old chapter numbers kept, so the reader meets the objections first and finishes on chapter fourteen | Essential |
 | 2 | **A bibliography entry dated 1928** | `H1-A` | **Automatic** to anyone reading the bibliography; `[CoC: Library Use]` to confirm no such work exists | **The Act One checkpoint.** It is 1927 | Essential |
 | 3 | A second entry — Pell, *Completion* — exists nowhere | `H1-A` | `[CoC: Library Use]` | He has cited a thing he has not written | **Optional** — the act's checkpoint is clue 2, which is Automatic |
 | 4 | Amory's notes are real, uncatalogued, and in the stacks | `H1-A` + the Keeper | **Automatic** for the Keeper PC | Where it came from. Points Act Two at the library | Essential |
@@ -454,9 +453,7 @@ dollars.
 **She is already affected, and she has told nobody.** One symptom, smaller than
 Sze's and of exactly the same kind: **she can no longer read her own shorthand
 back.** The outlines are hers, the hand is hers, and when she looks at a page
-from January she can see that it says something and not what. She has been
-typing from the longhand fair copy ever since and has not mentioned it to a
-living soul, because she is the Faculty secretary and the minute has to be
+from January she can see that it says something and not what. She has taken every note in longhand since January and has not mentioned it to a living soul, because she is the Faculty secretary and the minute has to be
 taken at three o'clock.
 
 **What this is for:**
@@ -472,8 +469,7 @@ taken at three o'clock.
   first hour.
 
 **If the secretary is a PC** — and she is one of the two sheets that never
-drop — hand this to her player privately, on a slip, early, and do not raise
-it again. It is hers. **If she is not in play**, give the symptom to the
+drop — it is already in the Private box on her sheet. Remind her player to read it, privately and early, and do not raise it again. It is hers. **If she is not in play**, give the symptom to the
 scenario: she mentions it once, to nobody in particular, while looking for a
 pencil, and does not repeat it.
 
@@ -550,26 +546,23 @@ below Garrison Brook, which is the brook from §12.5.
 
 | Slip | Dated | Signed | What it means |
 |---|---|---|---|
-| First | **6 March** | *J. HARK* — **in the Keeper's own hand** | Hark was committed on the 2nd. Somebody took the Restricted copy out against a committed man's name, and the Keeper wrote the slip |
-| Second | **9 March** | **Agnes Thurlow**, graduate student, signed herself | She has it now. She is in the reading room. She has been there since eleven |
+| First | **6 March** | *J. HARK* — **in the Keeper's own hand** | Hark was committed on the 2nd. Somebody took copy 1 out against a committed man's name, and the Keeper wrote the slip |
+| Second | **9 March** | **Agnes Thurlow**, graduate student, signed herself | She has copy 2 now. She is in the reading room. She has been there since eleven |
 
 **The first slip is a PC's seam** — the Keeper's. The roster carries why he
 filled it in. **Do not resolve it for him**; it is his to say, in a room where
 Statute XI says he may not speak.
 
 **And the Keeper knows who asked.** A reader stood at his counter on the sixth,
-asked for the Restricted copy, and he wrote Hark's name on the slip and passed
-it across. **That reader has not brought it back.** The scenario does not name
+asked for a Restricted copy for Professor Hark, and he wrote Hark's name on the slip and passed the book across. He had not heard that Hark was committed, he did not ask the reader's name, and he did not look at the face. **That reader has not brought it back.** The scenario does not name
 them and does not need to — the point is that there is a third person in
-Arkham reading this thesis, nobody has looked for them, and the only man who
-could describe them is sitting in a room where he may not speak unless spoken
+Arkham reading this thesis, nobody has looked for them, and the only man who knows they exist is sitting in a room where he may not speak unless spoken
 to. **It is his to say or not.** If his player says nothing, it stays unsaid,
 and the Epilogue's borrowing slip is the answer.
 
 **Miss Agnes Thurlow**, 23, is findable, alive, polite and **four hundred pages
 in.** She is enjoying it. She says it is the clearest thing she has read all
-year and that she has started noticing how the gutters run. She has an essay
-due Tuesday and intends to finish the thesis over the weekend.
+year and that she has started noticing how the gutters run. She has an essay due Tuesday and is saving the last six pages of the thesis for the weekend.
 
 **She is the Countdown with a face on it.** Nothing the committee does at three
 o'clock reaches her unless somebody physically goes and takes the book.
@@ -602,8 +595,8 @@ politeness and a reasonable answer.**
 | 12 | Amory's last entry: *"It does not want describing"* | The notes | **Automatic** once the notes are found. **Sanity 0/1** | What the thesis is for | Essential |
 | 13 | Amory drowned in nine inches at the ford below Garrison Brook | Parish record, or the notes' endpaper | `[CoC: Library Use]` | Garrison Brook is §12.5 | Optional |
 | 14 | **Extract Three** | Chapter twelve | Handed over. **Sanity 1/1D4** | The method, experienced | Essential |
-| 15 | A copy was catalogued to the Restricted Collection on the 4th | The catalogue | **Automatic** for the Keeper | It is already in the world | Essential |
-| 16 | **Two slips: J. Hark (6th, Keeper's hand) and A. Thurlow (9th, her own)** | The slips | **Automatic** for the Keeper; `[CoC: Library Use]` for anyone else | **Two copies are out and one is being read right now** | Essential |
+| 15 | Two copies were catalogued to the Restricted Collection on the 4th | The catalogue | **Automatic** for the Keeper | It is already in the world | Essential |
+| 16 | **Two slips: J. Hark (6th, Keeper's hand) and A. Thurlow (9th, her own)** | The slips | **Automatic** for the Keeper; `[CoC: Library Use]` for anyone else | **Both copies are out and one is being read right now** | Essential |
 | 17 | Thurlow is in the reading room and is four hundred pages in | The reading room | **Automatic** if anyone goes | The Countdown, with a face | Essential |
 
 **Fallbacks:** Sze carries 9, 10, 14 and 15 in one speech; the Registrar's
@@ -629,13 +622,17 @@ knows about the two slips.
 
 ### Opening (read aloud)
 
-> The examination room has a long table, eight chairs, a carafe of water that
+> The examination room has a long table with chairs round it, a carafe of water that
 > nobody will touch, and a window that looks down College Street to the bridge
 > and the brown water going under it. Pell comes in, shakes hands with
 > everybody including the clerk, sits down with his copy squared in front of
 > him, and waits to be asked a question. Prof. Lyle looks at the clock, and
 > then at the committee, and says: *"Well. Shall we begin? Dr Keel, you're
 > senior."*
+
+**At five and four players the Dean is in the room too.** Dean Merrick Trowbridge
+sits beside Lyle. Name him when the players come in, and tell them he has a vote.
+Asked if he has read the thesis, he says no.
 
 ### How to run the viva
 
@@ -674,7 +671,7 @@ character.** Form 14 is signed and goes back to the Registrar by five.
 | Ending | What it takes | What it costs |
 |---|---|---|
 | **Passed** | A majority | The degree is awarded, and the thesis is bound, catalogued and lent. **The epilogue is a borrowing slip with a new name on it** |
-| **Failed** | A majority | A good young man is finished on grounds nobody will put in writing. The thesis stays in the Restricted Collection — **where the other two copies already are** |
+| **Failed** | A majority | A good young man is finished on grounds nobody will put in writing. The thesis stays in the Restricted Collection — **where the other two copies already belong, and both are out on loan** |
 | **Referred back** | A majority | Twelve months of revisions. The problem belongs to next year's committee, and the table will know exactly what they have done |
 | **Withdrawn** | Pell agrees to pull it himself | The hardest to earn and **the only ending he participates in.** He will ask, reasonably, what he is supposed to do instead — and somebody has to answer him |
 
@@ -683,8 +680,7 @@ character.** Form 14 is signed and goes back to the Registrar by five.
   Sze wants. It requires the Keeper, who has no vote, and a Library Board
   minute that does not exist yet.
 - **Pass him on condition he never publishes.** He will agree. He is
-  twenty-four and he will agree to anything today, and in 1931 he will be
-  thirty-five and will not.
+  twenty-four and he will agree to anything today, and in 1938 he will be thirty-five and will not.
 - **Fail him and hire him.** Grotesque, practical, and the department would
   wear it.
 - **Go and take the book off Agnes Thurlow first.** The best thing any table
@@ -697,8 +693,7 @@ character.** Form 14 is signed and goes back to the Registrar by five.
 
 ### If someone destroys the thesis
 
-There are **three bound copies**, Pell's handwritten draft, and Amory's notes
-in the stacks. Burning one is a gesture. The scenario treats it as one, **and
+There are **three bound copies** (the examiners' and the two Restricted copies), the department's unbound carbon, Pell's handwritten draft, and Amory's notes in the stacks. Burning one is a gesture. The scenario treats it as one, **and
 the vote still happens at three.**
 
 ### Pacing Note — Act Three
@@ -735,7 +730,7 @@ be shortened, because every player saying which way and why *is* the ending.
 - **The geologist.** He saw an anomaly in the field in 1921 and wrote
   *instrument error* in his own book. Whatever he voted, he has got the book
   out again.
-- **The medical officer.** He stopped reading at page forty to assess Hark, and
+- **The medical officer.** He stopped reading on page forty-one, and
   voted as the only honest man in the room who had not read the exhibit. He has
   not finished it. **He has not thrown it away either.**
 - **The mathematics instructor.** Her own thesis was referred back twice with
@@ -747,8 +742,7 @@ be shortened, because every player saying which way and why *is* the ending.
 - **The secretary.** She typed the fair copy in January — four hundred and six
   pages, in order, attentively. **Nobody has asked her how she is.** Write her
   vignette last.
-- **The visiting engineer** *(if played)*. He came a day early because Hark
-  asked him to in a letter dated 28 February, and the fourth line of that
+- **The visiting engineer** *(if played)*. Hark asked him, in a letter dated 28 February, to come a day early. He did not, and the fourth line of that
   letter is the only thing anyone wrote down in advance.
 
 ### Table debrief

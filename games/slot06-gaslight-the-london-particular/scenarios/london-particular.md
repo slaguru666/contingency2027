@@ -157,10 +157,12 @@ only copy of the method.**
 | 1894–96 | Three years of steering. A handful of deaths, written off as bronchitis. |
 | Sep 1896 | Benjamin falls ill. Edward takes the works and doubles output. |
 | 14 Nov | First death: **Mary Pargeter**, Bow. |
-| 23 Nov | A lighterman, off Wapping Stairs. |
-| 6 Dec | **A boy of nine**, Limehouse Causeway. |
-| 11 Dec | A clerk, Blackfriars Bridge. |
-| **12 Dec, morning** | **Play begins**, over the fourth body. Tonight's fog is forecast general. |
+| 23 Nov | A lighterman, **Samuel Adey**, off Wapping Stairs. |
+| 6 Dec | **A boy of nine**, Thomas Wicks, Limehouse Causeway. |
+| Fri 11 Dec, about 1 a.m. | A clerk, **Mr Coyne**, set down by the cabman at the north end of Blackfriars Bridge. Found dead about 6 a.m. |
+| **Fri 11 Dec, 7:30 a.m.** | **Play begins**, over the fourth body. Tonight's fog is forecast general. |
+| Sat 12 Dec, 7:12 a.m. | First light. The fog lifts and it strands. |
+| Thu 17 Dec | The Thursday delivery Edward is firing the stacks for. |
 
 ### Revelations (GM checklist)
 
@@ -188,8 +190,7 @@ see his pacing lever. Act Three has **no new information**.
 
 ## Player Experience
 
-Four people have died in four weeks, each on a night of thick fog, each found
-in the open street with no wound on them and their lungs full of something that
+Four people have died in four weeks, each on a night of thick fog, each found out of doors with no wound on them and their lungs full of something that
 is not soot. There is nothing to connect the four — not district, not trade,
 not hour. Mary Pargeter died in Bow. A lighterman died off Wapping Stairs. A
 boy of nine died in Limehouse Causeway. A clerk died on Blackfriars Bridge.
@@ -210,11 +211,12 @@ Then you wait for the next fog, and the next four.
 
 | Clock | Time | What happens |
 |---|---|---|
-| 0:50 | 4pm | Light goes. The fog begins to make in the east, off the marshes |
+| 0:50 | 4pm | Light goes. The fog begins to form in the east, off the marshes |
 | 1:15 | 6pm | **The evening forecast: general fog, no lift before dawn.** Act Two |
 | 1:40 | 8pm | Fog from the marshes to Westminster. Visibility under ten feet in Limehouse |
-| 2:00 | 10pm | **Hollis & Son fire the stacks for the Thursday delivery.** The air thickens inward |
-| 2:20 | 1am | **The Limehouse pursuit** — the set-piece, at the thickest of it |
+| 1:50 | 10pm | **Hollis & Son fire the stacks for the Thursday delivery.** The air thickens inward |
+| 2:00–2:15 | 1am | **The Limehouse pursuit** — the set-piece, at the thickest of it. Apply cut 2 from the start |
+| 2:15 | 3am | **The reunion.** Edward made to believe, in front of his father. Act Two's last beat |
 | 2:40 | 4am | The wind backs. Benjamin, if alive and present, says where it is going |
 | 2:45 | — | **Act Three regardless** |
 | 3:00 | 7:12am | **First light. The fog lifts and it strands** |
@@ -248,12 +250,15 @@ standing over a body.**
 ### Opening (read aloud or paraphrase)
 
 > Blackfriars Bridge at half past seven in the morning, and the fog that killed
-> him has gone off with the tide and left a clear cold day behind it, which is
-> the joke. He is forty-one, he is a clerk, he is lying on his back on the
+> him has gone down the river with the tide and left a clear cold day behind it. He is forty-one, he is a clerk, he is lying on his back on the
 > footway with his hat beside him, and there is not a mark on him anywhere. His
-> face is the colour of a church candle. Dr Shand has already signed three of
-> these and has said, out loud, in front of a constable, that she will not sign
-> a fourth.
+> face is the colour of a church candle. Dr Shand has signed three death
+> certificates for bodies just like this one, and has said out loud, in front of
+> a constable, that she will not sign a fourth.
+
+**If a player asks where it is now** (GM only): the fog went east down the
+river with the tide before it thinned, and it stranded out on the marshes, out of
+sight. Nothing is lying near the bridge.
 
 ### Player Briefing
 
@@ -264,6 +269,13 @@ standing over a body.**
   the works, the print.
 - Nobody is paying you. Dr Shand's refusal to sign is what has put the six of
   you on a bridge at half past seven.
+
+**If a player asks why their character is on the bridge** (GM only): the City
+police sent for the surgeon because she signed for the other three. She telegraphed
+for the river sergeant, who found the second body, and for the works chemist, to
+ask what the brown residue is. The clerk saw *Blackfriars* in the register at seven
+and came to look. The reporter goes to every death in the fog. The cabman was
+driving in from Kennington to start work, and stopped when he saw who it was.
 
 ### Hook into Act One
 
@@ -286,9 +298,9 @@ become an investigation in its own right.
 | Death | Where | What is there |
 |---|---|---|
 | **Mary Pargeter**, 14 Nov | Bow | **Mr Pargeter.** The scene that sets the clock emotionally. He wants somebody to say what killed his wife, and nobody has |
-| **A lighterman**, 23 Nov | Off Wapping Stairs | The river. He was found in his own boat, moored, with the oars shipped |
-| **A boy of nine**, 6 Dec | Limehouse Causeway | **Backstory only, never on screen.** The street, the neighbours, a mother who will not come to the door |
-| **A clerk**, 11 Dec | Blackfriars Bridge | The body in front of them, and `H1-B` |
+| **A lighterman** (Samuel Adey), 23 Nov | Off Wapping Stairs | The river. He was found in his own boat, moored, with the oars shipped, his clothes dry |
+| **A boy of nine** (Thomas Wicks), 6 Dec | Limehouse Causeway | **Backstory only, never on screen.** The street, the neighbours, a mother who will not come to the door |
+| **A clerk** (Mr Coyne, 41), 11 Dec | Blackfriars Bridge | The body in front of them, then the City mortuary, where the surgeon opens him and writes `H1-B`, unsigned |
 
 ### Clue Trail — Act One
 
@@ -301,12 +313,14 @@ become an investigation in its own right.
 | 5 | Each death is exactly at that night's thickest point | `H2-A` + `H1-A` together | **Automatic** when both are on the table | **The pattern.** The act's payoff | Essential |
 | 6 | The four have nothing else in common | Any amount of police work | **Automatic** (a negative result, delivered as one) | Stops the table hunting a human murderer | Essential |
 | 7 | A coal-tar works on the Lea is upwind of three of the four | `H1-A` + `[CoC: Science (Chemistry) or Natural World]` | Roll, or the chemist knows the trade | Points at Hollis & Son | Essential |
-| 8 | Two men died at Hollis & Son in November 1893, recorded as an accident | `[CoC: Library Use]` at a newspaper office | Roll; the reporter has it in his clippings | The works has history | Optional |
+| 8 | Two men died at Hollis & Son in November 1893, recorded as an accident | The chemist; or `[CoC: Library Use]` at a newspaper office | **Automatic** for the chemist, who was outside the gates that morning; otherwise roll | The works has history | Optional |
 | 9 | Mr Pargeter says his wife "walked into it" and stopped | Bow | **Automatic** if they speak to him | A witness description of something with an edge | Optional |
 
 **Fallbacks:** the duty clerk at the Met Office is comic and obstructive and
-**wants his register back by six** — if the players cannot get it, he reads the
-relevant nights out loud to get rid of them, which delivers clue 5 anyway.
+**wants his register back by six this evening.** It starts in the Met Office clerk's
+satchel. If it goes back before anybody has compared it with the map (or that
+sheet is not in play), he reads the relevant nights out loud to get rid of them,
+which delivers clue 5 anyway.
 
 ### Pacing Note — Act One
 
@@ -406,7 +420,7 @@ like milk into tea, and the whole mass is moving west.
 
 **Edward Hollis, 26, at the wharf** — *wants a profitable quarter.* He is on
 the river side with a tally board and a lamp, signing barges in, and he is
-delighted to tell anybody who asks that the stacks went up at ten tonight
+delighted to tell anybody who asks that the stacks were lit at ten tonight
 because there is a delivery to make. **He does not believe a word of his
 father's weather nonsense**, says so cheerfully, and will say it again in front
 of his father at the reunion. He is the reason four people are dead, he is not
@@ -527,7 +541,7 @@ first one:**
    not cut Benjamin.**
 
 **Act Two is planned to end at 2:30** — on the reunion — **and at 2:45 you go
-to Act Three** whatever is unfinished. Benjamin tells them the answer at 2:25
+to Act Three** whatever is unfinished. Benjamin tells them the answer at 2:40
 if the sum is not forming.
 
 ---
@@ -592,7 +606,7 @@ would rather someone else knew.
 | Choice | What it takes | What it costs |
 |---|---|---|
 | **Destroy it** | Benjamin's reagent and his method — **and therefore a deal that protects the works** | He will give it, on terms. The terms are silence. The players end the thing and become the next people keeping the secret |
-| **Leave it** | Benjamin back on the chimneys, Edward removed | Four deaths a winter, five hundred and twelve men in work, **and the players knowing.** The most defensible ending and the hardest to say out loud |
+| **Leave it** | Benjamin back on the chimneys, Edward removed | About one death a winter, five hundred and twelve men in work, **and the players knowing.** The most defensible ending and the hardest to say out loud |
 | **Expose the works** | A newspaper, a coroner, or both | The works close. Hollis is ruined and probably hanged. **And the thing is still there, drifting, with nobody's hand on it** |
 | **Take the stacks themselves** | Seize or buy the works' firing schedule | Some table will propose it, so it is written: it works, it requires one of them to stay in London fires-and-weather-glass for the rest of their life, and the scenario treats that as the serious offer it is |
 
@@ -639,14 +653,14 @@ going to do when you're standing next to it?"*
   able to say so. He has started keeping a second register at home, in his own
   hand, and he does not know what he will do with it.
 - **The police surgeon.** She refused to sign a fourth certificate. Whatever
-  the table chose, she has to write *something* on the fifth, and the word
-  available to her is bronchitis.
+  the table chose, somebody still has to write a cause of death for Mr Coyne, and
+  the only word anyone will accept is bronchitis.
 - **The river sergeant.** Nineteen years of the Thames and he has been afraid
   of the air since November. He takes the launch out on the next thick night
   because somebody has to, and he is the only person aboard who knows why.
 - **The reporter.** He has the story of the decade. Whether he filed it is the
   whole of his character and the table decided it for him.
-- **The works chemist.** She spent four years chasing Hollis's 1893 run, and
+- **The works chemist.** She spent three years chasing Hollis's 1893 run, and
   now she has the method in her hand. **She is the only person alive who could
   do it again.**
 - **The cabman** *(if played)*. He drove five educated people round London all
@@ -664,7 +678,7 @@ One question: **"Was Benjamin wrong?"** Do not answer it.
 > hours ago. Barges are working. Somebody is selling coffee at the top of the
 > stairs. Four miles east, two chimneys at a works on the Lea are either
 > smoking or they are not, and whichever it is, five hundred and twelve men
-> will come through the gates at six tomorrow morning and none of them will
+> will come through the gates at six on Monday morning and none of them will
 > ever be told anything at all.
 
 ---
@@ -676,7 +690,7 @@ One question: **"Was Benjamin wrong?"** Do not answer it.
 | **Benjamin Hollis**, 54 | *Wants to hand the chimneys to someone who understands them before he dies.* Ill, unrepentant, right more often than is comfortable. | To be relieved of it | The works. **Track A** |
 | **Edward Hollis**, 26 | *Wants a profitable quarter.* Not malicious — twenty-six. | The Thursday delivery | **Track B, at the wharf.** Must be made to believe at the reunion, **in front of his father** |
 | **Mr Pargeter** | *Wants somebody to say what killed his wife.* | An answer | Bow, Act One. **One scene, and it sets the clock** |
-| **The Met Office duty clerk** | *Wants his register back by six.* Comic, obstructive. | To go home | Holds `H2-A`, the most important document in the game |
+| **The Met Office duty clerk** | *Wants his register back by six.* Comic, obstructive. | To go home | Victoria Street. Wants `H2-A` back from the Met Office clerk's satchel; it is the most important document in the game |
 | **The thing** | *Has no malice. It drifts.* | — | **Never named, never explained, never depicted** |
 
 ---

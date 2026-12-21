@@ -1,6 +1,6 @@
 # [Contingency 2027 — Slot 9] — Vaesen — 1901: THE CURIOUS CASE OF MR PARKER'S DIARY
 
-> *The last twenty pages are in his hand. He has been dead a month.*
+> *The last twenty pages are in his hand. He has been dead for four months.*
 
 **Status: v1.1 — desk pass 1 fixes applied.** All eight findings in
 [`../playtest/mr-parkers-diary-desk-1.md`](../playtest/mr-parkers-diary-desk-1.md)
@@ -135,7 +135,8 @@ children are **mylingar**, used exactly as the bestiary writes them.
 > **Its name, spoken aloud over open water at the old inlet, by someone who
 > has read the diary.** Only a reader can do it, because only a reader has
 > been looked at. That is the whole weakness and it is why the players cannot
-> delegate the ending.
+> delegate the ending. **The one exception is Kerstin Aho**, whom the water has
+> known since she was a girl, and it costs her life (see Act Three).
 
 ---
 
@@ -212,13 +213,16 @@ constitute an easement.
 | When | What |
 |---|---|
 | ~1690 | The rite established. |
-| 1894 | **The inlet dammed and rerouted. The rite lapses.** |
+| Michaelmas 1893 | The rite performed for the last time. |
+| 1894 | **The inlet dammed and rerouted before Michaelmas. The rite lapses.** |
 | 1895 | Lind burns the 1893 register. |
 | 1897 | **Four children under the ice.** |
 | Sep–Oct 1900 | Parker's season on the lake. |
 | 12 Oct 1900 | Parker drowns. The bargain struck. |
-| Nov 1900 | The diary posted to the Society — three weeks after the drowning. |
-| **Feb 1901** | **Play begins**, at Upsala. |
+| 3 Nov 1900 | The diary's parcel postmarked at Hällvattnet, addressed to the Society — three weeks after the drowning. |
+| Mon 4 Feb 1901 | The parcel reaches Castle Gyllencreutz. Teddy opens it. Nobody knows where it was for three months. |
+| **Sun 10 Feb 1901** | **Play begins**, at Upsala. |
+| **Tue 19 Feb 1901** | **The date on the diary's last page**, nine days later. The party reaches Hällvattnet: five days to prepare, four to travel. |
 
 ### Revelations (GM checklist)
 
@@ -229,7 +233,7 @@ constitute an easement.
 5. **The last written page is dated nine days from now and describes the
    players.**
 6. The inlet was dammed and rerouted by the mill in 1894.
-7. Something was done at that inlet each Michaelmas until 1894, and stopped.
+7. Something was done at that inlet each Michaelmas up to 1893, and then stopped.
 8. Four children drowned under the ice in 1897 and are still in the water.
 9. The 1893 parish register was burned in 1895 — deliberately, by Lind.
 10. He burned it over an **easement**, on legal advice, and still thinks it was
@@ -257,8 +261,8 @@ the same hand, plainly, unmistakably his, and they are written from somewhere
 outside his own life. They describe the parish as if from the water. They
 describe the sawmill's owner in terms no living guest would use.
 
-And on the last written page, dated nine days from now, they describe four
-people from the Society arriving at Hällvattnet by sledge.
+And on the last written page, dated nine days from now, they describe a party
+from the Society arriving at Hällvattnet by sledge.
 
 And they get two of you right.
 
@@ -277,10 +281,17 @@ order. Use the first two of those that are in play. At four players all three
 survive the drop, so there is always a pair.
 
 What goes in the blanks is not a name — it is **the thing on that sheet nobody
-has said aloud yet**: an object kept, a date, a habit. The roster carries one
-per PC.
+has said aloud yet**. Write exactly these words, which match the sheets:
 
-> *…and there will be four of them, I think, off the Umeå sledge, in the
+| Who | First blank: *One will have…* | Second blank: *One will be the kind who…* |
+|---|---|---|
+| **Vivian** | — | is told a sad thing and writes back about birds |
+| **Teddy** | read this alone for an hour, and told nobody | would say yes to anything, to be allowed to stay *(only if Vivian is not in play)* |
+| **Etta** | copied out these pages by hand, and told nobody | — |
+
+The page is dated **19th February 1901**. Play begins on Sunday 10 February.
+
+> *…and they will come, I think, off the Umeå sledge, in the
 > afternoon, when the light has already gone. One will have* ________________
 > *, which I am sorry to know. One will be the kind who* ________________ *,
 > and that one will be the one who understands me first.*
@@ -308,18 +319,21 @@ said standing, which is the opener and costs nothing.
 > February in Upsala, and the castle's upper room has one stove and nine
 > degrees of frost outside it. The parcel is on the table: brown paper, string,
 > a Hällvattnet postmark, and a field diary in a waterproof cover belonging to
-> Mr Edmund Parker of Norwich, naturalist, who was taken out of that lake on
-> the twelfth of October.
+> Mr Edmund Parker of Norwich, naturalist, who drowned in that lake on the
+> twelfth of October and was taken out of it the same day.
 >
-> The postmark is the third of November.
+> The postmark is the third of November. The parcel arrived six days ago.
 
 ### Player Briefing
 
-- Parker drowned in October. **The parcel was posted three weeks later.**
+- Today is **Sunday 10 February 1901**.
+- Parker drowned on 12 October 1900. **The parcel was posted three weeks later.**
+- It reached the castle on Monday 4 February. Nobody knows where it was in between.
 - The first sixty pages are an ordinary naturalist's field diary and are
   rather good.
 - The last twenty are in the same hand and are not.
-- **Hällvattnet** is four days north. The lake is thickest in February.
+- **Hällvattnet** is four days north: the train to Umeå, then a sledge. The lake
+  ice is thickest in February.
 - Everyone at this table has now read it. *Say that out loud.*
 
 ### The reading
@@ -336,7 +350,9 @@ deliberate: it teaches the mechanic while it is cheap.**
 
 ### Hook into Act One
 
-The last page is dated nine days from now, and the sledge from Umeå takes four.
+The last page is dated nine days from now, Tuesday 19 February. The party needs
+five days to get ready and the journey takes four, so they will arrive on the
+date on the page.
 
 ---
 
@@ -350,7 +366,9 @@ most to lose by saying so.**
 
 A sawmill, a dam, a company store, a church with a presbytery, forty houses,
 and a lake eleven kilometres long under half a metre of ice. The mill employs
-everyone. The light goes at three in the afternoon.
+everyone. The light goes soon after four in the afternoon. The party arrives in the
+dark on 19 February, and Act One's daylight scenes are the next day, Wednesday 20
+February.
 
 ### NPCs
 
@@ -360,12 +378,13 @@ nothing. **He burned the register for a reason he still thinks was sound**, and
 he will say so plainly if cornered, and he is partly right.
 
 **Pastor Elias Ström** — *wants the four children to have been carried.* Keeps
-the presbytery. **Has been praying about this for four years without telling
+the presbytery. He lent Parker his boat in September. **Has been praying about this for four years without telling
 anyone what about.** He is the easiest person in the parish to open, and
 opening him is unkind.
 
 **Kerstin Aho**, 79 — *wants not to be the one who says it.* Heard the name as
-a girl. **Will not repeat it, and her refusal is not stubbornness — it is the
+a girl. She is the "Mrs Aho" in Parker's diary, and she remembers him talking to the
+birds. **Will not repeat it, and her refusal is not stubbornness — it is the
 last correct instinct in the parish.** She knows exactly what speaking it does.
 
 ### Clue Trail — Act One
@@ -373,9 +392,9 @@ last correct instinct in the parish.** She knows exactly what speaking it does.
 | # | Clue | Location / Source | How Found | What It Reveals | Type |
 |---|---|---|---|---|---|
 | 1 | Parker lodged at the mill guest house Sep–Oct | The village | **Automatic** | Where to start | Essential |
-| 2 | His effects were sent on. **Nobody posted the parcel** | The post office | **Automatic** — the postmistress is certain | It posted itself | Essential |
+| 2 | His belongings were sent home to Norwich. **Nobody posted the parcel** | The post office | **Automatic** — the postmistress is certain | It posted itself | Essential |
 | 3 | The inlet at the lake's north end was dammed and rerouted in 1894 | The dam; the mill's own plans | **Automatic** on looking at the lake | The grievance | Essential |
-| 4 | Something was done at the old inlet each Michaelmas until 1894 | Ström; or any villager over fifty | `[VAESEN: Manipulation]`; Ström volunteers it | A lapsed rite | Essential |
+| 4 | Something was done at the old inlet each Michaelmas up to 1893 | Ström; or any villager over fifty | `[VAESEN: Manipulation]`; Ström volunteers it | A lapsed rite | Essential |
 | 5 | Four children drowned under the ice in 1897 | Churchyard; parish talk | **Automatic** | The mylingar | Essential |
 | 6 | The 1897 graves have no names cut, only dates | The churchyard | `[VAESEN: Observation]` | Nobody could bear to | Optional |
 | 7 | Lind is evasive about the parish registers | Lind | **Automatic** | Points Act Two at the burning | Essential |
@@ -389,7 +408,9 @@ last correct instinct in the parish.** She knows exactly what speaking it does.
 > the way a reflection is. When you stop, it stops. When the sledge-driver
 > shouts and runs for the bank, it does not follow him.
 >
-> It stays with whichever of you read the last page first.
+> The dark shape stays beside whichever of you was first to read the last page.
+
+*(That is **Teddy** if he is in play. Only his player knows it.)*
 
 **Fear test, Fear 2.** Then nothing else happens. **This is one of the two
 times the vaesen is seen. Resist showing it again before Act Three.**
@@ -408,7 +429,8 @@ on the glimpse.
 
 **Shape:** the archival heart. The presbytery, the mill's legal file, an old
 woman who will not speak, and a telegram to Härnösand that takes hours to
-answer. **Meanwhile Parker can be talked to — the scene the whole scenario is
+answer. It is **Thursday 21 February**, the day after the glimpse, and the crossing
+in Act Three is that night. **Meanwhile Parker can be talked to — the scene the whole scenario is
 built to earn.**
 
 **Splits 2+2 (2+2+2 at six).** The roster gives the recommended pairs. **Never
@@ -422,16 +444,18 @@ daylight scene.
 - **The register shelf has a gap.** 1893 is missing and the gap has been
   dusted. `[VAESEN: Observation]`
 - **Ström knows.** Pressed, he says Lind burned it, in 1895, and that he
-  watched and said nothing, and has been praying about it since. `[VAESEN:
-  Manipulation, or simply asking him kindly]`
+  watched and said nothing, and has been ashamed of it since. `[VAESEN:
+  Manipulation, or simply asking him kindly]` **Hand out `H2-C` now:** he picked
+  one charred scrap out of the ashes in 1895 and has kept it in his desk. The name
+  itself is burned through.
 - **The mill's legal file** holds the 1895 opinion: the old rights recorded in
-  the register *might constitute an easement* over the inlet. `[VAESEN:
+  the register *might constitute an easement* (a legal right of way) over the inlet. `[VAESEN:
   Learning]`
 - **Lind, confronted**, does not deny it: *"There are a hundred and forty men
-  on that saw. A right of way for a custom nobody had performed since my
-  father's time would have stopped the dam, and the dam is the mill. I burned a
-  book. Tell me which of your four children I should have drowned instead, and
-  mind you give me a number."*
+  on that saw. A right of way for an old custom, one evening a year, would have
+  had the dam down, and the dam is the mill. I burned a book. Tell me how many
+  of those families I should have starved instead, and mind you give me a
+  number."*
 
 **He is wrong, and he is not stupid, and the scenario does not let the players
 feel clean about him either.**
@@ -441,7 +465,9 @@ feel clean about him either.**
 **Kerstin Aho** heard the name as a girl, and every Michaelmas after it until
 the dam. She will give them everything *except* the name: what the rite looked like, who
 spoke it, that it was spoken over open water, that the speaker had to be
-someone the water had already noticed.
+someone the water had already noticed. *(It was always the eldest present, as the
+burnt page `H2-C` says, because the water had known the eldest longest. Today it
+knows only two sorts of people: readers of the diary, and Kerstin herself.)*
 
 > *"I will tell you what it was like and I will take you to where it was done.
 > I will not say it. You think that is an old woman being difficult. It is the
@@ -457,7 +483,7 @@ small table buy it cheaply — at four players the route that opens instead is
 **the telegram**, which is now guaranteed. See below.
 
 **The telegram to Härnösand** — the dean's visitation transcript of 1893 — is
-sent from the mill office or the station.
+sent from the mill office, which has the only telegraph in the parish.
 
 > **The telegram is sent and the reply arrives. Full stop, at every player
 > count.** It is the only working route to the name — Kerstin's is closed by
@@ -508,7 +534,7 @@ appears.
 | 12 | The rite: a name, over open water, at the inlet, each Michaelmas | Kerstin Aho | **Automatic** once she is found | The shape of the weakness | Essential |
 | 13 | The speaker had to be someone the water had noticed | Kerstin Aho | **Automatic** | **Only a reader of the diary can do it** | Essential |
 | 14 | Kerstin will not say the name | Kerstin Aho | **Automatic** | Route two is closed by her, not by the GM — **and the one ruling on breaking it is in Act Three, where it costs her life** | Essential |
-| 15 | The Härnösand transcript exists and can be wired for | The mill office; the station | `[VAESEN: Learning]` | Route one, on a delay | Essential |
+| 15 | The Härnösand transcript exists and can be wired for | The mill office | `[VAESEN: Learning]` | Route one, on a delay | Essential |
 | 16 | **Parker answers written questions** | The diary | **Automatic** if anyone tries | The scene. Fear 2 | Essential |
 | 17 | Parker was asked, not taken, and agreed | Parker | **Automatic** on asking | He is not a victim, which is worse | **Optional-but-wanted** — carried entirely by Parker's own written answers |
 | 18 | The four children are still in the water, uncarried | Parker, or the mylingar at the inlet | `[VAESEN: Vigilance]` at the lake | What releasing the office actually fixes | **Optional-but-wanted** — re-delivered by the mylingar in Act Three and by four sets of small prints in the Epilogue |
@@ -647,7 +673,7 @@ hand, and the question becomes only *who says it*.
 | **Handed on** | A parcel goes south with the Umeå post. The Society's file records a successful investigation. **In August a letter arrives from a schoolmaster in Gävle asking what he should do about a diary** |
 | **Burned** | Ash, and the lake unchanged, and four children still under it |
 | **A PC takes the post** | Parker goes under properly and is grateful in writing. The player's character is at the lake. Their vignette is the last one and they get the last line of the game |
-| **Pyrrhic** | Kerstin speaks it; or someone drowns reaching the inlet | The office ends and the parish pays for it a second time |
+| **Pyrrhic** | Kerstin speaks it, or someone dies reaching the inlet. The office ends and the parish pays for it a second time |
 
 ### Per-PC vignettes (one each, three sentences)
 
@@ -659,15 +685,15 @@ hand, and the question becomes only *who says it*.
   has been back to the file.
 - **The priest.** He is frighteningly good at telling the bereaved the
   comforting version, and tonight there was a true answer and a kind one.
-- **The hunter.** He lay in the dark fifty yards off in 1889 and made a
+- **The hunter.** He lay in the dark fifty metres off in 1889 and made a
   completely correct calculation about weight and distance, and he made
   another one tonight on the ice, and it was correct too.
-- **The writer.** Parker's last letter asked her something and she answered
-  about the goldeneye instead. She is the one person at the table who had to
+- **The writer.** Parker's last letter said he would not much mind if he never
+  went home, and she answered about the goldeneye instead. She is the one person at the table who had to
   *think* about the offer.
 - **The servant.** He signed for the parcel and read it first, alone, for an
-  hour, and has been dreamed at four nights in six since. **Those stopped, or
-  they did not.**
+  hour, and dreamed of the lake on four of the next six nights. **The dreams
+  have stopped, or they have not.**
 
 ### Table debrief
 
@@ -676,8 +702,8 @@ One question: **"Parker never asked. Did that make it easier or harder?"**
 ### Closing Scene (read aloud, adapt)
 
 > The sledge goes south at first light with the lake behind it, eleven
-> kilometres of green-black ice with a mill at one end of it and a church at
-> the other, and a hundred and forty men who will be at the saw by seven. In
+> kilometres of green-black ice with a mill and a church on the shore of it,
+> and a hundred and forty men who will be at the saw by seven. In
 > Upsala the stove in the upper room will have gone out and will want
 > relighting. Somewhere in the Society's correspondence there is a brown paper
 > parcel that has not been sent yet, or has.
@@ -718,7 +744,7 @@ timber.** **The vaesen is depicted once at most and never clearly.**
 |---|---|---|
 | `H0-A` | Parker's diary, early and ordinary — weather, water, birds | A5 spread, neat English hand |
 | `H2-A` | Parker's diary, from the water | **Same hand, same ink, same paper.** That is the whole effect |
-| `H2-B` | **The page dated nine days ahead** | **Two real blanks with ruled space.** Filled in ink at the table after pregen selection |
+| `H2-B` | **The page dated nine days ahead** (19 February 1901) | **Two real blanks with ruled space.** Filled in ink at the table after pregen selection |
 | `H2-C` | A charred fragment of the 1893 register | A6, burnt edge |
 | `H3-A` | The Härnösand telegram | Telegram form. **Carries the name** |
 
@@ -729,7 +755,7 @@ timber.** **The vaesen is depicted once at most and never clearly.**
 *For a table that finishes early.*
 
 **The 1897 inquest.** The parish holds the papers: four children, one
-afternoon, statements from eleven adults, and a finding of misadventure.
+afternoon, statements from eleven adults, and a finding of accidental death.
 
 Statement nine is from a woman of seventy-five who is now seventy-nine. It
 says, in the clerk's hand: *"Witness states the ice was sound. Witness was
