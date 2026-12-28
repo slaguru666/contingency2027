@@ -24,15 +24,8 @@ Three goals:
 > **Errors fixed from previous versions:** none — this is v1, built from the
 > primed brief. The brief is superseded by this file.
 >
-> **Deliberate deviation from the outline, flagged for review:** the outline's
-> design sketch was five seats and said "at four, drop the tug's medic and give
-> her agenda to the engineer." This roster is six, and the **Pilot** drops
-> first, then the Medic (whose agendas still go to the Roughneck/engineer, as
-> the outline directs). Reason: the Officer's ICC Commercial Flight Officer
-> licence and Piloting 1 make the Pilot the only genuinely recoverable lane, and
-> the sixth seat — a **Colonial Marshal** — exists because Act Three is a
-> signature. Two pens with two competing authorities in the room is the climax.
-> Say the word and I'll cut the Marshal and restore the five-seat sketch.
+> **Six sheets.** The Pilot drops first, then the Medic. Two pens with two competing
+> authorities, the Marshal and the auditor, is the point of the ending.
 
 ---
 

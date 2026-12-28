@@ -42,10 +42,10 @@ paper; **not yet run at a table.** The quiet version is kept in
 
 ### The everybody-rolls stage
 
-Every player says what they do and rolls once, on any skill that fits. **At least
-half succeed: the stage is won. Fewer: the party still gets through and pays the
-price printed there.** A player who rolls two or more 6s counts twice. **Anyone who
-fails gains 1 Stress.** So the first scene is easy, and the last one is not.
+Every player says what they do and rolls once, on any skill that fits. **More
+than half succeed (4 of 6, 3 of 5, 3 of 4): the stage is won. Fewer: the party still
+gets through and pays the price printed there.** **Anyone who fails gains 1 Stress.**
+Players may push. Fear makes them better at this, until somebody panics.
 
 ### THE CREATURE — GM quick-reference
 
@@ -231,7 +231,7 @@ on (Stamina, STR), catch Pico's line (Mobility), clamp the umbilical (Heavy
 Machinery), equalise from the tug (Comtech, Piloting), get a mask on somebody
 (Medical Aid), see it coming (Observation).
 
-- **At least half succeed:** a bang, a scare, and a joke. You are in.
+- **More than half succeed:** a bang, a scare, and a joke. You are in.
 - **Fewer:** the same, and one suit is torn. Its owner has no air supply later.
 
 Then silence, warm light, and a corridor without a speck of dust in it.
