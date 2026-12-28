@@ -2,818 +2,537 @@
 
 > *The last twenty pages are in his hand. He has been dead for four months.*
 
-**Status: v1.1 — desk pass 1 fixes applied.** All eight findings in
-[`../playtest/mr-parkers-diary-desk-1.md`](../playtest/mr-parkers-diary-desk-1.md)
-addressed, 2026-11-03. **Still needs desk passes 2 and 3.** Previously: v1 — runnable, unplaytested. Written 2026-11-02 from
-[`mr-parkers-diary-outline.md`](mr-parkers-diary-outline.md).
+**Status: v2.0 — action rewrite, 2026-12-28.** Three action scenes, eight clues opened by
+skills, and a name that the players put together themselves. Dice odds checked on paper;
+**not yet run at a table.** The quiet version is kept in
+[`superseded/mr-parkers-diary-v1.md`](superseded/mr-parkers-diary-v1.md).
 
-> **This file supersedes [`mr-parkers-diary-outline.md`](mr-parkers-diary-outline.md).**
-> A GM holding only this file can run the game.
-
-> **PCs are referred to by office** — the Society holds six offices and each PC
-> has one. [`../characters/mr-parkers-diary-pregens.md`](../characters/mr-parkers-diary-pregens.md)
-> is canon for names, offices, and **which three sheets the diary has already
-> looked at.**
+> **This file is enough to run the game.** The player characters are **Etta Lindqvist**
+> (academic, Librarian), **Oskar Thulin** (private detective, Shadowmaker), **Pastor Hjalmar
+> Brandt** (priest, Custodian), **Mats Keskitalo** (hunter, Guardian), **Vivian Sparre**
+> (writer, Treasurer) and **Teddy Molin** (servant, Castle Master). Sheets:
+> [`../characters/mr-parkers-diary-pregens.md`](../characters/mr-parkers-diary-pregens.md).
 
 ---
 
 ## GM ESSENTIALS (one glance, any GM)
 
-- **System crash-course:** Vaesen (Year Zero). Roll a pool of d6s from
-  attribute + skill; **a 6 is a success.** You may push a roll once, re-rolling
-  failures, and a push costs a **Condition**. Physical and mental Conditions
-  each have four steps; all four means Broken. **Fear tests** are rolled when
-  you confront a vaesen — and **add one die per player character present in the
-  scene, yourself included, to a maximum of +3** (core p. 68). So a lone PC
-  rolls attribute **+1**, a pair +2, three or more +3: which is why this
-  scenario never leaves one PC alone in a Fear scene.
-- **Mental Conditions will accumulate, and the scenario is built knowing it.**
-  Four Fear 2 tests in a session is about **three expected mental Conditions**,
-  and three is the whole budget before Broken — so **say the recovery out loud
-  when it is needed.** The **Memento** heals one (interact with it, explain
-  how); a **Rest** scene heals two, once per day; **INSPIRATION** in a safe
-  space heals three per success. **Ström's presbytery and the mill guest house
-  are both safe spaces**, and the scenario gives you two natural places to use
-  them: before the ice, and after.
-- **Mechanics inline:** `[VAESEN: Skill — what it does]`
-- **The diary is the monster's vehicle, and the players read it in the
-  Introduction.** That is the scenario starting, not a clue being given.
-- **The clock counts play time** — pause it for the break.
-- **Act Two is planned to end at 2:30. Hard rule: at 2:45 you go to Act Three
-  regardless.** Those fifteen minutes are the session's cushion, not spare act.
-- **One vaesen, seen twice** — once in glimpse from the ice, once at the
-  climax. Vaesen's monsters shrink when overexposed.
-- **Safety:** drowning; **dead children**; an implied suicide in a journal; a
-  community's collective decision to let someone die. **And the diary handout
-  addresses the players directly**, which lands harder than people expect —
-  say so in the safety line, not after.
+**The game in three lines.** A dead man is still writing in his diary, and it describes the
+players. Under the ice are a ferryman who has lost his name and four children who were
+never carried across. Find the name, cross the lake at night, and decide who says it.
+
+**System crash-course (Vaesen, Year Zero rules).**
+
+- Add attribute and skill and roll that many six-sided dice. **Every 6 is a success.** One
+  is usually enough.
+- **Pushing:** if you roll no sixes, you may pick up all the dice and roll again. It costs
+  one **Condition**, and you say what it did to you.
+- **Conditions:** Exhausted, Battered, Wounded, and Angry, Frightened, Hopeless. Each one
+  takes a die off rolls of its kind. A fourth of either kind and you are **Broken**.
+- **Fear test:** Logic or Empathy, plus one die for each other player character with you,
+  up to three. **Tonight all Fear tests have the whole table present, so always add
+  three.** The thing in the lake is **Fear 2: you need two sixes.** Fall short, and mark
+  one mental Condition. *(House shortcut. Check the full result on core p. 68.)*
+- **Your Memento** heals one Condition, once. Tell people to use it. **An hour by a stove**
+  heals one more for everybody, at the break.
+
+**The stage rule for this game: count the sixes.** In an action scene everybody rolls
+something, and **the table needs as many sixes as there are players.** Spare sixes cover a
+friend who rolled none. **On the lake at night it needs one more.** If the table falls
+short, you still get through, and you pay the price printed beside the stage.
+
+| Odds of winning a stage | Six players | Four players |
+|---|---|---|
+| Fresh, with pushing | 97% | 95% |
+| On the lake at night, two Conditions down, with pushing | 66% | 53% |
+| On the lake at night, two Conditions down, nobody pushes | 28% | 23% |
+
+So the dice are kind indoors and hard on the ice, and pushing is what gets people across.
+
+**Hard clock rule.** Count play time and stop the clock for the break. **At 2:20 you go to
+Act Three, whatever is unfinished.**
+
+**Safety.** Drowning, **dead children**, a man who let himself die, a parish that kept
+quiet. **One handout speaks to the players directly.** Say so in the safety line.
+
+**Threat quick-reference**
+
+| Threat | What it does | What works |
+|---|---|---|
+| **The ice** | Breaks. It is the real enemy | Reading it, spreading the weight, rope |
+| **The four children** *(mylingar)* | Climb on to your back to be carried, and grow heavier with every step. Not cruel. They are children | Carrying them |
+| **The Ferryman**, Fear 2 | Keeps pace under the ice. Calls readers of the diary into the water, politely | **His name.** Weapons do nothing. Say so out loud |
+| **The mill at night** | A watchman, two dogs, a running saw | Quiet, nerve, speed. Nobody here should be shot |
 
 ---
 
 ## Overview
 
-- **Event:** Contingency 2027 — Friday 29 January, Slot 9, **evening**,
-  Searles Leisure Resort, Hunstanton. A lamplit game in a lamplit room.
+- **Event:** Contingency 2027 — Friday 29 January, Slot 9, **evening**, Searles Leisure
+  Resort, Hunstanton
 - **System:** **Vaesen — Nordic Horror Roleplaying** (Free League)
-- **Setting:** the Mythic North, **February 1901.** Castle Gyllencreutz in
-  Upsala, then **Hällvattnet**, a sawmill parish in northern Sweden, in the
-  fortnight of the year when the lake is thickest.
-- **Tone:** Cold, courteous, archival. A company parish where everyone works
-  for one man, and a dead Englishman being very polite.
-- **Maximum Runtime:** 3 hours 30 minutes play + 10 minute break
-- **Players:** 4–6. Six sheets; runs at four. **Build for six, play at four** —
-  drop the private detective first, then the priest. See the roster.
-- **Content warnings:** as in GM Essentials. Safety tools in use.
-- **Art Style:** Ink sketch / pencil illustration. Direction: **ink, ice and
-  timber.** A diary page, a frozen lake, a sawmill, a presbytery. **The vaesen
-  is depicted once, at most, and never clearly.**
+- **Setting:** February 1901. Upsala, then **Hällvattnet**, a sawmill parish in the north
+- **Tone:** a cold folk tale with a break-in, a runaway sledge and very good manners
+- **Runtime:** 3 h 10 planned, 3 h 30 maximum, plus a 10 minute break
+- **Players:** built for six, plays at four or five
+- **Art style:** ink and pencil. Ink, ice and timber. **The Ferryman is never drawn clearly**
 
-### Design intent (read this first)
+### Design intent
 
-1. **The document is the monster's vehicle.** The diary is not a clue about the
-   haunting; it is **how the haunting travels.** Everyone who reads it becomes
-   eligible, and the players read it in the Introduction.
-2. **Archival investigation.** Vaesen is at its best in registers, parish
-   records and ledgers. **The solution is a name, written down, in a book
-   somebody burned.**
-3. **The grievance is a public works project.** The vaesen is not evil. It is
-   owed something, and the parish took it away in 1894 for good economic
-   reasons.
-4. **One vaesen, seen twice.** Once in glimpse, once at the climax.
-5. **The ending is a choice about a stranger.** Two routes out, and one of them
-   is easy and passes the problem to somebody the players will never meet.
+1. **The diary is the trap.** Everybody who reads it has been noticed, and the players read
+   it in the first ten minutes.
+2. **The name is a puzzle that the table solves.** Three pieces, three skills, three places.
+3. **The lake is crossed twice.** The first time is an accident. The second is on purpose.
+4. **Nobody is a villain.** Lind burned a book to save a hundred and forty jobs.
+5. **The dice get you to the open water. The players choose what happens there.**
 
-### The Society layer — cut, with a citation
+### New to this? *(read aloud, one minute)*
 
-Vaesen's campaign layer (the castle's upkeep, development and headquarters
-rules) is **cut entirely**: the core book states that a single mystery can
-ignore the castle, and this is a single mystery in a four-hour slot.
-
-**Two things are kept, because they cost nothing and earn their place:**
-- **Each PC holds one of the Society's six offices** — six offices, six
-  sheets, no bookkeeping, and the office is the reason *that* character acts.
-- **The thirty-second pre-expedition rite** at the castle, as the opener.
-
----
-
-## THE VAESEN — a custom creature, and why
-
-**The bestiary does not have this one, and the scenario checked before
-inventing.**
-
-The obvious candidate is **the Neck**, who lives in rivers, brooks and lakes
-and drowns those who listen. He is the wrong creature, and the book says why
-in one line: *"There is only one Neck, and he has no other name."*
-
-**This scenario's entire weakness is a name.** So the Neck is out, and what
-follows is a local vaesen built to the book's own template. The four drowned
-children are **mylingar**, used exactly as the bestiary writes them.
-
-> ### THE FERRYMAN OF HÄLLVATTNET
->
-> A vaesen of the drowned, whose office was to carry the dead across the lake
-> and whose right was **a name spoken over open water at the inlet each
-> Michaelmas.** It is not malicious and it is not free. It cannot leave its
-> office and it cannot perform it.
->
-> **CHARACTERISTICS:** MIGHT 6 · BODY CONTROL 9 · MAGIC 10 · MANIPULATION 8
-> **Fear 2** `[matches the bestiary's band for the terrible — dead children;
-> confirm against the Fear table on a rules pass]`
->
-> **MAGICAL POWERS:** Enchant (through written text — *this is the diary*) ·
-> can breathe underwater · may use a slow action to move between any waters
-> within the parish · **cannot leave the lake's watershed at all**
->
-> **CONDITIONS:** Fawning +2 (asks, courteously) · Desperate · Wounded −2 ·
-> Fleeing −1 (goes under) · **Broken — it is carried across itself, and the
-> office ends**
->
-> **COMBAT:** none worth the name. It does not attack. If forced, MIGHT 6 and
-> cold water.
->
-> ### RITUAL
-> **Its name, spoken aloud over open water at the old inlet, by someone who
-> has read the diary.** Only a reader can do it, because only a reader has
-> been looked at. That is the whole weakness and it is why the players cannot
-> delegate the ending. **The one exception is Kerstin Aho**, whom the water has
-> known since she was a girl, and it costs her life (see Act Three).
+> It is 1901, and in the north of Sweden the old things are still there: the creatures that
+> people call **vaesen**. Most people cannot see them. You can. You belong to the Society,
+> a small and rather poor club in the university town of Upsala that looks into such
+> matters. You cannot shoot a vaesen dead. You find out what it is owed. Roll plenty of
+> dice, and hope for sixes.
 
 ---
 
 ## Session Timing Guide
 
-| Time | Section | GM Checkpoint — is this true yet? |
+| Clock | Section | By the end, this is true |
 |---|---|---|
-| 0:00–0:20 | Introduction | Pregens dealt — **only the sheets in play** — safety line, **the diary read at the castle**, `H2-B` blanks filled in ink |
-| 0:20–1:20 | **Act One — Hällvattnet** | Parish reached; Lind met; **the 1894 works identified** |
-| — | *break, 10 min* | Ends on the first glimpse from the ice |
-| 1:20–2:30 | **Act Two — The Register** | The burning known; **the telegram sent**; Parker spoken to |
-| 2:30–2:45 | *cushion* | Act Two's overrun lives here, and nowhere else |
-| 2:45–3:15 | **Act Three — The Old Inlet** | Night on the ice; the name spoken, or not |
-| 3:15–3:30 | Epilogue | Per-PC vignettes; what happened to the diary |
+| 0:00–0:15 | **Introduction** — The Parcel | Diary read, two blanks filled in ink, first Fear test rolled |
+| 0:15–1:10 | **Act One** — The Umeå Sledge | The lake road run, three clues found, the shape seen under the ice |
+| — | *Break, 10 min* | *Everybody heals one Condition by the stove* |
+| 1:10–2:20 | **Act Two** — The Name in Three Pieces | The mill broken into, the diary taken back, a wire sent |
+| 2:20–2:55 | **Act Three** — The Old Inlet | The crossing made. Somebody has chosen |
+| 2:55–3:10 | **Epilogue** — What Happened to the Diary | One scene each |
 
-**Planned content is 3:15 against a 3:30 budget — 20 · 60 · 70 · 30 · 15.**
-The Introduction gets twenty minutes because the reading *is* the scenario
-starting: `H0-A`, `H2-A`, then `H2-B` with its two blanks filled in ink at the
-table after the sheets are chosen. Do not rush it, and **pitch only as many
-sheets as you have players** — the roster's drop order says which.
+**If late:** at 0:50 with the sledge still running, skip its third stage. At 1:55 with the
+mill not started, begin at stage 2, already inside. In Act Three skip stage 1 before
+anything else, and **never cut the children.**
+
+**Where the dice are.** Fear test at the castle (1), the sledge (3), a clue (1), Fear on the
+ice (1), a clue (1), the mill (3), the crossing with its Fear test (4). Fourteen or so for
+each player, before pushing.
 
 ---
 
-## Plot Summary (GM truth — players never see this page)
+## Plot Summary (GM truth)
 
-Hällvattnet's lake had a **ferryman** — a vaesen of the drowned, whose office
-was to carry the dead across and whose right was a name spoken over the water
-at the inlet each Michaelmas. The parish did this for two hundred years without
-much thinking about it.
+For two hundred years the dead of Hällvattnet were carried over the lake by a **ferryman**, a
+vaesen who worked for one fee: every Michaelmas the eldest person present said his name
+over the water at the northern inlet. In **1894** Gustaf Lind's sawmill dammed the inlet
+and the custom stopped. The Ferryman forgot what he was called. Without his name he cannot
+work, and he cannot stop.
 
-In **1894** the sawmill company dammed and rerouted the inlet. The rite
-stopped, because the place where it was performed no longer existed. Since then
-the drowned of Hällvattnet — including **four children under the ice in 1897** —
-have been stranded: not carried, not gone, in the water.
+In **1897** four children went through ice that had been thinned by water from the mill.
+They are still there. In **October 1900** an English naturalist, **Edmund Parker**, looked
+at that lake with real attention for the first time in years, and the Ferryman asked him to
+take over the post. Parker was tired and lonely, and he said yes. But a man cannot do the
+work either. So he keeps the diary, which finds readers, and one day a reader will do it.
 
-**The ferryman is not malicious and it is not free.** It cannot leave its
-office and it cannot perform it, and it has spent seven years looking for a
-replacement.
+**The name was in the parish register for 1893. Lind burned the register in 1895**, because
+a lawyer told him that the old custom might count as a right of way and cost him his dam.
 
-**Edmund Parker**, 41, naturalist, spent September and October on that lake
-with nets and notebooks, and was the first person in seven years to look at the
-water with genuine attention. **He was not tricked. He was asked**, in the way
-these things ask, and — lonely, unmarried, in love with the place and privately
-finished with the life he had — he agreed to a bargain he understood only in
-outline. He gave himself to be *kept*.
+**The name is HALLVARD I SUNDET,** "Hallvard in the strait".
 
-What is now writing in Parker's diary is Parker, in the sense that matters
-least. It is him as the office has made him: an inventory-taker who now
-inventories the living. **The diary is the recruitment.** It circulates, it is
-read, and each reader is looked at. Parker is trying — in the only way left to
-him — to find someone to take the post so that he can finally go under
-properly, **and he is being decent about it in a way that makes the whole thing
-worse.**
+| Piece | Where | Best at it |
+|---|---|---|
+| **HALL—** | Pressed into the page beneath, at the presbytery | Etta |
+| **—VARD** | The missing word in Kerstin Aho's rowing rhyme | Vivian |
+| **— I SUNDET** | The lawyer's letter in Lind's office | Oskar, or anyone who reads |
 
-**The weakness.** The ferryman must be given back the name it was called by
-before the mill, spoken over open water at the old inlet. That name is in the
-**parish register for 1893**, which the mill's owner, **Gustaf Lind**, burned
-in 1895 when a company lawyer told him the old rights recorded in it might
-constitute an easement.
+**If they are short of a piece, a telegram brings the whole name in Act Three,** and it
+costs them (see *The boy on the ice*). Nobody can get stuck.
 
-**Two routes to the name survive:**
-1. **The dean's visitation transcript, filed in Härnösand**, reachable by
-   telegram — hours to answer, and the answer arrives in Act Three if it has
-   to.
-2. **Kerstin Aho**, 79, the one person in the parish old enough to have heard
-   it. **She refuses — three times, and the refusal is the content.** There is
-   exactly one ruling on this in the scenario and it is in Act Three: a player
-   who *genuinely* persuades her gets the name, and she dies within the year,
-   and she knew that and said yes. **No other reading of her refusal is
-   correct, at any player count.** Nothing in the roster overrides it.
+**Why tonight?** When they get the diary back, the last page is dated today and is in the
+handwriting of one of the players. By morning that person will be in the lake. And if they
+leave the diary behind, Lind's post sledge takes it south at seven, addressed to a
+schoolmaster in Gävle.
 
 ### Timeline
 
 | When | What |
 |---|---|
-| ~1690 | The rite established. |
-| Michaelmas 1893 | The rite performed for the last time. |
-| 1894 | **The inlet dammed and rerouted before Michaelmas. The rite lapses.** |
-| 1895 | Lind burns the 1893 register. |
-| 1897 | **Four children under the ice.** |
-| Sep–Oct 1900 | Parker's season on the lake. |
-| 12 Oct 1900 | Parker drowns. The bargain struck. |
-| 3 Nov 1900 | The diary's parcel postmarked at Hällvattnet, addressed to the Society — three weeks after the drowning. |
-| Mon 4 Feb 1901 | The parcel reaches Castle Gyllencreutz. Teddy opens it. Nobody knows where it was for three months. |
-| **Sun 10 Feb 1901** | **Play begins**, at Upsala. |
-| **Tue 19 Feb 1901** | **The date on the diary's last page**, nine days later. The party reaches Hällvattnet: five days to prepare, four to travel. |
+| Michaelmas 1893 | The name spoken for the last time |
+| 1894 · 1895 | The inlet dammed · the register burned |
+| March 1897 | Four children drown. Oskar's report says *accidental* |
+| 12 Oct 1900 | Parker drowns |
+| 3 Nov 1900 | The parcel is stamped at Hällvattnet |
+| Mon 4 Feb 1901 | It reaches Upsala. Teddy opens it. Etta copies it |
+| **Sun 10 Feb** | **Play begins** |
+| **Tue 19 Feb** | The date on the last page. **The party arrives** |
+| Wed 20 · **Thu 21 Feb** | The parish · **the mill, and the crossing by night** |
 
-### Revelations (GM checklist)
+### Countdown
 
-1. Parker drowned on 12 October 1900.
-2. The parcel was posted three weeks after he died.
-3. The last twenty pages are unmistakably in his hand.
-4. They are written from somewhere outside his own life — from the water.
-5. **The last written page is dated nine days from now and describes the
-   players.**
-6. The inlet was dammed and rerouted by the mill in 1894.
-7. Something was done at that inlet each Michaelmas up to 1893, and then stopped.
-8. Four children drowned under the ice in 1897 and are still in the water.
-9. The 1893 parish register was burned in 1895 — deliberately, by Lind.
-10. He burned it over an **easement**, on legal advice, and still thinks it was
-    sound.
-11. **Parker can be spoken to**, through the diary.
-12. Parker wants to be relieved of the post, and will not ask directly.
-13. **The name is the weakness**, and only a reader of the diary can speak it.
-14. Two routes to the name: Härnösand by telegram, and Kerstin Aho.
-
-**Undelivered by Act Three?** Parker states 11, 12 and 13 himself — politely,
-and only if asked a direct question. Act Three has **no new information**.
+| When | If nobody stops it |
+|---|---|
+| Thursday, 3 pm | The diary is gone from the guest house |
+| Thursday, midnight | The reader who wrote the last page walks out on to the lake |
+| Friday, 7 am | The post sledge goes south. A schoolmaster gets a parcel |
 
 ---
 
-## Player Experience
+## Clue Table (all of them, on one page)
 
-A parcel reaches Castle Gyllencreutz in February. Inside is the field diary of
-**Edmund Parker**, an English naturalist who spent last autumn cataloguing the
-fauna of a lake in the far north, and who drowned there in October. The parcel
-was posted from Hällvattnet three weeks *after* the drowning.
+**A success gives everything. A failure still gives the fact in bold, and costs something.**
+Anyone may try. The named character is the best at it.
 
-The first sixty pages are ordinary — weather, water temperature, a very great
-number of birds, a man being slowly charmed by a place. The next twenty are in
-the same hand, plainly, unmistakably his, and they are written from somewhere
-outside his own life. They describe the parish as if from the water. They
-describe the sawmill's owner in terms no living guest would use.
+| # | The fact they always get | Where | Skill (best character) | Success also gives | Failure costs |
+|---|---|---|---|---|---|
+| **1** | **Nobody posted the parcel.** It was on the counter of a locked office, in a puddle | The post office | Investigation (**Oskar**) | The marks of **four pairs of small wet feet**, coming in from the lake and going back | The postmistress tells Lind that you asked |
+| **2** | **The mill dammed the north inlet in 1894,** and the ice there is rotten | The dam | Vigilance (**Mats**) | The safe line across. **+1 die each on stage 1 of the crossing** | Your foot goes through. **Exhausted** |
+| **3** | **Four children drowned in 1897.** Their stones have dates and no names | The churchyard | Observation (**Brandt**) | A mother says why: *"If we cut the names they would think that they had arrived."* | She walks away in tears. **Hopeless** |
+| **4** | **Lind burned the 1893 register.** Every Michaelmas a name was spoken at the inlet | The presbytery, Pastor Ström | Learning (**Etta**) | The pen pressed through to the page beneath. A pencil rubbing shows **HALL—** | Ström breaks down. You have the scrap, and no letters |
+| **5** | **Only someone the water has noticed can say it.** That means a reader of the diary, or Kerstin | Kerstin Aho's cottage | Manipulation or Inspiration (**Vivian**). Mats gets the door open | Her rowing rhyme, with a word left out: **—VARD** | She stops in the middle of the verse and will not go on. **Frightened** |
+| **6** | **He did it because of a right of way.** A lawyer told him to | Lind's office, at night | Investigation or Learning (**anyone**) | The letter names the place as well as the custom: **— I SUNDET** | You have the letter, and you have knocked over the lamp |
+| **7** | **Parker is still there,** and he was asked, not taken | The diary, with a pen | Inspiration (**Vivian**), or **anyone** who writes a question | He tells you what the fare is, before you go: **the thing you would least like to lose** | He answers. It takes something out of you. **Exhausted** |
+| **8** | **The children want to be carried.** They will climb on to anybody who is on the ice after dark | The sluice, by daylight | Force or Agility (**Teddy**) | Four small mittens frozen in the grating. **+1 die each on stage 2 of the crossing** for the table | The sluice board slips. **Battered** |
 
-And on the last written page, dated nine days from now, they describe a party
-from the Society arriving at Hällvattnet by sledge.
+**The puzzle.** Give each piece as a **slip of paper** with only those letters on it. When
+they push the slips together and say it out loud, stop them: *"Not here. Not indoors."* Let
+the table feel clever. A player who guesses Hallvard from two pieces is right.
 
-And they get two of you right.
+**Fallbacks:** Ström will tell clue 5 if nobody visits Kerstin. Kerstin will tell clue 4.
+Parker answers any straight question honestly, about anything except what he wants.
 
 ---
 
-## `H2-B` — the page that describes the players
+## Introduction — *The Parcel* *(~15 minutes)*
 
-**The strongest prop in the scenario, and it needs doing properly.**
+**Slot Zero:** seating, safety line, choose characters in five minutes, *New to this?*. Then
+everybody stands for the Society's rite before a journey: two fingers to the heart, and a
+dried flower each.
 
-Print the page with **two real blanks** — gaps in the handwriting, with ruled
-space. After pregen selection in the Introduction, **the GM fills them in, in
-ink, at the table, where the players can see it happening.**
+### Opening (read aloud or paraphrase)
 
-The roster marks **three sheets** the diary has already looked at, with a fill
-order. Use the first two of those that are in play. At four players all three
-survive the drop, so there is always a pair.
+> February in Upsala. The castle's upper room has one stove, and nine degrees of frost
+> outside it. On the table there is brown paper, string and a field diary in a waterproof
+> cover. It belonged to Mr Edmund Parker of Norwich, naturalist, who drowned in the lake at
+> Hällvattnet on the twelfth of October and was taken out of it the same day.
+>
+> The postmark is the third of November.
 
-What goes in the blanks is not a name — it is **the thing on that sheet nobody
-has said aloud yet**. Write exactly these words, which match the sheets:
+**Hand out `H0-A`,** then **`H2-A`,** and let players read them out. Then lay down **`H2-B`**,
+the page dated nine days from now, with **two real gaps in the handwriting.**
 
-| Who | First blank: *One will have…* | Second blank: *One will be the kind who…* |
+**Fill the gaps in ink, in front of everybody, and say nothing.** Use the first who are in
+play:
+
+| Who | *One will have…* | *One will be the kind who…* |
 |---|---|---|
 | **Vivian** | — | is told a sad thing and writes back about birds |
 | **Teddy** | read this alone for an hour, and told nobody | would say yes to anything, to be allowed to stay *(only if Vivian is not in play)* |
 | **Etta** | copied out these pages by hand, and told nobody | — |
 
-The page is dated **19th February 1901**. Play begins on Sunday 10 February.
+**Everybody rolls: Fear 2.** Logic or Empathy, plus three. Those who fall short say what they
+see on the page. *"All of you have read it now,"* you say. *"Remember that."*
 
-> *…and they will come, I think, off the Umeå sledge, in the
-> afternoon, when the light has already gone. One will have* ________________
-> *, which I am sorry to know. One will be the kind who* ________________ *,
-> and that one will be the one who understands me first.*
->
-> *I would ask them not to read any further, but they will have read this
-> already, and that is the difficulty with writing things down.*
-
-**Fill the blanks at the table. Do not pre-fill them and do not describe
-filling them.** Just do it, in front of everyone, and hand it back.
+Five days to pack, and four to travel. They will arrive on the date on the page.
 
 ---
 
-## Introduction — *Castle Gyllencreutz* *(~20 minutes)*
+## ACT ONE — *The Umeå Sledge* *(~55 minutes)*
 
-### Slot Zero
-
-Seating; safety line naming the drowning, **the dead children**, and that **the
-diary addresses the players directly**; essence pitches; deal in five minutes.
-
-**Then the thirty-second rite** — the Society's pre-expedition form of words,
-said standing, which is the opener and costs nothing.
-
-### Opening (read aloud or paraphrase)
-
-> February in Upsala, and the castle's upper room has one stove and nine
-> degrees of frost outside it. The parcel is on the table: brown paper, string,
-> a Hällvattnet postmark, and a field diary in a waterproof cover belonging to
-> Mr Edmund Parker of Norwich, naturalist, who drowned in that lake on the
-> twelfth of October and was taken out of it the same day.
+> The afternoon of Tuesday the nineteenth, and the light has gone. Two sledges, two horses,
+> and a driver called Jonte who is fifteen and wants his supper. The road goes round the
+> lake. "Or there's across," says Jonte. "Everybody goes across."
 >
-> The postmark is the third of November. The parcel arrived six days ago.
+> Halfway over, both horses stop, and put their ears flat, and look down.
 
-### Player Briefing
+### ACTION — *Across* *(25 min)*
 
-- Today is **Sunday 10 February 1901**.
-- Parker drowned on 12 October 1900. **The parcel was posted three weeks later.**
-- It reached the castle on Monday 4 February. Nobody knows where it was in between.
-- The first sixty pages are an ordinary naturalist's field diary and are
-  rather good.
-- The last twenty are in the same hand and are not.
-- **Hällvattnet** is four days north: the train to Umeå, then a sledge. The lake
-  ice is thickest in February.
-- Everyone at this table has now read it. *Say that out loud.*
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. The bolt** | Both horses run. The sledges swing, the lamps go out, and a crack runs along beside you like a second sledge | You are together, and heading for the lights | One sledge goes over. **Each player who rolled no six loses a piece of gear** |
+| **2. The horse** | The leading horse goes through. It is screaming, the sledge is sliding in after it, and Jonte is tangled in the reins | Boy and horse are out. **Something underneath was pushing.** It had small hands | The boy is out. The horse is not. **Everyone who rolled no six is Exhausted** |
+| **3. The bank** | Three hundred metres of ice, breaking up behind you | You arrive like people who meant to | You arrive wet to the waist, and Lind has to lend you clothes. **He will be thanked for that** |
 
-### The reading
+**Six jobs:** hold the reins (Force) · read the ice (Vigilance) · cut the harness (Close
+Combat, Stealth) · run and jump (Agility) · get the boy (Force, Medicine) · keep the others
+from panicking (Inspiration, Manipulation).
 
-**Hand out `H0-A`** (ordinary Parker) and then **`H2-A`** (Parker from the
-water). Let a player read each. Then `H2-B`, and fill the blanks.
+**Jonte is alive because of them.** He works in Lind's office and runs the telegrams. He will
+do one thing for them, once, and he will not need to be asked.
 
-`[VAESEN: no roll resolves the reading. Reading it is the scenario beginning.]`
+### Hällvattnet *(20 min)* — clues 1, 2 and 3
 
-**First Fear test of the session**, when the blanks are filled: Fear 2.
-Remember the +1 die per additional PC present, to +3 — they are all in the
-room, so this is the easiest Fear test they will get all night. **That is
-deliberate: it teaches the mechanic while it is cheap.**
+**Gustaf Lind** meets them at the bank with lamps and blankets. He is courteous, he owns the
+guest house, and he shakes Oskar's hand and says how good it is to see him again. *"Parker? A
+sad business. I had the diary sent on, naturally."* He did not, and he can see that they know.
 
-### Hook into Act One
+Next day, Wednesday, is bright and very cold. **Everybody chooses somewhere to look:** the
+post office, the dam, or the churchyard. Whoever is not rolling for the clue can help. A
+helper who rolls a six gives it to the person who is.
 
-The last page is dated nine days from now, Tuesday 19 February. The party needs
-five days to get ready and the journey takes four, so they will arrive on the
-date on the page.
+### The glimpse *(10 min)*
+
+Kerstin Aho stops them in the road at dusk. She is seventy-nine. *"You came across it," she
+says. "So did he. Come and see what you came across."*
+
+> The ice is half a metre thick, and the colour of a bottle. Nine metres out there is a
+> dark shape underneath it. It is not swimming. It is where you are, in the way that a
+> reflection is. When you stop, it stops. When you step back, it steps back.
+>
+> It stays beside whichever of you was the first to read the last page.
+
+*(That is Teddy, if he is in play. Only his player knows it.)*
+
+**Everybody rolls: Fear 2.** Then it is gone, and an old woman is looking at that one player,
+kindly. *"Ah," she says.*
+
+**Take the break here.**
 
 ---
 
-## ACT ONE — *Hällvattnet* *(~60 minutes)*
+## ACT TWO — *The Name in Three Pieces* *(~70 minutes)*
 
-**Shape:** sledge, cold, and a company parish where everyone works for one man.
-The Society's usual difficulty: **the people who know are the people with the
-most to lose by saying so.**
+Thursday 21 February. They have slept by a stove. **Everybody heals one Condition.** Then
+snow, and grey light, and four people in this parish who are waiting to be asked.
 
-### The parish
+### Three ways to go *(30 min)* — clues 4, 5, 7 and 8
 
-A sawmill, a dam, a company store, a church with a presbytery, forty houses,
-and a lake eleven kilometres long under half a metre of ice. The mill employs
-everyone. The light goes soon after four in the afternoon. The party arrives in the
-dark on 19 February, and Act One's daylight scenes are the next day, Wednesday 20
-February.
+Seven minutes for each group. **Do not send anybody alone.**
 
-### NPCs
+- **The presbytery: Etta and Brandt.** Pastor **Elias Ström** has been praying for four
+  years and has not told anybody what about. There is a gap in the row of registers, and it
+  has been dusted. Ask him kindly and he takes a burnt scrap from his desk (**`H2-C`**). *"I
+  watched him do it. I held the door."* Why did he never wire for the dean's copy? *"The only
+  telegraph in the parish is on Lind's desk. I should have had to hand him the message."*
+- **The cottage: Vivian and Mats.** Kerstin gives them coffee and everything except the name.
+  *"I will take you to where it was done. I will not say it. You think that is an old woman
+  being difficult. It is the only thing that anyone here has got right since 1894."* She will
+  hum the rhyme that they rowed to:
 
-**Gustaf Lind**, mill owner — *wants the easement question to stay closed.*
-Courteous, busy, and not a fool. He will host them, feed them, and answer
-nothing. **He burned the register for a reason he still thinks was sound**, and
-he will say so plainly if cornered, and he is partly right.
+  > *Who minds the boat, who minds the oar,*
+  > *who minds the drowned man's yard?*
+  > *Who takes us to the farther shore?*
+  > *It's old …*
 
-**Pastor Elias Ström** — *wants the four children to have been carried.* Keeps
-the presbytery. He lent Parker his boat in September. **Has been praying about this for four years without telling
-anyone what about.** He is the easiest person in the parish to open, and
-opening him is unkind.
+  She stops. *"No."* The missing word has to rhyme with *yard*. **On a success** her lips go
+  on moving, and you can read the end of it. Hand over the slip, **—VARD**.
+- **The sluice: Oskar and Teddy.** Under the dam, by daylight, where the ice is thin. The
+  grating is full of ice, and something woollen is in it. Oskar knows what water from here
+  does to ice. He was paid not to write it down.
 
-**Kerstin Aho**, 79 — *wants not to be the one who says it.* Heard the name as
-a girl. She is the "Mrs Aho" in Parker's diary, and she remembers him talking to the
-birds. **Will not repeat it, and her refusal is not stubbornness — it is the
-last correct instinct in the parish.** She knows exactly what speaking it does.
+**While they are out, the diary goes.** When they are back at the guest house the bed has been
+made, the room has been swept, and the diary is not in it. *"Herr Lind sent for it," says the
+maid. "It's for the morning post."* If somebody says that they are carrying it, the coat was
+taken down to be dried.
 
-### Clue Trail — Act One
+### ACTION — *The Mill at Night* *(30 min)*
 
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 1 | Parker lodged at the mill guest house Sep–Oct | The village | **Automatic** | Where to start | Essential |
-| 2 | His belongings were sent home to Norwich. **Nobody posted the parcel** | The post office | **Automatic** — the postmistress is certain | It posted itself | Essential |
-| 3 | The inlet at the lake's north end was dammed and rerouted in 1894 | The dam; the mill's own plans | **Automatic** on looking at the lake | The grievance | Essential |
-| 4 | Something was done at the old inlet each Michaelmas up to 1893 | Ström; or any villager over fifty | `[VAESEN: Manipulation]`; Ström volunteers it | A lapsed rite | Essential |
-| 5 | Four children drowned under the ice in 1897 | Churchyard; parish talk | **Automatic** | The mylingar | Essential |
-| 6 | The 1897 graves have no names cut, only dates | The churchyard | `[VAESEN: Observation]` | Nobody could bear to | Optional |
-| 7 | Lind is evasive about the parish registers | Lind | **Automatic** | Points Act Two at the burning | Essential |
-| 8 | **The glimpse** — something keeping pace under the ice | The lake, at dusk | **Automatic**, at the end of the act | The vaesen, seen once | Essential |
+The office is up a stair above the saw, which never stops. The diary is in the post bag. The
+lawyer's letter is in the safe-cupboard. **The telegraph is on the desk.**
 
-### The glimpse — end of Act One
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. In** | Snow, two dogs, a watchman with a lantern, and a yard full of stacked timber. The saw covers most noises | You are up the stair. The dogs like Teddy | You are up the stair, and the watchman is on his way to wake somebody. **Stage 3 needs one more six** |
+| **2. The office** | Dark. Find the bag, open the cupboard (**clue 6**), and **send a wire to the dean at Härnösand** | You have it all. Then a lamp is turned up. **Lind has been sitting in the corner the whole time** | The same, and he has a hand on the bell rope. **One of you is Angry or Frightened. The table picks who** |
+| **3. The log slide** | The bell is ringing. Forty men are coming up the stair. The only other way is the timber slide: sixty metres of iced planks, steep, down to the lake, with logs on it | You come off the end in a heap, whole, with the diary | You come off the end with a log behind you. **Everyone who rolled no six is Battered** |
 
-> The ice is half a metre thick and the colour of a bottle, and the light is
-> nearly gone. About nine metres out, under the ice, there is a dark shape
-> keeping station with you — not swimming, exactly; it is being where you are,
-> the way a reflection is. When you stop, it stops. When the sledge-driver
-> shouts and runs for the bank, it does not follow him.
->
-> The dark shape stays beside whichever of you was first to read the last page.
+**Six jobs:** quiet the dogs (Manipulation) · pick a lock or climb (Stealth, Agility) · find
+the paper (Investigation, Learning) · work the telegraph (Learning, Investigation) · hold the
+door (Force) · steer a plank full of colleagues (Agility, Vigilance).
 
-*(That is **Teddy** if he is in play. Only his player knows it.)*
+**Lind, in the lamplight.** Let him talk, and let them answer him. Then the bell goes: he did
+not ring it, and the watchman did.
 
-**Fear test, Fear 2.** Then nothing else happens. **This is one of the two
-times the vaesen is seen. Resist showing it again before Act Three.**
+> "There are a hundred and forty men on that saw. A right of way for an old custom, one
+> evening a year, would have had the dam down, and the dam is the mill. I burned a book.
+> Tell me how many of those families I should have starved instead, and mind you give me a
+> number."
 
-### Pacing Note — Act One
+He also makes an offer, and it is meant kindly. *"Leave it with me. It goes at seven. There's
+a schoolmaster in Gävle who collects such things. You need never think of it again."*
 
-**Must be true before Act Two:** the 1894 works identified; Lind met; the
-lapsed rite known.
+**The wire always gets sent.** If they do not send it, Jonte does, after they have gone.
 
-**Cuts:** drop clues 6 and 7 and let Ström say both. **Place the break here**,
-on the glimpse.
+### The last page *(10 min)* — clue 7
 
----
+A boat shed, a lantern, everybody out of breath. The diary falls open at a new page. **Give a
+blank sheet and a pen to the player whose character filled the second gap in `H2-B`,** and
+read this to them slowly, to write down:
 
-## ACT TWO — *The Register* *(~70 minutes)*
+> *21st February 1901. I went in at the north end, a little before midnight. It was not cold.
+> They were very glad to see me.*
 
-**Shape:** the archival heart. The presbytery, the mill's legal file, an old
-woman who will not speak, and a telegram to Härnösand that takes hours to
-answer. It is **Thursday 21 February**, the day after the glimpse, and the crossing
-in Act Three is that night. **Meanwhile Parker can be talked to — the scene the whole scenario is
-built to earn.**
+**Then ask the table whose handwriting that is.** It is now ten o'clock.
 
-**Splits 2+2 (2+2+2 at six).** The roster gives the recommended pairs. **Never
-2+1 in this scenario** — Fear tests add one die per PC present including the
-roller, so a lone PC in a Fear scene rolls attribute **+1** where a pair rolls
-+2 and a trio +3. If a table insists on three ways, the lone PC gets the
-daylight scene.
+Anyone may write a question to Parker, close the book, and open it again. **His answers are
+cut up ready (`ANSWERS`).** He is courteous, he is sorry, and he never asks for anything.
+If somebody offers to take his place, he writes:
 
-### Track A — the presbytery and the mill's legal file
+> *No. Think for a minute about why I have been so careful not to ask.*
 
-- **The register shelf has a gap.** 1893 is missing and the gap has been
-  dusted. `[VAESEN: Observation]`
-- **Ström knows.** Pressed, he says Lind burned it, in 1895, and that he
-  watched and said nothing, and has been ashamed of it since. `[VAESEN:
-  Manipulation, or simply asking him kindly]` **Hand out `H2-C` now:** he picked
-  one charred scrap out of the ashes in 1895 and has kept it in his desk. The name
-  itself is burned through.
-- **The mill's legal file** holds the 1895 opinion: the old rights recorded in
-  the register *might constitute an easement* (a legal right of way) over the inlet. `[VAESEN:
-  Learning]`
-- **Lind, confronted**, does not deny it: *"There are a hundred and forty men
-  on that saw. A right of way for an old custom, one evening a year, would have
-  had the dam down, and the dam is the mill. I burned a book. Tell me how many
-  of those families I should have starved instead, and mind you give me a
-  number."*
+If they ask how to stop it: *"He has forgotten what he is called. So would you."*
 
-**He is wrong, and he is not stupid, and the scenario does not let the players
-feel clean about him either.**
-
-### Track B — Kerstin Aho, and the telegram
-
-**Kerstin Aho** heard the name as a girl, and every Michaelmas after it until
-the dam. She will give them everything *except* the name: what the rite looked like, who
-spoke it, that it was spoken over open water, that the speaker had to be
-someone the water had already noticed. *(It was always the eldest present, as the
-burnt page `H2-C` says, because the water had known the eldest longest. Today it
-knows only two sorts of people: readers of the diary, and Kerstin herself.)*
-
-> *"I will tell you what it was like and I will take you to where it was done.
-> I will not say it. You think that is an old woman being difficult. It is the
-> only thing anyone in this parish has got right since 1894, and when you have
-> said it once you will understand why I would not."*
-
-**She will come to the inlet.** She will not speak.
-
-**One ruling, and it is Act Three's.** She refuses three times; a player who
-genuinely persuades her gets the name, **and she dies within the year, and she
-knew.** Do not let her say it "straight" at any player count and do not let a
-small table buy it cheaply — at four players the route that opens instead is
-**the telegram**, which is now guaranteed. See below.
-
-**The telegram to Härnösand** — the dean's visitation transcript of 1893 — is
-sent from the mill office, which has the only telegraph in the parish.
-
-> **The telegram is sent and the reply arrives. Full stop, at every player
-> count.** It is the only working route to the name — Kerstin's is closed by
-> design — so it is not allowed to fail. Lind controls the wire and Lind wants
-> the easement question closed, and **he sends it anyway**, because refusing a
-> Society party in front of his own clerk is not a thing he will do.
->
-> **What the roll decides is *when*.** `[VAESEN: Learning or Manipulation — a
-> success buys the reply during Act Two; a failure means the telegram boy runs
-> onto the ice at 3:05 with it in his hand]`. That makes the roll matter
-> without making the climax contingent on it, and the failure is the better
-> scene.
-
-### Parker — the scene the scenario is built to earn
-
-**He can be spoken to through the diary.** Write a question on a blank page,
-close it, wait. The answer is there when it is next opened, in his hand.
-
-*Essence: the kept man. Wants to be relieved of the post. Courteous,
-articulate, apologetic. Never threatens.*
-
-> *I am sorry about the page with your descriptions on it. I did not know how
-> else to make the thing credible, and I have very little to work with.*
->
-> *You will want to know whether I was taken. I was not. I was asked, and I
-> understood about a third of it, and I said yes, and I would like to be clear
-> that the third I understood was enough. I was forty-one and I had a very good
-> season and nothing much to go back to.*
->
-> *What I will not do is ask you for anything. I have thought about this a
-> great deal and it is the one piece of decency available to me. If you work it
-> out, you work it out.*
-
-**He answers any direct question honestly.** He will not say *take my place*,
-and if a player offers, he writes: *"No. Think for a minute about why I have
-been so careful not to ask."*
-
-**Sanity equivalent:** a Fear test, Fear 2, the first time a written answer
-appears.
-
-### Clue Trail — Act Two
-
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 9 | The register shelf's 1893 gap | Presbytery | `[VAESEN: Observation]`; Ström shows them | Something was removed | Essential |
-| 10 | **Lind burned it in 1895** | Ström, or Lind | **Automatic** from Ström | Who and when | Essential |
-| 11 | The 1895 legal opinion — the easement | The mill's file | `[VAESEN: Learning]` | **Why.** And it was not malice | Essential |
-| 12 | The rite: a name, over open water, at the inlet, each Michaelmas | Kerstin Aho | **Automatic** once she is found | The shape of the weakness | Essential |
-| 13 | The speaker had to be someone the water had noticed | Kerstin Aho | **Automatic** | **Only a reader of the diary can do it** | Essential |
-| 14 | Kerstin will not say the name | Kerstin Aho | **Automatic** | Route two is closed by her, not by the GM — **and the one ruling on breaking it is in Act Three, where it costs her life** | Essential |
-| 15 | The Härnösand transcript exists and can be wired for | The mill office | `[VAESEN: Learning]` | Route one, on a delay | Essential |
-| 16 | **Parker answers written questions** | The diary | **Automatic** if anyone tries | The scene. Fear 2 | Essential |
-| 17 | Parker was asked, not taken, and agreed | Parker | **Automatic** on asking | He is not a victim, which is worse | **Optional-but-wanted** — carried entirely by Parker's own written answers |
-| 18 | The four children are still in the water, uncarried | Parker, or the mylingar at the inlet | `[VAESEN: Vigilance]` at the lake | What releasing the office actually fixes | **Optional-but-wanted** — re-delivered by the mylingar in Act Three and by four sets of small prints in the Epilogue |
-
-**Fallbacks:** Ström carries 9, 10 and 11 if the legal file is never opened;
-Parker carries 12 and 13 if Kerstin is never found; and **the name itself is
-guaranteed by the telegram** — see Track B. Note that the telegram is route
-*one* of the two, not a fallback for the routes: Kerstin is closed by design,
-so the telegram is not allowed to fail and the roll only sets its arrival time.
-
-### Pacing Note — Act Two
-
-**Must be true before Act Three:** the burning is known; **the telegram has
-been sent** (it is the route to the name, and it does not fail); Parker has
-been spoken to.
-
-**Cuts:** drop the legal file and have Lind confess; compress Kerstin to one
-scene. **Do not cut Parker.**
+**Kerstin is at the door of the shed** with forty metres of rope. *"Eldest goes in front,"* she
+says. *"That's me."*
 
 ---
 
-## ACT THREE — *The Old Inlet* *(~30 minutes)*
+## ACT THREE — *The Old Inlet* *(~35 minutes)*
 
-### THE SET-PIECE: THE CROSSING — GM quick-reference
+### Opening (read aloud)
 
-*Night. The frozen lake. The choked channel where the rite was performed, two
-kilometres out and round the point. Something keeps pace underneath.*
+> Two kilometres of ice, a rope, and one lantern each, which shows you your own breath and
+> nothing else. Nobody talks. After a while you notice that you are all walking in step, and
+> a while after that you notice that the step is not yours. It is coming from underneath.
 
-**Four rules:**
-1. **The ice is the antagonist, not the vaesen.** It does not attack. The
-   danger is rotten ice, cold water and distance from the bank.
-2. **Nobody goes alone.** Fear tests add a die per PC present. Keep them
-   together and say why in the fiction: Kerstin tells them to rope up.
-3. **It keeps pace.** Under them, nine metres out, the whole way. No attack.
-4. **Lanterns show nothing but your own breath.**
+### ACTION — *The Crossing* *(20 min)*
 
-| Stage | What happens | Roll |
+**On the lake at night the table needs one six more than there are players.** Everybody is on
+the rope, so nobody drowns. Push. This is what the Conditions are for.
+
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. Grey ice** | Over the old channel it never froze properly. It bends as you step on it, and it talks | You are across, and dry | It opens. Two go in, and the rope holds. **Everyone who rolled no six is Exhausted** |
+| **2. The children** | **Everybody rolls Fear 2 first.** Then a small cold weight on your back, and arms round your neck. There are four of them. **Every step, they are heavier, and the ice knows it** | You carry them. All four, all the way. They tell you their names | You carry them, on your knees. **Every carrier is Wounded or Exhausted** |
+| **3. Open water** | The inlet: two metres of black water, smoking. The person who wrote the last page has started to walk, and the ice is tipping up like a plate | You have hold of them, and of each other. **There is time to choose** | They are in to the shoulders, and something is holding them up very carefully. **Whoever acts now does it from the water, and marks a Condition** |
+
+**Six jobs:** read the ice (Vigilance) · take the strain (Force) · carry a child (Force, or
+Inspiration, because a song makes them lighter) · keep count of everybody (Observation) ·
+haul somebody out and warm them (Medicine, Agility) · call the walker back (Manipulation,
+Inspiration).
+
+**At four players** two of them carry one child each and two carry none, and Kerstin takes the
+others. *"I had six of my own," she says.* At five, she takes one.
+
+**If Oskar is here,** a child on his back says, *"You're the man who came."* Leave it there.
+
+**Broken on the ice?** They are on the rope and are pulled along. They roll one die, and
+**they can still speak.**
+
+**The boy on the ice.** If they do not have all three pieces, a lantern comes bouncing across
+the lake before stage 3. It is Jonte, running, with the telegram (**`H3-A`**), and it has the
+whole name on it. Then the ice goes under him. **Somebody gives up their roll in stage 3 to
+hold on to him.** If they do have all three pieces, he does not come.
+
+### The choice
+
+No dice. **Anyone who has read the diary can do any of these.** Give them time.
+
+| Ending | What it takes | What it costs |
 |---|---|---|
-| **1. The rope** | Kerstin ropes them together and will not be hurried | — |
-| **2. Rotten ice over the old channel** | The dammed inlet never froze properly; the ice above it is grey and wrong | `[VAESEN: Vigilance to read it; Agility to cross]` |
-| **3. The mylingar** | Four children under the ice, keeping pace, not threatening, **waiting to be carried** | **Fear 2.** This is the scene's cost |
-| **4. Open water** | The channel's head is open — black water, two metres across, steaming | — |
+| **Say his name** | The name, over open water, from a reader of the diary | **The fare.** The speaker drops their **Memento** in the water, and it is gone. So is what it was for: ask what they can no longer remember. *Read* The Ferryman *below* |
+| **Let Kerstin say it** | Somebody has to persuade her, honestly, out loud. She refuses three times | The Ferryman wants no fare from her. She will be dead by Christmas. She knows, and she says yes |
+| **Hand it on** | Turn round. Give the diary to Lind for the seven o'clock post | Your friend steps back from the edge. The children get down off your backs. **A schoolmaster in Gävle, whom you will never meet, gets a parcel** |
+| **Take the post** | One player says that they will stay | Parker goes free, and so do the four children. **That character does not come home.** They get the last line of the game |
 
-**Terrified on the ice.** A fourth mental Condition means Broken; a PC who
-fails a Fear test badly is Terrified for **D6 rounds**, and on this set-piece
-**the rounds are the danger, not the vaesen.** The book gives four behaviours:
-**freeze and faint are survivable because Kerstin has roped them together.
-Attack accomplishes nothing — see below. Flee is the one to adjudicate: they
-run, and the open water is nine metres away, and somebody on the rope has to
-decide whether to brace or follow.** That is the scene, and it is better than
-any attack.
+**Others that players will think of:** *Burn the diary.* It burns. The last page is still in
+Etta's copy, in her handwriting. If Etta is not here, it is on the sheet that the player wrote.
+*Open the dam.* Lind might, in April, if someone he respects shames him. It is a good epilogue
+and no use tonight. *Shoot it.* It looks at the hole, and then at you, and waits.
 
-**If someone goes through the ice:** `[VAESEN: Force or Agility to get them
-out; Medicine within minutes]`. They do not drown. **The ferryman will not take
-them, because taking them is the one thing it cannot do.** A PC in that water
-is held up, and understands why, and that is the most direct delivery of
-Revelation 12 available.
+### The Ferryman *(read aloud, slowly)*
 
-### The decision
+*No Fear test. They have earned it.*
 
-**A decision, not a die roll.** `[VAESEN: no roll resolves this.]`
-
-| Choice | What it takes | What happens |
-|---|---|---|
-| **Speak the name** | The name, open water, the old inlet, **and a reader of the diary to say it** | The office is given back and then ended — **read *Sighting two* below, it is written.** **This is the ending that costs a player something**: whoever speaks has been looked at, and is standing at open water, and has to say it anyway |
-| **Hand the diary on** | Post it to someone else | Saves nothing, dooms a stranger. **At least two NPCs will suggest it helpfully** — Lind, because it removes the problem from his parish, and Ström, because he wants it out of his church. It is easy, it works, and the players will never meet the person it happens to |
-| **Burn the diary** | A fire | Parker is not in the diary. Nothing happens, and the recruitment simply resumes the next time anyone looks at that lake attentively |
-| **Take the post** | A PC volunteers | Written, because someone will. Parker is released, the children are carried, and **the player's character does not go home.** Give them the Epilogue's last word |
-
-**Compromise endings players will invent:**
-- **Send the diary to the Society's archive** — sealed, uncatalogued, with a
-  note. Which is exactly what the Society did with Amory's notes in another
-  scenario, and is exactly how this arrives on someone's desk in 1912.
-- **Get Lind to undam the inlet.** He will not, tonight. He might in April, and
-  the players will not be here.
-- **Have Kerstin speak it after all.** She will refuse three times. If a player
-  genuinely persuades her, she does it, and she dies within the year, and she
-  knew that and said yes, and the scenario does not soften it.
-
-### Sighting two — read this aloud
-
-**This is the second and last sighting, and the climax of the scenario.** It
-needs **no Fear test** — by the book, a second encounter with a known creature
-does not call for one, and a roll here would cost you the scene. Say it slowly.
-Four sentences, then stop.
-
-> The name goes out over the open water and the water does not move, and for a
-> moment nothing at all happens.
+> The name goes out over the water, and for a moment nothing happens at all.
 >
-> Then the ferryman comes up through the channel the way a man stands up from a
-> chair he has been sitting in too long — and it is not large, and it is not
-> terrible, and it is wearing a parish clerk's coat two hundred years out of
-> fashion, and it looks at the one of you who spoke with an expression you will
-> spend the rest of your life trying not to name as **gratitude**.
+> Then he comes up through the channel, like a man getting out of a chair that he has sat in
+> for too long. He is not large. He is not terrible. He is wearing a parish clerk's coat, two
+> hundred years out of fashion, and he looks at the one of you who spoke with an expression
+> that you will spend the rest of your life trying not to call gratitude.
 >
-> It takes the four children out of the ice one at a time, without hurry,
-> the way you would lift things that had been left out in the cold, and it
-> carries them across and sets them down on the far bank where there is nothing
-> and nobody waiting, and they go.
->
-> Then it comes back for Mr Parker, who is a column of handwriting standing on
-> rotten ice, and does the same. And then it steps into the channel itself and
-> the channel closes over it like a mouth, and the inlet is a frozen inlet two
-> kilometres from anywhere, and it is eleven o'clock at night in February.
+> He takes the children from your backs, one at a time, without any hurry. He carries them
+> over and sets them down on the far side, and they go. Then he comes back for Mr Parker, who
+> is a column of handwriting standing on the ice. And then he steps into the channel himself,
+> and it closes, and it is a frozen inlet, two kilometres from anywhere, at midnight in
+> February.
 
-**Then say nothing.** Let the table speak first. Whoever said the name has the
-next line in the Epilogue whatever it is.
-
-**If Kerstin spoke it**, she is standing at the open water and does not watch
-the children, and she says *"Well"*, and that is the last word she has in the
-scenario.
-
-### If someone attacks it
-
-MIGHT 6 and cold water, and it does not fight back, and nothing is
-accomplished. **A vaesen cannot be killed by violence in this system** — say so
-out loud if a player reaches for a weapon.
-
-### Pacing Note — Act Three
-
-**Must be true before the Epilogue:** the name spoken or consciously not; who
-spoke it recorded.
-
-**If behind:** the telegram boy arrives on the ice at 3:05 with the name in his
-hand, and the question becomes only *who says it*.
+**Then say nothing.** Let the table speak first.
 
 ---
 
 ## Epilogue — *What Happened to the Diary* *(~15 minutes)*
 
-### Outcomes
-
-| Outcome | What it reads like |
+| Ending | In the morning |
 |---|---|
-| **The name spoken** | The ice over the old channel goes quiet in a way the players feel rather than hear. Four sets of small prints lead away from the inlet across the snow and stop at the middle of the lake. In the morning the diary's last twenty pages are blank — not erased; **never written** |
-| **Handed on** | A parcel goes south with the Umeå post. The Society's file records a successful investigation. **In August a letter arrives from a schoolmaster in Gävle asking what he should do about a diary** |
-| **Burned** | Ash, and the lake unchanged, and four children still under it |
-| **A PC takes the post** | Parker goes under properly and is grateful in writing. The player's character is at the lake. Their vignette is the last one and they get the last line of the game |
-| **Pyrrhic** | Kerstin speaks it, or someone dies reaching the inlet. The office ends and the parish pays for it a second time |
+| **Name spoken** | Four sets of small footprints lead away across the snow and stop in the middle of the lake. The last twenty pages are blank. They were never written |
+| **Kerstin spoke** | The same. She makes everybody breakfast |
+| **Handed on** | The Society files a success. In August there is a letter from Gävle, asking what one should do about a diary |
+| **Post taken** | Parker's last entry thanks them by name. The next one is in a hand that they know |
 
-### Per-PC vignettes (one each, three sentences)
+One question each:
 
-- **The academic.** She copied the last twenty pages out longhand before they
-  left Upsala, and halfway through, her hand stopped transcribing and started
-  taking dictation. **She still has the copy.**
-- **The private detective.** He was paid in 1897 to find out what put four
-  children through the ice, and he found out, and he filed *accidental*. He
-  has been back to the file.
-- **The priest.** He is frighteningly good at telling the bereaved the
-  comforting version, and tonight there was a true answer and a kind one.
-- **The hunter.** He lay in the dark fifty metres off in 1889 and made a
-  completely correct calculation about weight and distance, and he made
-  another one tonight on the ice, and it was correct too.
-- **The writer.** Parker's last letter said he would not much mind if he never
-  went home, and she answered about the goldeneye instead. She is the one person at the table who had to
-  *think* about the offer.
-- **The servant.** He signed for the parcel and read it first, alone, for an
-  hour, and dreamed of the lake on four of the next six nights. **The dreams
-  have stopped, or they have not.**
+- **Etta:** What do you do with your copy, and is it still being written?
+- **Oskar:** The parents of 1897 are at the bank. What do you say to them?
+- **Brandt:** Was the true story or the kind one easier to tell tonight?
+- **Mats:** You crossed the ice in the dark, and went back for people. What is in the ring now?
+- **Vivian:** In May you come back about a gravestone. What does it say?
+- **Teddy:** Somebody at the castle has put your name on a door. Do you still dream?
 
-### Table debrief
+### Closing (read aloud)
 
-One question: **"Parker never asked. Did that make it easier or harder?"**
+> The sledge goes south at first light, by the road this time, with eleven kilometres of
+> green ice behind it, and a mill and a church on the shore. A hundred and forty men are at
+> the saw by seven. In Upsala the stove in the upper room has gone out, and somebody will
+> have to light it. That is usually Teddy.
 
-### Closing Scene (read aloud, adapt)
-
-> The sledge goes south at first light with the lake behind it, eleven
-> kilometres of green-black ice with a mill and a church on the shore of it,
-> and a hundred and forty men who will be at the saw by seven. In
-> Upsala the stove in the upper room will have gone out and will want
-> relighting. Somewhere in the Society's correspondence there is a brown paper
-> parcel that has not been sent yet, or has.
+*(If Teddy stayed, or is not in play, end on "somebody will have to light it".)*
 
 ---
 
-## NPC Roster Summary (GM quick sheet)
+## Player-count scaling
 
-| Who | Essence | Wants | Where |
-|---|---|---|---|
-| **Edmund Parker**, 41, d. 1900 | *The kept man. Courteous, articulate, apologetic. Never threatens.* | To be relieved of the post — **and will not ask** | The diary. **Write a question, close it, wait** |
-| **Gustaf Lind** | *Burned a book for a reason he still thinks was sound.* | The easement question closed | The mill. Partly right |
-| **Kerstin Aho**, 79 | *Wants not to be the one who says it.* Her refusal is the last correct instinct in the parish. | To be left alone, and to come anyway | The village, then the ice |
-| **Pastor Elias Ström** | *Wants the four children to have been carried.* | Absolution he will not name | The presbytery. Easy to open, unkind to open |
-| **The four children** | *Mylingar. Still in the water. Waiting to be carried.* | — | Under the ice at the old channel |
-| **The Ferryman** | *Not malicious and not free.* | Its name back, and then an end | **Seen twice. No more** |
-
----
-
-## Artwork Assets
-
-House style: ink sketch / pencil illustration. **Direction: ink, ice and
-timber.** **The vaesen is depicted once at most and never clearly.**
-
-| ID | Subject | Use |
+| Players | In play | Changes |
 |---|---|---|
-| `S9-ART-01` | A naturalist's field diary open on a table beside brown paper and string, lamplight | Title plate, trailer |
-| `S9-ART-02` | A northern Swedish sawmill parish in deep winter: mill, dam, timber stacks, frozen lake beyond | Act One |
-| `S9-ART-03` | A vast frozen lake at dusk, bottle-green ice, a single sledge track, low treeline | The glimpse |
-| `S9-ART-04` | A presbytery shelf of parish registers with one volume missing from the row | The burning |
-| `S9-ART-05` | A choked channel at the head of a frozen lake at night, black open water steaming, lantern light | **The old inlet** |
+| **6** | Everyone | As written |
+| **5** | Drop **Oskar** | Etta takes clue 1. Teddy goes to the sluice with Brandt, and Etta has the presbytery with whoever is free. The parents mention "the man from the south who shook our hands" |
+| **4** | Also drop **Brandt** | Vivian takes clue 3. **Two groups in Act Two:** Etta and Teddy at the presbytery and then the sluice, Vivian and Mats at the cottage. Kerstin carries two of the children |
+
+The number of sixes needed goes down with the number of players, so nothing else changes.
 
 ---
 
-## Handouts
+## NPC Roster
 
-| ID | What | Print |
+| Who | Essence and want | Where |
 |---|---|---|
-| `H0-A` | Parker's diary, early and ordinary — weather, water, birds | A5 spread, neat English hand |
-| `H2-A` | Parker's diary, from the water | **Same hand, same ink, same paper.** That is the whole effect |
-| `H2-B` | **The page dated nine days ahead** (19 February 1901) | **Two real blanks with ruled space.** Filled in ink at the table after pregen selection |
-| `H2-C` | A charred fragment of the 1893 register | A6, burnt edge |
-| `H3-A` | The Härnösand telegram | Telegram form. **Carries the name** |
+| **Edmund Parker**, 41 | *The kept man. Courteous, sorry, funny about birds.* Wants to be relieved, and **will not ask** | The diary |
+| **Gustaf Lind**, 60 | *Burned a book for a reason that he still thinks was sound.* Wants it closed | The bank, the office |
+| **Kerstin Aho**, 79 | *Wants not to be the one who says it.* Comes anyway | The road, the cottage, the ice |
+| **Pastor Elias Ström**, 50 | *Held the door.* Wants the children carried | The presbytery |
+| **Jonte**, 15 | *Wants his supper.* Pays his debts | The sledge, the mill, the ice |
+| **The four children** | *Glad of the company* | Under the ice, and on your back |
+| **The Ferryman** | *Not cruel and not free.* Wants his name | Seen twice. No more |
 
 ---
 
-## The Tangent
+## Handouts and art
 
-*For a table that finishes early.*
+| ID | What |
+|---|---|
+| `H0-A` · `H2-A` | Parker's diary, before and after. **Same hand, same ink** |
+| `H2-B` | The page for 19 February, with two real gaps. Bring a pen |
+| `H2-C` | The burnt scrap of the register |
+| **`H2-D`** *(new)* | Three paper slips: **HALL—** · **—VARD** · **— I SUNDET** |
+| **`H2-E`** *(new)* | A blank diary page, for the player to write |
+| `H3-A` | The telegram. It has the name on it, so keep it face down |
+| `ANSWERS` | Parker's four answers, cut apart |
 
-**The 1897 inquest.** The parish holds the papers: four children, one
-afternoon, statements from eleven adults, and a finding of accidental death.
-
-Statement nine is from a woman of seventy-five who is now seventy-nine. It
-says, in the clerk's hand: *"Witness states the ice was sound. Witness was
-asked whether anything else was said at the lakeside and declined to answer.
-Witness was not pressed."*
-
----
-
-## Open questions — **resolved for v1**
-
-1. **How specific can `H2-B` be?** → **Two real blanks, filled in ink at the
-   table after pregen selection**, which the outline rightly called far
-   stronger. It is supported by the roster, which pre-marks **three** sheets
-   the diary has looked at with a fill order, and all three survive the drop to
-   four players, so a pair is always available.
-2. **Which vaesen?** → **A custom local vaesen, built to the book's own
-   template, and the bestiary was checked first.** The Neck is the obvious
-   candidate and is wrong for one printed reason: *"There is only one Neck, and
-   he has no other name"* — and this scenario's entire weakness is a name. The
-   four children are **mylingar**, used as written.
-3. **Is Parker English?** → **Yes.** The outsider's eye is the point, and the
-   Society is used to English correspondents.
-4. **4–6 players.** → **Built for six, plays at four.** And one mechanical
-   consequence is written into the splits: **never 2+1**, because Fear tests
-   add one die per PC present including the roller — so a pair rolls +2 where
-   a trio rolls +3, and a lone PC rolls +1.
-
-### New open questions, raised by writing v1
-
-1. **Fear 2 for the Ferryman is asserted, not verified.** → **Closed at desk
-   pass 1: Fear 2 is correct**, checked line by line against the Fear Value
-   table — terrible, the band that holds dead children. No change needed.
-2. **Parker may be too likeable to leave in the lake.** He is written to be
-   decent, and the hand-it-on ending depends on the table being tempted. If
-   every playtest speaks the name immediately, the temptation needs teeth —
-   probably Lind offering to post it himself, as a favour, while they are still
-   cold.
-3. **The custom vaesen has no printed conflict examples.** The bestiary gives
-   each creature worked conflicts; this one has none, so a GM improvising
-   around it has less support than the book normally provides.
+**Art to show:** `S9-ART-01` the diary (Introduction) · `S9-ART-02` the parish · `S9-ART-03` the
+lake at dusk (Act One) · `S9-ART-04` the gap on the shelf (Act Two) · `S9-ART-05` the old inlet
+(Act Three). **Still to draw:** the horse going through the ice; the log slide at night; four
+children on four backs.
 
 ---
 
 ## GM Notes (private)
 
-- **Parker never asks, and that is the scenario.** Every line he writes is
-  written by a man being careful not to put a burden on anybody. If he ever
-  pleads, the ending becomes easy and the game is over.
-- **Lind is not the villain.** A hundred and forty men work that saw. He burned
-  a book on legal advice to protect a dam, in 1895, and the consequence was
-  invisible to him and is not invisible now.
-- **The vaesen is owed something.** Play it as a creature with an office and no
-  way to perform it. It does not attack, it does not threaten, and it keeps
-  pace under the ice because that is all it can do.
-- **Two sightings. No more.** The glimpse and the inlet.
-- **The four children are not a threat.** They are waiting. If the table
-  forgets them, the Epilogue reminds them with four sets of small prints that
-  stop in the middle of the lake.
+- **Parker never asks.** Every line he writes is by a man who is trying not to be a burden. If
+  he pleads, the choice at the end becomes easy, and the game is over.
+- **The children are not a horror.** They are cold, and pleased. Play them quietly. The dread
+  is in the weight.
+- **Lind is partly right.** Do not let anybody feel entirely clean about him.
+- **Two sightings.** The glimpse and the inlet. Resist a third.
+- **The Ferryman is our own vaesen,** made for this story. The rulebook's Neck will not do,
+  because a creature with no other name cannot lose it. The children are mylingar, who in
+  Swedish folklore ask to be carried and grow heavier as you go.
+- **"Hallvard i Sundet"** is said *HALL-vard ee SOON-det.* Practise it.
 
 ---
 *Vaesen © Free League Publishing, based on the work of Johan Egerkrans. Private convention play materials — not for sale or distribution.*

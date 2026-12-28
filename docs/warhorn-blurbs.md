@@ -94,7 +94,7 @@ tools in use.
 ## Slot 4 · Thu morning
 ### BLACK SUMMER: LAST FLIGHT OUT
 **The Walking Dead Universe RPG (modified)** · 4–6 players · pregens provided
-*Survival · downbeat · human antagonists · high lethality*
+*Survival and pursuit · downbeat · a broken bridge, a break-in, a run for the plane · high lethality*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/black-summer.mp4](https://web.oneoffgames.com/trailers/contingency-2027/black-summer.mp4)
 
 New York, six weeks after the fall. The army is still flying people out of an old
@@ -111,7 +111,7 @@ execution, crowd crush, PvP possible. Safety tools in use.
 ## Slot 5 · Thu afternoon
 ### CONTINUOUS SERVICE
 **ALIEN RPG — Cinematic play** · 4–6 players · pregens provided
-*Sci-fi horror · one ship · high lethality · personal agendas*
+*Sci-fi horror · one ship · a decompression run, a fight on a gantry, a race for the lock · high lethality*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/continuous-service.mp4](https://web.oneoffgames.com/trailers/contingency-2027/continuous-service.mp4)
 
 The ore hauler *Keelson* stopped answering eleven years ago and has been sinking
@@ -131,7 +131,7 @@ character. Safety tools in use.
 ## Slot 6 · Thu evening
 ### THE LONDON PARTICULAR
 **Call of Cthulhu — Gaslight** (1896) · 4–6 players · pregens provided
-*Victorian · a night hunt across the city · mobile · a deadline at dawn*
+*Victorian · a chase over the rooftops, a raid on a chemical works · a deadline at dawn*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/london-particular.mp4](https://web.oneoffgames.com/trailers/contingency-2027/london-particular.mp4)
 
 Four people have died in four weeks, each on a night of thick fog, each found
@@ -142,7 +142,7 @@ and ask for it. Tonight's forecast is the worst of the winter, and it will not
 lift before dawn.
 
 **Content warnings:** four deaths by asphyxiation described clinically, a child
-among the dead (backstory, never on screen), industrial pollution and working
+among the dead (backstory, never on screen), a child in danger, fist-fights and burns, industrial pollution and working
 conditions. Safety tools in use.
 
 ---
@@ -150,7 +150,7 @@ conditions. Safety tools in use.
 ## Slot 8 · Fri afternoon
 ### VIVA VOCE
 **Call of Cthulhu 7e — 1920s** · 4–6 players · pregens provided
-*Classic Arkham · investigation only, no combat · the climax is a committee vote*
+*Classic Arkham · a river rescue, a raid on a printing press · the last choice is a vote*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/viva-voce.mp4](https://web.oneoffgames.com/trailers/contingency-2027/viva-voce.mp4)
 
 Miskatonic University, March 1927. Ardwin Pell has submitted a doctoral thesis of
@@ -163,14 +163,14 @@ worry you. The viva voce is at three o'clock, and the committee must vote.
 **Content warnings:** mental illness depicted with period attitudes and
 institutional indifference to it; involuntary committal; academic coercion and
 the power a committee holds over a young person's life; a suicide in the
-backstory. No combat. Safety tools in use.
+backstory. Drowning and near-drowning; mild violence. Safety tools in use.
 
 ---
 
 ## Slot 9 · Fri evening
 ### THE CURIOUS CASE OF MR PARKER'S DIARY
 **Vaesen — Nordic Horror Roleplaying** · 4–6 players · pregens provided
-*Mythic North · one parish · a document that reads you back · folk horror*
+*Mythic North · a runaway sledge, a break-in at a sawmill, a frozen lake at night · folk horror · a diary that reads you back*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/mr-parkers-diary.mp4](https://web.oneoffgames.com/trailers/contingency-2027/mr-parkers-diary.mp4)
 
 The Mythic North, February 1901. The Society sends you north to Hällvattnet, a
@@ -188,17 +188,17 @@ reader directly and lands harder than people expect. Safety tools in use.
 ## Slot 11 · Sat afternoon
 ### PAPER CHILDREN
 **Blade Runner RPG** · 4 players · pregens provided
-*Investigation · procedural · the case is solved early and that is the point*
+*Investigation and pursuit · a fire, a freight yard, one front door · then the list is yours*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/paper-children.mp4](https://web.oneoffgames.com/trailers/contingency-2027/paper-children.mp4)
 
 A records clinician is dead on her own floor with a paper-knife in her neck and
-fourteen years of immaculate filing around her. Her killer will not be difficult;
-you will have a name by the end of the afternoon. The filing is the case, and it
+fourteen years of immaculate filing around her. You will have
+her killer by the end of the afternoon, if you can catch him. The filing is the case, and it
 is what she filed that you will not be able to give back.
 
 **Content warnings:** infant death as a records-and-grief theme (discussed, never
 depicted), institutional violence against people who have committed no crime, a
-murder scene. Safety tools in use.
+murder scene, a fire. Safety tools in use.
 
 *Same LAPD unit and the same four characters as AFTERIMAGE on Wednesday. A
 separate case — play either, or both, in any order.*
@@ -208,7 +208,7 @@ separate case — play either, or both, in any order.*
 ## Slot 12 · Sat evening
 ### CLOSING WEEKEND
 **Call of Cthulhu 7e — modern rules, 1986** · 4–6 players · pregens provided
-*A slasher, played knowingly · summer camp · high body count · funny first*
+*A slasher, played knowingly · summer camp dares, a hunt in the dark, a last walk · high body count · funny first*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/closing-weekend.mp4](https://web.oneoffgames.com/trailers/contingency-2027/closing-weekend.mp4)
 
 Camp Loon Point, Saturday 6 September 1986. The campers went home on Monday, the
@@ -228,7 +228,7 @@ children. Safety tools in use.
 ## Slot 13 · Sun morning
 ### THE FAVOUR
 **The Dee Sanction** · 4–6 players · pregens provided
-*Historical horror · investigation · moral trap · no clean ending*
+*Historical horror · an opened grave, a descent into a mine, a hearing at dawn · no clean ending*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/the-favour.mp4](https://web.oneoffgames.com/trailers/contingency-2027/the-favour.mp4)
 
 Six months ago you left a witch finder standing at a crossroads with a list in
@@ -250,7 +250,7 @@ alone. Returning players may take their own agent back.*
 ## Slot 14 · Sun afternoon
 ### PROVENANCE
 **Outgunned** · 4–6 players · pregens provided
-*1938 pulp adventure · the supernatural, handled straight · a truck chase · the villains are in the right*
+*1938 pulp adventure · a rope bridge, a lorry chase, a cliff at dawn · the supernatural, handled straight · the villains have the paperwork*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/provenance.mp4](https://web.oneoffgames.com/trailers/contingency-2027/provenance.mp4)
 
 Aragón, October 1938. The Ebro front is collapsing and a German survey column
@@ -259,11 +259,11 @@ behind the line, doing nothing anyone can see. They are not digging anything up.
 They have brought something with them — a twelfth-century reliquary, bought from
 a Vienna auction house in 1932, with an export licence, a bill of sale and a
 provenance file three centimetres thick proving it was looted from this valley
-in 1811. They are putting it back. They are entirely within their rights, and
-you have until Thursday.
+in 1811. They are putting it back. They are entirely within their rights. You
+have until Thursday, a smuggler's lorry and three sticks of dynamite.
 
 **Content warnings:** Nazism and the real violence of it; the Spanish Civil War,
-including reprisal killings and refugee columns; religious desecration; pulp
+including reprisal killings and refugees, a village marked for removal; religious desecration; pulp
 gunplay. Outgunned characters do not die without their player choosing it, but
 this is set in a real atrocity and does not pretend otherwise. Safety tools in
 use.

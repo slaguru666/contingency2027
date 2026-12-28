@@ -3,21 +3,23 @@
 *The last twenty pages are in his hand. He has been dead for four months.*
 
 **System:** Vaesen — Nordic Horror Roleplaying · **4–6 players** · 4-hour slot
-(3h30 budget, 3h15 planned — 20·60·70·30·15) · archival mystery · folk horror · a frozen lake at night.
+(3h30 budget, 3h10 planned) · folk horror · a runaway sledge, a break-in at a sawmill, a
+frozen lake at night · a name to put together from three pieces.
 
 | File | What it is |
 |---|---|
 | [`scenarios/mr-parkers-diary-outline.md`](scenarios/mr-parkers-diary-outline.md) | Synopsis, design intent, plot truth, act skeleton, open questions |
-| [`scenarios/mr-parkers-diary.md`](scenarios/mr-parkers-diary.md) | **The scenario.** v1.1 &mdash; runnable; desk pass 1 fixes applied |
+| [`scenarios/mr-parkers-diary.md`](scenarios/mr-parkers-diary.md) | **The scenario, v2.0.** Action rewrite of 2026-12-28 |
+| [`scenarios/superseded/mr-parkers-diary-v1.md`](scenarios/superseded/mr-parkers-diary-v1.md) | The earlier, quieter version, kept for reference |
 | [`characters/mr-parkers-diary-pregens.md`](characters/mr-parkers-diary-pregens.md) | **Six pregens**, audited against Vaesen creation, with the Mementos and the drop order |
 | [`playtest/mr-parkers-diary-desk-1.md`](playtest/mr-parkers-diary-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, three criticals and five more findings (all addressed) |
 | [`playtest/mr-parkers-diary-desk-2.md`](playtest/mr-parkers-diary-desk-2.md) | Desk pass 2 &mdash; Act Two stress re-run at four players. **The act is fixed: 62 of 70, eight minutes of real slack, neither cut needed.** Five-item fix list, one critical and **unresolvable without the Vaesen core book** (not yet applied) |
 
-**Status:** **v1.1 — desk pass 1 applied; desk pass 2 run.** Next: **open the Vaesen core rulebook at p. 68** and settle the Fear die bonus, which the scenario and its own roster state differently &mdash; then the other four fixes, then pass 3. Do not apply either reading of the Fear rule until the book has been read.
+**Status: v2.0 (2026-12-28).** Three action scenes (Across, the Mill at Night, the Crossing), eight skill-based clues, and a name in three pieces. Dice odds checked on paper.
+**Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
-**Remaining prep:** handouts (three diary
-spreads — Parker's hand early, Parker's hand wrong, and the page that describes
-the players) · the burnt parish register · art · pass-2 fixes, then desk pass 3 · print pack.
+**Remaining prep:** a desk pass of v2.0 at six players · handouts and print pack to
+match v2.0 · new art listed at the end of the scenario.
 
 ---
 *Vaesen © Free League Publishing, based on the work of Johan Egerkrans. Private

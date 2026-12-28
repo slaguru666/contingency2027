@@ -3,31 +3,23 @@
 *Four nights of fog. Four deaths. Tonight is the thickest fog of the winter.*
 
 **System:** Call of Cthulhu 7e — **Gaslight (1896)** · **4–6 players** · 4-hour slot
-(3h30 budget, 3h15 planned) · a mobile night hunt across London · a
-map, a forecast and a deadline at dawn.
+(3h30 budget, 3h10 planned) · a mobile night hunt across London · two
+action scenes · eight skill-based clues · a deadline at dawn.
 
 | File | What it is |
 |---|---|
 | [`scenarios/the-london-particular-outline.md`](scenarios/the-london-particular-outline.md) | Synopsis, design intent, plot truth, act skeleton, open questions |
-| [`scenarios/london-particular.md`](scenarios/london-particular.md) | **The scenario.** v1.1 &mdash; runnable; desk pass 1 fixes applied |
+| [`scenarios/london-particular.md`](scenarios/london-particular.md) | **The scenario, v2.0.** Action rewrite of 2026-12-28 |
+| [`scenarios/superseded/london-particular-v1.md`](scenarios/superseded/london-particular-v1.md) | The earlier, quieter version, kept for reference |
 | [`characters/london-particular-pregens.md`](characters/london-particular-pregens.md) | **Six pregens**, audited against 7e creation |
 | [`playtest/london-particular-desk-1.md`](playtest/london-particular-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, seven-item fix list (all applied) |
 | [`playtest/london-particular-desk-2.md`](playtest/london-particular-desk-2.md) | Desk pass 2 &mdash; the **Limehouse pursuit** stress re-run at four players, window woman as NPC, cut 2 taken. The set-piece and the window-woman fix hold completely; **the pursuit is scheduled after the beat the act is said to end on.** Four-item fix list (scheduling and `Crale (4)` fixes applied; the other two still open) |
 
-**Status:** **v1.1 — desk pass 1 applied; desk pass 2 run.** Next: check pass 2's remaining fixes, then pass 3 from the player chair with a table that shoots Edward, **at six players**.
+**Status: v2.0 (2026-12-28).** Two action scenes (the Causeway, the Retort House), a rolled finale on the water, eight skill-based clues, and no sum to solve. Dice odds checked on paper.
+**Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
-**Remaining prep:** handouts (**the London map with the
-four deaths — the centrepiece prop**, the Meteorological Office fog register, a
-mortuary report, the works' process sheet) · art · pass-2 fixes, then desk pass 3 · print pack.
-
-**Why it is this shape.** It is the slate's **fourth Gaslight game** and the only
-mobile one — the other three (Slots 3, 8, 14) are all quiet single-location
-pieces. This one is outdoors, across districts, in hansoms and on foot, with a
-chase. Keep it that way or the Victorian half of the convention becomes four
-versions of the same afternoon.
-
-**Slot note:** Thursday evening. Pitches in one sentence and opens on a body.
-Play starts at 7:30 a.m. on Friday 11 December 1896.
+**Remaining prep:** a desk pass of v2.0 at six players · handouts and print pack to
+match v2.0 · new art listed at the end of the scenario.
 
 ---
 *Call of Cthulhu and Cthulhu by Gaslight © Chaosium Inc. Private convention play

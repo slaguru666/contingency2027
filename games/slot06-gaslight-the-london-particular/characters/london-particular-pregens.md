@@ -1,5 +1,8 @@
 # THE LONDON PARTICULAR — Pre-Generated Characters (6 sheets, plays at 4)
 
+**Matched to scenario v2.0, 2026-12-28.** The numbers are unchanged from v1. New on
+each sheet: the clue that character owns, and what to roll in a crisis.
+
 Built from the outline's five — Meteorological Office clerk, police surgeon,
 Thames River Police sergeant, newspaperman, industrial chemist — plus a sixth
 seat written for the thing this game is and the other three Gaslight games are
@@ -14,15 +17,14 @@ not: **mobility**. Three goals:
    sheet, and the two era substitutions are named where they occur.
 2. **A working party built for a night in motion.** This is the slate's only
    mobile Gaslight game, and the roster is deliberately not the roster of the
-   other three. Six lanes: *the sum* (Peck), *the bodies* (Shand), *the city and
+   other three. Six lanes: *the weather* (Peck), *the bodies* (Shand), *the city and
    the river* (Mull), *the four dead as people* (Crale), *the works and the
    process* (Nunn), *and getting six people from Bow to Blackfriars in a London
-   particular* (Larke). Two sheets can take a hard knock — Mull and Larke — and
-   neither of them is the answer to anything; the Limehouse pursuit is frightening
-   because nothing can be hit.
+   particular* (Larke). Two sheets can take a hard knock, Mull and Larke. The thing in the fog cannot be hit;
+   Edward Hollis's stokers can.
 3. **Wired into the case.** Every sheet carries a **Private** box, and each one
-   is a question Act Three forces: *destroy it, leave it with Benjamin back on the
-   chimneys, expose the works, or take the stacks ourselves.* Each of the four
+   is a question Act Three forces: *destroy it and keep the secret, destroy it and
+   tell London, let it sleep, or keep a piece of it.* Each of the four
    endings has at least two sheets with a private reason to want it.
 
 > **Design notes for this revision.**
@@ -60,7 +62,7 @@ not: **mobility**. Three goals:
 
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Mr Ambrose Peck**, 33 — Meteorological Office | *He can tell you where the fog lay on any night this winter, and how thick it was.* | The fog register is in his satchel, due back at the office by six this evening | Do the Act Three sum — where the air will be thin at first light |
+| 1 | **Mr Ambrose Peck**, 33 — Meteorological Office | *He can tell you where the fog lay on any night this winter, and how thick it was.* | The fog register is in his satchel, due back at the office by six this evening | Work out where the fog will lie last at first light |
 | 2 | **Dr Aurelia Shand**, 44 — police surgeon (locum) | *She signed three of these. She is not signing a fourth.* | She signed the first three death certificates, and all three are wrong | Say what is in the lungs of all four dead, and that it is not soot |
 | 3 | **Sergeant Josiah Mull**, 38 — Thames Division | *Nineteen years on the river and he has never once been afraid of the water.* | He lifted the second victim, the lighterman, out of his own boat off Wapping Stairs | Open a door in any district, and put the party on the water |
 | 4 | **Mr Wilfred Crale**, 29 — newspaperman | *Four dead strangers, and he is the only one here who knows all their names.* | Has followed the deaths since the first one, in Bow, because nobody else would | Make the four dead into four people, and get Pargeter to talk |
@@ -100,6 +102,9 @@ Persuade +25, Spot Hidden +36 = 312. Personal interest: Navigate +50, Accounting
 **Credit Rating 14 — Average**, at the floor of it. Two rooms in Vauxhall and a
 salary that assumes a man lives with his mother, which he does.
 
+**Your clue:** clue 2, what the fog register shows (Meteorology 76, Navigate 60). You get a bonus die on it.
+**In a crisis, roll:** Navigate 60, Meteorology 76 to call where the cold is, Spot Hidden 61, CON 55.
+
 **Gear:** the **Meteorological Office fog register** for November and December
 (`H2-A`), signed out in his name at seven this morning with last night's fog
 already entered, and due back at the office by six this evening. If it is lost,
@@ -130,7 +135,7 @@ the rules, copy out the pages, or simply not return it.
 
 **Playing Ambrose Peck:** ask for the figures before you discuss the theory ·
 write on the map and say your working out loud · you know fog and wind better than
-anyone here, so when they rush you, say how long the answer will take.
+anyone here, so say so, and point.
 
 ---
 
@@ -165,6 +170,9 @@ Psychology +35, Science (Biology) +45, Science (Pharmacy) +25, Science (Forensic
 **Credit Rating 42 — Average**, and less than a man doing the identical work.
 Rooms and a surgery in Bow, a practice of women and children, and the divisional
 fees while Maudely is ill.
+
+**Your clue:** clue 1, what the dead breathed in (Medicine 76, Chemistry 31). You get a bonus die on it.
+**In a crisis, roll:** First Aid 65, Medicine 76, CON 60, POW 65.
 
 **Gear:** a post-mortem case: scalpels, bone saw, specimen jars, a glass slide
 box · **the mortuary report on the fourth body** (`H1-B`), which she
@@ -234,6 +242,9 @@ Personal interest: Pilot (Boat) +50, Swim +30, Listen +20, Navigate +15, Climb +
 **Credit Rating 20 — Average.** A sergeant's pay and a police house off the
 Highway, a wife and three boys.
 
+**Your clue:** clue 4, the lighterman's boat (Spot Hidden 60, Pilot Boat 51). You get a bonus die on it.
+**In a crisis, roll:** Fighting 60, STR 75, Pilot Boat 51, Swim 50.
+
 **Gear:** truncheon · bull's-eye lantern · handcuffs · a whistle · a Thames
 Division duty revolver, issued for night work and never fired. **You cannot shoot fog** · the
 key to the Wapping station launch, and four men who will crew it if he asks
@@ -262,9 +273,9 @@ forgiven it.
 - **Tonight:** The fog will be the worst of the winter, and these people will expect you to lead. Do you tell them you are afraid?
 
 **Playing Josiah Mull:** take the front, take the door, take the bow of the boat ·
-say what the law is, then say what you are going to do anyway · there is nobody to
-hit in a fog, so use your strength to help the living: get people indoors and off
-the street.
+say what the law is, then say what you are going to do anyway · you
+cannot hit a fog, so use your strength for the living: get people indoors, and
+stand in front.
 
 ---
 
@@ -297,6 +308,9 @@ Language (English) 80
 
 **Credit Rating 16 — Average.** A room in Clerkenwell, paid by the column, and a
 standing debt to a man in Fleet Street who buys him dinner on account.
+
+**Your clue:** clue 3, what Mr Pargeter's wife said (Charm 55, Psychology 50). You get a bonus die on it.
+**In a crisis, roll:** DEX 65, Climb 40, Dodge 50, Fast Talk 60, Stealth 49.
 
 **Gear:** notebook, pencils, and a **folder on all four deaths**: his own clippings on the
 first three, and this morning's notes on the fourth. No newspaper has yet
@@ -368,6 +382,9 @@ Machinery +20, Dodge +15 = 160.)*
 Canning Town within smell of her own works, and worth four times the money to a
 firm that knows it.
 
+**Your clue:** clue 6, where the brown residue comes from (Chemistry 81, Library Use 50). You get a bonus die on it.
+**In a crisis, roll:** Chemistry 81 on fires, flues and carboys, DEX 65, First Aid 55, Mechanical Repair 38.
+
 **Gear:** a field case: reagent bottles, litmus, a spirit lamp, test tubes in a
 roll · a respirator of her own making — wet flannel and charcoal in a wire frame,
 which works, somewhat · her notebook of three years' attempts to repeat the 1893
@@ -436,6 +453,9 @@ Intimidate +15, Charm +15, Jump +5 = 120.)*
 children, and a four-wheeler and a horse he is buying off the yard at eighteen
 shillings a week.
 
+**Your clue:** clue 5, what the horses know (Animal Handling 55, Drive Carriage 70). You get a bonus die on it.
+**In a crisis, roll:** Drive Carriage 70, STR 65, DEX 70, Fighting 45, Listen 50.
+
 **Gear:** **a four-wheeled growler and a sixteen-year-old mare called Dorcas** —
 the party's base, map table and way across London tonight · two side lamps
 and a hand lantern · a nosebag and a horse-cloth · a knee-rug · a loaded
@@ -476,15 +496,14 @@ further", mean it, and let them argue.
   one kitchen in Bow: the doctor who wrote *bronchitis*, the reporter who wrote *troubled with her chest*, and the
   husband who trusted both of them. Neither
   player knows the other's Private box. Let it land.
-- **Mull ↔ the fog.** He is the party's muscle and the party's authority, and he
-  is privately terrified of the medium the whole scenario takes place in. The
-  Limehouse pursuit is his spotlight *and* his worst hour. Do not let him hit
-  anything.
+- **Mull ↔ the fog.** He is the party's muscle and authority, and he is privately
+  terrified of the medium the whole game takes place in. The Causeway is his spotlight
+  and his worst hour.
 - **Nunn ↔ Benjamin Hollis.** She has written to him nine times. He will know her
   name. Act Two's works track should open with Hollis recognising her before she
   introduces herself, and Act Three's deal should be offered *to her*, because
   she is the one person at the table who wants something he has.
-- **Nunn ↔ Edward Hollis.** She has been doing properly, for three years, what he has been doing carelessly since September. Put them in the same room at the reunion and let
+- **Nunn ↔ Edward Hollis.** She has been doing properly, for three years, what he has been doing carelessly since September. Put them in the same room in the retort house and let
   her take him apart.
 - **Larke ↔ the mare.** Dorcas is the scenario's best instrument: she refuses
   thick air. The GM can use her as a detector, a brake and an argument, and she
@@ -494,59 +513,19 @@ further", mean it, and let them argue.
 
 ## Split recommendations (nudge, don't force)
 
-- **Act One — Four Deaths (brisk, four districts).** Do not split; the act is a
-  convoy and Larke's growler is the room. Rotate the lead: Crale at the
-  Pargeters', Shand at the mortuary, Peck at Victoria Street, Mull at Wapping,
-  Larke on Blackfriars Bridge deciding whether to say "I set him down just here."
-- **Act Two — The Running Night (the outline's 3 + 2, run as 3 + 3 at six).**
-  **Works track: Nunn + Shand + Crale** — Benjamin Hollis, the process, the
-  reagent, and a reporter to notice what is being hidden. **River-and-air track:
-  Peck + Mull + Larke** — the Met readings, the stacks' plume, Edward Hollis at
-  the wharf with the firing schedule, and the two men who can actually move through the fog.
-  *Neither half can do the Act Three sum alone,* which is the point: the works
-  track brings back the rule and the reagent, the river track brings back the wind, the
-  readings and the firing schedule, and the sum needs both.
-- **Act Three — First Light.** Never split. One place, whichever place their
-  arithmetic named.
-- **At five, Act Two is 3 + 2.** At four it is **2 + 2** — Nunn + Shand on the
-  works, Peck + Mull on the river.
-- **If a player steps out and 2 + 2 becomes 2 + 1:** keep the pair on the works
-  (it is the track with the NPCs) and run the single on the river, delivering the
-  missing readings by the Wapping station launch or a Met Office telegram. Do not
-  leave a lone player in Limehouse during the pursuit.
+- **Act One:** twos and threes for the four short scenes, then everybody together for
+  the Causeway. Crale to Bow, Shand to the mortuary, Peck to his office, Mull to
+  Wapping.
+- **Act Two:** together. Half can talk to Edward while half find Benjamin.
+- **Act Three:** two boats, one table.
 
 ## Player-count scaling
 
-**Six is the written table. Four is the designed table**, and the outline's drop
-is honoured.
-
-- **At five, drop Larke (6).** *What it costs:* the party's own transport, the
-  mare as a detector, and the working-class voice. *Recovery:* Mull can commandeer
-  a cab and the Wapping launch on his warrant card, so mobility survives; the GM
-  provides a hired growler and a silent driver. **Keep Dorcas's refusal** as a
-  GM-run beat — the hired horse stops too — because that beat is worth more than
-  the sheet it came on.
-- **At four, drop Crale (4) as well**, exactly as the outline says. *What it
-  costs:* the four dead as people, and the Pargeter scene's warmth. *Recovery:*
-  fold the clippings onto Mull — a Thames Division sergeant has the station's papers on the first three deaths, and Pargeter has written to *him* as well. Shand's
-  Private box already carries the Pargeter weight, so Act One loses a voice but
-  not a thread.
-- **Nothing essential lives on one sheet.** The pattern (four deaths against the
-  fog register) can be seen by Peck (Science (Meteorology) 76) *or* Nunn (Science
-  (Physics) 26 and a map) *or* anybody who lays `H1-A` next to `H2-A` — it is a
-  handout comparison, not a roll. The register can be obtained by Peck (it is his)
-  *or* Mull (a warrant) *or* Crale (a back door). The rule — thick air carries it,
-  clear air strands it — is stated by Benjamin Hollis in Act Two and confirmed by
-  Nunn *or* Peck. The reagent is Nunn's lane but **Benjamin has the only method
-  and will hand it over as part of a deal**, so the chemist is a shortcut, never a
-  gate. The Act Three sum has the outline's stated fallback: if the table is stuck
-  at 2:40, Benjamin tells them.
-- **A walk-up seventh.** Do not add a sheet — the growler takes four inside and two on the box, with the driver walking at the horse's head.
-  Seat a latecomer as a second *Star* man or a constable of Mull's and hand them
-  Larke's or Crale's sheet if a booked player has not appeared by ten past.
-- **Essence lines for Slot Zero**, in pitch order — one sentence
-  each, then open on the body, so pitch fast: Shand,
-  Mull, Crale, Nunn, Peck, Larke. Six lines, forty seconds, deal, body.
+- **At five, drop Larke.** A hired growler and a silent driver. The hired horse still
+  stops.
+- **At four, drop Crale as well.** Pargeter has written to Mull instead.
+- **A seventh** plays one of Mull's constables on a spare sheet.
+- **Pitch order for Slot Zero:** Shand, Mull, Crale, Nunn, Peck, Larke.
 
 ---
 

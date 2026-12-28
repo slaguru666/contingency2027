@@ -9,8 +9,9 @@ guess.
 - **Introduction → Act One → Act Two → Act Three → Epilogue**
   (VANITY games use the four-act variant.)
 - **3h30 (210 min) of play** inside the 4-hour slot, plus a 10-minute break —
-  about 3h40 wall clock. Plan **~3h15 of actual content** against that budget.
-- Budgets: Intro 15 · Act One 60 · Act Two 90 · Act Three 30 · Epilogue 15.
+  about 3h40 wall clock. **3h30 is a hard maximum.** Plan **about 3h10** at six
+  players.
+- Budgets: Intro 15 · Act One 55 · Act Two 70 · Act Three 35 · Epilogue 15.
   These are ceilings, not targets.
 - The session clock counts **play time** and pauses for the break.
 - **Act Three always happens.** Compress Act Two if the clock has beaten the
@@ -30,15 +31,41 @@ play.
 
 ## Clues
 
-Every essential clue has **three routes**:
-1. **Automatic on the right approach** — the right question in the right scene
-   finds it without a roll. Rolls buy extra, not entry.
-2. **A written fallback** — an NPC volunteers it, or a second location carries it.
-3. **The Countdown** — the antagonist's scheduled move delivers or forces it.
+**Players find clues by rolling for them, and nobody gets stuck.** *(Changed
+2026-12-28. The old rule made every essential clue free.)*
 
-Essential clues never sit behind a search roll. Each act has at least one
-essential and one optional clue. Clue trails are tables: # | Clue | Source | How
-Found | What It Reveals | Type.
+- **About eight clues a game.** Each names the skills that open it and the
+  character who is best at it. Every pregen owns at least one.
+- **A success gives the clue clean, plus something extra:** a warning, a
+  shortcut, a bonus on a later roll.
+- **A failure still gives the core fact, at a cost:** time, harm, noise, a
+  frightened witness, a point of stress. Write the cost down. Never "you find
+  nothing".
+- **Any sensible skill works.** The listed skills are the obvious ones.
+- **One picture or handout per key clue**, under 100 words where possible, so
+  that it can be read aloud.
+- If a whole scene is skipped, one named fallback carries its clue.
+
+Clue trails are tables: # | Clue | Where | Roll (best sheet) | Success adds |
+Failure costs.
+
+## Action
+
+**Every game has two action scenes and a rolled run-up to the ending.**
+*(New 2026-12-28.)*
+
+- **A roll for everybody in the first ten minutes.** New players learn the dice
+  by using them, on something that cannot ruin the game.
+- **The everybody-rolls stage.** An action scene is two or three stages. In each
+  stage every player says what they do and rolls once. **If at least half the
+  players succeed, the stage is won.** If not, the party still gets through and
+  pays the written price. It works the same at four players and at six.
+  Games where most single rolls succeed (ALIEN, The Dee Sanction) ask for more than
+  half.
+- **Failure moves the story on.** No stage repeats until it is passed.
+- **Six jobs.** Every action scene lists at least six different things to do.
+- **Aim for 8 to 10 rolls per player** over the session, not counting fear,
+  stress or Sanity.
 
 ## The countdown clock
 
@@ -62,6 +89,10 @@ one step behind the players until the climax. Pressure, not punishment.
 
 ## Slot logistics
 
+- **Six players in every game except the two Blade Runner games**, which use four
+  fixed characters. Write for six, then say how it scales down.
+- **Assume new players.** Each scenario carries a "New to this?" card: the setting
+  in five sentences and the rules in five lines.
 - Pregens always. Player count stated per game, with the scaling line: which
   count it runs at, which pregen drops first, how splits adjust. Nothing
   essential lives only on one PC.
@@ -71,13 +102,12 @@ one step behind the players until the climax. Pressure, not punishment.
   pregen in one spoken tagline → players choose in five minutes → open in motion.
 - **Party splits are a feature.** Parallel tracks, each holding half a
   revelation, alternating in ~12-minute segments, each segment ending on a pull.
-- **One set-piece per scenario**, with its own GM quick-reference page. Idle
-  players get jobs during it.
 
 ## Endings
 
-- Aim the climax at a **decision, not a die roll** — every option costs
-  something, and every option is written.
+- **Dice get you to the ending; the players choose it.** The run-up to the climax
+  is rolled, and how well it goes changes which choices are open and what they
+  cost. The last choice itself is never a die roll. *(Changed 2026-12-28.)*
 - Write the chaos contingency ("if someone shoots") — the table that torches the
   negotiation still gets a real ending.
 - List the **compromise endings** players will invent. When a playtest finds a

@@ -2,146 +2,105 @@
 
 > *Camp Loon Point shuts for good on Monday. Some of you stayed for one more night.*
 
-**Status: v1.1 — desk pass 1 fixes applied.** All nine findings in
-[`../playtest/closing-weekend-desk-1.md`](../playtest/closing-weekend-desk-1.md)
-addressed, 2026-11-03. **Still needs desk passes 2 and 3.** Previously: v1 — runnable, unplaytested. Written 2026-11-02 from
-[`closing-weekend-outline.md`](closing-weekend-outline.md).
+**Status: v2.0 — action rewrite, 2026-12-28.** The comedy is now a set of dares with dice
+in them, the hunt is a proper action scene, the last walk is rolled, and there are eight
+skill-based clues. Dice odds checked on paper; **not yet run at a table.** The quiet
+version is kept in [`superseded/closing-weekend-v1.md`](superseded/closing-weekend-v1.md).
 
-> **This file supersedes [`closing-weekend-outline.md`](closing-weekend-outline.md).**
-> A GM holding only this file can run the game.
-
-> **PCs are referred to by job** — grounds, waterfront, health office, camp
-> office, arts and crafts, mess hall.
-> [`../characters/closing-weekend-pregens.md`](../characters/closing-weekend-pregens.md)
-> is canon for names, for the four second characters, and for the handover
-> procedure.
+> **This file is self-contained** with
+> [`../characters/closing-weekend-pregens.md`](../characters/closing-weekend-pregens.md).
+> Six counsellors: **Russ** (grounds), **Bobbie** (waterfront), **Darla** (nurse),
+> **Jonah** (office), **Sol** (photographs), **Dougie** (mess hall). **Four spare
+> characters** for when they die: Deputy Prine, Hollis the cook, Niamh the surveyor, Peter
+> Okonkwo.
 
 ---
 
 ## GM ESSENTIALS (one glance, any GM)
 
-- **System crash-course:** Call of Cthulhu 7e, **modern rules.** d100 under the
-  skill; under half hard, under a fifth extreme. **01 is a critical. 100 is
-  always a fumble; if the skill is under 50, 96–00 fumbles.**
-  **Push:** repeat the attempt with more effort, once; a failed push earns a
-  real consequence. **Luck:** spend Luck 1-for-1 to turn a failure into a
-  success — **but not on a Sanity roll, not on a damage roll, and not on a roll
-  you have already pushed. One or the other, never both.** Criticals and
-  fumbles stand and cannot be bought off.
+- **The game in three lines.** Summer camp, last night, beer. Somebody in a mask is
+  killing the staff. It is a friend of yours, and the mask comes off if one of you walks
+  up to him and says his name.
+- **System crash-course:** Call of Cthulhu 7e. Roll d100, **equal to or under your
+  skill.** Half the skill is a **hard** success. A **bonus die** means you roll the tens
+  die twice and keep the better one.
+- **Push** a failed roll once: say what more you risk. **Luck:** spend points one for one
+  to turn a failure into a success. Not on Sanity, not on damage, not on a pushed roll.
+- **Sanity:** roll d100 against your *current* Sanity. Succeed, lose the smaller number;
+  fail, the larger. **Lose 5 or more at once:** roll INT, and if you *succeed* you are
+  briefly out of your mind. **Only two Sanity rolls tonight:** the first body (1/1D6) and
+  the unmasking (1/1D4). Each later death costs 0/1.
 - **Mechanics inline:** `[CoC: Skill — what it does]`
-- **READ THIS BEFORE PAGE TWO: the killer wins fights and the players lose
-  them.** He is not a stat block to be solved with a deer rifle. **There are no
-  pursuit rolls — the GM places him**, and he is always closer than the
-  geometry says. Say this to the table in the Introduction so nobody discovers
-  it by surprise.
-- **Nobody dies on one failed roll.** Death comes on the **second** failure in
-  a scene; the GM narrates the first as a near miss.
-- **Sanity is not the dial in this scenario — the killer is.** Charge the two
-  written rolls (1/1D6 at the first body, 1/1D4 at the unmasking) and **nothing
-  else.** Do not apply the loss table for witnessed deaths — the book prices a
-  friend's violent death at 0/1D6 and this scenario expects three to six of
-  them, which is a different and worse game. A flat **0/1 for each death after
-  the first** keeps the ledger honest, and **no second-character handover ever
-  costs the incoming player Sanity.** Expect 2–6 points lost across a session
-  and roughly one bout of madness at the table all night. That is deliberate.
-- **No elimination.** A dead player has a second character in hand **within two
-  minutes**, from a prepared set of four.
-- **The clock counts play time** — pause it for the break.
-- **Hard rule: at 2:35 — not 2:45 — you go to Act Three regardless.** This is
-  the one game on the slate with an earlier hard stop than the house 2:45,
-  because **Act Three is forty minutes, not thirty**: the round-the-table
-  approach plus the scenario's own "about twenty minutes left" argument does
-  not fit in thirty and the argument is the best thing in the game. Act Two is
-  planned to end at **2:25**.
-- **The climax is a name, not a weapon.**
-- **Safety:** graphic slasher violence against young adults; sustained stalking
-  and pursuit; recreational drug and alcohol use; period attitudes left in and
-  not endorsed; **the near-certainty that your first character dies.** PCs are
-  **18–22, not children** — say so when you pitch it. And say the consent line
-  below.
+- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:20 the cabins
+  are burning and you go to Act Three.**
+- **Safety:** graphic slasher violence against young adults; stalking; drink and drugs;
+  period attitudes. **Your first character will probably die.** They are 18 to 22, not
+  children. Say the tool in use during seating, and then this:
 
-### The consent line — say it, it is not a spoiler
+> *"There is a killer, and he is not one of your characters. Nobody is playing a traitor.
+> Everything on your sheet is yours."*
 
-> *"One more thing before we start. There is a killer in this scenario and
-> **he is not one of your characters.** Nobody at this table is secretly the
-> murderer, nobody is being asked to play a traitor, and none of your sheets
-> has a hidden instruction on it. Everything on your sheet is yours."*
+### The everybody-rolls stage
 
-**Why this is in the text.** The advert deliberately no longer says a player
-character is involved, which is correct as spoiler policy — but it leaves a
-convention table to wonder whether they have booked hidden-traitor play. **This
-line removes a false worry without giving away a single thing**: they still do
-not know who, how, or why. Say it every time.
+Every player says what they do and rolls once. **In daylight at least half must succeed.
+After dark, more than half (4 of 6, 3 of 5, 3 of 4).** A hard success counts as two people.
+Win the stage and you are fine. Lose it and you still get through, **and he gets one of
+you.**
+
+### HE GETS ONE OF YOU — GM quick-reference
+
+He walks. He never runs. He is always closer than he should be. **You cannot beat him in a
+fight.**
+
+- **When a stage is lost,** pick the player who failed by most. Before you choose, any
+  player who failed may step forward instead.
+- **The first time he gets you, it is a near miss:** 1D6 damage, and you lose whatever you
+  were holding.
+- **The second time, you are dead.** Describe it together. Make it good.
+- **Hitting him works for a moment.** Any hard success with a weapon puts him down for the
+  rest of that stage. **He gets up. Twice.** A third time would kill him, and he is
+  nineteen.
+- **He does not touch anybody who is walking towards him and talking.** Nobody has ever
+  tried it.
+
+### If your character dies
+
+**You are back in two minutes.** Take the next spare sheet, in this order: **Prine,
+Hollis, Niamh, Peter.** Read its ARRIVAL box aloud. Your first line is its ONE FACT. **Each
+of them knows something that the dead did not.** After a fourth death, take over anyone
+who is still standing.
 
 ---
 
 ## Overview
 
-- **Event:** Contingency 2027 — **Saturday 30 January, Slot 12, evening**,
-  Searles Leisure Resort, Hunstanton.
-- **System:** Call of Cthulhu 7e — **modern rules, set Saturday 6 September
-  1986.**
-- **Setting:** Camp Loon Point, upstate New York. The season is over, the camp
-  is sold, and on Tuesday the bulldozers come for the boathouse.
-- **Tone:** **Funny for ninety minutes, then not.** Nair in the shampoo, a
-  stolen station wagon, and a lake going gold at six and black at eight.
-- **Maximum Runtime:** 3 hours 30 minutes play + 10 minute break
-- **Players:** 4–6. **Six counsellor sheets plus four second characters.** At
-  five drop the grounds hand; at four drop grounds and waterfront and cut the
-  Track B boathouse split. The three facts Act Three needs are each reachable
-  from two directions.
-- **Content warnings:** as in GM Essentials. Safety tools in use.
-- **Art Style:** Ink sketch / pencil illustration. Direction: **American summer
-  camp at the end of the season.** Cabins, a lake, a boathouse, a bonfire.
-  **The mask may be drawn. Denny may not.**
+- **Event:** Contingency 2027 — **Saturday 30 January, Slot 12, evening**, Searles Leisure
+  Resort, Hunstanton.
+- **Setting:** Camp Loon Point, upstate New York. **Saturday 6 September 1986, 4 pm.**
+- **Tone:** A comedy until ten past nine. Then not.
+- **Players:** 4–6. Drop Russ first, then Bobbie.
+- **Maximum runtime:** 3h30 play plus a 10-minute break. **Planned: 3h10.**
+- **Content warnings:** as above.
+- **Art style:** ink sketch / pencil. **The mask may be drawn. Denny's face may not.**
 
-### Design intent (read this first)
+### Design intent
 
-1. **It is a slasher, played knowingly, and it is funny for ninety minutes
-   before it stops being funny.** **The table should be laughing when the first
-   body turns up.** If Act One is played as horror the whole thing is a grind.
-2. **No elimination.** Death costs you your plans, your gear and your friends —
-   **never your seat.**
-3. **The killer walks and the killer wins fights.** Stated on page one so no
-   table discovers it by surprise.
-4. **The climax is a name, not a weapon.** The mask comes off when someone who
-   knew the wearer before **says his name to his face, close enough to be
-   heard.** Every instinct the genre has trained into the table says *run*. Act
-   Three is six people deciding, in order, whether to walk toward it.
-5. **The decision after that is the real one.** A nineteen-year-old on the
-   ground, a body in the lake, and a mask that needs a wearer. The scenario
-   does not tell the table what to do with any of the three.
+1. **They should be laughing when the first body turns up.**
+2. **Dying costs you your plans and never your seat.**
+3. **Everything in this kind of story says run.** The answer is to walk.
 
-### Slot note — the register question, updated
+### New to this? (read aloud, or hand out)
 
-The outline worried that this game had to be Thursday's relief valve between a
-9am zombie game and a Berlin 1946 game. **Both halves of that are out of
-date:** the slate was rebuilt on 2026-10-25, the Berlin game was cut entirely,
-and this moved to **Saturday evening.**
-
-That is a straight gain and it changes nothing about how to run it. A slasher
-at 7.30 on the convention's last full evening, with a table that has been
-drinking together for three days, is a considerably easier sell than the same
-game at two in the afternoon. **The first ninety minutes are still written to
-be funny and must still be played that way** — that was never about the slot.
-
----
-
-## Genre rules — one side of card, read aloud in the Introduction
-
-- **Say the line, bank the Luck.** Deliver a trope out loud and mean it —
-  splitting up, *"I'll be right back"*, the fake-out scare, the shower, the
-  vehicle that will not start — and **recover 1D10 Luck. Once per player per
-  act.** This exists to make players volunteer for the genre instead of
-  resisting it.
-- **The killer walks, and he wins fights.** No chase rolls: the GM says where he is.
-- **The second failure in a scene kills you.** The first one is a near miss.
-- **Pushing is how people die here.** A failed push **is** your second failure.
-  If you are already on your near miss, **spend Luck instead — or run.**
-- **Banked Luck is how you survive this scenario. It cannot save your mind,
-  only your body** — Luck buys a failed skill roll back, never a Sanity roll,
-  and never a roll you have already pushed.
-- **The killer does not stay down.** Twice. On the third, something else is wrong.
+> It is 1986, and you are in a horror film. You work at a summer camp in the woods. The
+> children went home on Monday. There is beer, a lake, a car that nearly works, and one
+> telephone. Nobody has a mobile phone. Nobody has invented the one you are thinking of.
+>
+> **Rules:** Roll two ten-sided dice to get a number from 1 to 100. **Low is good. Equal
+> to your skill or under, and you did it.** If you only just miss, spend Luck.
+>
+> **The genre card:** say a horror-film line aloud and mean it (*"I'll be right back"*) and
+> gain **1D10 Luck**, once in each act. The killer walks, and he wins fights. **The second
+> time he gets you, you die, and you get a new character.**
 
 ---
 
@@ -149,623 +108,336 @@ be funny and must still be played that way** — that was never about the slot.
 
 | Time | Section | GM Checkpoint — is this true yet? |
 |---|---|---|
-| 0:00–0:15 | Introduction | Safety line, **consent line**, genre card, pregen taglines. **Every player has said one line in character** |
-| 0:15–1:15 | **Act One — The Last Day** | The table has laughed; **the map has been walked**; the phone and the wagon both established. **First body at ~1:05** |
+| 0:00–0:15 | **Introduction — Four O'Clock** | Everyone has rolled dice once, and laughed |
+| 0:15–1:10 | **Act One — The Last Day** *(55)* | The map has been walked; clues 1–2; **first body at 1:05** |
 | — | *break, 10 min* | On the body |
-| 1:15–2:25 | **Act Two — The Night** | **The table knows the mask comes off by name, and knows the wearer is Denny** |
-| 2:25–3:05 | **Act Three — The Name** | A decision made out loud by a named player. **Forty minutes, and twenty of them are the argument** |
-| 3:05–3:20 | Epilogue | Per-survivor vignettes; Tuesday 9 September, the boathouse comes down |
-| 3:20–3:30 | *cushion* | Ten minutes, and that is all there is |
+| 1:10–2:20 | **Act Two — The Night** *(70)* | Clues done by 1:45; **they know who, and they know about the name** |
+| 2:20–2:55 | **Act Three — The Name** *(35)* | Name said by 2:42; the choice by 2:53 |
+| 2:55–3:10 | **Epilogue** *(15)* | One picture each |
 
-**Planned content is 3:20 against a 3:30 budget — 15 · 60 · 70 · 40 · 15.**
-**This is the tightest plan on the slate and it is tight on purpose:** Act
-Three was thirty minutes and could not hold its own stated content, so it has
-forty, and the ten minutes came out of Act Two — which measured on budget and
-carries two named cuts it never needed. **Take those cuts as the default, not
-as a contingency.** The hard stop is **2:35**, not 2:45, because Act Three
-cannot be compressed: it is the only act in the game whose content is a
-conversation.
+**Planned content is 3:10.** Twenty minutes in hand, and a table that is enjoying Act One
+will eat ten of them. **If late:** cut stage 2 of the Dares; Hollis tells clues 4 and 5
+together.
+
+### Where the dice are (per player, table of six)
+
+| Scene | Rolls |
+|---|---|
+| The raccoon | 1 |
+| The Dares | 3 |
+| Clue scenes, both acts | 2–3 |
+| He Walks | 3 |
+| The last walk | 3 |
+| Sanity | 2 |
+| **Total** | **14–15** |
 
 ---
 
 ## Plot Summary (GM truth — players never see this page)
 
-**The mask is the scenario.** It is a crude thing: split plywood backed with
-canvas, bound with wire, cut flat across the eyes, cheap as a prop and ugly in
-the hand. Nobody made it for the camp — **the camp was built on top of where it
-was.**
+**The mask** is split plywood and canvas, bound with wire, cut flat across the eyes. It
+lies in the crawlspace under the boathouse, and it is older than the camp. **It does not
+possess you. It persuades you.** It always makes the same argument, in your own voice:
+**the summer must not end.** Eleven people have worn it since 1931. **Every one of them
+took it off.**
 
-**It does not possess. It persuades.** Worn, it supplies a reason, and the
-reason is always the same reason and it is always a good one: **the summer must
-not end.** It makes the argument patiently, in the wearer's own voice, using
-the wearer's own grievances, and the wearer agrees. **It can be taken off.**
-Every one of the eleven people who have worn it took it off eventually, and
-then had to go on living.
+**It comes off when somebody says the wearer's name to his face, close enough to be
+heard, with one true thing about him.** In 1954 it was somebody's brother.
 
-**Eleven wearers since 1931.** Loon Point's history is a line of bad years at
-seven-to-nine-year intervals — 1931, 1940, 1947, 1954, 1962, 1971, 1979 —
-each written up locally as a drowning, a fire, a runaway, a bear. **The camp
-office keeps every one of them in the incident log because insurance requires
-it.** Read in one sitting it is unmistakable.
+**Denny Vasquez**, 19, third summer, is the quiet kind one whom everyone likes and nobody
+watches. He found it in June. In July he drowned **Marcy Okonkwo**, who was leaving. In
+August he killed **Tad Brisbane**, who had said that he would quit. He typed both reports
+himself.
 
-The mask was burned in 1954 and again in 1971. It is in the boathouse
-crawlspace, unburned. **Whether what came back is the same object or a new one
-made by the next wearer is a question the scenario deliberately leaves
-standing**; there is a 1972 receipt for plywood in the office files for the
-table that wants the duller answer.
+**On Tuesday the bulldozers come.** There is no next summer. So nobody may leave tonight.
 
-**This year's wearer is Denny Vasquez**, nineteen, third summer on staff, the
-quiet kind one everyone likes and nobody watches. He found it under the
-boathouse in June, pulling out a dead raccoon. **He has killed twice already:**
-Marcy Okonkwo in July (recorded as a drowning) and Tad Brisbane in August
-(recorded as having walked off the job, which he had threatened to do all
-summer, which is why it worked). **Denny wrote both reports himself.** He is
-good at the paperwork.
-
-**Tonight is different because the camp has been sold.** The mask's one
-argument has stopped being a mood and become a deadline. There is no next
-summer to protect, so the logic runs out to its end: **if the summer cannot
-continue, then nothing may leave the camp that would carry the end of it
-away.**
-
-**Denny is at the party until roughly 9pm** — visible, sober, helpful, the one
-who fetches more wood. **He is the one the party sends to check the fuse box.**
+**Denny is at the party until nine,** helpful and sober, fetching wood. **He is the one
+they send to look at the fuse box.** At 8.50 he rang the sheriff to complain about the
+noise. Some part of him wanted to be stopped.
 
 ### Timeline
 
 | When | What |
 |---|---|
-| pre-1920s | Something at the point. The mask predates the camp; the scenario does not say by how much. |
-| 1923 | Camp Loon Point opens. **The boathouse is the first permanent building.** |
-| 1931 | Four dead. First bad year in the incident log. |
-| 1940 · 1947 · 1954 · 1962 · 1971 · 1979 | Bad years. The mask is burned in '54 and in '71. |
-| June 1986 | Denny clears a dead raccoon out of the boathouse crawlspace. |
-| Fri 18 Jul 1986 | **Marcy Okonkwo.** 4.40 pm: she phones her brother Peter, collect, from the camp office. Denny drowns her off the dock just after. 5.00 pm: the waterfront director finds her. Denny types the report and puts the time at "approx. 4:15". Filed as a drowning. |
-| 29 Aug 1986 | **Tad Brisbane**, during the night of 28/29 August. Filed as having quit. |
-| 1 Sep 1986 | Campers go home. Sale to Vanterra Development completes. |
-| **Sat 6 Sep, 4pm** | **Play begins.** |
-| Tue 9 Sep 1986 | Demolition begins with the boathouse. |
-
-### Revelations (GM checklist)
-
-1. The camp is sold and comes down on Tuesday, starting with the boathouse.
-2. The phone line is cut, not stormed down.
-3. The station wagon will not start, and the reason is mechanical and
-   deliberate.
-4. Marcy drowned in July in four feet of water.
-5. Tad "quit" in August, which everyone found plausible.
-6. **The notes at the bottom of both reports are in the same handwriting.**
-7. **The incident log shows bad years at seven-to-nine-year intervals since
-   1931.**
-8. The boathouse is the camp's first building, 1923, and something is under it.
-9. The mask was burned in 1954 and in 1971 and is not burned.
-10. **The mask persuades; it does not possess. It can be taken off.**
-11. **It comes off when someone who knew the wearer says his name to his face.**
-12. **Denny is not missing. He has been here all night.**
-
-**Undelivered by Act Three?** Hollis Yeardley says the two load-bearing things
-straight — eight summers, he has read the log, and he knows what is under the
-boathouse. He has no proof and the table need not believe him. Act Three has
-**no new information.**
+| 1931 · 40 · 47 · 54 · 62 · 71 · 79 | Bad years. Burned in 1954 and in 1971, and there again |
+| June 1986 | Denny and Russ are sent to clear a dead raccoon. Russ climbs out |
+| Fri 18 July | Marcy rings her brother at 4.40. She dies just after. The report says 4.15 |
+| 28/29 Aug | Tad "quits" |
+| **Sat 6 Sept, 4 pm** | **Play begins** |
+| **9 pm** | The lights go out |
+| Tue 9 Sept | Demolition, starting with the boathouse |
 
 ---
 
-## Player Experience
+## The Countdown
 
-You get the whole last day: closing the cabins, siphoning the camp's gas,
-arguing about who drives, the lake going gold at six and black at eight. You
-get the bonfire, the beer, the dare, and the bit where two of you walk off into
-the trees and only one walks back.
-
-Then the phone line is a cut cable rather than a storm, the wagon won't turn
-over, and somebody is standing between cabin four and the treeline not doing
-anything at all.
-
-By midnight you will have worked out that this camp has had a bad year every
-seven to nine years since 1931, that the thing in the boathouse crawlspace is
-older than the camp, and that the reason you can't find Denny is that you have
-been looking at him all night.
-
-Then you have to decide which of you says his name.
+| Play clock | In the story | What everybody notices |
+|---|---|---|
+| 0:45 | Sunset | Somebody is standing between cabin four and the trees, not doing anything |
+| 1:00 | 9 pm | The lights go out. Denny says that he will go |
+| 1:20 | 9.40 | The telephone. Not dead: **cut** |
+| 1:45 | 11 pm | The distributor cap is gone from every car that was left alone |
+| 2:20 | 1 am | Cabins one and six are on fire |
 
 ---
 
-## Dying properly
+## Clue table
 
-**The thing that breaks slashers at a table is that a dead player is a bored
-player for ninety minutes.** So:
+Eight clues. Anyone may try; **the named character gets a bonus die.** A failure still
+gives the second column.
 
-- **Nobody dies on one failed roll.** Death is the **second** failure inside a
-  scene, and the GM narrates the first as the near miss. Players see it coming,
-  which is the genre.
-- **Four prepared second characters**, face-down at the GM's elbow, **handed
-  over within two minutes.** The roster carries each one's ARRIVAL box (read at
-  the next scene transition, never mid-beat) and ONE FACT box (the player's
-  first line). Nothing is left to choose at handover.
-  - **Deputy Carol Prine**, 34 — out on a noise complaint nobody will admit making.
-  - **Hollis Yeardley**, 61 — camp cook, eight summers, has read the log.
-  - **Niamh Stoll**, 24 — Vanterra's surveyor, site plans, **the only car that
-    starts.**
-  - **Peter Okonkwo**, 20 — drove up from Albany to find out how his sister
-    drowned in four feet of water.
-- **Each arrives knowing something the dead counsellor did not**, so a death
-  moves the investigation forward instead of stalling it. **This is the engine
-  of Act Two.**
-- **Four, plus a rule:** if a fifth or sixth death happens, the GM hands the
-  player a surviving NPC. **Keep one of the four in GM hands until late** so
-  there is somewhere for a fifth death to go.
-- **The scenario does not pick a final girl and the GM must not either.**
+| # | What the players learn | Where | Roll (best sheet) | Success adds | Failure costs |
+|---|---|---|---|---|---|
+| **1** | In the June staff photo **Denny is hiding something behind his leg** | The bonfire, `H1-A` | Spot Hidden or Photography (**Sol**) | Canvas and wire. Her second photograph shows its edge | Denny takes the photo back, gently, *"for the fire"* |
+| **2** | **Marcy fought somebody.** The report is wrong about the time | The health office; Darla's own memory | First Aid or Medicine (**Darla**) | 4.15 was Denny's idea | She has to say aloud that she signed it. Lose 1D6 Luck |
+| **3** | Both reports are in **the same handwriting**, and it is the same as the woodpile rota: **Denny's** | The office, `H2-C` | Spot Hidden (**anyone**) | You have the proof in your hand. One free success in Act Three | A light in the office window. He knows where you are |
+| **4** | The camp has had a **bad year every seven to nine years since 1931** | The incident log, `H2-A` | Library Use or Accounting (**Jonah**) | Every one of them ended with somebody **sitting on the ground, crying** | It takes too long. The door handle turns |
+| **5** | In 1954 **his brother called to him, and he took it off** | Hollis; the clipping, `H2-B` | Charm or Fast Talk (**Dougie**) | The whole rule: **the name, to his face, and one true thing.** One free success in Act Three | Hollis tells you, and then says that he has known for seven years |
+| **6** | The cable was cut and the cars were stripped **by somebody who knows this place** | The pole; the wagon | Mechanical or Electrical Repair (**Russ**) | You can make one engine run. One free success in the hunt | The horn goes off. It does not stop |
+| **7** | Under the boathouse: **eleven sets of initials cut in a beam, and a fresh one. D.V.** | The crawlspace, from the water | Swim, Climb or Stealth (**Bobbie**) | How to get in and out unseen. One free success in the hunt | Tad is under there. He has been there for a week. Sanity 0/1 |
+| **8** | **Denny is not missing.** His jacket is folded on the fuse box, and the fuses are in the pocket | The fuse box | Listen, Track or Natural World (**anyone**) | He is behind you, and you know it before he moves. He lets you go | He is behind you. A near miss |
+
+**Fallbacks:** Prine asks who rang at 8.50 (Denny did). Hollis has clues 4 and 5. Niamh has
+7. Peter has 2. **So every death makes the table cleverer.** If nobody has worked out who
+it is, whoever dies says his name.
 
 ---
 
 ## Introduction — *Four O'Clock* *(~15 minutes)*
 
-### Slot Zero
-
-Seating. Safety line — name the violence, the stalking, and that your first
-character will probably die. **Then the consent line, verbatim.** Then the
-**genre-rules card**, read aloud. Pregen taglines. Deal in five minutes.
-
-**Every player says one line in character before the fiction starts.** It sets
-the register, which is the whole of Act One.
+**Slot Zero:** seating, safety line, the killer line, taglines, choose in five minutes.
+Read the *New to this?* card. **Put the map, `H0-A`, on the table.** Everybody says one
+line in character.
 
 ### Opening (read aloud or paraphrase)
 
-> Four o'clock on the Saturday after Labor Day, eighty-one degrees, and Camp
-> Loon Point smells of hot pine and lake water and the inside of a mattress
-> store. The campers went home Monday. The cabins are half-closed, the pipes
-> are half-drained, there are nine cases of beer in the mess hall walk-in that
-> nobody has to account for any more, and on Tuesday a company called Vanterra
-> is going to put a bulldozer through the boathouse. **[Count]** of you stayed.
-
-> **[Count] = your number of players + 2** — the PCs, plus Denny, plus Hollis.
-> **Eight at six players, seven at five, six at four.** Say the real number.
-> "Eight of you stayed" read to a table of four is read to four people who can
-> count, and the roster drops the grounds hand at five and the waterfront
-> director at four.
+> Four o'clock on the Saturday after Labor Day, eighty-one degrees. Camp Loon Point smells
+> of hot pine and lake water and old mattresses. There are nine cases of beer in the mess
+> hall that nobody has to account for any more. On Tuesday a bulldozer goes through the
+> boathouse. You stayed, and so did Denny, and so did Hollis the cook.
 >
-> **If a counsellor is not in play, say they went home on Monday with the
-> campers.** Other sheets and the drowning report mention them, so they exist.
->
-> **The June Polaroid (`H1-A`) shows nine people at every table size**: the six
-> counsellors, Denny, Hollis, Marcy and Tad make ten, minus Sol, who is behind the
-> camera. **Print `H1-A` so the figures are not countable** — middle
-> distance, half of them moving, two cut by the frame. The one thing that must stay countable is Denny at the
-> edge, holding something behind his leg.
+> There is also a raccoon. It is in the walk-in fridge. It has the hot dogs, all of them,
+> and it is not sorry.
 
-### Player Briefing
+**Everybody rolls:** grab it (Fighting), herd it (Charm, Natural World), block the door
+(Dodge), save the hot dogs (Sleight of Hand), take a photograph (Photography), or give a
+speech (Fast Talk).
 
-- The season is over and **the camp has been sold.** Tuesday, the boathouse
-  goes first.
-- The job is closing cabins, draining pipes, siphoning the camp's gas.
-- **One last night at the lake**, and everybody has plans for the fall.
-- There are **[Count]** staff left on the point — see the Opening's note.
-- **The camp director left on Monday with the campers.** Nobody is in charge.
-
-### Hook into Act One
-
-Somebody has to decide what to do with nine cases of beer that nobody has to
-account for.
+- **At least half succeed:** it goes out through the hatch, with one hot dog, with dignity.
+- **Fewer:** it goes out through **you.** 1 damage, and you smell of relish until you die.
+- **Either way:** Denny holds the door for it. *"It lives here too,"* he says.
 
 ---
 
-## ACT ONE — *The Last Day* *(~60 minutes)*
+## ACT ONE — *The Last Day* *(~55 minutes)*
 
-**Shape:** closing the camp, and **laying the geography down by using it.** The
-table should be laughing. Play it as a comedy about nineteen-year-olds.
+**Play it as a comedy, and mean it.** The real job is the map: every place that they will
+run through tonight, they must run through now, for fun.
 
-**The act's real job is the map.** Every location the players will flee through
-at night must be walked in daylight, for a mundane reason:
+### ACTION — *The Loon Point Dares* *(30 min)*
 
-| Place | The daylight reason to go there |
-|---|---|
-| **The cabins** (1–6) | Closing shutters, stripping bunks |
-| **The mess hall** | The walk-in, and the beer |
-| **The camp office** | The keys, the log, the typewriter, **the phone** |
-| **The boathouse** | Canoes to stack. **Tuesday's first demolition** |
-| **The fuse box** | Behind the mess, and it trips if you run the walk-in and the pump together |
-| **The pump house** | Draining the pipes |
-| **The station wagon** | **The only car the camp has**, and it is temperamental. An old camp truck is parked by the pump house; mention it once, because it blocks the road later |
-| **The one road** | Four miles to the county road |
+Dougie has made a trophy out of a toilet plunger. Two teams, or everybody against Hollis's
+kitchen timer. **Everyone who succeeds at a dare gains 1D6 Luck.**
 
-**Establish the phone and the wagon as ordinary objects in Act One.** Both
-matter later and neither should be introduced at the moment it fails.
+| Stage | What is happening | Win it | If you lose |
+|---|---|---|---|
+| **1. The raft** | Out to the raft and back, before the timer, wearing camp-issue pyjamas. **Boathouse, dock, lake** | The trophy. Bobbie remembers how to get under the boathouse from the water | Somebody's flashlight is at the bottom of the lake |
+| **2. The Mattress Run** | Six mattresses on the roof of the wagon, down to the gate and back, with somebody lying on top. **The road, the narrows, the pump house, the phone pole** | The wagon is running better than it has all year | The wagon is running. It is now missing a door |
+| **3. Ghost** | Dusk. One person counts at the flagpole. Everybody else has to get from cabin one to cabin six without being seen. **The cabins, the fuse box, the trees** | You all make it. Count the runners: there was one too many | You are all caught. **Somebody was standing by cabin four, and it wasn't anybody who was playing** |
 
-**The map also marks** the health office, the craft shed (Sol's darkroom), the raft, the
-camp truck, the narrows and the phone pole, because sheets and scenes mention
-them. Point at each one once in daylight.
+**Six jobs:** swim · drive · climb and balance · hide (Stealth) · cheat (Sleight of Hand,
+Fast Talk) · patch people up (First Aid).
 
-### The day's beats
+**Denny** keeps time, holds towels, and wins nothing. Let somebody notice that he has the
+best afternoon of anyone. *"Can we go again?"*
 
-1. **Chores, badly.** Nair in the shampoo. An argument about the radio.
-2. **The dare.** Somebody swims to the raft and back after being told not to.
-3. **Gold light on the water at six**, dark by eight, and the whole table should feel
-   fondly about this place.
-4. **The bonfire at eight.** Beer, stories, the staff Polaroid from June passed
-   around.
-5. **Two go into the trees. One comes back.** Nobody panics; it is funny for
-   about four minutes.
-6. **~1:05 — the first body.**
+### The bonfire *(15 min)* — clues 1 and 2
 
-**Denny is present, visible and helpful all evening**, and fetches more wood
-twice. When the lights go at about 1:00, **he is the one the party sends to
-check the fuse box.**
+Beer. The lake goes gold and then black. The photograph goes round. Everybody says what
+they are doing in the fall. **Go round the table.** Denny goes last. *"I thought I'd stay,"*
+he says.
 
-### Clue Trail — Act One
+### The first body *(10 min)*
 
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 1 | The camp is sold; demolition Tuesday, boathouse first | Everywhere | **Automatic** | The deadline that broke the mask's logic | Essential |
-| 2 | The staff Polaroid, June, nine people | The bonfire | **Automatic** — it is passed around | **Denny is at the edge holding something behind his leg** | Essential |
-| 3 | Marcy drowned in July; Tad quit in August | Staff conversation | **Automatic** | Two gone already, both explained | Essential |
-| 4 | The fuse box trips if the walk-in and the pump run together | Using them | **Automatic** | Why the lights go, and why someone is sent out | Essential |
-| 5 | The phone in the office works | Using it | **Automatic** | So that it failing means something | Essential |
-| 6 | The wagon is temperamental but runs | Driving it | **Automatic** | Same | Essential |
-| 7 | Denny has been quieter this summer, and nobody minds | Any staff conversation | `[CoC: Psychology]`, or automatic if asked | Planted, and worth nothing yet | Optional |
+- At the fire, ask who wants to walk off into the trees. **The first two who say yes, go.**
+- Ask them, quietly, which would like to die first: *"You'll be back after the break as
+  somebody else."* If both or neither, the lower Luck roll stays behind.
+- The lights go out. Denny says that he will look at the fuse box.
+- One of the two comes back.
 
-### The first body — ~1:05
+> Somebody is lying between cabin four and the trees, face down. The first thing anyone
+> says is a name, in the voice you use for a person who is messing about. The second thing
+> anyone says is nothing at all.
 
-End the act on it. **Not a jump scare — a discovery**, and it should land in
-the middle of a laugh.
-
-> Somebody is lying between cabin four and the treeline, face down, and the first
-> thing anybody says is a name, in the tone you use for somebody who is messing
-> about. The second thing anybody says is nothing at all.
-
-**Sanity 1/1D6.**
-
-### Pacing Note — Act One
-
-**Must be true before Act Two:** the table has laughed; the map is walked; the
-phone and the wagon are established.
-
-**Cuts:** drop the dare and the radio argument. **Do not cut the bonfire or the
-Polaroid.** **Place the break here**, on the body.
+**Sanity 1/1D6. Take the break here.** That player takes **Deputy Prine.** Her headlights
+swing across cabin four as Act Two begins.
 
 ---
 
 ## ACT TWO — *The Night* *(~70 minutes)*
 
-**Shape:** survival and investigation, splitting into **Track A (the office)**
-and **Track B (the boathouse)**. First counsellor deaths; second characters
-arrive carrying facts. **The road, the cable and the cars close off one at a
-time**, never all at once.
+### Three ways to go *(35 min)* — clues 3 to 8
 
-### Track A — the office
+Split up. It is that sort of film. Six or seven minutes for each group, and cut away when
+a door handle turns.
 
-- **The incident log, 1923–1986**, insurance copy. `H2-A`. **Read as a whole it
-  is unmistakable** and needs no roll: 1931, 1940, 1947, 1954, 1962, 1971,
-  1979. `[CoC: Accounting, Library Use, or simply reading it]`
-- **Marcy's drowning report and Tad's separation notice** — `H2-C`. Same
-  typewriter, **same handwriting in the note at the bottom** ("for the Director — filed"). Nobody signed either one. `[CoC: Spot Hidden,
-  or automatic if laid side by side]`
-- **The 1972 plywood receipt** — `H2-D`, for the table that wants the duller
-  answer about whether it is the same mask.
-- **Newspaper clippings**, 1931 and 1954 — `H2-B`. **The 1954 clipping carries
-  the rule:** the wearer's brother is recorded as having *"called to him"*, and
-  the wearer was found sitting down, unmasked, weeping, and alive.
+- **The office:** Jonah and Darla. The telephone, the log, the two reports.
+- **The boathouse:** Bobbie and Sol. A crawlspace, a beam, and an empty place where
+  something has been lying.
+- **The kitchen and the cars:** Russ and Dougie. Hollis has coffee on. *"Sit down. You'll
+  want to be sitting down."*
 
-### Track B — the boathouse
+**When they have three of clues 1, 3, 7 and 8, they know who it is.** Let them say it.
 
-- The crawlspace, low and dry, under the camp's **first** building.
-- **Burn marks.** Twice, decades apart, and no ash.
-- What else is down there: eleven sets of initials cut into a floor joist, some
-  of them very old, **and a space where something has been lying.**
-- **Denny's handprints in the dust.** Recent, and from June.
+### ACTION — *He Walks* *(30 min)*
 
-### The closing-off, one at a time
+He has finished waiting. **From here he gets one of you whenever a stage is lost.**
 
-| Clock | What closes |
-|---|---|
-| ~1:35 | The phone — **the cable is cut, cleanly, at the pole** |
-| ~2:00 | The wagon — distributor cap gone. Not sabotage anybody can dramatise; just gone |
-| ~2:20 | The road — the camp truck is parked across it at the narrows, just inside the gate, keys missing |
-| — | **The other two cars, if they are in play.** Prine's cruiser runs when she arrives; the first time she leaves it, its distributor cap goes the same way as the wagon's. Peter's car has a flat battery: he sat in it from nine o'clock |
-| — | **Niamh's car still works, and it is the only one that does.** It is the Act Three object. It is parked at the gate, on the road side of the truck, so it can leave |
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. Hide** | Cabin three. Bunks, shutters, one torch between you. Footsteps on the porch, in no hurry. **They stop outside every door** | He goes past. You see the mask, sideways, through a shutter | He opens the right one. **He gets one of you** |
+| **2. Hold** | The mess hall. Tables against the doors, a gas range, a walk-in that latches from inside, forty feet of knives. He starts on the door with a fire axe | You hold it until he stops. Then it is quiet, which is worse | He was never at that door. **He gets one of you** |
+| **3. Run** | The gate. Niamh's Volkswagen is on the other side of it, and it starts. The camp truck is across the road. He is on the road as well, walking, **and he is in front of you** | You are at the car, engine running. You could go. **Somebody is still back there** | You are cut off and driven back to the lake. **He gets one of you** |
 
-### Clue Trail — Act Two
+**Six jobs:** barricade (STR, Mechanical Repair) · keep silent (Stealth) · hear him first
+(Listen) · hit him (Fighting, Firearms) · drag somebody clear (First Aid, Dodge) · drive,
+or make something go (Drive Auto).
 
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 8 | **The log's seven-to-nine-year pattern since 1931** | `H2-A` | **Automatic** on reading it whole | This has happened before, repeatedly | Essential |
-| 9 | Marcy's and Tad's reports are in the same hand | `H2-C` | `[CoC: Spot Hidden]`; automatic side by side | Someone on staff wrote both | Essential |
-| 10 | **That hand is Denny's** | Comparing to anything else he has written | **Automatic** once anyone looks | The wearer | Essential |
-| 11 | The boathouse is the camp's first building, 1923 | Site plans (Niamh) or the log | **Automatic** | It was here first | Essential |
-| 12 | Burn marks, twice, no ash | The crawlspace | **Automatic** on going down | It was burned and came back | Essential |
-| 13 | Eleven sets of initials cut into a joist | The crawlspace | `[CoC: Spot Hidden]` | Eleven wearers | Optional |
-| 14 | **The 1954 clipping: the brother "called to him"** | `H2-B` | **Automatic** on reading it | **The rule. The mask comes off by name** | Essential |
-| 15 | The mask persuades rather than possesses, and can be removed | 1954 clipping + the log's survivors | `[CoC: Psychology or Library Use]` | He is a person, not a monster | Essential |
-| 16 | Denny is not missing — nobody has looked for him | Any roll call | **Automatic** when somebody counts heads | **The turn** | Essential |
-
-**Fallbacks:** Hollis says 8, 14 and 15 outright; Niamh's site file carries 11
-and the flagged void under the boathouse; Peter Okonkwo carries the fact that
-the time of death on Marcy's report (about 4.15 pm) is earlier than a phone call
-she made to him (4.40 pm).
-
-### Pacing Note — Act Two
-
-**Must be true before Act Three:** the table knows the mask comes off by name,
-and knows the wearer is Denny.
-
-**Both cuts are the default, not a contingency**, because this act is planned
-at 70 minutes so that Act Three can have 40: **drop clue 13 and the 1972
-receipt; collapse the office and the boathouse into one scene with Hollis
-narrating the other.** Run the long version only if you are ahead at 1:50.
-**Do not cut the 1954 clipping** — it is the rule.
-
-**Act Two is planned to end at 2:25, and at 2:35 you go to Act Three** whatever
-is unfinished.
+**If they drive away,** let them. Ask each player who is left behind, and what they can
+see in the mirror. **The cabins are burning.** Most will turn round. Anyone who does not
+has an epilogue, and may take a spare character.
 
 ---
 
-## ACT THREE — *The Name* *(~40 minutes — and twenty of them are the argument)*
-
-**No new information.** The question is **who walks forward.**
+## ACT THREE — *The Name* *(~35 minutes)*
 
 ### Opening (read aloud)
 
-> He is standing on the path between the boathouse and the water, not moving,
-> not hiding, about forty feet away, and the flat place where the eyes should
-> be is pointed at you. He is not coming. He has not come for about a minute
-> now. Everything you have ever seen says run, and the only thing that is
-> going to work is to walk up to a nineteen-year-old you have known all
-> summer, close enough that he can hear you, and say *Denny*.
+> Cabin one is burning, and cabin six, and the fire is walking along the row towards the
+> middle, as if it has been told to. He is standing at the end of the dock with the lake
+> behind him and the fire in front. The flat place where his eyes should be is pointed at
+> you. Everything you have ever seen says run. The thing that will work is to walk up to a
+> boy you have known all summer and say his name.
 
-### How to run it
+### ACTION — *The Last Walk* *(15 min)*
 
-**Go round the table in order and ask each player what their character does.**
-That is the act. Walking forward is voluntary, costs nothing mechanically, and
-**every instinct the evening has trained says do not.**
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. The fire** | Sparks in the pines, a gas tank by cabin four, and Hollis or somebody else still inside | Everybody is out, and nobody is behind you | Everybody is out. **1D6 burns** to each one who failed |
+| **2. The dock** | Forty feet of old planks. He comes to meet you. Somebody has to get the axe away from him, or keep him looking at them | The axe is in the lake | **He gets one of you** |
+| **3. Ten feet** | You have to keep walking. **Every player who is with you tells him one true thing about this summer,** and rolls the skill that goes with it: Charm, Psychology, First Aid, Swim, anything they can justify | He has stopped. He is listening. **Somebody can say it** | He has stopped. The axe is up. **Whoever says it has to say it from underneath** |
 
-- `[CoC: no roll is required to say his name. There is no Persuade check, no
-  opposed roll, and no POW contest. Say so out loud if anyone reaches for
-  dice.]`
-- **It must be someone who knew the wearer before** — any of the six
-  counsellors qualifies. **Hollis qualifies** (eight summers). Prine, Niamh and
-  Peter do not.
-- **Close enough to be heard** means inside about ten feet. He does not attack
-  while someone is walking toward him and talking. **He waits.** That is the
-  most frightening thing he does all night.
-- **If someone runs instead**, he takes them, and the next player is asked the
-  same question.
+**Six jobs:** go into a burning cabin (CON, Dodge) · use the lake (Swim) · take the axe
+(Fighting) · draw him off (Fast Talk) · hold the others together (Persuade, Psychology) ·
+remember something good.
 
-### When the mask comes off
+**Then somebody says "Denny." No roll.** It must be a person who can also say one true
+thing about him. Counsellors can. Hollis can. **A stranger can too, if one of the dead or
+the living told them something.** If stage 3 was lost, the speaker takes 1D6 first, and
+says it anyway.
 
-> It is not dramatic. He stops, and he puts a hand up and takes it off the way
-> you take off a baseball cap, and he is holding it, and he is nineteen and he
-> is crying and he says *"it's Tuesday"* — and then he sits down on the path
-> because his legs have gone.
+> He stops. He takes it off the way you take off a baseball cap. He is nineteen, and he is
+> crying. *"It's Tuesday,"* he says. *"On Tuesday it's just going to be* Tuesday." Then he
+> sits down on the dock, because his legs have gone.
 
-**Sanity 1/1D4**, and then the real argument begins, with about twenty minutes
-left:
+**Sanity 1/1D4.**
 
-**On the ground:** a boy who has killed three or four people tonight and two in
-the summer, who is nineteen, who is not possessed and never was, and who agreed.
-**In the lake:** Tad. (Marcy was
-found in July and taken home to Albany.) **In somebody's hands:** the mask. **At the
-gate:** Niamh's car, which works.
+### The choice *(12 min)*
 
-### The Choices
+A boy who was not possessed, and who agreed. **A mask, in somebody's hands.** It has
+already begun to be reasonable. A car that starts.
+
+**First, whoever is holding the mask rolls POW.** On a failure they hear its argument, and
+they must say aloud what it offers them. Nobody has to obey it.
 
 | Ending | What it takes | What it costs |
 |---|---|---|
-| **Said** | Someone says the name | Then: what goes in Niamh's car, who tells Deputy Prine what, and **what happens Tuesday when a bulldozer puts a blade through that crawlspace** |
-| **Burned** | A fire, a third time | The table will feel it has won and **the Epilogue will not contradict them.** 1993 is not their problem |
-| **Taken** | Somebody drives it out | **Whether it works away from the point is the one thing the scenario will not answer** — not in the Epilogue, not anywhere |
-| **Worn** | A survivor puts it on, on purpose, with a reason they can state | **Written as a real ending and played with respect, not as a punishment.** Ask them for the reason and let them say it |
+| **Burn it** | There is plenty of fire | It has been burned twice before. **The Epilogue will not tell them that it did not work.** Denny goes to prison for something nobody will believe |
+| **Take it away** | Niamh's car | Whether it works anywhere else is the one thing that the game will not answer. Somebody has to keep it |
+| **Leave it for Tuesday** | Say nothing | A man called Gene puts a bulldozer blade through that crawlspace at nine o'clock |
+| **Wear it** | A reason, said aloud | **A real ending. Play it with respect.** Somebody always stays |
 
-**Compromise endings players will invent:**
-- **Hand Denny to Prine and say nothing about the mask.** He will be tried as a
-  nineteen-year-old who killed five people, and he will not contradict a word
-  of it.
-- **Leave it in the crawlspace and say nothing.** Tuesday is in two days.
-- **Take Denny with them and leave the mask.** The warmest instinct at the
-  table and the one that leaves the object for the demolition crew.
-- **Put it back deliberately and tell Vanterra not to dig.** Niamh can actually
-  do this. It is the most competent answer available and it holds for about
-  four years.
+**And Denny?** The Deputy's handcuffs, the lake, the back seat of the car, or a chair in
+Hollis's kitchen until the sun comes up. Decide it aloud.
 
-### If someone shoots
+**If somebody shoots him a third time,** he dies. The mask comes off a body just as
+easily, and it is very reasonable, and it has all night.
 
-**Denny can be killed.** He is nineteen and he is not armoured.
-
-> **If they shoot him — the ruling.** He has no stat block and needs none.
-> **The first hit puts him down and he gets up.** That is one of his two.
-> **The second puts him down and he gets up.** That is the other. **A third hit
-> kills him.** No roll decides whether a hit "counts": a successful Firearms
-> roll is a hit, and a hit is one of the three. He carries **a fire axe from
-> the boathouse** and **does not raise it while anybody is talking to him.**
-
-**The mask comes off a body as easily as a face** — and then it is in the room
-with the people who have just shot their friend, and it is very reasonable, and
-it has all night.
-
-### Pacing Note — Act Three
-
-**Must be true before the Epilogue:** somebody walked forward or nobody did,
-and what happened to the mask is decided out loud.
-
-**If behind:** skip straight to the path at 2:50 and go round the table once.
+**If nobody will say it:** whoever is left reaches the car. The camp comes down on
+schedule. In the county records, September 1986 is the eighth bad year.
 
 ---
 
 ## Epilogue — *Tuesday* *(~15 minutes)*
 
-### Outcomes
+One picture each, for the character you ended with.
 
-| Outcome | What it reads like |
+- **Russ:** the crawlspace, from outside. · **Bobbie:** the whistle. · **Darla:** the
+  letter, with a stamp on it. · **Jonah:** the last line in the log, and who writes it. ·
+  **Sol:** the last photograph. · **Dougie:** a joke, and whether anybody laughs.
+- **Prine:** her report. · **Hollis:** the coffee tin. · **Niamh:** a signature. ·
+  **Peter:** the drive home.
+- **Denny,** if he lived, comes last but one. He keeps apologising to the wrong people.
+
+### Closing (read aloud, adapt)
+
+> Tuesday the ninth is clear and bright. The boathouse comes down before ten. By lunchtime
+> there is a flat place by the water where the first building at Camp Loon Point stood for
+> sixty-three years. Somebody has left a cooler on the beach. The lake is exactly the same.
+
+---
+
+## Player-count scaling
+
+| Players | Change |
 |---|---|
-| **Said, mask burned** | Third burning. Ash in a steel drum behind the mess hall, and six people watching it who will not talk about it again. **1993 is not their problem** |
-| **Said, mask taken** | It goes out in the boot of a surveyor's car at four in the morning. The scenario does not say whether it works away from the point, and the Epilogue does not either |
-| **Said, mask left** | Tuesday, 9 September. A bulldozer puts a blade through the crawlspace at about nine in the morning, and the operator is a man called Gene who has worked for Vanterra eleven years |
-| **Worn** | A survivor puts it on with a reason they stated out loud. Their vignette is last and gets the final line of the game |
-| **Nobody said it** | Whoever is left reaches Niamh's car. The camp comes down on schedule. **In the county record, September 1986 is a bad year at Loon Point, and it is the eighth one** |
+| **6** | As written |
+| **5** | No Russ. Dougie or Niamh can do clue 6 |
+| **4** | No Bobbie either. Anyone can swim under the boathouse. **He gets nobody on the first lost stage: it is always a near miss** |
 
-### Per-survivor vignettes
-
-One each, three sentences. **Include anyone playing a second character — their
-vignette is that person's, not the dead counsellor's.** Name what each of them
-did with the twenty minutes after the mask came off.
-
-- **Denny**, if he lived, gets a line of his own, read last but one. He is in
-  county custody and he has not asked for a lawyer and he keeps apologising to
-  the wrong people.
-
-### Table debrief
-
-One question: **"It can be taken off. Eleven people took it off. Does that make
-it better or worse?"** Do not answer it.
-
-### Closing Scene (read aloud, adapt)
-
-> Tuesday the ninth is clear and bright and about seventy degrees, which is
-> the weather this part of the state does in September. The boathouse comes
-> down before ten — it is 1923 timber and it goes easily — and by lunchtime
-> there is a flat place by the water where the first building at Camp Loon
-> Point stood for sixty-three years. Somebody has left a cooler on the beach.
-> The lake is exactly the same.
+If a counsellor is not in play, they went home on Monday.
 
 ---
 
-## NPC Roster Summary (GM quick sheet)
+## NPC Roster
 
-| Who | Essence | Wants | Where |
-|---|---|---|---|
-| **Denny Vasquez**, 19 | *Third summer, everyone's favourite.* Wants the summer not to end — **and now has a date by which it does.** | No next Tuesday | **At the party until 9pm.** Sent to the fuse box. **Does not speak until the mask is off** |
-| **Hollis Yeardley**, 61 | *Eight summers; has read the log and said nothing.* | Someone to make him say it | **Second character. The Act Two pacing valve** |
-| **Deputy Carol Prine**, 34 | *Wants this to be kids and beer.* | A quiet shift | Second character |
-| **Niamh Stoll**, 24 | *Wants the site signed off by Monday.* | **Has the only car that starts** | Second character. **The Act Three object** |
-| **Peter Okonkwo**, 20 | *Wants to know how his sister drowned in four feet of water.* | An answer | Second character |
-| **Marcy Okonkwo**, 18 | *Wanted out of this town.* | — | Drowned 18 July. Her body was found and taken home |
-| **Tad Brisbane**, 20 | *Threatened to quit all summer, which is what made it easy.* | — | Dead since 29 August. In the lake |
-| **The mask** | *Wants the summer not to end, and will explain to anyone.* | A wearer | **It persuades. It does not possess** |
-
----
-
-## Artwork Assets
-
-House style: ink sketch / pencil illustration. **Direction: American summer
-camp at the end of the season.** **The mask may be drawn; Denny may not.**
-
-| ID | Subject | Use |
+| Who | Essence and want | Where |
 |---|---|---|
-| `S12-ART-01` | A lake at sunset from a wooden dock, canoes stacked, pine treeline, late summer | Title plate, trailer |
-| `S12-ART-02` | Six plain timber camp cabins in a row with shutters half closed, long evening shadows | Act One |
-| `S12-ART-03` | **The mask**: split plywood backed with canvas, bound with wire, cut flat across the eyes, lying on boards | **The object** |
-| `S12-ART-04` | A low dry crawlspace under an old timber boathouse, joists overhead, torchlight, burn marks | Track B |
-| `S12-ART-05` | A bonfire on a beach at night, beer cans, a radio, long shadows into the treeline | The register of Act One |
+| **Denny Vasquez**, 19 | *Third summer. Everyone's favourite. Nobody could tell you his middle name.* Wants the summer not to end. **Silent while the mask is on** | The party until nine. Then everywhere |
+| **Hollis Yeardley**, 61 | *Has read the log and said nothing* | The kitchen |
+| **Deputy Carol Prine**, 34 | *Wants this to be kids and beer.* Her radio does not work here | After the break |
+| **Niamh Stoll**, 24 | *Has the only car that starts* | The gate |
+| **Peter Okonkwo**, 20 | *Has the phone bill.* Marcy's brother | The gate |
+| **Marcy** · **Tad** | Drowned on 18 July · under the boathouse since 29 August | — |
+| **The mask** | *Will explain, to anyone* | It persuades. It does not possess |
 
 ---
 
-## Handouts
+## Handouts and art
 
-| ID | What | Print |
-|---|---|---|
-| `H0-A` | **The camp map** | **Centrepiece. On the table from minute fifteen.** Walked in Act One, fled through in Act Two |
-| `H2-A` | **The Loon Point incident log, 1923–1986** | **The central prop.** The pattern must be visible without a roll if read whole |
-| `H2-B` | Two 1931 clippings and one from 1954 | **The 1954 one carries the rule** — set it so the "called to him" line is not highlighted |
-| `H2-C` | Marcy's drowning report and Tad's separation notice | Same typewriter, same handwriting in the note at the bottom |
-| `H2-D` | The 1972 plywood receipt | A6, for the duller answer |
-| `H1-A` | **The June staff Polaroid** — **nine people**, at every table size | **Not countable on purpose**: middle distance, half of them moving, two cut by the frame. **Denny at the edge, holding something behind his leg**, is the one thing that must read clearly. Passed round at the bonfire |
-| — | Genre-rules card | One side of card, per player |
+| ID | What |
+|---|---|
+| `H0-A` | **The camp map.** On the table from the start |
+| `H1-A` | The June photograph. Only one thing must be clear: Denny at the edge, his face cut off, something behind his leg |
+| `H2-A` | The incident log |
+| `H2-B` | The 1954 clipping. *"His brother called to him."* |
+| `H2-C` | Marcy's report and Tad's notice, with the same handwriting at the bottom |
+| — | The genre card, one each |
 
----
-
-## The Tangent
-
-*For a table that finishes early.*
-
-**The 1979 wearer is alive.** The log gives a name, and a second character —
-Prine, or Hollis — can place her: she is thirty-nine, she runs a hardware store
-in Oneonta, and she took the mask off herself in September 1979 after eleven
-days.
-
-She will talk, on the phone, at four in the morning, to strangers, immediately,
-as though she has been waiting seven years for the call. She answers every
-question plainly and without self-pity.
-
-The last thing she says before she hangs up is that the argument it makes is a
-good argument, and that she has never been able to explain to anybody why it is
-wrong, and that she would rather they did not call again.
-
----
-
-## Open questions — **resolved for v1, except one that is deliberately open**
-
-1. **Four second characters or six?** → **Four**, plus a written rule: the GM
-   keeps one of the four in NPC hands until late so a fifth death has somewhere
-   to go, and a sixth death is handed a surviving NPC.
-2. **Is "say the line, bank the Luck" load-bearing or a gimmick?** → **Kept,
-   and flagged for an A/B desk playtest** (one run with it, one without). It is
-   the only mechanism in the scenario that makes players *volunteer* for the
-   genre instead of resisting it, which is why it stays until a playtest says
-   otherwise.
-3. **Does the table get told the mask's rule?** → **No — discoverable in Act
-   Two**, via the 1954 clipping, with Hollis as the written fallback so it can
-   never be missed. The alternative (putting it on the genre card) makes the
-   whole game about nerve from minute one, and the discovery that **the answer
-   is a name** is the best thing Act Two has.
-4. **Does Denny speak?** → **No, until the mask is off, and then at length.**
-5. **The slot's register.** → **Stale and now answered by the schedule**: the
-   slate was rebuilt on 2026-10-25, the Berlin 1946 game was cut, and this
-   moved to Saturday evening. It no longer has to be Thursday's relief valve.
-
-### Still genuinely open — Tim's call, not the scenario's
-
-**Whether the table is told at the start that the killer is an NPC** is settled
-here (**yes** — the consent line above, because it removes a false worry
-without spoiling anything). **But the related booking question is not a
-scenario decision:** the advert no longer says a player character is involved,
-and if the slate ever reverts to advertising it, the consent line and the
-roster's Private-box variants both change together. The roster prints both
-variants on every counsellor sheet so this can be flipped without a rewrite.
-
-### New open questions, raised by writing v1
-
-1. **Act One is ninety minutes of comedy and the GM has to carry it.** It is
-   the hardest tonal ask on the slate and it is written as instructions rather
-   than as material. If a playtest drags, Act One needs four written comic
-   beats with actual dialogue, not a list of activities.
-2. **"He waits" is doing a lot of work.** → **Closed at desk pass 1, and the
-   answer was already in the Epilogue.** A table that refuses to approach for
-   twenty minutes is not a failure state needing a chase — it is the
-   **"Nobody said it"** row: whoever is left reaches Niamh's car, the camp
-   comes down on schedule, and September 1986 is a bad year at Loon Point and
-   it is the eighth one. That is a complete, honest, genre-correct ending and
-   it is the one the evening has trained them toward. **Do not have him start
-   walking.** If you want pressure that is not a chase, **he turns and walks
-   toward the boathouse** — and the table works out for itself that if he is
-   under it before Tuesday morning there is no ending at all. Cost without
-   pursuit.
-3. **Six counsellors and four second characters is ten sheets on one table.**
-   Watch the physical logistics at a convention table that also has a map, a
-   log, a Polaroid and a genre card on it.
+**Art to show:** `S12-ART-01` the lake (Introduction) · `S12-ART-02` the cabins · `S12-ART-05`
+the bonfire (Act One) · `S12-ART-04` the crawlspace · `S12-ART-03` the mask (Act Two).
+**Still to draw:** the row of cabins burning, seen from the dock.
 
 ---
 
 ## GM Notes (private)
 
-- **Eleven initials, eight bad years.** The joist carries eleven sets of
-  initials since 1931; the insurance log shows bad years in 1931, 1940, 1947,
-  1954, 1962, 1971, 1979 and 1986 — eight. **Three wearers took it off before
-  it cost anybody anything**, and those years look like any other year in the
-  log. The arithmetic is deliberate, not a slip: *"every one of the eleven took
-  it off eventually."* **If a player does the subtraction out loud — and the
-  lore-digger will — that is the most hopeful fact in the scenario.** Let them
-  have it.
-
-- **Play Act One as a comedy and mean it.** The scenario does not work if the
-  table is braced from minute one. They should be laughing when the body turns
-  up, and the laugh should die in the room.
-- **Denny is a nineteen-year-old who agreed.** Not possessed, not a monster,
-  not a vessel. The mask made an argument and he found it persuasive, and that
-  is the horror and it must survive to the end.
-- **He waits.** When someone walks toward him and talks, he stands still. Do
-  not have him flinch, raise the weapon, or tilt his head. He waits.
-- **Do not pick a final girl.** Whoever survives, survives.
-- **The mask is reasonable.** If a player ever puts it on, play the argument
-  straight, in that character's own voice, using that character's own
-  grievances — and make it a good argument, because it always is.
+- **Do not hint in Act One.** Laugh with them. Let Denny be useful.
+- **He waits.** When someone walks towards him and talks, he does not flinch, or tilt his
+  head, or lift the axe. He waits.
+- **Eleven wearers, eight bad years.** Three of them took it off before anybody was hurt.
+  If a player works that out, let them have it.
+- **Do not choose who survives.**
 
 ---
 *Call of Cthulhu © Chaosium Inc. Private convention play materials — not for sale or distribution.*
