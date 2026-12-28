@@ -131,7 +131,7 @@ character. Safety tools in use.
 ## Slot 6 · Thu evening
 ### THE LONDON PARTICULAR
 **Call of Cthulhu — Gaslight** (1896) · 4–6 players · pregens provided
-*Victorian · a night hunt across the city · mobile · a deadline at dawn*
+*Victorian · a chase over the rooftops, a raid on a chemical works · a deadline at dawn*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/london-particular.mp4](https://web.oneoffgames.com/trailers/contingency-2027/london-particular.mp4)
 
 Four people have died in four weeks, each on a night of thick fog, each found
@@ -142,7 +142,7 @@ and ask for it. Tonight's forecast is the worst of the winter, and it will not
 lift before dawn.
 
 **Content warnings:** four deaths by asphyxiation described clinically, a child
-among the dead (backstory, never on screen), industrial pollution and working
+among the dead (backstory, never on screen), a child in danger, fist-fights and burns, industrial pollution and working
 conditions. Safety tools in use.
 
 ---
