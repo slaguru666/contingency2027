@@ -3,8 +3,8 @@
 *Four nights of fog. Four deaths. Tonight is the thickest fog of the winter.*
 
 **System:** Call of Cthulhu 7e — **Gaslight (1896)** · **4–6 players** · 4-hour slot
-(3h30 budget, 3h10 planned) · a mobile night hunt across London · a
-map, a forecast and a deadline at dawn.
+(3h30 budget, 3h10 planned) · a mobile night hunt across London · two
+action scenes · eight skill-based clues · a deadline at dawn.
 
 | File | What it is |
 |---|---|

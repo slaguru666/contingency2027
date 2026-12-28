@@ -380,13 +380,12 @@ somebody's pocket. What do you do?**
 
 | Ending | Open when | What it costs |
 |---|---|---|
-| **Pour it, and keep the secret** | At least one other carboy went in | It is over. The works stays open. The certificates will all say bronchitis, for ever, and you signed that |
-| **Pour it, and tell London** | The same | It is over. Hollis & Son closes in February. 512 men are out in the worst winter in years, and Benjamin dies before his trial |
+| **Pour it, and keep the secret** | Always (see below) | It is over. The works stays open. The certificates will all say bronchitis, for ever, and you signed that |
+| **Pour it, and tell London** | Always (see below) | It is over. Hollis & Son closes in February. 512 men are out in the worst winter in years, and Benjamin dies before his trial |
 | **Do not pour. Let it sink** | Always | It sleeps in the mud till next winter. Someone must run the chimneys and keep the list. Benjamin offers the weather glass to one player by name |
 | **Keep it.** A stoppered jar of it, for science | Always. Usually Nunn | It is over in London. It is not over |
 
-**If fewer than two carboys were poured before the choice,** the last is not enough
-alone. Somebody can stay in the boat and hold it there with their own breath until
+**If stages 1 and 2 were both lost,** the last carboy is not enough alone. Somebody can stay in the boat and hold it there with their own breath until
 the sun is up: roll CON, and lose 2D6 HP. They may live.
 
 **If somebody shoots a Hollis:** the choice still stands, but nobody alive knows how
