@@ -18,7 +18,7 @@ regenerated from the corrected HTML.
 
 | # | Slot | Game | PCs | Outline | Scenario v1 | Pregens | Handouts | Art | Playtest | Print | Console |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Wed am | THE PERPETUAL ORDER *(Gaslight)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | n/a | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
+| 1 | Wed am | THE PERPETUAL ORDER *(Gaslight)* | 4–6 | *(old)* | ✔ **v2.1 rewrite** | ✔ | — | optional | ◐ v2 desk 1 ✔ | — | — |
 | 2 | Wed pm | AFTERIMAGE | 4 | ✔ | ✔ *(port)* | ✔ | ✔ | ✔ | ✔ ×6 *(source **v3.6.0**)* · ◐ port verified | ◐ **reprint required — 11 stale files, incl. the combined pack** | ◐ port |
 | 3 | Wed eve | THE SIX O'CLOCK SITTING *(Gaslight)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | n/a | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
 | 4 | Thu am | BLACK SUMMER | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |

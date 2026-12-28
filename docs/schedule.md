@@ -47,10 +47,9 @@ content. Session clock counts play time only and pauses for the break.
 - **The DEAD AIR trilogy is gone**, and with it the three-linked-nights booking
   story. The evenings are now four unrelated games: a séance, a fog hunt, a
   Vaesen case and a slasher. That is more varied and less of a draw.
-- **Wednesday opens quiet.** A one-room Gaslight game with no violence at 9am is
-  forgiving of a table still unpacking — but THE PERPETUAL ORDER was written as
-  the convention's *closing* game and now opens it. Its Act Three still reads
-  that way.
+- **Wednesday opens with a body on the river stairs.** THE PERPETUAL ORDER was a quiet
+  one-room game until v2.0 (2026-12-28). It now has five locations, two action
+  sequences and a siege, so it is no longer the gentle start to the week.
 - **Thursday is the heavy day** — three new games and two of them survival
   horror. BLACK SUMMER at 9am and CONTINUOUS SERVICE at 2pm are both lethal, and
   the evening fog hunt is the only thing between them and a very grim day. Watch

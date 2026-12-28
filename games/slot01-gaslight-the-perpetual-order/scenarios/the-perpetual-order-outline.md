@@ -2,7 +2,7 @@
 
 > *A hundred and one crates. All the same day. None of them quite the same.*
 
-**Status:** outline (pre-v1).
+**Status:** outline of the **old** version (v1.x). Superseded by the v2.0 rewrite in [`perpetual-order.md`](perpetual-order.md) on 2026-12-28.
 
 ---
 
