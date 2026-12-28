@@ -1,7 +1,10 @@
 # PROVENANCE — Pre-Generated Characters (6 sheets, plays at 4)
 
+**Status: v2, matched to scenario v2.0, 2026-12-28.** Numbers, Feats and gear are
+unchanged from the audited v1. Each sheet now has a clue and a crisis roll.
+
 Six people in Aragón in October 1938 for six unrelated reasons, built for a
-scenario whose climax is a document and a hole in a dry riverbed. Three goals:
+scenario with a rope bridge, a lorry chase and a decision in it. Three goals:
 
 1. **Rules-accurate.** Built to **Outgunned Adventure 1.1, Section I
    (book pp. 16–61)** — every sheet is 2 Attribute points and 18 assigned Skill
@@ -11,12 +14,8 @@ scenario whose climax is a document and a hole in a dry riverbed. Three goals:
    landing on a value already at 3. See **Sources and what is unverified** at
    the foot of this file.
 2. **A working party that is not six gunfighters.** Outgunned is a pulp action
-   system and Act Three has no shootout in it. So the roster is built on the
-   *argument*, not the firefight: the climax rolls are **Know, Speech,
-   Leadership, Detect, Awareness, Force and Cool**, the file is readable two
-   ways, and every sheet has a line at the niche. Then — because it is still
-   Outgunned, and because the outline says a straight firefight with the column
-   is allowed and survivable — four of the six can shoot, drive or hit someone.
+   system, so every sheet has a 5- or 6-dice roll for the action scenes, and it need not
+   be Shoot. But the ending is an argument, so every sheet has a line at the niche.
 3. **Wired into the case.** Every sheet holds a different, defensible answer to
    *who does this belong to*, and the Private box is the thing that could move
    them off it. Six answers is the whole scenario: the villains are legally and
@@ -189,6 +188,9 @@ convention sheet to one page. Say so if a player asks.
 **Resources:** Grit **12** (Bad Box 8 · Hot Box 12) · **Luck 1** ·
 **Spotlight 1** · **Cash 1** · **2 Lethal Bullets**
 
+**Your clue:** clue 6, the paper from 1811 (Focus + Know, 6 dice, and Linguist). You get +1 on it.
+**In a crisis, roll:** Speech 6 or Leadership 6 to move people, Heal 6, Drive 5, Awareness 5.
+
 **Gear (Role, p. 20):** diary and pencil · plus the one extra item the Director
 allows (p. 61): **her evacuation file, which lists the two hundred numbered crates
 she has signed out of Spain.** No weapon. She has never carried one and will not.
@@ -256,6 +258,9 @@ Streetwise **6** · Know **5**
 
 **Resources:** Grit **12** · **Luck 1** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
+
+**Your clue:** clue 3, whether the file is genuine (Know 5 dice, and Estimate). You get +1 on it.
+**In a crisis, roll:** Drive 6, Shoot 6, Cool 6.
 
 **Gear (Role, p. 20):** **revolver** *(1$, pistol, allows you to shoot)* · rope ·
 lockpicking set · **2 mags** — one in the gun, one marked on the sheet (p. 61) ·
@@ -327,6 +332,9 @@ Drive **5** · Survival **5**
 
 **Resources:** Grit **12** · **Luck 1** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
+
+**Your clue:** clue 5, what the niche is for (Focus + Fix, 6 dice). You get +1 on it.
+**In a crisis, roll:** Fix 6 (rocks, ropes, engines, dynamite), Dexterity 6, Force 5.
 
 **Gear (Role, p. 20 — "Old Rifle or Dynamite", Tool-bag, "Knife or Lighter"):**
 **Dynamite** *(2$, Boom!, Single Shot — tracks individual munitions, not mags,
@@ -406,6 +414,9 @@ Heal **5** · Drive **5** · Fight **5**
 **Resources:** Grit **12** · **Luck 2** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
 
+**Your clue:** clue 7, your grandmother (Smooth + Speech, 6 dice, and Silver Tongue). You get +1 on it.
+**In a crisis, roll:** Stunt 6, Endure 6, Speech 6.
+
 **Gear (Role, p. 20 — one 1$ item and one 2$ item of choice):** **1$:** a knife
 *(Sharp)*. **2$:** a hunting rifle *(Accurate, Slow Reload, shoot at +1)* that
 belonged to her late father — **2 mags**. She has fired it once, at a dog, and
@@ -472,6 +483,9 @@ Fix **5** · Dexterity **5** · Cool **5**
 
 **Resources:** Grit **12** · **Luck 1** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
+
+**Your clue:** clue 4, the order of march (Focus + Know, 4 dice, or Crime + Dexterity, 5). You get +1 on it.
+**In a crisis, roll:** Drive 6, Shoot 6, Stunt 5, Fix 5.
 
 **Gear (Role, p. 20):** **pistol** *(1$, allows you to shoot)*, **2 mags** ·
 compass · **Old Ride** — a Potez 25 biplane with a faulty magneto and forty minutes'
@@ -553,6 +567,9 @@ Heal **5** · Awareness **5** · Know **5** · Survival **5**
 **Resources:** Grit **12** · **Luck 1** · **Spotlight 1** · **Cash 1** ·
 **1 Lethal Bullet**
 
+**Your clue:** clue 2, the crate (Focus + Know, 5 dice). You get +1 on it.
+**In a crisis, roll:** Force 6 and Big and Strong, Fight 6, Leadership 6, Endure 6.
+
 **Gear (Role, p. 20 — weapon of choice, one 1$ item of choice):**
 **Club/hammer** *(1$, Impact, Melee Weapon)* — a packer's mallet, not a weapon,
 which is why he has it. **1$ item:** a crowbar and a roll of felt. *No firearm,
@@ -609,6 +626,7 @@ two with the widest pools in the game.
 | The file is genuine | **Alícia** (Archeology + Know 6) · **Tasar** (Estimate) · **Dermot** (Know, on the licence specifically) |
 | The 1811 receipt, front | Alícia · Tasar · Dermot |
 | **The reverse — Fournel's note** (the hinge) | **Alícia** (Linguist, on the French) · **Tasar** (Estimate, recognising what a quartermaster's hand is doing) · **Nuria** (Rosalía tells her, per the Act Two pacing note) · and **Eye for Details**, which can simply buy it |
+| The village is to be cleared (`H5`) | **Dermot** (Know) · Tasar (Streetwise) · anyone with light fingers · and three empty lorries |
 | The niche is a fitting, not a shrine | Nuria (family) · Rosalía (NPC, says it straight) · Alícia (Archeology) |
 | The Thursday deadline *(no sheet mentions it: the players find it out)* | the order-of-march handout · Tasar (Streetwise 6 in the camp) · Dermot (Ritter hands it to him) |
 | The 1932 chain of title | Konrad (his own signature) · Alícia (the file) — **two sheets, so the Konrad seam is colour, not load** |
@@ -635,8 +653,8 @@ two with the widest pools in the game.
 
 ### Split recommendations (nudge, don't force)
 
-Act Two splits Track A (the village) and Track B (the column's camp), with the
-truck chase in between.
+Act Two splits into the village, the file and the scaffold on Tuesday and Wednesday.
+**Everybody is in the Run together** on Wednesday night.
 
 - **At six — 2+2+2.**
   - **Nuria + Alícia** → Sant Grau, Track A. Nuria gets them through the door,

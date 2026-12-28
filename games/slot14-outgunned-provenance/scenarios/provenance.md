@@ -1,146 +1,108 @@
-# [Contingency 2027 — Slot 14] — Outgunned: PROVENANCE
+# [Contingency 2027 — Slot 14] — Outgunned Adventure — 1938: PROVENANCE
 
 > *They are not stealing it. They have the paperwork, the export licence and a clear moral case, and they are putting it back.*
 
-**Status: v1.1 — desk pass 1 fixes applied.** All four findings in
-[`../playtest/provenance-desk-1.md`](../playtest/provenance-desk-1.md)
-addressed, 2026-11-03, including the match-ladder item this file flagged as
-unverified — **now checked against the printed rulebook, and it was right.**
-**Still needs desk passes 2 and 3.** Previously: v1 — runnable, unplaytested. Written 2026-11-02 from
-[`provenance-outline.md`](provenance-outline.md).
+**Status: v2.0 — action rewrite, 2026-12-28.** The lorry chase is now the middle of the
+game and not an optional extra. New rope bridge, new rolled dawn, eight skill-based
+clues, less file reading, and a reason why it has to be Thursday. Dice odds checked on
+paper; **not yet run at a table.** The quiet version is kept in
+[`superseded/provenance-v1.md`](superseded/provenance-v1.md).
 
-> **This file supersedes [`provenance-outline.md`](provenance-outline.md).**
-> A GM holding only this file can run the game.
-
-> **System decision, now settled: Outgunned Adventure 1.1, not Outgunned core.**
-> The six sheets in [`../characters/provenance-pregens.md`](../characters/provenance-pregens.md)
-> are built to Adventure 1.1 Section I — Adventure Roles and Tropes, Grit, Runs,
-> the Death Roulette. Every rules citation below is to Adventure 1.1 by page.
-> **Do not bring the core book's Chases, Adrenaline economy or tactical Enemies
-> to the table alongside these sheets.**
+> **This file is self-contained** with
+> [`../characters/provenance-pregens.md`](../characters/provenance-pregens.md). Six
+> strangers: **Alícia** (professor), **Tasar** (smuggler), **Serafín** (dynamite),
+> **Nuria** (villager), **Dermot** (pilot), **Konrad** (packer).
 
 ---
 
 ## GM ESSENTIALS (one glance, any GM)
 
-- **System crash-course (Outgunned Adventure 1.1):**
-  - **Dice pool = Attribute + Skill** in d6. *"A roll's dice pool = Attribute +
-    Skill. Each Skill is listed under its usual Attribute, but any Skill can be
-    used with any Attribute"* (p. 50 of the transcription set; book Section I).
-    **Say that second half out loud at the table** — it is how a party of six
-    non-gunfighters gets to act in a pulp game.
-  - **Successes are matching numbers.** Two of a kind = **Basic**, three =
-    **Critical**, four = **Extreme**, five = **Impossible**, **six or more =
-    Jackpot — and a Jackpot makes that player the Director for a turn.**
-    *(Verified against the printed rulebook at desk pass 1; the tag is off.)*
-  - **Re-roll, then All In — and the cost is the decision.** **Re-roll:** if
-    you scored at least a Basic, re-roll every die not in a set. Better — an
-    extra set, or a set upgraded — and you keep it; **otherwise you lose one
-    success.** A **Free Re-roll** from a Feat works with no success at all and
-    **costs nothing**. **All In:** after a Re-roll that improved things, throw
-    the loose dice once more — better, **or lose *every* success you had.**
-    Without those two prices there is no reason not to All In every turn, and
-    the gamble is the main decision an Outgunned player makes.
-  - **Luck** = +1 to a roll you deem important (p. 72). **Spotlight** = once
-    per character, it simply works.
-  - **Grit is 12 boxes.** A failed **Dangerous Roll** fills boxes by
-    difficulty: **Basic 1 · Critical 3 · Extreme 9 · Impossible all**.
-    **Damage Control:** each Basic Success you *did* score avoids 1 box, each
-    Critical avoids 3 — never on an Impossible roll. The **12th box is the Hot
-    Box: filling it immediately gives 2 Luck.**
-  - **Nobody dies by accident.** See **THE DEATH ROULETTE SCRIPT** below.
+- **The game in three lines.** Germans have brought a holy box home to a Spanish valley,
+  legally. It is the key to something that has stood open since 1811. They are right that
+  it belongs there. They also mean to keep the valley and get rid of the village.
+- **System crash-course (Outgunned Adventure 1.1):** Roll **Attribute + Skill** in d6. Any
+  Skill goes with any Attribute. **You want matching numbers, not high ones.** A pair is a
+  **Basic** success, three of a kind a **Critical**, four an **Extreme**. Three smaller
+  ones make one greater.
+- **Re-roll:** if you have a pair or better, you may roll the loose dice again. Better,
+  and you keep it. Not better, and you lose one success. **All In:** if the Re-roll
+  helped, do it once more. If that fails you lose everything.
+- **Luck** adds a die. **Spotlight**, once each, is an automatic Extreme.
+- **Clue rolls need a Basic. Action rolls need a Critical.**
+- **Grit is 12 boxes.** Fail an action roll and fill **3**, less 1 for every Basic you did
+  score. Box 8 gives you a Condition. Box 12 gives you 2 Luck.
 - **Mechanics inline:** `[OG: Attribute+Skill — what it does]`
-- **The clock counts play time** — pause it for the break.
-- **Hard rule: at 2:40, go to Act Three** whatever is unfinished.
-- **The villains are right.** They have better paperwork and a fairer claim
-  than anyone at the table, and they must be stopped anyway. Do not give the
-  GM's voice to the counter-argument; let the players find it.
-- **Safety:** Nazism and the real violence of it; the Spanish Civil War,
-  including reprisal killings and refugee columns; religious desecration; pulp
-  gunplay. **Set in a real atrocity and does not pretend otherwise.** Name the
-  safety tool at seating — 30 seconds, no ceremony.
+- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:20 the sky
+  goes grey and you go to Act Three.**
+- **Safety:** Nazism and its real violence; the Spanish Civil War, refugees, a village
+  marked for removal; religious desecration; pulp gunplay. Say the tool in use during
+  seating.
 
-### THE DEATH ROULETTE SCRIPT — read this, do not improvise it
+### The everybody-rolls stage
 
-*Ninety seconds, during seating, once. The outline flags this as a required
-script and it is.*
+Every player says what they do, picks an Attribute and a Skill, and rolls once for a
+Critical. **More than half succeed (4 of 6, 3 of 5, 3 of 4): the stage is won. Fewer: the
+party still gets through and pays the price printed there.** Everyone who fails fills
+Grit. An Extreme counts as two people.
 
-> *"You will not die in this game unless you choose to. Here is how that works.
-> You have twelve Grit boxes. When you fail something dangerous you fill boxes
-> in — one, three, or nine, depending on how hard the thing was. When all twelve
-> are full, you are not dead. You are out of road. The* next *dangerous thing
-> you fail, you spin the Death Roulette: roll one d6 against the number of
-> Lethal Bullets on your sheet. You start on one; Dr Comes, who is older, starts on two. Roll higher than it and
-> you survive — and you tell us how you cheated death, and you add a bullet.
-> Roll equal or lower and you are Left for Dead — unless another player spends
-> their Spotlight to pull you out, and then they tell us how, and **you still
-> add a bullet**, because next time is worse. If nobody does, you are Left for
-> Dead: presumed gone, body never found — **and if the moment deserves it, you
-> may tell us it was a death rather than a disappearance. That is yours to
-> choose, not mine.** Bullets never come off. So: you have to fail twelve
-> boxes' worth, then fail again, then lose a die roll, and then nobody at this
-> table spends a Spotlight on you. If all of that happens, it will have taken
-> about three hours and you will have earned it."*
+### The Death Roulette — read this aloud once
 
-All of the above is verified in the transcription (Dangers notes, pp. 88–89,
-102–103): 12 boxes, the 1/3/9/all ladder, Damage Control, *"With all Grit lost,
-your next failed Dangerous Roll forces a spin on the Death Roulette"*, the
-`> Lethal Bullets → survive, add 1` / `≤ → Left for Dead unless a friend spends
-a Spotlight` rule, 1 starting bullet, and bullets never being removed. **Two
-clauses were missing until desk pass 1 and are now in the script**, both
-verified: a Spotlight rescue still adds a Lethal Bullet, and a player Left for
-Dead *"may choose true death if climactic/moving"* — which in a script that
-opens *"you will not die unless you choose to"* is the clause that makes the
-promise true.
+> *"You won't die in this game unless you let it happen. When you fail something dangerous
+> you fill in Grit boxes. If all twelve are full and you fail again, roll one die against
+> the bullets on your sheet. Higher, and you live: tell us how, and add a bullet. Equal or
+> lower, and you're left for dead, unless a friend spends their Spotlight to save you."*
+
+*(A Spotlight rescue still adds a bullet. Dr Comes, who is older, starts on two.)*
+
+### Handling the material — binding at the table
+
+1. **No wonder weapons.** The Germans are competent, well funded, and wrong.
+2. **The dead and the living have names.** Sant Grau's list is `H4`.
+3. **No uniforms as spectacle.** Field kit and clipboards.
+4. **The refugees are not scenery.** They are in two scenes.
+5. **Nobody is secretly a good German.** Ritter is sincere. That is worse.
+
+### THE OPEN LOCK — GM quick-reference
+
+**Never seen, never named, never fought.** It has no numbers. It has three signs, each
+stronger than the last. Use one in each action scene:
+
+1. **Engines stop.** All of them, at once.
+2. **The light comes from the wrong side.**
+3. **Everybody turns to look up the valley at the same moment,** whoever they are.
 
 ---
 
 ## Overview
 
-- **Event:** Contingency 2027 — **Sunday 31 January, Slot 14, afternoon**,
-  Searles Leisure Resort, Hunstanton. **The convention's last game.**
-- **System:** **Outgunned Adventure 1.1**
-- **Setting:** **The Barranco de Sant Grau, Aragón, Spain — October 1938**
-- **Tone:** Pulp register, real ground. Trucks, fists, a rope bridge and a
-  dynamite budget, in a valley that has a name and a village that has a list.
-- **Maximum Runtime:** 3 hours 30 minutes play + 10 minute break
-- **Players:** 4–6. **Written for 5.** At four, **drop the pilot (Hale) and
-  start the crew already in the valley.** Nothing essential lives on one PC.
-- **Content warnings:** as in GM Essentials.
-- **Art Style:** Ink sketch / pencil illustration. Direction: **dry limestone,
-  October light, scaffolding.** **Nothing that comes out of the niche is ever
-  depicted.** No uniforms or regalia as spectacle — field kit and clipboards.
+- **Event:** Contingency 2027 — **Sunday 31 January, Slot 14, afternoon**, Searles Leisure
+  Resort, Hunstanton. **The last game of the convention.**
+- **Setting:** **The Barranco de Sant Grau, Aragón, Spain. Monday 10 to Thursday 13
+  October 1938.** A *barranco* is a dry, steep-sided valley.
+- **Tone:** Pulp adventure on real ground.
+- **Players:** 4–6. Drop Dermot first, then Konrad.
+- **Maximum runtime:** 3h30 play plus a 10-minute break. **Planned: 3h10.**
+- **Content warnings:** as above.
+- **Art style:** ink sketch / pencil. Dry limestone, October light, scaffolding.
 
-### Design intent (read this first)
+### Design intent
 
-1. **The villains are legally and morally in the right, and that is the game.**
-   Every instinct an adventure table has — *they're looting it, get it back* —
-   is exactly inverted.
-2. **The 1811 theft was meant as a rescue, and it left the lock open.** The
-   players find Fournel's half of that in a provenance file and Rosalía's half in
-   the village, then have to act on it with twenty minutes and no proof anyone
-   would accept.
-3. **Pulp register, real ground.** The valley has a name, the village has
-   names, and the people walking north are not scenery.
-4. **No wonder weapon.** The reliquary does nothing for whoever holds it. It has
-   one function, it performs it in one place, and that is why they want it in
-   that place.
-5. **The climax is a hole in the ground and a decision about a document.**
+1. **"They are looting it, get it back" is wrong,** and the players find that out from
+   the villain, over coffee.
+2. **The right thing done by the wrong people is still the question.**
+3. **Loud, then quiet.** Three big scenes, and then a list of names.
 
-### Handling the material — a design constraint, not a disclaimer
+### New to this? (read aloud, or hand out)
 
-Inherited from the DEAD AIR trilogy bible and adapted for a register where the
-villains can be punched. **These five are binding at the table:**
-
-1. **No wonder-weapon glamour.** The Ahnenerbe here are competent, well-funded
-   and wrong. Nothing they have works better than it should.
-2. **The Spanish dead are named.** Sant Grau has a list, and the list is `H4`.
-3. **No uniforms or regalia as spectacle.** Field kit and clipboards. The menace
-   is the authority behind it, not the tailoring.
-4. **The war is not a backdrop for a treasure hunt.** The refugee column is in
-   **two scenes** and is not used for atmosphere.
-5. **Nobody is secretly a good German.** Ritter believes he is doing scholarship
-   and restitution. He is sincere. **That is worse.**
+> Spain, 1938. A civil war is two years old. General Franco's army is winning, with
+> German help. The **Republic** is losing. You are all, for your own reasons, on the
+> Republic's side of things, and you are **behind Franco's lines**. If a patrol asks for
+> your papers, you are in trouble. This is an adventure film: lorries, rope bridges,
+> dynamite.
+>
+> **Rules:** Roll a handful of dice and look for **matching numbers**. Two the same is
+> good. Three the same is what you want when somebody is shooting at you. If you have a
+> pair, you can gamble and roll the rest again.
 
 ---
 
@@ -148,679 +110,339 @@ villains can be punched. **These five are binding at the table:**
 
 | Time | Section | GM Checkpoint — is this true yet? |
 |---|---|---|
-| 0:00–0:15 | Introduction | Safety line; **the Death Roulette script**; everyone has said why they are in Aragón; the priest and the photograph |
-| 0:15–1:15 | **Act One — The Column** | **The table knows the Germans are legal and has seen the crate** |
-| — | *break, 10 min* | **Ends on the export licence** |
-| 1:15–2:30 | **Act Two — The File** | **Fournel's reverse is read; Thursday is known to be the deadline** |
-| 2:30–2:40 | *cushion* | Act Two's overrun lives here, and nowhere else |
-| 2:40–3:15 | **Act Three — The Niche** | A decision made out loud by a named player |
-| 3:15–3:30 | Epilogue | Per-PC vignettes; **Sant Grau's list is the last line** |
+| 0:00–0:15 | **Introduction — The Photograph** | Everyone has rolled dice once |
+| 0:15–1:10 | **Act One — The Bridge** *(55)* | On the bridge by 0:35; **coffee with Ritter by 1:00** |
+| — | *break, 10 min* | On the export licence |
+| 1:10–2:20 | **Act Two — The Run** *(70)* | Clues done by 1:45; **the crate is in their lorry** |
+| 2:20–2:55 | **Act Three — The Niche** *(35)* | The choice by 2:45, said aloud |
+| 2:55–3:10 | **Epilogue** *(15)* | One picture each. **The list is the last thing read** |
 
-**Planned content is 3:20 against a 3:30 budget — 15 · 60 · 75 · 35 · 15.**
+**Planned content is 3:10.** Twenty minutes in hand for a full table of six. **If late:**
+Rosalía tells clues 5, 6 and 7 in one speech.
 
-> **This table used to end at 3:35**, five minutes past the Overview's own
-> "Maximum Runtime: 3 hours 30 minutes play", four lines above it — and
-> measured, Act Two wanted 97 and Act Three 37, so the real overrun was eleven
-> minutes. **Act Three keeps its thirty-five**: six positions, four endings and
-> a column arriving is not a thirty-minute act, and it is the act that must not
-> be hurried. The time comes out of **Act Two, exactly as Act Two's own Pacing
-> Note instructs** — *"if you cut only one thing, cut the chase"* — so **the
-> Run is now the printed cut rather than the contingency.** Running it is the
-> expansion: budget Act Two at 90 and accept that you have no cushion at all.
+### Where the dice are (per player, table of six)
 
-**Hard rule: at 2:40 — not 2:45 — go to Act Three**, because Act Three is
-thirty-five minutes and the session ends at 3:30. (The outline's phase table
-said 2:55 and its hard rule said 2:45; the hard rule won, and Act Three's own
-length then moved it to 2:40.) **2:40 everywhere below.**
+| Scene | Rolls |
+|---|---|
+| The mountain road | 1 |
+| Clue scenes, both acts | 2–3 |
+| The Bridge | 3 |
+| The Run | 3 |
+| The Niche | 3 |
+| **Total** | **12–13**, and re-rolls |
 
 ---
 
 ## Plot Summary (GM truth — players never see this page)
 
-**The niche in the rock face above the Barranco de Sant Grau is not a shrine.
-It is a fitting.** The reliquary sits in it the way a key sits in a lock. **While
-it is in place the lock is shut. While it is out, the lock is open.** What the
-lock holds is not a door.
+**The niche in the cliff is not a shrine. It is a lock, and the reliquary is the key.**
+While it is in place the lock is shut. For five hundred years the village kept it there
+and said nothing.
 
-For six hundred years the village understood the arrangement well enough to
-keep the thing in it and leave it alone.
+On **13 October 1811** a French quartermaster, **Hilaire Fournel**, was told what it was
+by a frightened priest. He took it away so that nobody could ever open the lock. **He had
+it backwards.** Taking the key out is what opened it. It has stood open ever since. He
+wrote it down as a requisition, and the true reason on the back.
 
-In **1811** a French quartermaster named **Hilaire Fournel** came through with
-Suchet's army, was told what the niche was by a priest who had no better
-options, and **removed the reliquary deliberately** — writing it up as a
-requisition because there was no form for what he was actually doing. **He meant
-well and he was wrong.** He thought that a lock with no key could never be opened.
-Taking the key away is what opened it, and **it has stood open since 1811.** He sent
-it north through four sets of hands and it surfaced at a Vienna auction house
-in 1874.
+**Dr Albrecht Ritter**, 51, a German scholar, bought the reliquary in Vienna in 1932. His
+research is brilliant and all of it is true. He will put it back **on the anniversary,
+Thursday 13 October, at first light**, with a photographer. He thinks that he is mending
+an old wrong.
 
-**Dr Albrecht Ritter**, 51, Ahnenerbe, bought it for the Reich in 1932 on the
-strength of a genuinely excellent piece of scholarship: he reconstructed the
-1811 route, matched the reliquary to the niche, and proved the object's origin
-beyond reasonable doubt. **He is about to shut the lock without knowing it is
-one.** He believes the niche is a reliquary station and the restoration is an act
-of repair.
+**His employers want more.** His report says that the niche "holds something". So the
+valley is to become a closed German research site. **Forty-one people live above it. The
+order of march has three empty lorries on it, marked "41 persons".** Ritter signed that
+page. He believes that they will be given houses.
 
-**What comes out** is the scenario's one piece of restraint. It is **not
-described until Act Three, not statted, not fought, and does not negotiate.**
-The scenario's threat is **a lock that can never be shut again**, not the thing
-behind it. If nobody decides, the reliquary goes north with the retreating army,
-which is the ending nobody wants.
+**Hauptmann Degen**, 38, has eight men, two motorcycles, and a date in November when he
+goes home.
 
-**The village of Sant Grau** has known since 1811 and has said nothing, because
-saying it brought the French. **Forty-one people remain.** **Rosalía Benach**,
-74, is the one who will talk, and **she wants the same thing Ritter wants — the
-thing back in the niche — for the exact opposite reason.** She is the hardest
-NPC in the scenario to argue with, and **Nuria Benach is her granddaughter**, so
-the hardest argument in the game is inside one family.
+**Rosalía Benach**, 74, knows everything. She wants it put back. She does not much care
+who by. **She has not seen the order.** Nuria is her granddaughter.
 
 ### Timeline
 
 | When | What |
 |---|---|
-| c. 1340 | The reliquary is set in the niche. The village learns the arrangement |
-| **1811** | **Fournel removes it, documented as a requisition.** Writes the real reason on the back |
-| May 1874 | Surfaces at a Vienna auction house, Hollitzer & Sohn, as lot 211 |
-| March 1932 | **Ritter buys it for the Reich** (bill of sale 14 March). Export licence issued, legally, by Austria (21 March). Konrad Weiss packs it (22 March) |
-| Spring 1938 | Franco's army takes this part of Aragón |
-| Sept 1938 | The survey column enters Spain with Condor Legion papers |
-| 1–9 Oct | Nine days of survey work in the barranco. Scaffolding goes up |
-| **Mon 10 Oct** | **Play begins** |
-| **Thu 13 Oct** | **Ritter's scheduled restoration, at first light** |
-
-### Revelations (GM checklist)
-
-1. A German survey column has spent nine days in a dry riverbed sixty
-   kilometres behind Franco's line, doing nothing anyone can see.
-2. They are not digging anything up. **They brought something with them.**
-3. The crate holds a twelfth-century reliquary.
-4. **They have an Austrian export licence, a bill of sale, and a provenance
-   file three centimetres thick. All of it is genuine.**
-5. The file proves the object was taken from this valley in 1811.
-6. **Ritter's scholarship is excellent and his facts are all correct.**
-7. The restoration is scheduled for **Thursday at first light**.
-8. The niche is not a shrine. **It is a fitting.**
-9. **Fournel's 1811 note, on the reverse: "removed for safety, by order, and
-   not to be returned."** He was not stealing it. He was trying to help, and
-   he had it backwards: with the reliquary gone, the lock stands open.
-10. **The village has known since 1811** and said nothing, because saying it
-    brought the French.
-11. **Rosalía wants it back in the niche too** — for the opposite reason — and
-    will not explain herself twice.
-12. **The reliquary does nothing for whoever holds it.** There is no prize.
-
-**Undelivered by 2:35?** Rosalía says 8, 9, 10 and 11 in one speech. **Act
-Three has no new information in it.**
+| c. 1340 | The reliquary is set in the cliff |
+| 13 Oct 1811 | Fournel takes it away |
+| 1874 · 1932 | Sold in Vienna; bought by Ritter; packed by Konrad Weiss |
+| 1 Oct 1938 | The Germans reach the barranco. Scaffolding goes up |
+| **Mon 10 Oct** | **Play begins.** The bridge |
+| **Tue–Wed** | The village and the file. **Wednesday night, the Run** |
+| **Thu 13 Oct** | First light. The niche |
 
 ---
 
-## Player Experience
+## The Countdown
 
-You are in Spain for six different reasons and none of them was this. A priest
-with no parish left shows you a photograph of a German lorry parked in a dry
-riverbed and asks, politely, whether you would mind.
+| Play clock | In the story | What everybody notices |
+|---|---|---|
+| 0:10 | Monday, 14:00 | The first sign: the lorry's engine stops on a hill |
+| 1:20 | Tuesday | Every goat in Sant Grau faces the same way |
+| 1:45 | Wednesday, dusk | Three empty lorries arrive at the camp |
+| 2:20 | Thursday, first light | The sun is coming up in the wrong place |
 
-By the second hour you have the survey column's order of march, a rope bridge
-you should not have crossed, and a file of documents that proves beyond
-argument that the Germans are the rightful owners of the thing in the crate.
+---
 
-By the third hour you have read the 1811 receipt properly — the one signed by a
-French quartermaster who did not list the reliquary as plunder, but as
-*removed for safety, by order, and not to be returned* — and worked out that he
-was not stealing it.
+## Clue table
 
-By Thursday morning you are standing over a niche cut into rock, holding a
-crate nobody can safely own, with a column of lorries coming up the barranco.
+Eight clues, one Basic success each. Anyone may try; **the named Adventurer gets +1.** A
+failure still gives the second column.
+
+| # | What the players learn | Where | Roll (best sheet) | Success adds | Failure costs |
+|---|---|---|---|---|---|
+| **1** | They are not digging. **They brought something** | The photograph; the rim | Focus+Detect (**anyone**) | A way down that is not the road: +1 on stage 1 of the Bridge | You lean out too far. The patrol sees you |
+| **2** | The crate holds **a reliquary**, a gilt box as wide as a man's arm is long | The camp | Focus+Know (**Konrad**) | He built that crate. **It opens from below** without a sound | Ritter recognises you, warmly |
+| **3** | The file is **genuine.** Every page | Ritter's table, `H1` | Crime+Know (**Tasar**) | What it is worth, and that Ritter knows there will be a buyer in Berlin | You accuse him of a forgery. He is kind about it |
+| **4** | Three empty lorries on Thursday. **"41 persons"** | The order of march, `H5` | Focus+Know, Crime+Dexterity (**Dermot**) | You have the page itself. Someone in Act Three must read it | You are caught with it. 2 Grit |
+| **5** | The niche was cut to hold one thing. **It is a lock** | The cliff, on the scaffold | Focus+Fix (**Serafín**) | Where three sticks would shut the road, and where they would bring the cliff down | A plank goes. 2 Grit |
+| **6** | On the back of the 1811 paper: ***removed for safety, by order, and not to be returned*** | `H2`, turned over: `H3` | Focus+Know (**Alícia**) | The date. **It is Thursday's date.** Ritter has read this line for six years as a formality | It takes an hour. A motorcycle is outside |
+| **7** | It has been **open since 1811.** Putting the box back shuts it | Rosalía | Smooth+Speech (**Nuria**) | She will walk up on Thursday: one free success in Act Three | She says it once, to Nuria, in front of everybody, and goes back to her beans |
+| **8** | Degen does not care what is in the crate. **He wants to go home** | A cigarette with Degen | Smooth+Speech or Crime+Streetwise (**anyone**) | He can be dealt with: one free success in Act Three | He likes you. He counts his men again |
+
+**Fallbacks:** Ritter gives clues 2 and 3 to anybody who sits down. If nobody turns the
+paper over, he reads the back aloud himself, and does not hear what he has said. Rosalía
+covers 5, 6 and 7. The empty lorries are there to be seen on Wednesday.
 
 ---
 
 ## Introduction — *The Photograph* *(~15 minutes)*
 
-### Slot Zero
-
-Seating; the safety line; **the note on the material** (one sentence: *this is
-a pulp game set in a real atrocity, and it does not pretend otherwise*);
-**the Death Roulette script** above; sheets dealt.
-
-**Then go round the table once: each player says, in one sentence, why their
-character is in Aragón in October 1938.** Do not let this run long and do not
-skip it — the six answers are the scenario's argument and the table needs to
-have heard them in their own voices before the file turns up.
+**Slot Zero:** seating, safety line, the Death Roulette, taglines, choose in five minutes.
+Read the *New to this?* card. **Round the table: one sentence each on why you are in
+Aragón.**
 
 ### Opening (read aloud or paraphrase)
 
-> Monday the tenth of October 1938. The Ebro front is coming apart forty
-> kilometres south of here and the north road has been full of people walking for
-> nine days. Father Emili Nogués has no parish left and no vehicle, and he has been waiting outside the garage since
-> before it opened with a photograph in his coat.
+> Monday, the tenth of October 1938. Father Emili Nogués has no church left. He sits in
+> the front of a smuggler's lorry with a photograph on his knee: a German lorry in a dry
+> riverbed, a scaffold against a cliff, and a man with a clipboard. *"They have been there
+> nine days,"* he says, *"and they have not taken anything out of the ground."*
 >
-> It shows a German lorry parked in a dry riverbed, a scaffold of new timber
-> against a limestone face, and seven men in field kit, one of whom is holding a
-> clipboard. He says: *"They have been there nine days and they have not taken
-> anything out of the ground. Would you mind going and looking?"*
+> The road drops in hairpins. Below you it is full of people walking north with
+> everything they own. A woman looks up. And your engine stops. Not a cough. It just
+> stops, and so do the brakes.
 
-### Player Briefing
+**Everybody rolls** (a Basic is enough here): steer for the bank (Nerves+Drive), get the
+brake shoes to bite (Focus+Fix), jump down and wedge the wheels (Brawn+Stunt), shout the
+road clear (Smooth+Leadership), lift a child out of the way (Brawn+Endure).
 
-- Today is **Monday 10 October 1938**. Franco's army has held this part of Aragón
-  since the spring, so you are **behind Franco's line**, and you are here quietly.
-- A **German survey column** has been nine days in the **Barranco de Sant Grau**,
-  sixty kilometres behind that line. A barranco is a dry, steep-sided valley. The
-  Germans are Franco's allies, so **their papers are good here and yours are not**.
-- They are not excavating. **They have brought something with them.**
-- Nogués wants somebody with a vehicle to go and look. That is the whole ask.
-- **Nobody has told you the survey team is dangerous**, and for the first hour it
-  is not.
+- **More than half succeed:** you stop a yard from her. She asks whether the road ahead
+  is open. You either know, or you don't.
+- **Fewer:** you stop in the ditch. Everyone who failed fills 1 Grit. She helps you push.
+- **Either way:** the engine starts at the first touch. It is not out of petrol.
+
+*(This is the first refugee scene. Do not come back to it until the end.)*
 
 ---
 
-## ACT ONE — *The Column* *(~60 minutes)*
+## ACT ONE — *The Bridge* *(~55 minutes)*
 
-**Shape:** the north road; the barranco seen from above; the scaffolding, the
-crate and the order of march; then first contact with the column — **papers,
-politeness and a clipboard** — which is the act's whole point. The table
-arrives braced for a fight and is handed an export licence.
+### The rim *(10–15 min)* — clue 1
 
-### The two refugee scenes — constraint 4
+The whole camp laid out below: tents, three lorries, a scaffold nine days old, and in the
+cliff behind it a small square hole. Across the gap, the goat path to Sant Grau, and **a
+rope bridge that Nuria has been told never to use.**
 
-**This is the first of the two.** The north road is full of people walking.
-**Play it once, properly, for about four minutes, and do not return to it for
-atmosphere.** Nobody in the column is a plot hook; there is no child to rescue.
-A woman asks the PCs whether the road ahead is open, and they either know or
-they do not. Then it is behind them. *(The second is in the Epilogue.)*
+### ACTION — *The Rope Bridge* *(20–25 min)*
 
-### Places
+Two motorcyclists come round the rim. They have been told to stop people, and nobody has
+told them how.
 
-| Place | What is there |
-|---|---|
-| **The north road** | The refugee column. **One scene** |
-| **The rim of the barranco** | The whole camp laid out below: tents, three lorries, the scaffold, the niche |
-| **The scaffold** | New timber against a limestone face, nine days up. A tarpaulin over something at the base |
-| **The camp** | Seven men in field kit, a clipboard, a field desk, and the crate |
-| **Sant Grau** | Up the valley. Forty-one people. **Act Two** |
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. The rim** | Loose rock, bullets, nowhere to hide except out over the edge | You reach the bridge together | Someone reaches it hanging underneath: 3 Grit |
+| **2. The bridge** | Forty metres of old rope. Halfway across, **the light comes from the wrong side**, and everyone's shadow points the wrong way. Then a rope goes | You are over, and so is the priest | You are over. The bridge is not, and one Adventurer has the priest by the collar |
+| **3. The drop** | The cliff path gives way. Down you all go: scree, scaffold, canvas | You land behind the tents, unseen. **One free minute alone with the crate** | You land in the cook's tent, on the cook |
 
-### First contact — the act's hinge
+**Six jobs:** climb and swing (Brawn+Stunt) · hold a rope (Brawn+Force) · shoot back
+(Nerves+Shoot) · tie something off (Focus+Fix) · carry the priest (Brawn+Endure) · draw
+them off (Smooth+Style, or anything mad enough).
 
-**Ritter will invite them in.** He has been in a riverbed for nine days and he
-is delighted to meet someone who can read. He offers coffee, he answers every
-question truthfully, and **he shows them the file unprompted** — because he is
-proud of it, and because it is his defence, and because it is genuinely good
-work.
+### Coffee *(20 min)* — clues 2, 3 and 8
 
-> *"You think we are robbing a church. I would think so too. Please — sit down
-> and read it, and tell me where I am wrong. I have been hoping for six years
-> that somebody would."*
+> *"Stop that! Stop that at once! Are you mad? They could be anybody!"* A thin man in
+> spectacles is waving a clipboard at the soldiers. He turns round. *"I am so sorry.
+> Please. You must sit down. You think we are robbing a church. I would think so too. Do
+> read the file, and tell me where I'm wrong. I've hoped for six years that somebody
+> would."*
 
-**Do not let the table win an argument here.** Every fact they challenge, he
-has. Every document they doubt, he produces.
+**Ritter answers everything truthfully.** Bill of sale. Auction record. Export licence.
+The French paper from 1811 that proves it was taken from this cliff. *"On Thursday it goes
+home. It will be a hundred and twenty-seven years to the day."*
 
-`[OG: Focus+Know — the file's chain of title holds up]`
-`[OG: Smooth+Speech — Ritter will talk all afternoon; he is not hiding]`
-`[OG: Crime+Awareness — the tarpaulin at the base of the scaffold]`
+**Degen** stands behind him, looking at his watch and counting the Adventurers' weapons.
+He lets them go, because the doctor asks him to. He will not do it twice.
 
-### Clue Trail — Act One
-
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 1 | Nine days, nothing taken out of the ground | The photograph; the camp | **Automatic** | They brought something | Essential |
-| 2 | The scaffold is against a rock face, not a dig | The rim | **Automatic** on looking down | **It is about the face, not the floor** | Essential |
-| 3 | The crate | The camp | **Automatic**; Ritter will show them | What they came for | Essential |
-| 4 | **Condor Legion papers, in order** | First contact | **Automatic** | No authority here will help them | Essential |
-| 5 | **The 1932 Austrian export licence** | `H1` | **Automatic** — Ritter hands it over | **They are legal** | Essential |
-| 6 | Ritter's facts are all correct | `H1` | `[OG: Focus+Know]`; **automatic** for Alícia (ARCHEOLOGY) or Baltasar (ESTIMATE — *recognising fakes*) | **There is no forgery to find** | Essential |
-| 7 | The order of march and the Thursday schedule | `H5` | `[OG: Crime+Stealth]` at the field desk; Degen will complain about the schedule to anyone who asks | **The deadline** | Essential |
-| 8 | A niche, already cut, already empty | The rock face | `[OG: Focus+Detect]`, or automatic from the scaffold | **The thing goes IN, not out** | Essential |
-
-**Failure case for 6:** if nobody rolls it, **Baltasar's ESTIMATE Feat makes it
-free** and the news is that the file is genuine. If Baltasar is not at the
-table, Ritter says it himself, cheerfully: *"You are looking for the join. There
-isn't one. I checked for two years."*
-
-### Pacing Note — Act One
-
-**Must be true before the break:** the table knows the Germans are legal and
-has seen the crate.
-
-**Cuts:** the rim overlook can be narrated in two sentences. **Do not cut first
-contact and do not cut the refugee scene** — one is the premise and the other
-is the constraint.
-
-**Place the break on the export licence.** Hand `H1` over and call ten minutes.
+**Hand over `H1`. Take the break here.**
 
 ---
 
-## ACT TWO — *The File* *(~75 minutes with the Run cut — 90 if you run it, and then there is no cushion)*
+## ACT TWO — *The Run* *(~70 minutes)*
 
-**Shape: two tracks and a Run.** Track A is Sant Grau and Rosalía. Track B is
-the column's camp and the file itself. **The truck chase sits between them.**
-Split the table, swap at about the halfway mark, and bring them together for
-the chase.
+### Tuesday and Wednesday *(35 min)* — clues 4 to 8
 
-> **Decide before you start whether you are running the Run**, because it is
-> the difference between a 75-minute act and a 90-minute one. **The default is
-> that you are not** — narrate it in four sentences as the lorry getting away,
-> and spend the quarter of an hour on Rosalía and the file, which is what Act
-> Three needs. Run it in full only if the table is ahead at 1:50 and visibly
-> wants a set-piece. See the Pacing Note.
+Three pairs, cutting between them, six or seven minutes a scene.
 
-### Track A — Sant Grau
+- **Sant Grau: Nuria and Alícia.** Forty-one people, a dry fountain, a church with no
+  roof. **Rosalía** is shelling beans.
 
-Forty-one people. A square, a dry fountain, and a church that has not been used
-for anything since July 1936.
+  > *"It is a lock, and that is the key, and it's been standing open since the French came.
+  > Look at this valley. Do you think this is a bad year? I won't say it twice."*
 
-**Rosalía Benach, 74**, is sitting outside. She knows exactly who the Germans
-are and what Thursday is, and **she wants them to succeed.**
+  **She wants the Germans to succeed.** This is the best scene in the act. Give it room.
+- **The file: Tasar and Dermot,** back at Ritter's table with a bottle. Put `H2` in
+  somebody's hand. **When any player turns it over, say "you turn it over" and be quiet.**
+- **The scaffold: Serafín and Konrad,** hired for the day, because the packer never came.
 
-> *"My grandmother was told by the priest who told the Frenchman. It is a lock,
-> and the thing they are bringing is the key, and it has been standing open
-> since 1811. You have seen the valley. Do you think this is what open looks
-> like, or do you think this is a bad year?"*
->
-> *"I will not say it twice. I have said it once in my life, just now, and that
-> was to you."*
+**At dusk three lorries arrive, empty.** `H5` has a line on it: *Thursday, 08:00. Clearance
+of site. 41 persons.* It has Ritter's signature. If he is asked: *"They will be found
+houses. I was assured."* He has never thought about it before. He will not think about it
+now.
 
-**She will not explain herself twice** — and she does not argue. She states it
-and goes back to her beans. **The table has to decide whether a 74-year-old
-woman with no proof is the most reliable witness in the scenario**, which she
-is.
+**What will they do?** Most tables will steal the crate. If they would rather steal the
+three lorries, or the village, the Run is the same.
 
-**Nuria's seam:** Nuria Benach is her granddaughter. Rosalía's husband, Josep, 77, is
-also on the village list; Nuria's father is dead. If Nuria is at the table,
-Rosalía talks to her and not to the party, and the argument happens inside one
-family in front of everybody. **This is the best scene in Act Two. Give it
-room.**
+### ACTION — *The Run* *(30 min)*
 
-### Track B — The camp and the file
+Wednesday, midnight. One lorry, no lamps, eleven kilometres of riverbed with no room to
+turn.
 
-The provenance file is **three centimetres thick and entirely genuine**: bill of
-sale, 1932 export licence, 1874 auction catalogue entry, and underneath all of
-it the **1811 requisition** (`H2`). It is in French. The line that matters is number
-16: *"Reliquary, gilt copper, crystal, with its oak core. One. By order. Not to go
-to the store."*
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. The camp** | Eight men asleep, one awake, a crate that takes four to lift, and an engine that has to start | You are rolling before anyone shouts | You are rolling with a soldier on the running board: 3 Grit to whoever gets rid of him |
+| **2. The riverbed** | Two motorcycles, a lorry with a machine gun on the roof, boulders, the scaffold coming down | They are in the ditch | They are still coming, and the lorry has lost a wheel, a door, or its cargo cover. Pick one |
+| **3. The second bend** | Nobody in the village goes past it. **Every engine stops.** Both lorries, both motorcycles. You are rolling downhill in the dark, in silence, side by side with them. **Every head turns to look up the valley.** Then the wall comes | You come to rest at the foot of the goat path, with the crate | You come to rest against the wall. Everyone who failed fills 3 more, **and Degen has one of you** |
 
-**Ritter will let them read it.** Getting it out of the camp is harder, but
-reading it at his field desk with coffee is free, and that is where the
-scenario turns.
+**Six jobs:** drive (Nerves+Drive) · lift (Brawn+Force) · shoot (Nerves+Shoot) · bring
+rocks down (Focus+Fix) · jump between lorries (Brawn+Stunt) · hold everyone's nerve
+(Smooth+Leadership).
 
-### THE REVERSE — three routes and a fallback
+**If someone is taken,** Ritter gives them a blanket. They are at the niche at dawn with
+him, and can act there.
 
-*The outline leans "earn it". **Settled: earn it, with three routes and a
-written fallback**, because it is the hinge of the whole scenario and the
-scenario must not be able to stall on it.*
-
-**What it is:** the 1811 requisition, front, is a quartermaster's inventory
-line. **On the reverse, in Fournel's own hand:**
-
-> *removed for safety, by order, and not to be returned*
-
-**Route 1 — the right approach, automatic.** Anyone who physically turns the
-document over. **Say "you turn it over" the instant a player touches it**; do
-not make them ask. Alícia's ARCHEOLOGY and any Focus+Know approach to the
-*document as an object* rather than its contents gets there free.
-
-**Route 2 — written fallback.** `[OG: Focus+Know, Basic]` to read Napoleonic
-quartermaster's French, or `[OG: Smooth+Speech, Basic]` to get Ritter to
-translate it — **and he will, and he will not understand what he has just
-said.** He reads it as a formality. *"By order. Yes — he had a requisition
-number, you see, it is all above board."* **That is the scene.** He translates
-his own refutation aloud and files it.
-
-**Route 3 — the Countdown.** If it has not landed by **2:25**, Rosalía delivers
-it: she has never seen the document and does not need to. *"He wrote that he
-was taking it away for safety. I know because it is the only reason anyone
-would."*
-
-**Failure case:** if the table reaches 2:40 without the reverse, **run Act Three
-anyway.** Rosalía is in Act Three and will say it over the crate. The decision
-is still available; it is only less earned.
-
-### THE SET-PIECE: THE LORRY, UP THE BARRANCO — GM quick-reference
-
-*Somebody takes a vehicle, or the crate, or both, and the column comes after
-them down a dry riverbed with no room to turn.*
-
-**Rules note — read before running it.** Outgunned **Adventure 1.1 does not
-print chase rules.** It prints **Runs** (pp. 164–169) and says in its own first
-line: *"A Run is not a chase. It is a desperate race for survival against a
-deadly trap or an overwhelming mob of Enemies."* The sidebar adds that **Chase
-Special Actions from other Outgunned books are compatible** (1-Adrenaline
-actions on Turn 1, 2-Adrenaline on Turn 2, and so on).
-
-**So this is built as a Run, deliberately, and that is a house adaptation
-rather than a printed chase.** It is the right chassis: a riverbed with three
-lorries in it and no room to turn is an overwhelming mob in a corridor. **If you
-own Outgunned core and prefer its Chase, it drops in** — the sheets support
-either.
-
-**THE RUN — 3 Turns, Critical Reaction.**
-
-| | |
-|---|---|
-| **Duration** | **3 Turns.** Mark three boxes; fill one per Reaction Turn. **Do not tell the players it is three** (p. 166: the Director need not reveal it) |
-| **Every roll is a Dangerous Roll** | Failure fills Grit by difficulty — **Critical = 3 boxes** — with **Damage Control** as normal |
-| **Reaction difficulty** | **Critical** on Turns 1 and 2, **2 Critical** on Turn 3 |
-| **Free Reactions** | **Yes — let players pick the Attribute+Skill that fits** (p. 166 step 3). This is how Alícia and Serafín stay in a car chase |
-| **Winning** | Survive three Turns, **or end it early** by stopping the source — blocking the riverbed, dropping the scaffold, reaching Sant Grau |
-| **Losing** | Only if **all** participating Adventurers lose all Grit. They survive: taken, and the crate goes back in the lorry |
-
-**From Turn 2 onward:**
-- **Fall Behind** — anyone who fails to score even a Basic takes a **Hindrance**
-  on their next roll, and looks Broken if nobody helps. **An ally who slows to
-  help: both take the Hindrance, neither is Broken.**
-- **Find an Opening** — anyone who loses **no Grit at all** gets one **Action
-  Roll** of their choice afterwards: end the Run early, Help a friend, or make
-  the next Turn easier.
-
-**Special Actions — use at most 3, one per Turn (p. 168). Recommended here:**
-
-| Turn | Action | In this riverbed |
-|---|---|---|
-| 1 | **By Surprise** | Degen's lorry is already across the mouth. No Feats or Luck on the next Reaction |
-| 2 | **Detour** | The riverbed is blocked. **Duration +1** — you are now in a 4-Turn Run and they do not know it |
-| 3 | **Dead End** | One Action Turn to hide or stop the danger, **or lose the Run** |
-
-**Reaction prompts, if you want them in hand:**
-1. the bed narrows between two boulders — `[OG: Nerves+Drive]`
-2. a wheel goes into soft gravel — `[OG: Brawn+Force]`
-3. the tarpaulin comes loose and the crate shifts — `[OG: Brawn+Stunt]`
-4. a lorry comes abreast on the inside — `[OG: Nerves+Cool]`
-5. the rope bridge, and the question of weight — `[OG: Focus+Fix]`
-6. somebody is shooting, badly, from a moving vehicle — `[OG: Crime+Awareness]`
-
-**If it becomes a straight firefight with the column:** it can, it is Outgunned,
-and it is survivable. **Treat the column as a single Enemy** (Adventure p. 105:
-*"Adventurers always face a single Enemy per combat"*) — **Grit 8, Attack 2
-Basic, Defense Critical.** Degen's men are trained but they are a survey escort
-and they do not want to die in a riverbed in October. **Ritter is killable** —
-see below.
-
-### Is Ritter killable?
-
-**Yes. Settled.** He is a 51-year-old scholar in a dry riverbed and the party
-has four people who can shoot, drive or hit someone.
-
-**And the restoration still happens on Thursday, at first light, under Degen** —
-who does not care what is in the crate, has a schedule, and wants to be out of
-Spain by November. **That is the point.** Killing Ritter removes the only person
-in the valley who could be argued with and changes nothing about the deadline.
-
-**Say this out loud through Degen** at the first opportunity after it happens,
-so the table understands what they have done:
-
-> *"The doctor had a schedule. I have the schedule. Thursday, first light. I do
-> not know what it is for and I do not need to."*
-
-### Clue Trail — Act Two
-
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 9 | The file is three centimetres thick and genuine | `H1` | **Automatic** at the field desk | **No forgery exists** | Essential |
-| 10 | The 1874 auction entry and the 1932 sale | `H1` | **Automatic** | The chain of title holds | Essential |
-| 11 | The 1811 requisition, front | `H2` | **Automatic** | A quartermaster's inventory line | Essential |
-| 12 | **Fournel's note, on the reverse** | `H3` | **Three routes above, plus the Countdown at 2:25** | **The theft was meant as a rescue** | Essential |
-| 13 | The niche is a fitting, not a shrine | Rosalía; the niche itself | **Automatic** from Rosalía; `[OG: Focus+Detect]` at the rock face | **What Thursday is** | Essential |
-| 14 | **The village has known since 1811** | Rosalía | **Automatic** | Why nobody said anything | Essential |
-| 15 | **Rosalía wants it put back** | Rosalía | **Automatic** | **The argument is not Germans vs party** | Essential |
-| 16 | Sant Grau's list — forty-one names | `H4` | **Automatic** in the village | Constraint 2. **Read in the Epilogue** | Essential |
-| 17 | The reliquary does nothing for its holder | Alícia or Baltasar; Ritter | `[OG: Focus+Know]`; Ritter says so plainly | **There is no prize** | Essential |
-| 18 | Thursday's order of march, confirmed | `H5` | **Automatic** if `H5` was taken in Act One; Degen will complain | The clock | Essential |
-
-### Pacing Note — Act Two
-
-**Must be true before Act Three:** Fournel's reverse is read **or** Rosalía has
-said it; Thursday is known.
-
-**The Run is the default cut, not the contingency.** Narrate it in four
-sentences — the lorry gets away up the barranco, somebody is nearly lost, the
-column loses an hour — and give the time to Track A. **If you are running it**,
-3 Turns flat with no Special Actions is the short version and the full
-set-piece is the long one. **Never cut Rosalía.** The scenario's own line, and
-it is right: *if you cut only one thing, cut the chase — Act Three does not
-need it and does need her.*
-
-**Act Two is planned to end at 2:30, and at 2:40 you go to Act Three** whatever
-is unfinished.
+**If Ritter is killed:** Thursday goes ahead. Degen: *"The doctor had a schedule. I have
+the schedule."* Now there is nobody left who can be argued with.
 
 ---
 
 ## ACT THREE — *The Niche* *(~35 minutes)*
 
-**First light, Thursday. No new information.**
+### Opening (read aloud)
 
-The party, a crate, a hole in a rock face, and a column of lorries coming up
-the barranco. *(This assumes the party has the crate, so the times on `H5` have
-slipped and the Germans are coming to get it back. If the Germans still have it, the
-crate is in the second lorry.)*
+> First light, and it is coming up in the west. The niche is cut into the cliff at the
+> height of a man's chest: square, shallow, made to hold one thing. It has been empty for
+> a hundred and twenty-seven years. The crate is on the ground below it. Sant Grau
+> carried it here in the night, over the goat path, all forty-one of them, taking turns.
+> Nobody asked you. Rosalía is sitting on the lid. And down the valley there are engines,
+> in low gear.
 
-> The scaffold is still up and the light is coming over the eastern rim in a
-> flat grey sheet. The niche is cut into the limestone at the height of a man's
-> chest, square, shallow, and tooled — somebody made it to hold one thing — and
-> it has been empty for a hundred and twenty-seven years. Down the valley you
-> can hear three engines in low gear.
 
-### The decision
+**If the players hid the crate, or will not come:** their engine will not start, and the
+forty-one are at the niche anyway, with three lorries coming for them.
 
-**Everyone gets to act.** The pregens are built so that the climax rolls are
-**Know, Speech, Leadership, Detect, Awareness, Force and Cool** — not Fight and
-Shoot. Six sheets, six defensible answers to *who does this belong to*, and the
-decision has to be made out loud by a named player.
+### ACTION — *First Light* *(15–18 min)*
 
-**Rosalía is there.** She walked up in the dark. She is not going to stop
-anybody and she is not going to help.
+| Stage | What is happening | Win it | Price if lost |
+|---|---|---|---|
+| **1. The scaffold** | Half of it is down. The box weighs as much as a man. The cliff is shaking, quite gently | You are up, and the box is with you | You are up. The scaffold is not. Nobody is coming down the easy way |
+| **2. The column** | Degen, five men, three empty lorries, and forty-one people standing in the road. He has a list of their names in his hand | He stops. He is ready to talk | A shot. The crowd runs. Everyone who failed fills 3, **and so does somebody's grandfather** |
+| **3. The lock** | **All three signs at once.** The engines die. The light goes. Everybody turns to look up at the cliff, and this time they start to walk | You hold them back, and you have **a full minute** to choose | You hold them back, and you have **until somebody speaks** |
 
-### What comes out — **settled: by effect only, never statted, never fought**
+**Six jobs:** haul the box (Brawn+Force) · mend and rig (Focus+Fix) · face Degen
+(Smooth+Speech) · read `H5` aloud so that his own men hear it (Focus+Know) · get people off
+the road (Smooth+Leadership) · keep looking at your own feet (Nerves+Cool).
 
-*Open question 1, resolved. The reliquary is never fought and the scenario ends
-before the thing is resolved.*
+### The choice *(10 min)*
 
-**The lock already stands open, and has since 1811. Putting the reliquary back
-shuts it.** So the effects below belong to one ending only: **use them if the
-reliquary is destroyed**, because then the lock can never be shut. In the other
-three endings nothing is seen. Describe **three effects and nothing else:**
+**Ritter stands at the foot of the ladder, with his hat off.** *"Please. It's the right
+day."* He is correct. So is Rosalía. **One named player says what happens to the box.**
 
-1. **The engines stop.** All three, at once, and so does everything that was
-   making noise.
-2. **The light goes wrong before anything moves** — the flat grey sheet over the
-   eastern rim is still there and is no longer coming from the east.
-3. **Everybody in the barranco turns to look up the valley at the same moment**,
-   including the Germans, including Rosalía, including anyone who had decided
-   not to.
-
-**Then cut.** Do not describe a shape. Do not roll for it. **It does not
-negotiate and it is not an Enemy** — there is no entry for it in any sheet, and
-that is deliberate (see the audit in the pregens file: no PC carries a
-supernatural edge and no sheet is built to fight it).
-
-**If a player asks what it is, the honest answer is the GM's:** *"Nobody at this
-table finds that out. The scenario is about whether the lock gets shut."*
-
-### The four endings — all written, all played straight
-
-| Ending | What it takes | What it reads like |
+| Ending | What it takes | What it costs |
 |---|---|---|
-| **1. Buried elsewhere** | Take the crate out of the valley and put it somewhere else | **It is now your problem, permanently.** The niche stays open and empty, and somebody will come looking — Ritter's file is in a Berlin archive with a map in it |
-| **2. Destroyed** | Try it. **It can be destroyed** | The scenario does not say what that costs until somebody tries, **and then it says so plainly: it takes everything in the valley that could have been used to close the niche instead.** The lock stays open and can never be shut. Use the three effects above |
-| **3. Restored** | Let Ritter — or Degen — put it back, with the correct ceremony | **Played straight and it is a real ending.** The lock shuts, quietly, and it is shut for the first time since 1811. **The epilogue is the village, not a monster** |
-| **4. Taken north** | Somebody decides the thing is worth more than the valley | **Also written straight.** It goes north with the retreating army and so does the file. No judgement in the narration |
+| **Put it back yourselves** | Two stages won, or a free success from clue 7 | The lock shuts, quietly, for the first time since 1811. **But Berlin has Ritter's map.** The road must be blown and Sant Grau abandoned tonight. Forty-one people join the walk north |
+| **Let Ritter do it** | Step aside | The lock shuts, correctly, with a photograph. The valley is his. **Who gets into the three lorries?** A deal with Degen can empty them again. Without one, they are full by eight |
+| **Destroy it** | Serafín's dynamite, or a long drop | **Nobody can ever shut the lock now.** The engines stay dead. The light stays wrong. Everybody turns to look. **Cut there. Never say at what** |
+| **Take it away** | A lorry, or the Potez | The Germans follow the box, and the village is left alone. The lock stands open. It is your problem for ever: sold for rifles, buried, or catalogued |
 
-**Ending 3 is the one the table will resist hardest and it is the one Rosalía
-asks for.** Do not steer. Let them be wrong on their own terms.
+**Compromises players will invent:** put it back, and burn the file (Alícia must do it;
+Berlin still has a copy of the map, but not the proof) · put it back and tell Degen to
+report a rockfall (he will, for a price, and go home) · swap the box for the village (it
+works, and then the box goes north).
 
-### If the column arrives mid-argument
-
-It will — that is what the engines are for. **Degen does not want a firefight at
-first light on a schedule.** He wants twenty minutes and the crate. **Give the
-table a real chance to talk to him**, and remember that he genuinely does not
-know or care what the niche is.
-
-### Pacing Note — Act Three
-
-**Must be true before the Epilogue:** the decision made out loud, by a named
-player, with the others' positions stated.
-
-**If behind:** skip the lorries' approach. Open on the niche, Rosalía already
-there, and the engines already audible.
+**If a player asks what is in there:** *"Nobody at this table finds that out."*
 
 ---
 
 ## Epilogue — *The List* *(~15 minutes)*
 
-**Per-PC vignettes keyed to the ending.** Go round once; each player says where
-their character is in November.
+One picture each, in November.
 
-### Outcomes
+- **Alícia:** a catalogue with one entry missing.
+- **Tasar:** what was in the lorry on the way back. The box, or fourteen people.
+- **Serafín:** the stick that he did not use, or did.
+- **Nuria:** the second bend.
+- **Dermot:** a paper that was in perfect order.
+- **Konrad:** his own signature.
 
-| Outcome | What it reads like |
+### Closing
+
+> The north road is still full of people walking. They are not the same people. These have
+> come further.
+
+Then: *"Forty-one people lived in Sant Grau in October 1938. Here is the list."* **Read
+`H4`, all of it, flatly. That is the last thing that happens in the game, and at
+Contingency 2027.**
+
+---
+
+## Player-count scaling
+
+| Players | Change |
 |---|---|
-| **Buried elsewhere** | Only you know where it is. By 1942 two of you are dead, and one of those two told somebody |
-| **Destroyed** | The barranco is quiet and the niche is open and will stay open, and the thing that was supposed to close it is gone. Nobody will know for a generation whether that mattered |
-| **Restored** | The scaffold comes down the same morning. The column is out of Spain by November, as Degen wanted. **Sant Grau is still there in 1975** |
-| **Taken north** | It crosses the Pyrenees in a staff car in February 1939, with the file, and is catalogued in Berlin in April. **Everything after that is somebody else's scenario** |
-
-### The second refugee scene — and the last line
-
-**Constraint 4's other half.** On the way out, the north road is still full of
-people walking, and it is **not** the same people — these have come further.
-**Four lines, no dialogue, no hook.**
-
-Then read the list. **`H4` — Sant Grau's forty-one names.**
-
-> Forty-one people lived in Sant Grau in October 1938. Here is the list.
-
-**Read it. All of it. That is the last thing that happens in the game, and it is
-the last thing that happens at Contingency 2027.**
+| **6** | As written |
+| **5** | No Dermot. Alícia gets +1 on clue 4 |
+| **4** | No Konrad either. The priest helps to lift the crate. One motorcycle, not two |
 
 ---
 
-## NPC Roster Summary (GM quick sheet)
+## NPC Roster
 
-| Who | Essence | Wants | Where |
-|---|---|---|---|
-| **Dr Albrecht Ritter**, 51 | *Ahnenerbe scholar; wants to repair a wrong more than a century old, is correct about every fact, and is sincere.* Delighted to meet someone who can read. | The restoration, Thursday, correctly | First contact onward. **Killable; the schedule survives him** |
-| **Rosalía Benach**, 74 | *Wants the reliquary back in the niche, for the opposite reason to Ritter's, and will not explain herself twice.* | The lock shut | Sant Grau; **and the niche at first light** |
-| **Hauptmann Degen**, 38 | *Wants to be out of Spain by November and does not care what is in the crate.* | Twenty minutes and the crate | The camp; the Run; Act Three |
-| **Fr Emili Nogués**, 60 | *No parish left; wants someone with a vehicle to look at a photograph.* | Somebody to go and look | The Introduction |
-| **Hilaire Fournel** (d. 1823) | *A quartermaster who had no form for what he was doing, so he used the wrong one and wrote the truth on the back.* | — | `H2` / `H3` |
-| **Nuria Benach**, 19 | *(PC)* Rosalía's granddaughter | — | **The hardest argument in the game is inside this family** |
-| **The niche** | *A fitting, not a shrine. Empty since 1811.* | — | **Never depicted** |
-
----
-
-## Artwork Assets
-
-House style: ink sketch / pencil illustration. Direction: **dry limestone,
-October light, scaffolding.** **No uniforms or regalia as spectacle. Nothing
-that comes out of the niche is ever depicted.**
-
-| ID | Subject | Use |
+| Who | Essence and want | Where |
 |---|---|---|
-| `S14-ART-01` | A dry stone riverbed from above: three lorries, tents, a timber scaffold against a limestone face | Title plate, trailer |
-| `S14-ART-02` | The scaffold close up — new timber against old rock, a tarpaulin at its base | Act One |
-| `S14-ART-03` | A square shallow tooled niche cut into a limestone face, empty | **The fitting** |
-| `S14-ART-04` | A small Aragonese village square: dry fountain, shut church, an old woman sitting outside with a bowl | Sant Grau |
-| `S14-ART-05` | Lorries in a narrow dry riverbed, dust, no room to turn | **The Run** |
-| `S14-ART-06` | A thick file of documents open on a camp field desk, a coffee pot, a clipboard | `H1` |
+| **Dr Albrecht Ritter**, 51 | *Correct about every fact.* Delighted to meet somebody who can read. Will not look at page three | The camp; the niche |
+| **Hauptmann Degen**, 38 | *Wants to go home.* Will do whatever is on the page, or whatever is less trouble | Everywhere, looking at his watch |
+| **Rosalía Benach**, 74 | *Says a thing once* | Sant Grau; the niche |
+| **Father Emili Nogués**, 60 | *No church left. Would you mind going and looking?* | With the party |
+| **Degen's men** | Eight conscripts. **Two failed stages of trouble at most.** They have no separate dice | The camp |
+| **Hilaire Fournel** (d. 1823) | *Meant well* | `H3` |
 
 ---
 
-## Handouts
+## Handouts and art
 
-| ID | What | Print |
-|---|---|---|
-| `H1` | **The provenance file** — bill of sale (with K. Weiss's packing note at the foot), 1932 export licence, 1874 auction catalogue entry | A4 ×3. **Immaculate, and entirely genuine.** Make it look expensive |
-| `H2` | **The 1811 requisition, front** — a quartermaster's inventory line | A5 |
-| `H3` | **The same document, reverse — Fournel's note** | A5, printed on the back of `H2`. **The scenario turns here** |
-| `H4` | **Sant Grau's list — forty-one names** | A4. **Read aloud, in full, as the last thing in the game** |
-| `H5` | The survey column's order of march and the Thursday schedule | A4, carbon-copy look |
-| `H6` | A map of the barranco, scaffolding marked | A4 |
+| ID | What |
+|---|---|
+| `H1` | The provenance file: bill of sale, 1932 export licence, 1874 auction entry. Konrad's name is at the foot |
+| `H2` / `H3` | The 1811 requisition, front and back. **One sheet of paper** |
+| `H4` | Sant Grau's list. Forty-one names |
+| `H5` | The order of march. **Needs one new line:** *Thursday 13 October, 08:00. Clearance of site. 3 lorries, 41 persons. Signed, Ritter* |
+| `H6` | A map of the barranco. Optional |
 
-**`H2` and `H3` must be the same sheet of paper.** Print one side, turn it over,
-print the other. **The whole scenario is a player physically turning a document
-over**, and that does not work if the reverse is a separate handout.
-
----
-
-## The Tangent
-
-*For a table that finishes early.*
-
-**The four sets of hands.** Ritter's file reconstructs the 1811 route in detail:
-Fournel sent the reliquary north through four intermediaries before it reached
-Vienna in 1874.
-
-**The third of them was a Spanish priest**, and the file notes without comment
-that he held it for eleven years and that his parish — not Sant Grau, two
-valleys west — has no record of him after 1829.
-
-He was doing what Fournel did, for the same reason, and he kept it as long as he
-could. **Nobody in this scenario is the first person to have had this problem,
-and nobody has solved it yet.**
-
----
-
-## Open questions — **resolved for v1**
-
-1. **What comes out of the niche, and how much is shown?** → **Three effects
-   and nothing else** (engines stop, the light comes from the wrong place,
-   everybody turns at once), then cut. **Never statted, never fought, never
-   depicted.** The GM's honest answer to *what is it* is written into Act Three.
-2. **Is Ritter killable in Act Two?** → **Yes**, and **the restoration happens
-   on Thursday under Degen regardless**, which is the point. Degen's line is
-   scripted.
-3. **Does the table get the 1811 reverse, or earn it?** → **Earn it**, with
-   three routes (turning it over, reading the French or getting **Ritter** to
-   translate his own refutation aloud, and the Countdown at **2:25** through
-   Rosalía) and a written failure case that keeps Act Three reachable.
-4. **How much Civil War does a four-hour pulp game carry?** → **Two scenes,
-   bounded and written**: the north road in Act One (about four minutes) and
-   the second column in the Epilogue (four lines). **The list is read in full.**
-   Flagged to watch at the first playtest, as the outline asks.
-5. **The Death Roulette needs explaining in under ninety seconds.** →
-   **Scripted verbatim in GM Essentials**, with every rule in it checked
-   against the Adventure 1.1 dangers text.
-6. **Outgunned core or Outgunned Adventure?** *(raised by the pregens)* →
-   **Adventure 1.1.** All six sheets are built to it; the Run replaces the core
-   book's Chase; the citations are to Adventure.
-
-### New open questions, raised by writing v1
-
-1. **The match ladder is the one unverified rule in this document.** The four
-   difficulty names and the whole Grit/Death Roulette apparatus are cited; the
-   *two-of-a-kind = Basic* mapping is from memory. **Check one page before the
-   first playtest** and delete the `[unverified]` note.
-2. **The Run is a house adaptation and says so.** Adventure 1.1 states that a
-   Run is not a chase. The chassis fits a riverbed with no room to turn, but a
-   playtest should confirm it feels like a chase and not like a trap sequence.
-   If it does not, Outgunned core's Chase drops in.
-3. **Ending 3 is the correct ending and the table will hate it.** The scenario
-   deliberately does not steer. If playtests show tables reliably refuse it out
-   of reflex rather than argument, the fix is to give Rosalía one more scene in
-   Act Two, not to make Ritter more sympathetic.
-4. **Six positions is a lot of argument for a last-slot table.** The pregens
-   are built as a six-way disagreement. At six players on a Sunday afternoon at
-   the end of a convention, that may be one or two positions too many — watch
-   whether the table reaches a decision by **3:15** — the timing table now
-   ends the session at 3:30 rather than 3:35, and Act Three runs 2:40–3:15.
+**Art to show:** `S14-ART-01` the riverbed from above (the rim) · `S14-ART-02` the scaffold
+· `S14-ART-06` the file and the coffee (Act One) · `S14-ART-04` Sant Grau · `S14-ART-05`
+lorries in the riverbed (Act Two) · `S14-ART-03` the niche (Act Three). **Still to draw:**
+the rope bridge.
 
 ---
 
 ## GM Notes (private)
 
-- **Ritter is the hardest thing in this scenario to play and the whole game
-  depends on it.** He is not smug, not a fanatic, and not secretly cruel. He is
-  a careful man who did six years of excellent work and reached a conclusion
-  that is correct in every particular and catastrophic. **Let him be likeable.**
-  That is constraint 5 doing its job.
-- **Never argue the table's case for them.** Do not have an NPC point out that
-  the 1811 note changes everything. Rosalía states a belief; Ritter states
-  facts; the connection is the players' to make.
-- **There is no prize.** The reliquary does nothing for whoever holds it. If the
-  table starts treating it as loot, say so plainly through Alícia's or
-  Baltasar's expertise.
-- **Degen is the pressure and Ritter is the argument.** Keep them apart in Act
-  Two if you can — the scenario gets worse when the man with the schedule and
-  the man with the case are in the same scene.
-- **The list is not a gut-punch to be timed.** Read it flatly. Forty-one names,
-  no music, no pause for effect, and then the session is over.
+- **Let Ritter be likeable.** The game depends on it. He did six years of fine work and
+  signed page three without reading it properly.
+- **Never argue the players' case for them.** Rosalía states a belief. Ritter states facts.
+- **Pulp in the first two acts, quiet in the last ten minutes.** Do not hurry the list.
 
 ---
 *Outgunned © Two Little Mice. Private convention play materials — not for sale or distribution.*

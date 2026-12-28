@@ -250,7 +250,7 @@ alone. Returning players may take their own agent back.*
 ## Slot 14 · Sun afternoon
 ### PROVENANCE
 **Outgunned** · 4–6 players · pregens provided
-*1938 pulp adventure · the supernatural, handled straight · a truck chase · the villains are in the right*
+*1938 pulp adventure · a rope bridge, a lorry chase, a cliff at dawn · the supernatural, handled straight · the villains have the paperwork*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/provenance.mp4](https://web.oneoffgames.com/trailers/contingency-2027/provenance.mp4)
 
 Aragón, October 1938. The Ebro front is collapsing and a German survey column
@@ -259,11 +259,11 @@ behind the line, doing nothing anyone can see. They are not digging anything up.
 They have brought something with them — a twelfth-century reliquary, bought from
 a Vienna auction house in 1932, with an export licence, a bill of sale and a
 provenance file three centimetres thick proving it was looted from this valley
-in 1811. They are putting it back. They are entirely within their rights, and
-you have until Thursday.
+in 1811. They are putting it back. They are entirely within their rights. You
+have until Thursday, a smuggler's lorry and three sticks of dynamite.
 
 **Content warnings:** Nazism and the real violence of it; the Spanish Civil War,
-including reprisal killings and refugee columns; religious desecration; pulp
+including reprisal killings and refugees, a village marked for removal; religious desecration; pulp
 gunplay. Outgunned characters do not die without their player choosing it, but
 this is set in a real atrocity and does not pretend otherwise. Safety tools in
 use.
