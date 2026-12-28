@@ -1,6 +1,8 @@
 # CLOSING WEEKEND — pregenerated characters
 
-**Status: v1 — six counsellors plus four second characters, audited.** Call of
+**Status: v2 — matched to scenario v2.0, 2026-12-28.** Numbers are unchanged from the
+audited v1. Each counsellor now has a clue and a crisis roll. Six counsellors plus four
+second characters. Call of
 Cthulhu 7e, modern rules · Camp Loon Point, upstate New York · Saturday
 6 September 1986 · **4–6 players** · 3h30.
 
@@ -65,7 +67,7 @@ longer says anything about a PC being the killer.
    in Option B. Nothing on a sheet points at him as the killer; the pointing is
    Act Two's job, from the log and the two reports.
 3. **Every sheet qualifies for the rule.** All six have known Denny since at
-   least June, so whoever is alive at 2:55 can walk forward and say the name.
+   least June, so whoever is alive in Act Three can walk forward and say the name.
    The climax is never gated on a particular survivor.
 
 ### Exactly what changes under each option
@@ -200,6 +202,9 @@ Electrical Repair 55 · Climb 50 · Fighting (Brawl) 50 · First Aid 50 · Opera
 Heavy Machinery 40 · Spot Hidden 40 · Swim 40 · Throw 36 · Listen 35 · Jump 30 ·
 Dodge 27 · Charm 25 · Natural World 20 · Credit Rating 15
 
+**Your clue:** clue 6, the cut cable and the stripped cars (Mechanical Repair 70). You get a bonus die on it.
+**In a crisis, roll:** Mechanical Repair 70 (block a door, start an engine), Drive Auto 60, Fighting (Brawl) 50, Climb 50.
+
 **Gear:** a 10-inch Crescent wrench · a flashlight with a loose contact · the
 camp's full keyring, duplicated without permission · a half-can of starter
 fluid · the wood axe from the woodpile if he goes and gets it *(Fighting (Axe)
@@ -265,6 +270,9 @@ First Aid 50 · Fighting (Brawl) 45 · Spot Hidden 45 · Own Language (English) 
 Listen 40 · Drive Auto 40 · Charm 30 · Natural World 25 · Credit Rating 15 ·
 Fast Talk 15 · Ride 05
 
+**Your clue:** clue 7, what is under the boathouse (Swim 75, Climb 55). You get a bonus die on it.
+**In a crisis, roll:** Swim 75, Dodge 60, Climb 55, First Aid 50.
+
 **Gear:** rescue tube and a coiled throw line · the boathouse key on a cork
 float · a canoe paddle, which is a large club *(Fighting (Brawl) 1D8+DB)* ·
 your Walkman
@@ -326,6 +334,9 @@ Talk +15 · Natural World +15 = 140.)*
 Psychology 50 · Spot Hidden 50 · Library Use 45 · Medicine 41 · Listen 40 · Swim
 40 · Stealth 40 · Science (Biology) 31 · Charm 30 · Dodge 30 · Persuade 23 ·
 Credit Rating 20 · Fast Talk 20 · Natural World 25 · Science (Chemistry) 12
+
+**Your clue:** clue 2, how Marcy really died (First Aid 75). You get a bonus die on it.
+**In a crisis, roll:** First Aid 75, Drive Auto 50, Psychology 50, Stealth 40.
 
 **Gear:** the health office keys · a heavy orange first aid box · the
 camp's health log, in her own handwriting since June · a stamped, unmailed
@@ -393,6 +404,9 @@ Art/Craft (Typing) 50 · Spot Hidden 50 *(25 base + 15 + 10)* · Computer Use 45
 Listen 45 · Psychology 45 · Fast Talk 35 · Charm 35 · Drive Auto 35 · History 30
 · Stealth 30 · Dodge 27 · Law 20 · Credit Rating 15 · Electronics 11
 
+**Your clue:** clue 4, the pattern in the log (Library Use 60). You get a bonus die on it.
+**In a crisis, roll:** Listen 45, Psychology 45, Spot Hidden 50, Stealth 30. Pick up something heavy and spend Luck.
+
 **Gear:** the office keyring, eleven keys · an Apple IIe with the camp inventory
 on two floppies · a box of unused carbon paper · an unused ribbon for the office's
 only typewriter
@@ -457,6 +471,9 @@ Own Language (English) 50 · Stealth 50 · Dodge 47 *(32 base + 15)* · Charm 40
 Swim 40 · First Aid 40 · Listen 35 · Library Use 35 · Psychology 30 · Natural
 World 30 · Drive Auto 30 · Jump 30 · Climb 28 · Science (Chemistry) 21 · Credit
 Rating 12 · Fast Talk 10
+
+**Your clue:** clue 1, the staff photograph (Photography 75, Spot Hidden 60). You get a bonus die on it.
+**In a crisis, roll:** Stealth 50, Dodge 47, Spot Hidden 60, Swim 40. A camera flash in the eyes counts as Photography.
 
 **Gear:** a Polaroid SX-70 with **eight shots left** · a Pentax K1000 with half
 a roll · the key to the craft shed, which is also a darkroom · a strip of June
@@ -526,6 +543,9 @@ at base.)*
 40 · Swim 40 · Intimidate 35 · Climb 30 · Art/Craft (Cooking) 25 · Sleight of
 Hand 25 · Mechanical Repair 20 · Credit Rating 15 · Accounting 05
 
+**Your clue:** clue 5, what Hollis knows (Fast Talk 55, Charm 55). You get a bonus die on it.
+**In a crisis, roll:** Drive Auto 50, Dodge 50, Fast Talk 55 (make him look at you), Throw 40.
+
 **Gear:** the station wagon keys on a bottle-opener keyring · two cases of
 Genesee in the lake, roped to the dock · a Zippo · a baseball bat from the
 mess-hall lost property *(Fighting (Brawl) 1D8+DB — he has Brawl at base 25%)*
@@ -580,7 +600,7 @@ forward instead of stalling it.
 
 ## The handover — designed to put a player back in the game inside 90 seconds
 
-1. **Death lands.** Per the genre rules, it is the *second* failure in the scene;
+1. **Death lands.** It is the second time he gets that character;
    the player saw it coming. **The first body, at the end of Act One, is the
    exception:** a volunteer with no dice, who always takes **Prine** at the break.
 2. **The GM slides the top sheet over immediately**, face up, without comment,
@@ -606,8 +626,7 @@ pre-written sheet.
 3 as deaths come; play number 4 as an NPC in the background so that a fifth or
 sixth death still has somewhere to go.
 
-**Fifth and sixth deaths — recommended rule, needs Tim's sign-off because it
-touches Act Three:** the player takes over whichever second character the table
+**Fifth and sixth deaths:** the player takes over whichever second character the table
 has been treating as an NPC. If all four are in play, and the mask is already
 off, hand them **Denny** — there is a nineteen-year-old on the ground, he is
 alive, and somebody has to decide what he says. If the mask is not yet off, hand
@@ -912,12 +931,10 @@ not · you do not leave, whatever anybody offers you.
   Jonah on the office inventory, Darla on the health office, Sol photographing
   everything for the Vanterra file, Dougie on the beer and the wagon. Each job
   plants a location they will flee through in Act Two.
-- **Act Two — Track A (the office) and Track B (the boathouse).**
-  A: Jonah + Darla — the log, the two reports, the handwriting.
-  B: Bobbie + Russ — the crawlspace, the burn marks, the water.
-  Floating pair: Sol + Dougie, who go wherever the GM needs a pull, and whose
-  scenes are the funny-to-not-funny hinge.
-- **Act Three — nobody splits.** One approach, in order, by nerve.
+- **Act Two — three groups for the clues, then everybody together.** Office: Jonah +
+  Darla. Boathouse: Bobbie + Sol. Kitchen and cars: Russ + Dougie, with Hollis. The hunt
+  (*He Walks*) is played by the whole table.
+- **Act Three — nobody splits.** One walk down the dock, and everybody rolls.
 
 ### Player-count scaling
 - **A dropped counsellor still exists.** Other sheets and the drowning report
@@ -927,13 +944,9 @@ not · you do not leave, whatever anybody offers you.
   goes. Re-home it: Dougie has Mechanical Repair 20 and the wagon keys, Hollis
   has Mechanical Repair 30 and the kitchen, Niamh has 40 and a working car. The
   June crawlspace fact survives on Hollis's and Dougie's sheets.
-- **At four, also drop Bobbie, and cut the Track B boathouse split** (the
-  outline's instruction). The core four are **Darla, Jonah, Sol, Dougie** —
-  bodies, paper, images, people. *Cost:* nobody can swim competently or get
-  under the boathouse, which is precisely why Track B is cut; the crawlspace then
-  arrives through **Niamh's** site file and **Hollis's** 1979 testimony instead of
-  by torchlight. The waterfront discrepancy survives on Darla's sheet and Peter's
-  box.
+- **At four, also drop Bobbie.** The core four are **Darla, Jonah, Sol, Dougie** —
+  bodies, paper, images, people. Sol and Dougie both have Swim 40 and can get under the
+  boathouse. Niamh's survey says that there is a space there, and Hollis can describe it.
 - **Splits at four: 2+2** — Jonah + Darla in the office, Sol + Dougie in the
   camp. **A death makes it 2+1 for the rest of that segment only:** shorten the
   segment to its next pull, bring the second character in on the transition, and
@@ -969,7 +982,7 @@ The scenario file is the authority; adopt or strike these:
    duller-answer counterpart to the 1972 plywood receipt and sits on Niamh's
    sheet only.
 4. **Sol's unprinted second frame** of the June staff photo, and **a darkroom in
-   the craft shed** (forty minutes to print). **Adopted** as optional clue 17 in
+   the craft shed** (forty minutes to print). **Adopted** as part of clue 1 in
    the scenario. Neither replaces the Polaroid handout.
 
 ---

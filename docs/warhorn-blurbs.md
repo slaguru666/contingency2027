@@ -208,7 +208,7 @@ separate case — play either, or both, in any order.*
 ## Slot 12 · Sat evening
 ### CLOSING WEEKEND
 **Call of Cthulhu 7e — modern rules, 1986** · 4–6 players · pregens provided
-*A slasher, played knowingly · summer camp · high body count · funny first*
+*A slasher, played knowingly · summer camp dares, a hunt in the dark, a last walk · high body count · funny first*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/closing-weekend.mp4](https://web.oneoffgames.com/trailers/contingency-2027/closing-weekend.mp4)
 
 Camp Loon Point, Saturday 6 September 1986. The campers went home on Monday, the
