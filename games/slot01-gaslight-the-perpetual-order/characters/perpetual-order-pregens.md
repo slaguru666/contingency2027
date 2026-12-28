@@ -1,5 +1,9 @@
 # THE PERPETUAL ORDER — Pre-Generated Characters (6 sheets, plays at 4)
 
+> **Works with scenario v2.0.** The six sheets below are unchanged, so printed copies
+> are still good. The GM sections after them were rewritten on 2026-12-28. Each player
+> also gets a one-line hook at the start, which is in the scenario.
+
 Built from the outline's cast — the wharfinger, the bank's clerk, the solicitor's
 searcher, the surveyor, plus the newspaperman at five — with three goals:
 
@@ -12,9 +16,8 @@ searcher, the surveyor, plus the newspaperman at five — with three goals:
    sheet so it is checkable at the table.
 2. **A working party.** Six lanes, no overlap: the money, the chain of title, the
    fabric of the building, the place and its people, the drift read as news, and
-   the river. **Nobody on this roster is a fighter**, because there is nothing to
-   fight. The one physical sheet is physical about *work* — rope, tide, weight —
-   not violence.
+   the river. **Nobody on this roster is a fighter**, and since scenario v2.0 that is the
+   point: they hold off the drowned with rent receipts.
 3. **Wired into the case.** Every sheet carries a **Private** box, and every
    Private box is a question the order will force in Act Three. The order needs a
    name, a signature and an account. Four of these six have all three.
@@ -23,9 +26,8 @@ searcher, the surveyor, plus the newspaperman at five — with three goals:
 > people and one waterman*. A game whose horror is clerical needs a table that
 > enjoys paper, but a table of six clerks has no hands — so the sixth seat is a
 > licensed lighterman whose family has worked the river at Wapping since before the
-> wharf existed. He is the sheet that can go to Wapping Stairs, carry crate 102
-> to the barge, and knock the padlock off, and he is the only one who grew up
-> with a story about this.
+> wharf existed. He is the sheet that can work the river, hold a door shut, and knock the
+> padlock off, and he is the only one who grew up with a story about this.
 >
 > **Period and sex.** Two of the six are women, and their restrictions are
 > written as playable pressure rather than smoothed away. Miss Pledge does the
@@ -482,84 +484,51 @@ the Stairs.
 
 ---
 
-## Party seams (GM reference)
+## Party seams (GM reference) — rewritten for scenario v2.0
 
-- **Alder ↔ the order.** He is the pressure point from minute one, exactly as the
-  outline says. Do not protect him. The table will work out inside twenty minutes
-  that the whole afternoon ends with his pen, and he should feel them working it
-  out.
-- **Pledge ↔ Alder.** The two signatures. He has authority and does not want it;
-  she wants it and has never been given any. Seat them opposite each other and
-  let Act Three happen between them. If the table assigns the order, these two
-  will decide whose name goes on, and that is the best version of the scene.
-- **Garrow ↔ Rew.** Eleven years of the same wharf from two sides, and both of
-  them have been not-saying the same thing. Garrow's dog won't go past the door of 114; Rew won't go
-  down the Stairs at night. Put them on the building together in
-  Act One and let them notice each other noticing.
-- **Scarrow ↔ the fabric.** His eleven inches is the scenario's physical proof
-  and should land in Act One, before any crate is opened, so the table has one
-  hard fact that paper cannot explain. When he measures inside, the vault is eight
-  feet by twelve, as the plan says. The eleven inches is never explained.
-- **Vayle ↔ the drift.** She is the fast reader. Give her crate 3 and crate 70
-  side by side (`H2-A`, `H2-B`) and let her be the one who says *the shipping
-  lists are right and the court column is wrong.*
-- **Vayle ↔ the Shadwell letter.** She writes for a living and she has a private reason to write to a drowned man: her brother Alec. If the table decides to answer Shearing, she
-  should hold the pen and Rew should carry it.
-- **Rew ↔ the crates.** His great-grandfather worked this river in 1794. If you want
-  a small personal beat, put a Rew's name on a bill in one of crates 1–20. His
-  player's sheet does not mention it.
-- **The hundred and one crates.** Hand out the inventories and let them sort. Pledge
-  sequences, Vayle reads, Scarrow dates the timber, Alder reconciles the bills
-  against the order, Garrow and Rew name the men and the trades. That is six jobs
-  in one room, which is the whole reason the roster is shaped this way.
+- **Alder ↔ Toby Finch.** The drowned man is his junior, who asked to talk last night
+  and was told it would keep. Alder's sheet does not mention Finch, so **read him his
+  hook at the start** (scenario, *The six hooks*). It is his pen that witnesses the
+  ending.
+- **Pledge ↔ clause nine.** Her opinion says whoever takes vault 114 must sign for it in
+  person. She put that in herself. **It is the trap that catches Hythe.** Her sheet does
+  not mention it; her hook does.
+- **Garrow ↔ the receipt-book.** He may let the vaults, singly, until Lady Day. In the
+  siege he is the most important person in the corridor, and he does it with a pen.
+- **Scarrow ↔ the eleven inches.** This is now explained. The end wall stands eleven
+  inches out, and there is a man behind it. The sealed room in Bermondsey was another
+  one like it, and he pulled it down.
+- **Vayle ↔ Alec.** Crate 96 has his name in it. He is in the cellar at Rotherhithe, and
+  his double comes for her in Round 3. **Check with the player at the break that this is
+  welcome.** If it is not, use the notes for a table without her.
+- **Rew ↔ John Rew.** Crate 1 holds his great-grandfather's receipt for pulling Peter
+  Shearing out of the river. Both halves of the family joke are true.
+- **Scarrow ↔ Vayle.** The warehouse came down in 1889. Alec went in that autumn. Let the
+  players put that together. Do not say it for them.
 
 ## Split recommendations (nudge, don't force)
 
-- **Act One — The Paperwork (one room, no spatial split).** Divide the *problem*,
-  not the floor: Alder + Pledge on the order and the chain of title; Scarrow +
-  Garrow on the building and the vault door; Vayle + Rew on the people — the
-  wharf's men, the previous buildings, what Wapping says. Reconvene at the
-  padlock.
-- **Act Two — The Crates.** Three pairs, three jobs: **Pledge + Vayle** read in
-  sequence (title and print); **Alder + Scarrow** audit the money and date the
-  materials; **Garrow + Rew** work the physical vault and the names on the bills.
-  Rotate once at the halfway mark so everybody touches a crate.
-- **Act Three — The Order.** Never split. All six, one table, one document.
-- **If a player steps out mid-act (2+2 becomes 2+1):** collapse to Alder + Pledge
-  on paper and whoever remains on the vault, and deliver the missing pair's
-  findings as the dock company's agent's second letter, which arrives by hand at
-  any point the GM likes.
+- **Act One.** Nobody splits.
+- **Act Two, first half.** Alder + Vayle (or Scarrow) to the dead-house; Pledge + Garrow
+  to Shadwell; Rew with whichever is short. Then everybody goes to Rotherhithe.
+- **The Tunnel.** Two different players roll at each stage. Rotate.
+- **The siege.** Garrow writes. Scarrow, Rew and whoever is strongest hold doors. Alder
+  and Pledge get the order ready. Vayle watches for faces and reads the register.
+- **Act Three, the choice.** Never split.
 
 ## Player-count scaling
 
-**Six is the written table. Four is the designed table.** The outline's quartet —
-wharfinger, bank clerk, searcher, surveyor — is the spine, and the two extra
-seats hang off it in a fixed order.
-
-- **At five, drop Rew (6).** *What it costs:* the river. Wapping Stairs, the
-  water route to Shadwell, and the family story about the Stairs. *Recovery:*
-  Garrow has run this wharf for eleven years and knows the Stairs perfectly
-  well — move the Stairs beat to him, and let the Shadwell letter go by a hired
-  boy, which the receiving-house will take just the same. Give Garrow one extra
-  line: his father wouldn't walk the Stairs after dark either.
-- **At four, drop Vayle (5) as well.** *What it costs:* the fast newspaper read,
-  and the scenario's one outside voice. *Recovery:* Pledge's History 60 and
-  Library Use 80 cover the drift comfortably — give her `H2-A` and `H2-B`
-  together rather than in sequence so the comparison does the work the journalist
-  would have done aloud. The GM keeps the full drift table and simply answers
-  what they ask.
-- **Nothing essential lives on one sheet.** The order can be traced by Alder
-  (Accounting 75) *or* Pledge (Library Use 80, Law 55). The two earlier
-  buildings are in Pledge's search *and* written on the order itself (`H1-A`), and
-  Garrow knows the story of the chandler's cellar. The drift is readable by Vayle, Pledge or Alder. The vault
-  can be opened by Scarrow (tools), Garrow (authority; no key on his ring fits) or Rew (shoulder).
-  The Shadwell direction is printed on the order itself, which any of them can
-  read.
-- **A walk-up seventh.** Do not add a sheet. Seat them as the dock company's
-  agent's clerk, sent with the second letter, and hand them Rew's or Vayle's
-  sheet if a booked player hasn't appeared by ten past.
-- **Essence lines for Slot Zero**, in pitch order, shortest first: Garrow,
-  Scarrow, Alder, Rew, Vayle, Pledge. Six lines, forty seconds, then deal.
+- **At five, drop Rew (6).** Garrow takes over the story of the Stairs. The river crossing
+  is by train, which is the written route anyway.
+- **At four, drop Vayle (5) as well.** Skip crate 96 and use Finch's empty place in the
+  cellar. Somebody else gets the face in Round 3.
+- **At three, drop Scarrow (4) too.** Sergeant Tull brings a chisel and stays for the
+  siege as an extra pair of hands and a spare name for a vault.
+- **Nothing essential lives on one sheet.** Anyone holding Garrow's keys and receipt-book
+  can let a vault. Any PC may witness for the bank if Alder is not there.
+- **A walk-up seventh.** Give them Sergeant Tull, or an undealt sheet.
+- **Essence lines for Slot Zero**, in pitch order: Garrow, Scarrow, Alder, Rew, Vayle,
+  Pledge. Forty seconds, then deal.
 
 ---
 

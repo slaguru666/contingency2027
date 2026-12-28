@@ -3,29 +3,23 @@
 *A banker's order has paid the rent on vault 114 every quarter since 1794.*
 
 **System:** Call of Cthulhu 7e — **Gaslight (1895)** · **4–6 players** · 4-hour slot
-(3h30 budget, 3h15 planned) · one site, one afternoon · **the convention's
-opening game**: small, finite, quiet, and nasty.
+(3h30 budget, 3h20 planned) · Wapping, Shadwell, Rotherhithe, and under the river
+between them · **the convention's opening game**.
+
+**v2.0 is a complete rewrite** (2026-12-28), asked for after the podcast showed that very
+little happened in v1.1. It now has five locations, two action sequences (the Tunnel and
+High Water), four horror scenes and an antagonist.
 
 | File | What it is |
 |---|---|
-| [`scenarios/the-perpetual-order-outline.md`](scenarios/the-perpetual-order-outline.md) | Synopsis, design intent, plot truth, act skeleton, open questions |
-| [`scenarios/perpetual-order.md`](scenarios/perpetual-order.md) | **The scenario.** v1.1 &mdash; runnable; desk pass 1 fixes applied |
-| [`characters/perpetual-order-pregens.md`](characters/perpetual-order-pregens.md) | **Six pregens**, audited against 7e creation, with the Sanity keepsakes |
-| [`playtest/perpetual-order-desk-1.md`](playtest/perpetual-order-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, ten-item fix list (all applied) |
-| [`playtest/perpetual-order-desk-2.md`](playtest/perpetual-order-desk-2.md) | Desk pass 2 &mdash; Act Two stress re-run at four players (door-first, bracketing, the vault question). **80 of 75 minutes, absorbed by the cushion; session 3:20.** Four-item fix list, one critical (not yet applied) |
+| [`scenarios/perpetual-order.md`](scenarios/perpetual-order.md) | **The scenario.** v2.0, self-contained, not yet playtested |
+| [`characters/perpetual-order-pregens.md`](characters/perpetual-order-pregens.md) | **Six pregens.** Sheets unchanged from v1.1; GM notes rewritten |
+| [`scenarios/superseded/perpetual-order-v1.1.md`](scenarios/superseded/perpetual-order-v1.1.md) | The old one-room version |
+| [`scenarios/the-perpetual-order-outline.md`](scenarios/the-perpetual-order-outline.md) | Outline of the **old** version. Design record only |
+| [`playtest/`](playtest/) | Desk passes 1 and 2, both of the **old** version |
 
-**Status:** **v1.1 — desk pass 1 applied; desk pass 2 run.** Next: apply pass 2's four fixes (the six-band read has no answer for a dropped-band crate &mdash; that is the critical one), then pass 3 from the player chair with a table that reads crate 101 first, refuses to sort, and tries to take crate 102 home.
-
-**Remaining prep:** pass-2 fixes, then desk pass 3 · handouts (the 1794 banker's order with its
-renewal endorsements, three crate inventories, the label on crate 102) · print
-pack. **One location, no art pipeline, no set-piece
-page** — the second-cheapest build on the slate after
-[THE SIX O'CLOCK SITTING](../slot03-gaslight-six-oclock-sitting/).
-
-**It now opens the convention.** A single location, four players, no violence
-and a padlock is a forgiving first game for a table that has just put its bags
-down — but it was written as the quiet *last* game of the week, and Act Three
-still reads that way. Reread it against a Wednesday 9am before v1.
+**Remaining prep:** desk pass 1 on v2.0 · new handouts, NPC cards and location art (the
+v1.1 print pack no longer matches) · a new podcast, GM story video and phone summary.
 
 ---
 *Call of Cthulhu and Cthulhu by Gaslight © Chaosium Inc. Private convention play

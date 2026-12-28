@@ -1,102 +1,93 @@
 # [Contingency 2027 — Slot 1] — Cthulhu by Gaslight — 1895: THE PERPETUAL ORDER
 
-> *A hundred and one crates. All the same day. None of them quite the same.*
+> *The rent has been paid since 1794. Something has been waiting for it to stop.*
 
-**Status: v1.1 — desk pass 1 fixes applied.** Written 2026-11-02 from
-[`the-perpetual-order-outline.md`](the-perpetual-order-outline.md); the ten-item
-fix list in [`../playtest/perpetual-order-desk-1.md`](../playtest/perpetual-order-desk-1.md)
-applied 2026-11-03. **Still needs desk passes 2 and 3.**
+**Status: v2.0 — complete rewrite, 2026-12-28.** New plot, five locations, two
+action sequences, four horror scenes. Not yet playtested. The quiet one-room
+version is kept in
+[`superseded/perpetual-order-v1.1.md`](superseded/perpetual-order-v1.1.md).
 
-> **This file supersedes [`the-perpetual-order-outline.md`](the-perpetual-order-outline.md).**
-> House rule is that a scenario is self-contained — a GM holding only this file
-> can run the game — so the plot truth lives here. From now on the outline is
-> the frozen design record: read it, do not maintain it.
-
-> **Player characters are referred to by office** — the bank's clerk, the
-> wharfinger, the searcher, the surveyor, the newspaperman, the lighterman —
-> not by name. [`../characters/perpetual-order-pregens.md`](../characters/perpetual-order-pregens.md)
-> is canon for names, and the names on the sheets win over any in this file.
+> **This file is self-contained.** A GM holding only this file and the pregens
+> can run the game. PCs are referred to by office: the wharfinger, the bank's
+> clerk, the searcher, the surveyor, the journalist, the lighterman.
+> [`../characters/perpetual-order-pregens.md`](../characters/perpetual-order-pregens.md)
+> is canon for names.
 
 ---
 
 ## GM ESSENTIALS (one glance, any GM)
 
+- **The game in three lines.** A man has hidden in vault 114 for a hundred years,
+  safe because the rent is paid. The thing that came out of the river wearing his
+  face wants the rent stopped, and tonight it will be. The players have until
+  midnight to find out what they are standing on, and then hold a corridor
+  against the drowned.
 - **System crash-course:** Call of Cthulhu 7e, Gaslight. Roll d100 against a
-  skill. Equal or under = success; under half = hard success; under a fifth =
-  extreme. **01 is a critical. 100 is always a fumble; if the skill is under 50,
-  96–00 fumbles.** Push a failed roll by stating what the investigator does *more*
-  of — on a second failure the Keeper imposes a real consequence. Sanity: lose
-  the stated points, then roll d100 against current Sanity; **over** it means a
-  temporary bout of madness.
-- **Mechanics inline:** `[CoC: Skill — what it reveals or does]`
-- **There is no monster, no antagonist and no combat.** If you find yourself
-  reaching for a threat, reach for a piece of paper instead.
-- **The clock counts play time** — pause it for the break.
-- **Act Two is planned to end at 2:30. Hard rule: at 2:45 you go to Act Three
-  regardless.** Those fifteen minutes are the session's cushion, not spare act.
-  Act Two will happily eat the whole session; it must not.
-- **Sanity on offer: 3 at best, 10 at worst** on the default six-band read
-  (two at 0/1, two at 1/1D3, one at 1/1D2), typically 5 — or **3 to 12,
-  typically 6–7**, if you run all eight bands. **Each pregen also carries one
-  once-per-game keepsake that restores 1 Sanity point**, so the table has 4–6
-  points of recovery in its pockets. That keepsake is a scenario rule, not core
-  7e, and it lives on the sheets. This is a quiet game. Do not add losses.
-- **Safety:** state the tool in use (X-card / open door) during seating — 30
-  seconds, no ceremony. The identity-loss material in Act Three wants the exit
-  ramp genuinely available.
-- **The one permitted jolt** is the sound in the corridor in Act Two, and it is
-  the wharfinger's own dog. There is not a second one. Resist.
+  skill. Equal or under = success; half = hard; a fifth = extreme. 01 is a
+  critical. 100 fumbles; if the skill is under 50, 96–00 fumbles. Push a failed
+  roll by doing *more*; fail the push and it costs something real.
+- **Sanity:** roll d100 against current Sanity. `1/1D4` means lose 1 on a
+  success and 1D4 on a failure. Lose 5 or more in one go: roll INT, and a
+  *success* means temporary insanity.
+- **Drowning:** roll CON each round. From the first failure, take 1D6 each round
+  until you can breathe.
+- **Mechanics inline:** `[CoC: Skill — what it does]`
+- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:35
+  go to Act Three, whatever is unfinished.**
+- **Safety:** say the tool in use during seating. Drowning, bodies, and dead
+  relatives are all on screen in this version.
+
+### The three rules of the river (everything runs on these)
+
+| # | The rule | What the players can do with it |
+|---|---|---|
+| **1** | **A place that is paid for is somebody's.** The Returned cannot cross into it. | Pay for things. A coin, a named place, and someone entitled to take the money. |
+| **2** | **The river gives people back the wrong way round.** Left is right. | Spot them. Read their writing in a mirror. |
+| **3** | **The name on the order is the name in the room.** It must be in the holder's own hand, the right way round. | Win. See Act Three. |
+
+### Paid ground — GM quick-reference
+
+**To make a place safe:** someone entitled to let it takes a coin for it, and the
+place and the time are named aloud. One action. No roll, unless a hand is on you.
+
+- A **railway ticket**, a **cab fare**, a **room at an inn**, a **pigeon-hole**
+  and a **bonded vault** all work.
+- **It stops the Returned at the threshold.** It does not stop water, ice, falling
+  brick or a living man.
+- **It fails** if the money is handed back, the time runs out, or the taker had no
+  right to let the place.
+- **One name, one place.** Nobody can be tenant of two places at once.
+- **What it looks like:** they stop as if at a window. Palms flatten on nothing.
+  Water runs down the air.
 
 ---
 
 ## Overview
 
-- **Event:** Contingency 2027 — Wednesday 27 January, Slot 1, morning,
-  Searles Leisure Resort, Hunstanton. **The convention's opening game.**
-- **System:** Call of Cthulhu 7e — Cthulhu by Gaslight, **February 1895**
-- **Setting:** **Garrow's Bonded Wharf**, Wapping. A counting-house, a cold
-  brick corridor, and vault 114. One site, one afternoon, in the fog.
-- **Tone:** Clerical, patient, cold. A ledger that does not add up, read by
-  people whose whole profession is making ledgers add up.
-- **Maximum Runtime:** 3 hours 30 minutes play + 10 minute break
-- **Players:** 4–6. Six sheets exist; the game runs at four. See the roster for
-  the drop order — the newspaperman goes first and the lighterman second, and
-  their lanes (outside knowledge, river knowledge) are recoverable from the
-  wharfinger and the searcher respectively.
-- **Content warnings:** claustrophobia and enclosed spaces; loss of identity
-  and the fear of it; a drowning and an implied suicide in the backstory;
-  existential dread played quietly. **No gore, no violence, no jump scares.**
-  Safety tools in use.
-- **Art Style:** Ink sketch / pencil illustration. Scenario direction: dock
-  furniture and paperwork, never faces. Crates, hasps, tide-marks, a lamp, the
-  grain of deal boards. Shearing is never depicted.
+- **Event:** Contingency 2027, Wednesday 27 January, Slot 1, morning, Searles
+  Leisure Resort, Hunstanton. The convention's opening game.
+- **Setting:** Wapping, Shadwell and Rotherhithe, **Thursday 7 February 1895**,
+  10.15 in the morning to midnight. The Great Frost: ice floes on the Thames,
+  freezing fog, everybody's breath smoking.
+- **Tone:** A paper mystery that turns into a siege. Clerks against the river.
+- **Players:** 4–6. Six sheets. Drop the lighterman first, then the journalist.
+  At three, drop the surveyor too and send Sergeant Tull along with the chisel.
+- **Maximum runtime:** 3h30 play plus a 10-minute break.
+- **Content warnings:** drowning; dead bodies; doubles of dead people, including
+  relatives; claustrophobia; an implied suicide in the backstory; a child in
+  danger (he can always be saved). Violence, but little gore.
 
 ### Design intent (read this first)
 
-1. **The smallest game on the slate.** One location, one afternoon, a padlock,
-   a corridor and a hundred and two crates. The whole scenario fits on a table.
-2. **It was written as the convention's closer and now opens it.** That is a
-   real change and this draft answers it rather than hiding it. A 9am Wednesday
-   table is *fresh, not tired* — it has not been playing all week, it has been
-   in a car. So the quiet is now a courtesy rather than a wind-down: nobody has
-   to perform energy they do not have at nine in the morning. What was cut is
-   the valedictory note in Act Three. The game no longer ends like the end of
-   something; it ends like **a door closing behind four people who have to
-   spend the next four days in the same hotel as each other.**
-3. **No antagonist at all.** Nobody to fight, nobody to arrest, nobody to
-   blame. There is an arrangement, and it has a vacancy.
-4. **The horror is clerical.** A banker's order, an inventory, a reference
-   number and a date. Everything frightening here is a piece of paperwork that
-   does not add up, and the player characters are exactly the sort of people
-   who notice paperwork.
-5. **End on the image.** Crate 102 exists, it is empty, and the label is in
-   this year's date. Get the table to that and stop.
-
-**Deviation from the house format, stated:** there is **no set-piece**. The
-house standard asks for one per scenario; this scenario's equivalent is Act
-Two's crate-sorting, which is a table activity rather than a chase or a
-séance, and it has its own quick-reference (the Drift Table). This is
-deliberate and is the reason the game is cheap to produce.
+1. **Something happens in the first five minutes** and in every scene after. A
+   body, then the same man walking in. If ten minutes pass without a fright, a
+   find or a choice, move the Countdown on.
+2. **The heroes are clerks, and clerking is their weapon.** Nobody on the roster
+   is a fighter. They hold off the dead with rent receipts, and they beat the
+   enemy with blotting paper.
+3. **Teach the rule before you need it.** Rule 1 is seen three times (the
+   threshold, the pigeon-hole, the guard's van) before the siege depends on it.
+4. **End on a decision.** The siege buys the right to choose. It does not choose.
 
 ---
 
@@ -104,906 +95,1055 @@ deliberate and is the reason the game is cheap to produce.
 
 | Time | Section | GM Checkpoint — is this true yet? |
 |---|---|---|
-| 0:00–0:15 | Introduction | Pregens dealt, safety line said, all four reasons for being here spoken aloud at the table |
-| 0:15–1:15 | **Act One — The Paperwork** | The order's impossible age established; both earlier buildings traced; the padlock struck |
-| — | *break, 10 min* | Ends on the first crate opened and nothing happening |
-| 1:15–2:30 | **Act Two — The Crates** | The drift read in sequence, not as a loop; crate 101 reached; the Shadwell direction found |
-| 2:30–2:45 | *cushion* | Act Two's overrun lives here, and nowhere else |
-| 2:45–3:15 | **Act Three — The Order** | Shearing written to or consciously not; the decision made and owned; crate 102 seen |
-| 3:15–3:30 | Epilogue | Per-PC vignettes; whose papers are in crate 102 |
+| 0:00–0:15 | **Introduction — The Stairs** | Sheets dealt, safety line said, **the body is out of the water** |
+| 0:15–1:10 | **Act One — Vacant Possession** *(55)* | The drowned man has walked in; the vault is open; **the slip has come out of the wall** |
+| — | *break, 10 min* | On the slip |
+| 1:10–2:25 | **Act Two — The Wrong Way Round** *(75)* | Dead-house and Shadwell done by 1:35; Rotherhithe by 2:05; **out of the tunnel by 2:25** |
+| 2:25–2:35 | *cushion* | Overruns live here and nowhere else |
+| 2:35–3:15 | **Act Three — High Water** *(40)* | The siege ends by 2:58; Hythe at the door; the choice made |
+| 3:15–3:30 | **Epilogue** *(15)* | One line each, then the last handout |
 
-**Planned content is 3:15 against a 3:30 budget — 15 · 60 · 75 · 30 · 15 — and
-the fifteen minutes between 2:30 and 2:45 are the cushion.** Act Two is where
-it gets spent, and the six-band read in its Pacing Note is the default, not a
-contingency. If you are at 2:45 and the table is still sorting, stop sorting.
+**Planned content is 3:20 against a 3:30 budget.** Act Three gets ten minutes
+more than the house standard because it holds a set-piece *and* a decision, so
+its hard start is **2:35, not 2:45**.
 
 ---
 
 ## Plot Summary (GM truth — players never see this page)
 
-**Peter Shearing**, a 34-year-old counting-house clerk, walked into the river
-at Wapping Stairs on the night of **Thursday 12 June 1794**, and did not drown,
-and did not quite come out either.
+**On the night of Thursday 12 June 1794, Peter Shearing**, a counting-house clerk
+of 34, walked down Wapping Old Stairs into the Thames. He meant to die. He
+changed his mind, caught a mooring ring, and a waterman called John Rew pulled
+him out. **He came up second.** From the water he had watched a man with his own
+face walk up the Stairs, wet through, with his hair parted on the other side.
 
-What he found — or what found him; the scenario never says, and must not — is
-not a creature. It is closer to a **mooring**: a place where a person can be
-kept from drifting, provided the mooring is paid for and provided something is
-tied to it.
+**The river gives people back the wrong way round.** What came up that night was
+the first of the **Returned**: a reflection with a drowned man's memories. It has
+wanted ever since to bring the rest up with it.
 
-Shearing has been living Friday 13 June 1794 ever since. **Not a loop** — that
-is the mistake the players will make first, and it is the right mistake to
-make. It is a **drift**. Every year he reaches that Friday again and every year
-it has moved a little further from the one that actually happened. He knows,
-because he is a clerk. So every year he crates up one day's papers and files
-them in order, as evidence of how far he has gone. He opened the bank account on the Thursday. The
-order is dated the Friday, the day after he went into the river. He has renewed
-it by post every Midsummer since: a hundred times, 1795 to 1894. (The rent is paid
-quarterly; the order itself is renewed once a year.)
+**But it is not finished.** There can only be one of a man. While the real
+Shearing lives, his double is only half here. It can bring others back one at a
+time, on cold tides, and no more. On the day Shearing dies, the river can give
+back everyone it has ever had.
 
-**The drift, readable from the crates in order:**
+**Shearing found the rule that saved him by accident.** The double followed him
+home and could not cross his threshold, because he had paid his rent. So he paid
+for a cellar, numbered 114 in the chandler's books, by an order on Pethick's Bank
+that would never stop. He drew it on Friday 13 June 1794 and shut himself in.
+**While the rent is paid, that Friday is paid for, and it does not end.** He is
+still 34. He has kept a register of everyone he has heard come up, one crate a
+year.
 
-- Crates 1–20 are indistinguishable from a real Friday in 1794.
-- Around crate 40 the newspaper's minor items have changed; the shipping lists
-  have not.
-- By crate 70 there are two chandlers on the receipted bills who have never
-  traded in Wapping, and the coin is right but the King's head faces the other
-  way.
-- Crate 95 holds a coach ticket for a stage to a place name that is *almost* a
-  place.
-- **Crate 101** — last June — holds one receipted bill, from Garrow's Bonded
-  Wharf, for the quarter's rent on vault 114, dated 13 June 1794, in a currency
-  that is sterling and is not.
+**The double calls itself Septimus Hythe.** For a century it has tried to have
+the order stopped, by every respectable means there is:
 
-**Crate 102 is already in the vault.** Knocked together, empty, its label
-written in the same hand as all the others and dated **this June** — which has
-not happened yet.
+- It had the chandler's pulled down in **1828**.
+- It burned the Rotherhithe store in **1836**. The crates sat unpaid-for on a
+  barge for one night, and **thirty-one people of Paradise Street** went into the
+  river and came home by breakfast.
+- It has written to Pethick's under six different names, and had the account
+  marked dormant sixty-one times.
+- In **November 1894** its company bought Garrow's Wharf.
 
-**The vacancy.** The mooring is paid, and it holds, and it does not care who is
-tied to it. Shearing has been at the far end of a rope for a hundred
-years and is very nearly out of reach. The moment the order lapses — which the
-bank's clerk among the player characters has the authority to stop today, with
-a signature — the rope goes slack.
+**Hythe is "the dock company's agent".** He signs with a rubber stamp because his
+handwriting is Shearing's, reversed.
 
-**What the players can actually do** (all four are written; none is correct):
+**Why today.** The bank's notice runs out at midnight. If the account is not
+proved live, it closes. The room is then nobody's, a hundred years arrive on Peter
+Shearing at once, and at high water the river gives back the lot.
 
-- **Let it lapse.** Shearing comes loose. The epilogue is four ordinary people
-  going home, and a crate 102 that nobody ever fills.
-- **Keep paying.** The order can be assigned. It needs a name, a signature and
-  an account, and it is a commitment with no end and no way to explain it to a
-  wife. It also, demonstrably, works.
-- **Reach along the rope.** Shearing can be answered: the direction for
-  correspondence on the 1794 order is a receiving-house in Shadwell that still
-  takes letters, and a letter left there is answered by the next morning. Nobody
-  has ever written to him before.
-  Writing to him is the best scene in the scenario and gives the table the
-  terms. **He will not ask to be let go.** He has been very careful never to
-  ask anyone for anything.
-- **Clear the vault** as instructed and walk away. The job is done, the
-  paperwork is clean, crate 102 is on the lighter, still empty and still waiting to be filled.
+**Why the drowned man matters.** **Toby Finch**, 22, junior clerk at Pethick's,
+marked the account dormant on Christmas Eve because a letter told him to. He then
+noticed that sixty-one letters over ninety years were in one hand. He came to
+Wapping before dawn to warn somebody. Hythe met him on the Stairs.
+
+**The originals are not quite dead.** Hythe collects the bodies, because an
+original found and buried is a double undone. He keeps them standing in the
+flooded cellar of his Rotherhithe office. Their lips move whenever their doubles
+speak. The ice jammed the tide last night, and the river police got to Finch
+first. **That is Hythe's one mistake, and it opens the game.**
+
+### How Hythe can be beaten
+
+He is safe as long as his name is never written down the right way round. He will
+happily *sign*, because his signature comes out backwards and binds nobody. **But
+press that wet signature on to the back of the order, like a blotter, and it
+reads true.** His name is then the name in the room, and the room keeps him.
+
+**Three routes to this, and the players need only one:** Finch's note (`H2-A`),
+the office with no blotting paper, and Shearing's own answers at Shadwell. **The
+fallback** is a slip from the wall in Act Three: *BLOT IT.*
 
 ### Timeline
 
 | When | What |
 |---|---|
-| Thu 12 Jun 1794 | Shearing walks into the river at Wapping Stairs. |
-| Fri 13 Jun 1794 | The mooring. The banker's order is drawn on Pethick's Bank, Lombard Street, from an account opened the day before. |
-| 1794–1827 | Crates 1–34, stored in a cellar under a chandler's in Wapping Wall. |
-| 1828 | The chandler's is pulled down. The crates go to a bonded store in Rotherhithe; the Midsummer 1828 renewal says so. |
-| 1829 | Garrow's Bonded Wharf is built. The order goes on paying Rotherhithe. |
-| 1836 | The Rotherhithe store burns; the crates are *not* lost, because they were out of it before the fire and nobody saw who moved them — which is itself a problem. The order's direction changes to Garrow's vault 114 **by endorsement**, which is why there is an endorsement to find. |
-| 1828–1894 | Crates 35–101. Three buildings in all (the cellar, Rotherhithe, Garrow's), one vault number. |
-| Jun 1894 | Crate 101 filed. Crate 102 knocked together and labelled. |
-| Nov 1894 | The wharf sold for demolition; the clearance instruction issued. |
-| 24 Dec 1894 | The account flagged dormant by a junior at the bank, in error, for the sixty-first time. |
-| **Thu 7 Feb 1895** | **Play begins.** Four people and a cold chisel. |
-| 25 Mar 1895 | Lady Day. The wharf comes down. |
+| Thu 12 Jun 1794 | Shearing goes into the river. Two of him come out. |
+| Fri 13 Jun 1794 | The order is drawn. Vault 114, a chandler's cellar in Wapping Wall. |
+| 1828 | The chandler's pulled down. Crates to a bonded store in Rotherhithe, as number 114. |
+| Nov 1836 | The store burns. Paradise Street. Crates to Garrow's Wharf, vault 114. |
+| 1889 | The surveyor pulls down a sugar warehouse in Bermondsey and finds a sealed room with one chair. **It was somebody else's 114.** The river was busy that autumn. |
+| Nov 1894 | Hythe's company buys Garrow's Wharf. |
+| 24 Dec 1894 | Finch marks the account dormant, for the sixty-first time. |
+| **Thu 7 Feb 1895, 4.40 am** | Finch goes in. **4.55**: he comes up. |
+| 10.15 am | **Play begins.** The police land his body. |
+| 12.24 pm | High water. |
+| 6.40 pm | Low water. |
+| **Midnight** | **The notice expires. The tide is nearly full.** |
+| 12.46 am, Friday | High water. |
 
-### Revelations (GM checklist — tick them off; see Act Two's Pacing Note)
+### Revelations (GM checklist)
 
-1. Vault 114's rent has been paid every quarter since June 1794.
-2. The payer has never once been seen, and the renewals come by post.
-3. The order has outlived two buildings, is now in its third, and has kept the
-   same vault number.
-4. The bank thinks the account is dormant; the account is demonstrably not.
-5. The vault has never been opened. Nobody can produce a reason why not.
-6. The crates each hold one ordinary day's paper leavings.
-7. Every crate is the same date: Friday 13 June 1794.
-8. **They are not the same day.** The contents disagree with each other.
-9. The disagreements run in one direction and get worse with the number — it is
-   a drift, not a loop.
-10. A man's name is on the 1794 order: Peter Shearing, clerk, of Wapping.
-11. Shearing drowned — or did not — on 12 June 1794. A parish entry says one
-    thing and a coroner's note another.
-12. A letter left at the Shadwell receiving-house is answered by morning.
-13. Crate 102 exists, is empty, and is labelled with a date that has not come.
+1. Finch is dead on the slab and also walking about.
+2. The rent on 114 has been paid since 1794, by one man, in one hand.
+3. The bank closes the account at midnight tonight.
+4. There is a living man behind the end wall of vault 114.
+5. **Rule 1:** the Returned cannot enter a place that is paid for.
+6. **Rule 2:** they come back the wrong way round.
+7. The dock company's agent is the first of them, and has Shearing's hand.
+8. The crates are a register of everyone who came back.
+9. The originals stand in Hythe's cellar at Rotherhithe.
+10. Tonight at high water he brings them all to the wharf.
+11. **Rule 3:** the name on the order is the name in the room, and Hythe's can be
+    put there.
 
-**Anything not delivered by the end of Act Two folds into Act Three's letter
-scene**, which can carry 10, 11 and 12 on its own. Beyond that, Act Three
-contains **no new information** — only confirmation and consequence.
+**Essential: 1, 3, 4, 5, 7, 10, 11.** Every one has a fallback in its act.
 
 ---
 
-## Player Experience
-
-The order has been paid every quarter since June 1794. Garrow's Bonded Wharf
-was built in 1829 and has held vault 114 since 1836. Before that the order
-paid a bonded store in Rotherhithe that burned in 1836, and before that a cellar
-under a chandler's in Wapping Wall that was pulled down in 1828. The vault was
-number 114 in all three.
-
-Nobody has ever opened it. The dock company wants the vault cleared because the
-wharf comes down in March, and the bank wants the account closed because clerks have flagged it dormant sixty-one times, although the rent has never
-once been missed.
-Between you, you have the authority to strike the padlock. It takes nine
-seconds.
-
-Inside are a hundred and one identical deal crates in four neat stacks,
-numbered 1 to 101, and each one holds a single ordinary day's leavings. A
-newspaper. Two receipted bills. A coach ticket. A tide-table.
-
-They are all from Friday the thirteenth of June 1794.
-
-They are not all from the same Friday the thirteenth of June 1794.
-
----
-
-## The Countdown (background clock)
-
-Nothing here is hostile. The pressure is entirely administrative, and that is
-the point: **the world is politely asking these people to stop looking.**
-Advance it when the table circles.
+## The Countdown (Hythe moves whether the players do or not)
 
 | Clock | What happens | How it is felt |
 |---|---|---|
-| 0:40 | The fog thickens off the river. | The counting-house windows go from grey to white. The gas is lit at eleven in the morning. |
-| 1:10 | The dock company's lighter is confirmed for **four o'clock** to take the vault's contents. | A boy brings a note from the agent (his first letter). It is about noon in the fiction, so they have four hours. |
-| 2:05 | The lamp. There is no light in the vault but what they carry, and the wharf keeps **one** spare canister of oil. | "That's about four hours of burning, sirs, if you don't turn it up." |
-| 2:15 | The agent's second letter arrives, having crossed the first. It asks whether the vault is cleared and reminds them Lady Day is Lady Day. | Read it aloud. It does not mention crates. It does not know there are crates. |
-| 2:25 | Mr Pike starts clearing the **far** stack first — the high numbers, furthest from the door, because he always clears a room from the back. | He carries crate 101 the length of the room and sets it down in front of them. If they have not read it yet, this is how they are made to. |
-| 3:05 | Four o'clock. The lighter casts off, loaded or not. | The tide does not wait, and the tide-table in crate 3 is still correct. |
-
-**If the table stalls at any point**, the lever is always the same shape: *a
-person who is owed an answer asks for it.* Garrow wants it over with. The agent
-wants a signature. Mr Pike wants to know which stack. Nobody threatens
-anybody in this scenario.
-
----
-
-## Pre-Game Handouts
-
-| ID | What it is | When |
-|---|---|---|
-| `H1-A` | **The 1794 banker's order**, with its hundred renewal endorsements running down the back and up the margin in one hand that never changes. | Act One, when the bank's clerk opens his satchel |
-| `H1-B` | **The dock company's clearance instruction**, Nov 1894, naming vault 114 and Lady Day. | Act One, on the counting-house desk |
-| `H2-A` | **Crate 3 inventory** — a contents list. Reads as an unremarkable Friday. | Act Two, first crate opened |
-| `H2-B` | **Crate 70 inventory** — the same shape of list, two chandlers who never traded, the coin wrong. | Act Two, on request or at 2:00 |
-| `H2-C` | **Crate 101's one item** — a receipted bill from this wharf, dated 1794, in a currency that is and is not sterling. | Act Two, at the end |
-| `H3-A` | **Shearing's reply** — the letter from the Shadwell receiving-house. Printed in full below; hand it over, do not read it. | Act Three |
-| `H3-B` | **The label on crate 102.** A single small card. This is the last thing the players touch. | Act Three, the final beat |
-
-**Print note:** three inventories, not ten. Ten is better horror and a real
-print cost; the full hundred-and-one live in the **Drift Table** in Act Two, so
-the GM can answer any crate the players name without another handout.
-
----
-
-## Introduction — *Nine Seconds' Work* *(~15 minutes, including Slot Zero)*
-
-### Slot Zero (before the fiction)
-
-1. Seating, and the safety line: *"We have an X-card and the door is always
-   open. This game is about paperwork and about not being sure you are still
-   yourself. If either gets uncomfortable, say so or tap, and we move on. No
-   explanation needed."* Thirty seconds.
-2. Pitch each sheet in one spoken line — the essence line off the roster.
-3. Players choose, or deal them. Five minutes, maximum.
-4. **Then open in motion.** Nobody arrives; everybody is already cold.
-
-### Opening (read aloud or paraphrase)
-
-> The fog came up the river with the tide and has decided to stay. Garrow's
-> Bonded Wharf stands in it like a thing remembered rather than seen — four
-> floors of blackened brick, a crane arm, and a smell of tar, rope and old
-> pepper. You each have business here this morning, all of it about the
-> same vault, and nobody told you who else would be coming.
-
-### Player Briefing
-
-Say this plainly, in your own words, before any rolls:
-
-- The wharf comes down in March. Everything in it must be out by Lady Day.
-- **Vault 114** is paid for by a banker's order that was first drawn in 1794. It has
-  never missed a payment. Nobody has ever come to visit the vault.
-- The bank wants the account closed. The dock company wants the vault emptied.
-  The dock
-  company's solicitors want a witness to say it was done properly. The surveyor
-  has to put a value on what is inside.
-- **Between them, the people at this table have the authority to open it.** No
-  warrant, no permission, no waiting. It is nine seconds' work with a chisel.
-- Nobody at this table has to be talked into anything. They are all here *to do
-  this job.* The question the game asks is what they do once it is done.
-
-### Atmosphere Notes
-
-- **Cold, not dark.** It is a working wharf at eleven in the morning. There are
-  men shouting two floors up. The horror has an audience and does not care.
-- **Everything is slightly damp.** Paper, wool, brick, the back of the neck.
-- **No echoes in the corridor.** Say this once, early, as a pleasant fact about
-  good brickwork. Let the table remember it later.
-
-### Hook into Act One
-
-Garrow has the wharf's day-book open before anyone sits down, and he wants
-this over with. The first thing on the table is not the vault. It is a
-question of whose paperwork is correct — and all of it is.
-
----
-
-## ACT ONE — *The Paperwork* *(~60 minutes)*
-
-**Shape:** a counting-house, four to six people, three sets of documents that each
-say something true and incompatible. Unhurried on purpose. The pleasure is
-clerical archaeology and the act ends with a cold chisel.
-
-### Summary
-
-The players establish that the order is impossibly old, that it has followed
-the vault number through three buildings, and that nobody has ever looked
-inside. Then they open it.
-
-### Locations
-
-**The counting-house** — a long deal table, a ledger press, a copying machine,
-a coal stove that works, and a window that has gone white. Garrow's day-book,
-the wharf's rent ledgers back to 1829, the bank's day-book brought in a
-satchel, the dock company's instruction. *This is where Act One happens.*
-
-**The corridor to 114** — brick, barrel-vaulted, forty feet, doors on the left
-numbered 108 to 118. Cold enough to see your breath. Gas bracket at the near
-end only; past that, carry a lamp. **No echo.**
-
-**Vault 114** — eight feet by twelve, dry, brick, one door, no window. A hasp
-and a staple and a padlock whose maker went out of business in 1851. Four neat
-stacks of deal crates. *Do not describe the stacks in detail until Act Two.*
-
-### NPCs
-
-**Garrow, the wharfinger** *(a pregen — see the roster)*
-*Essence: eleven years on this wharf, and has started this week to notice that
-he always walks a little faster past 114.*
-He runs the wharf, as his family has since 1829, but never owned it.
-If nobody is playing him, he is present as an NPC and says so when asked: no,
-he has never opened it; no, he has never been asked to; and no, he cannot tell
-you why not, and he has started to find that interesting.
-
-**The dock company's agent — by letter only.** *Wants the vault cleared by Lady
-Day.* The committee reduced to correspondence. Two letters arrive during play
-(see The Countdown). He is not a villain, he is a deadline, and he never
-appears. **If a player insists on going to find him**, the office is in
-Leadenhall Street, it is an hour each way in this fog, and he will say exactly
-what his letters say. Let them go if they want; the scenario is better if they
-do not, and Garrow will say so.
-
-**Mr Pike, the lighterman.** *Wants to know which stack, and to catch his
-tide.* Arrives at 2:20 on the clock. Phlegmatic, helpful, utterly incurious,
-and the only person in the scenario with somewhere else to be. He is the
-instrument of the Countdown's last turn. **He will carry crates out if asked**,
-and he will not notice anything about them. **He is an NPC even when the lighterman
-PC is in play:** Pike works the dock company's lighter, and the PC works his own
-barge, which Garrow has hired for the rest of the wharf.
-
-### Clue Trail — Act One
-
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 1 | The rent on 114 has been paid every quarter since 1836, by order, never in person — and the order itself is older still | Wharf rent ledgers | **Automatic** on reading the ledgers at all | The payer is a standing instruction, not a person | Essential |
-| 2 | The order predates the building | The bank's day-book + `H1-A` | **Automatic** when the bank's clerk opens his satchel | 1794. The wharf is 1829. Something is wrong with the arithmetic | Essential |
-| 3 | A hundred renewal endorsements, all in one unchanging hand | `H1-A` | Automatic on handling; `[CoC: Accounting or Art/Craft (Penmanship) — the hand is one hand, not a clerk's copy of a hand]` | Whoever renews it has been doing so personally for a century | Essential |
-| 4 | The direction for correspondence: a receiving-house in **Shadwell** | `H1-A`, small print, margin | `[CoC: Spot Hidden]` **or automatic** if anyone reads the order aloud in full | Where a letter can be sent in Act Three | Essential |
-| 5 | Two prior buildings: a chandler's cellar (to 1828), a Rotherhithe store (burned 1836) | Cross-reading ledger endorsements | `[CoC: Library Use or Accounting]`; Garrow volunteers the chandler's | The vault *number* has been carried from building to building deliberately | Essential |
-| 6 | The Rotherhithe fire destroyed the store but not the crates | Insurance endorsement, 1836 | `[CoC: Accounting — hard success]` | Someone moved them out before the fire. Nobody saw who | Optional |
-| 7 | The dormancy flag has been raised and withdrawn sixty times | Bank's day-book | `[CoC: Accounting]` | The bank has noticed this before and has always lost the argument with its own evidence | Optional |
-| 8 | Nobody has ever opened 114, and there is no instruction saying not to | Negative result, all three document sets | **Automatic** when a player asks the obvious question | The prohibition is not written anywhere. It is a habit | Essential |
-
-**Fallbacks, one per essential clue:**
-- **1, 2:** if the players do not read ledgers, Garrow reads them aloud. He is
-  proud of his day-book.
-- **3:** the bank's clerk is *required by his instructions* to verify the
-  signature on renewal, so he must look at the hand.
-- **4:** if `Spot Hidden` fails, the agent's first letter (1:10) quotes the
-  Shadwell direction back at them as the address they should have written to.
-- **5:** the Countdown's fog beat gives Garrow something to do: he tells the
-  story of the chandler's cellar unprompted, because his father worked it.
-- **8:** Garrow says it himself, flatly, at the door: *"Nobody's ever had that off."*
-
-### The obvious professional moves — answer them, do not stonewall
-
-**"The bank holds the order. How did he sign the renewals on it?"** Each renewal comes
-by post at Midsummer as a signed slip, and a clerk pastes it to the order. Nobody at
-the bank has ever written back to him.
-
-Players at this table are *professionals*, and they will do competent things.
-Each of these has a written result that moves the trail forward:
-
-**Each answer below carries its cost in table time, and what the PCs who stay
-behind are doing meanwhile.** The act is sixty minutes and it must end at the
-padlock; two of these moves fit, four do not.
-
-- **"I write to the bank for the account's opening papers."** *Costs nothing —
-  it is a letter, and he writes it at the table.* A reply is possible by the
-  afternoon post: the account was opened 12 June 1794 in the name of **Peter
-  Shearing, clerk, of Wapping**, and has had no other signatory. This is
-  Revelation 10, delivered early, and that is fine.
-- **"I check the parish register for Shearing."** *Eight minutes of table
-  time; split the table and cut between them.* St John's, Wapping, ten minutes'
-  walk. There is a burial entry for 14 June 1794 — *and* a coroner's marginal
-  note that no body was recovered. Both are in the same ledger. This is
-  Revelation 11 and it is better found here than in the letter. **The PCs who
-  stay find clue 7 in the day-book while they wait** — hand it to them without
-  a roll, because they asked for something to do.
-- **"I go to the receiving-house now."** *Ten minutes of table time, and it
-  costs the break.* Shadwell is twenty-five minutes in fog. They will take a
-  letter. They will not say who collects, because the arrangement is older than
-  anyone working there and is paid annually. **The PCs who stay strike the
-  padlock without them**, which is a real consequence and a good one: say so
-  before they go.
-- **"I value the contents for the demolition."** *Costs nothing — it happens
-  at the table in a sentence.* The surveyor's own job. A hundred and one crates
-  of waste paper, worth eleven shillings as pulp. Write the figure down; it
-  will be funny and then it will not be.
-- **"I refuse to open it without written authority."** *Costs nothing.* Garrow
-  produces the clearance instruction. It is written authority. The scenario
-  cannot be stonewalled from inside.
-- **"I go to Leadenhall Street and find the agent."** *This one costs the act.*
-  Say so plainly, out of character, before they commit: it is an hour each way
-  in the fog, the agent says exactly what his letters say, and **the act ends
-  with the padlock unstruck — Act Two then opens in the corridor with the
-  chisel in somebody's hand.** Garrow will tell them it is a waste of an
-  afternoon, and he is right. Let them go if they still want to.
-
-### Story Hooks (if players stall)
-
-- Garrow's dog whines at the corridor door and will not go past
-  the door of 114. He nudges her with his boot, embarrassed, and apologises to her. **Plant this now** — it is the
-  Act Two jolt's setup, and it must be planted in Act One or the jolt is a
-  cheat.
-- The coal stove goes out and the room is cold in four minutes.
-- The bank's clerk has to report back to Lombard Street by six o'clock tonight.
-
-### The padlock
-
-When they decide to open it: no roll. It is a hasp and a staple and a
-lock nearly sixty years old. No key on the wharf's ring fits it. `[CoC: no roll — the chisel does it in nine seconds, and
-say the nine seconds out loud]`. If a player wants to pick it instead, let
-them, and it takes longer and achieves exactly the same.
-
-> The hasp comes away with the noise of one nail giving up. The door opens
-> inward on dry hinges. There is no rush of air, no smell of anything, and no
-> sound at all — and you are all standing in the only light there is.
-
-### Pacing Note — Act One
-
-**Must be true before Act Two:** the order's impossible age is on the table;
-both earlier buildings traced; the padlock struck.
-
-**Fast-track if you are past 1:05:** skip clues 6 and 7, have Garrow narrate
-the building history as anecdote while someone fetches the chisel, and go
-straight to the door. **Nothing in Act One is worth Act Two's time.**
-
-**Place the break here**, on the first crate opened and nothing happening.
-
----
-
-## ACT TWO — *The Crates* *(~75 minutes)*
-
-**Shape:** the scenario's whole body. A hundred and one crates, read in
-whatever order the players choose — **and the order they choose is the game**,
-because reading 1, 50, 101 tells a different story from reading 99, 100, 101.
-Hand out the inventories and let them sort.
-
-**The GM's job here is pacing and restraint.** No manifestations. No noises
-except the one. Nothing behind anybody. Just paper.
-
-### What they see first
-
-> Four stacks, shoulder-high, of identical deal crates — the cheap kind, two
-> boards and a batten, the sort a counting-house throws together for its own
-> storage. Each has a number brushed on the end in black: a column of ones and
-> twos and threes, rising. The air is dry. The brick is dry. A hundred and one
-> crates in a room nobody has opened in living memory, and there is no dust on
-> any of them.
-
-Say the no-dust line once and do not explain it. Nobody in the fiction can
-explain it either.
-
-**The layout, stated once and then held to.** The four stacks run **1–25,
-26–50, 51–75, 76–101 from the door inward.** The low numbers are nearest the
-door, so a table reading its way in reads the real day first; crate 101 is in
-the far corner. Pike clears that stack first at 2:25, because he always clears a
-room from the back.
-
-**Crate 102 is standing behind the far stack**, against the end wall, where nobody
-sees it until that stack is moved. If a player searches behind the stacks early,
-let them find it then, empty and labelled, and keep `H3-B` for the end of Act Three.
-
-**GM note — "how does anything get into a sealed vault?"** This is the first
-question a professional table asks, and it has three written answers and one
-honest one.
-
-- **There is no second entrance.** No shaft, no grating, no hatch, no
-  communicating door to 113 or 115. Let them look; let the looking take two
-  minutes and settle it.
-- **The brick is eighteen inches of 1829 London stock.** A chisel makes dust
-  and noise and no progress.
-- **A vault watched all afternoon stays exactly as it is.** Post a watch if
-  they like. Nothing happens while anyone is looking, and nothing is different
-  afterwards.
-
-The honest line is *"you cannot find out, and that is the answer."* The
-delivery stays unexplained on purpose. What must not happen is the table
-believing you are withholding a procedure they could discover.
-
-### How reading a crate works
-
-Opening and reading one crate properly takes **about four minutes of table
-time**. The contents are always the same shape:
-
-> A newspaper, folded. Two receipted bills. A ticket of some kind. A
-> tide-table. Usually one odd scrap: a sheet of foolscap, a penny, a laundry list,
-> a playbill.
-
-**No roll is needed to read a crate.** `[CoC: no roll resolves this — the
-contents are plain and the investigators are literate professionals.]` Rolls
-buy *extra*:
-
-- `[CoC: Accounting — the sums on the bills are right, and in which currency]`
-- `[CoC: History — whether a named person, ship or playhouse actually existed]`
-- `[CoC: Natural World — the tide-table is correct for that date, every time]`
-- `[CoC: Art/Craft (Penmanship) — one hand, slowly tiring, across a century]`
-- `[CoC: Spot Hidden — the crate numbers are in the same hand as the labels]`
-
-### THE DRIFT TABLE — GM quick-reference
-
-**This is the set-piece substitute. Keep it open.** Players will name crate
-numbers; answer from the band. Each band gives you the newspaper, the bills,
-the ticket and the **tell** — the one thing in that band that is wrong.
-
-| Crates | The newspaper | The bills | The ticket | **The tell** | Sanity |
-|---|---|---|---|---|---|
-| **1–20** | *The Times*, Fri 13 Jun 1794. Correct in every particular. | Two chandlers who really traded: Bowyer, and Sim & Nephew. | Coach ticket, Whitechapel to Romford. | **Nothing is wrong.** This is the real day. Let them enjoy being wrong about that. | — |
-| **21–40** | Masthead and shipping lists correct. **Minor items changed** — a different horse wins at Epsom, a drowning reported on a different stair. | Same chandlers, pennies different. | Same stage, a different departure hour. | The *small* news has moved and the *large* news has not. A world with the same shipping and different weather. | 0/1 on noticing |
-| **41–60** | Shipping lists still correct. A column of births and deaths that names nobody findable. | Bowyer's hand has changed. The paper is the same stock. | A ticket for a stage that runs on a day that is not Friday. | A name appears in the deaths that will appear again, later, alive. | 0/1 |
-| **61–80** | The paper is still *The Times* and is no longer printed in London — the imprint line names Deptford. | **Two chandlers who have never traded in Wapping.** | Coach ticket, destination legible, route impossible. | **The coin.** A 1794 penny, correct weight, correct legend, and **the King's head faces the other way.** Put a real coin on the table if you have one. | 1/1D3 |
-| **81–94** | Two pages, not four. The advertisements are for trades that do not exist. | One bill only, and it is for the rent on a vault. | No ticket. | The tide-table is still exactly right. Whatever else has drifted, the river has not. | 0/1 |
-| **95** | A single sheet, hand-copied, no imprint. | None. | **A coach ticket for a stage to a place name that is almost a place** — one letter from a real town, and the fare is right for the distance. | He is copying the newspaper out by hand now, because there is no longer a newspaper to buy. | 1/1D2 |
-| **96–100** | A sheet of paper with the date on it and nothing else. Then two. Then a column of figures. | None. | None. | He is still filing. There is nothing left to file, and he is still filing. | 0/1 |
-| **101** | — | **One receipted bill, from Garrow's Bonded Wharf, for the quarter's rent on vault 114, dated 13 June 1794, in a currency that is sterling and is not.** | — | He paid this wharf, from inside this wharf's own vault, with money from a country that does not exist, and this wharf gave him a receipt. Hand over `H2-C`. | 1/1D3 |
-
-**Sanity budget check.** On the **default six-band read** — 41–60 and 81–94
-dropped, see the Act Two Pacing Note — a player rolls against five entries:
-0/1 twice, 1/1D3 twice, 1/1D2 once. **Best case 3, worst case 10, typical 5.**
-On the **full eight-band read** it is seven entries, 0/1 four times, 1/1D3
-twice, 1/1D2 once: **best case 3, worst case 12, typical 6–7.** Both are
-survivable by design, and whichever you run is the whole scenario's budget.
-Each pregen also carries one once-per-game keepsake worth 1 Sanity point back,
-so the table holds 4–6 points of recovery without you offering anything.
-**Do not add losses.** If a player does something brave or terrible, the cost
-is in Act Three, not here.
-
-### Running 75 minutes of reading paper without it sagging
-
-Break the act into three movements. Each has a checkpoint, and each ends on a
-pull.
-
-**Movement One — "They're all the same day" (~20 min).** Let them open four or
-five crates from anywhere. The discovery is the date, repeated. Players will
-say *loop*. Let them. Let them build the theory, and let one of them write it
-down.
-*Ends on:* somebody comparing two crates side by side and finding they
-disagree.
-*If it will not end:* a table that starts at the door reads only band 1–20,
-where **nothing is wrong**, and can sit there all act. When four crates have
-come out of the nearest stack and all four agree, Garrow walks down to the far
-corner and fetches one — *"to see if they're all this dull, sirs"* — and puts a
-76–101 crate on the table beside a low one. That is the comparison, and it is
-his idea, not yours.
-
-**Movement Two — "It's not a loop" (~30 min).** The sort. This is the heart of
-the scenario and the table should be physically moving paper around. Push them
-toward sequence: *which way does it get worse?* The drift reads in one
-direction, and establishing the direction is the actual puzzle.
-*Ends on:* the coin from the 61–80 band on the table, facing the wrong way.
-*Ask whose coin it is.*
-
-**Movement Three — "Somebody is doing this" (~25 min).** Shift from the paper
-to the filer. One hand, a century, no dust, the tide always right. The
-penmanship roll. The Shadwell direction remembered from Act One. The name
-Shearing, if it has not already landed.
-*Ends on:* crate 101 and `H2-C`.
-
-### The one permitted jolt
-
-At roughly **1:50**, once and only once:
-
-> Something moves in the corridor. Not footsteps — a dragging, and a click, and
-> a breath.
-
-It is Garrow's dog, which has followed them down and will not come past the
-door of 114. **Resolve it within thirty seconds.** It is a deliberate false
-alarm and the only one in the game, and its purpose is to prove to the table
-that this scenario does not do that — so that when nothing happens for the next
-hour, the nothing is credible.
-
-**If you did not plant the dog in Act One, do not use this beat.** An unplanted
-jolt is a cheat. Use instead: the lamp guttering as the oil canister runs down,
-which is on the Countdown anyway.
-
-### Clue Trail — Act Two
-
-| # | Clue | Location / Source | How Found | What It Reveals | Type |
-|---|---|---|---|---|---|
-| 9 | Every crate is dated Friday 13 June 1794 | Any four crates | **Automatic** | The date is the pattern | Essential |
-| 10 | No dust, in a vault nobody has opened since the crates came in 1836 | The stacks | **Automatic** on entry | Someone has been in here. Recently. Or the room does not obey time | Essential |
-| 11 | The crates disagree with one another | Any two crates from different bands, compared | **Automatic** on comparison; the GM may prompt *"are they identical?"* | It is not a repeat of one day | Essential |
-| 12 | The disagreement runs in one direction, worsening with the number | Sorting three or more bands | `[CoC: Accounting, Library Use, or no roll if they sort properly]` | **Drift, not loop.** The scenario's central fact | Essential |
-| 13 | The hand on every label and every renewal is one hand | `H1-A` vs crate labels | `[CoC: Art/Craft (Penmanship)]`, or automatic if they lay them together | One person, still working | Essential |
-| 14 | The tide-tables are correct in every single crate | Any two tide-tables + `[CoC: Natural World]` | Roll, or automatic for the lighterman/surveyor | Whatever this is, it is moored to the river | Optional |
-| 15 | The wrong-facing coin | Band 61–80 | **Automatic** — put it in a player's hand | Physical proof that leaves the vault with them | Essential |
-| 16 | A name in the 41–60 deaths column reappears, alive, in a later crate | Thorough sorting | `[CoC: Library Use — hard success]` | The drift is not just losing accuracy. It is gaining people | Optional |
-| 17 | Crate 101's receipt: this wharf, 1794, impossible currency | `H2-C` | **Automatic** at the end of the act, or forced by Pike at 2:25 | He is paying from inside. The loop is closed and it is not a loop | Essential |
-
-**Fallbacks:**
-- **12:** if they will not sort, Garrow does it. He is a wharfinger; stacking
-  things in order is his entire profession, and he gets uneasy doing it.
-- **13:** the bank's clerk has `H1-A` in his hand all act and is professionally
-  obliged to verify signatures.
-- **15:** Pike picks the coin up, bites it, says *"that's a good penny, that"*,
-  and hands it back the wrong way up.
-- **17:** the Countdown at 2:25 — Pike clears the far stack first and carries
-  crate 101 the length of the room into their hands.
-
-### Pacing Note — Act Two
-
-**Must be true before Act Three:** the drift is understood as a *direction*,
-not a repetition; crate 101 has been read; the Shadwell direction is known.
-
-**The six-band read is the default, not a contingency.** Seventy-five minutes
-is six bands: run **1–20, 21–40, 61–80, 95, 96–100 and 101**, and leave 41–60
-and 81–94 out of the drift table unless the table is flying. Six bands tell
-the story as well as eight and nobody is counting. **The eight-band read is
-the expansion for a fast table**, and if you run it, say so to yourself before
-Act Two starts rather than discovering it at 2:25.
-
-**Further cuts, in the order to take them:**
-1. Drop Revelations 14 and 16 (tide-tables, the reappearing name).
-2. Collapse Movement Three into Act Three's letter — the letter carries
-   Shearing's identity on its own.
-
-**Act Two is planned to end at 2:30, and at 2:45 you go to Act Three whether
-or not any of this is true.** If the
-table has only got as far as "it's a loop", Act Three still works: the letter
-corrects them, and being corrected by the letter is a better scene than
-working it out.
-
-**Undelivered revelations** fold into the letter. Note them on your sheet now,
-before you start Act Three.
-
----
-
-## ACT THREE — *The Order* *(~30 minutes)*
-
-**A decision, not a die roll.** `[CoC: no roll resolves Act Three. Say so at
-the table if anyone reaches for dice.]`
-
-### Opening (read aloud)
-
-> It is a quarter past three. The lighter is at the steps and Mr Pike,
-> its lighterman, is drinking tea out of a tin on the stair. The fog has not lifted and will not
-> now. You are standing in a brick room with a hundred and one crates, and
-> between you, you have the authority to decide what
-> happens to vault 114 — which means, although nobody has written it down
-> anywhere, that you have the authority to decide what happens to Peter
-> Shearing.
-
-### The letter (optional, and the best thing in the scenario)
-
-If the players write to the Shadwell receiving-house, the reply is in their
-hands by the next morning — or, if the table wants it today, a boy brings it to
-the wharf at 3:20, which is impossible and which nobody will question.
-
-**Hand over `H3-A`. Do not read it aloud.** Let one player read it to the
-others; the pause while they skim it first is the scene.
-
-**Before you hand it over:** the reply answers three questions. Make sure the
-players' own letter asks them: what are the crates, is it the same day, and what do
-you want?
-
-> **`H3-A` — Shearing's reply**
->
-> *Sir, or Madam, as the case may be —*
->
-> *I have your letter, which is the first I have had, and I have read it four
-> times in order to be certain of that.*
->
-> *You ask what the crates are. They are a record of the distance. I began them
-> in the belief that I should want to know how far I had come, and I have kept
-> them in the belief that someone might one day want to know the same, and I
-> see now that these were two different beliefs and that only the second was
-> any use.*
->
-> *You ask whether it is the same day. It is. It is also not. I am not able to
-> put that better and I have had some time to try.*
->
-> *You ask what I want. I am obliged to you for asking, and I find I must
-> decline to answer it, because it is not a question I have any right to put to
-> strangers on a Thursday, and because I have observed that a man who asks
-> is a man who is answered once and then avoided. The order is paid to June. My
-> affairs are in order. The last crate is labelled.*
->
-> *I would not have you think I am complaining. The tide here is always
-> correct, and that has been a greater comfort than you would suppose.*
->
-> *Your obedient servant,*
->
-> *P. Shearing, clerk*
->
-> *Direction as before, if there should be occasion. There will not, I think,
-> be occasion.*
-
-**Improv extensions, if the table writes a second time:** he answers any
-factual question precisely and briefly. He will not answer *what are you*, *are
-you dead*, or *do you want to be let go* — not evasively, but by declining, in
-one line, with an apology. **He never asks for anything.** If a player
-explicitly offers to take the order on, he writes back: *"I should not have
-asked you. I did not ask you. I am obliged to you."* That is as close as he
-comes.
-
-### The Choices (present plainly, then get out of the way)
-
-Lay all four out. None is correct and the scenario honours all of them.
-
-| Choice | Who can do it | What it costs | What happens |
-|---|---|---|---|
-| **Let it lapse** | The bank's clerk, with a signature, today | Nothing, administratively. Everything, otherwise | The account closes at the June quarter. The rope goes slack. See *Lapse* below |
-| **Assign the order** | Any PC with a name, a signature and an account | A commitment with no end, no explanation, and a quarterly payment forever | It works. Demonstrably. Crate 102 is still labelled with this June |
-| **Reach along the rope** | Anybody with pen and paper | Nothing — and it changes nothing by itself | The terms become known. This does not resolve the vault; it resolves the *table* |
-| **Clear the vault and go** | All of them, as instructed | The job is done correctly | Pike loads a hundred and two crates. The paperwork is clean. Crate 102 is still empty, until June |
-
-**Compromise endings players will invent — all legitimate, write the one they
-pick into the Epilogue:**
-- **Pay one more quarter and decide later.** Available, cheap, and the most
-  human answer. The order renews to September. Nobody has resolved anything,
-  and everyone knows it.
-- **Assign it to the dock company** as a sitting tenant's charge on the
-  demolition. Clever, clerical, entirely in genre, and it works for as long as
-  the dock company exists — which the surveyor can tell them is not forever.
-- **Split it four ways** between the player characters, a shilling or two each
-  per quarter. This is the best ending in the scenario and the one most tables
-  will find. Let them.
-- **Take the crates, leave the order running.** The vault empties, the rent
-  keeps being paid on an empty room, and nothing is said.
-- **Write to Shearing and burn the letter unopened.** Someone will suggest it.
-  Let them, and let the player who suggested it be the one holding `H3-B` at
-  the end.
-
-### If someone shoots
-
-Nobody can be shot. The chaos contingency here is **destruction**: a player
-burns the crates, smashes crate 102, or takes a chisel to the brick.
-
-- **Burning the crates** is a fire on a bonded wharf. Pike and Garrow will stop
-  them, physically and without violence, because it is their licence and their
-  livelihood. If they somehow succeed: the crates burn, the order is still
-  paid, and crate 102 is not among them, because it is not where they left it.
-- **Smashing crate 102** — it is two boards and a batten and it comes apart at
-  once. Underneath is the label, intact, on the floor. Hand over `H3-B`
-  anyway. A broken crate is still a crate and he will knock up another.
-- **The brick** — eighteen inches of 1829 London stock, and no.
-
-Give the destroying table a real ending: theirs is the **Pyrrhic** outcome
-below, and it is written, and it is not a punishment.
-
-### Crate 102 — the last beat of the act
-
-Whatever they decide, end the act here. Not before.
-
-> There is one more crate. It is not in a stack. It is standing by itself against
-> the far wall, behind where the last stack was, lid loose, knocked together out of two boards and a batten by somebody
-> who had done it a hundred and one times before. It is empty. Someone has
-> written the label already.
-
-**Hand over `H3-B`.** It reads:
-
-> **114 — JUNE 1894 — JUNE 1895**
-> *contents to follow*
-
-Say nothing after that. Let the table do it.
-
-### Pacing Note — Act Three
-
-**Must be true before the Epilogue:** the decision is made and *owned* — you
-can name which player chose it.
-
-**If you are behind:** cut the letter. Say so to yourself first — it is the
-best scene in the game and losing it is a real loss, so cut it only if you are
-past 3:05. Then the choices take four minutes and crate 102 takes two.
-
-**If the table cracks it early** (you are at 2:30 and the decision is made):
-expand the per-PC vignettes, then run **The Tangent**.
-
-**No new information in this act.** If you catch yourself revealing something,
-it belonged in Act Two.
-
----
-
-## Epilogue — *Contents to Follow* *(~15 minutes)*
-
-### Outcomes
-
-| Outcome | Condition | What it reads like |
-|---|---|---|
-| **Lapse** | The order is allowed to fail | The June quarter passes. The crates, wherever they are, are correct up to crate 101 and stop. No crate 102 is ever filled, by anybody. Nobody can prove a man was lost, because nobody can prove a man was there. The vault's brick is in the foundations of a warehouse in Wapping and the warehouse is fine |
-| **Continuance** | The order is assigned, split, or paid on | It works. The next quarter is paid. In June a crate is filed somewhere, by someone, and the player who signed will spend the rest of their life knowing the date. There is no reward and no thanks and the tide is still correct |
-| **Clearance** | The vault is emptied as instructed, order untouched | A hundred and two crates go up the river on the afternoon tide. The dock company's instruction is discharged. The rent on an empty room continues to be paid by a standing order nobody can explain, and in June crate 102 begins to fill — with the papers of a Thursday in February 1895, in Wapping, four people and a chisel |
-| **Pyrrhic** | The crates destroyed, or crate 102 taken as a souvenir | The record is gone and the arrangement is not. Crate 102 is knocked up again out of two boards and a batten. The hand is a little worse than it was |
-
-### Per-PC vignettes (keyed to outcome)
-
-Give each player one. Second person, three sentences, no more.
-
-- **The bank's clerk.** Whatever he signed, he filed it, because that is the
-  job. *Continuance:* the quarterly entry appears in his own day-book in his
-  own hand, and he has started checking it against the tide. *Lapse:* the
-  sixty-first dormancy flag — raised by a junior, in error, the Christmas
-  before — is the first one nobody withdraws, and he is the nobody.
-- **The wharfinger.** He walks the corridor at the right speed now, and has
-  worked out why he used not to. The dog still will not go past the door, and
-  there is no longer a door.
-- **The searcher.** The title is clean, the chain of custody is immaculate, and
-  there is one endorsement in the chain in a hand a hundred years old that she has decided not to raise with anybody.
-- **The surveyor.** He valued the contents at eleven shillings as pulp. He put
-  it in the report. The report was accepted, and he has kept the coin.
-- **The newspaperman** *(Mrs Vayle, if played)*. She has the story of the century
-  and no second source, and she has worked out that a story with no second source is
-  not a story. She writes four hundred words about the demolition of a bonded
-  wharf instead, and they are good.
-- **The lighterman** *(if played)*. He has carried stranger cargo. He has not
-  carried quieter.
-
-### Table debrief
-
-One question, then stop: **"Whose papers are in crate 102?"** Do not answer
-it.
-
-### Closing Scene (read aloud, adapt to outcome)
-
-> The fog goes off the river some time after dark and the wharf stands out of
-> it, four floors of blackened brick and a crane arm, for the last few weeks it
-> has. Somewhere up the reach the tide turns when the table says it will turn.
-> On a crate in a brick room, eight feet by twelve, there is a card in a clerk's
-> careful hand, and underneath the date it says *contents to follow*, and it is
-> quite right.
-
----
-
-## NPC Roster Summary (GM quick sheet)
-
-| Who | Essence (one line) | Wants | Where |
-|---|---|---|---|
-| **Peter Shearing**, clerk, 34 for a hundred years | *Wants to keep his filing in order.* Polite, precise, exhausted, and will not ask. | To have the record make sense to somebody | **Read, never seen.** `H3-A` |
-| **Garrow**, wharfinger | *Eleven years here, and this week he noticed he always walks faster past 114.* | To get this over with | Counting-house, then the corridor. *Usually a PC* |
-| **Mr Pike**, lighterman | *Wants to know which stack, and to catch his tide.* Utterly incurious. | The four o'clock tide | Arrives 2:20; clears the far stack at 2:25. *Always an NPC* |
-| **The dock company's agent** | *A deadline with a signature.* Never appears. | The vault cleared by Lady Day | Two letters, 1:10 and 2:15 |
-| **The dog** | *Will not go past the door, and is right.* | Not to go past the door | Planted Act One, pays off 1:50 |
-
----
-
-## Artwork Assets
-
-House style: ink sketch / pencil illustration, hand-drawn, never photorealistic.
-**Direction for this scenario: dock furniture and paperwork, never faces.**
-Shearing is never depicted — there is no portrait of him and there must not be.
-
-| ID | Subject | Use |
-|---|---|---|
-| `S1-ART-01` | Garrow's Bonded Wharf from the river in fog — four floors, crane arm, no people | Title plate, Warhorn, trailer still |
-| `S1-ART-02` | The corridor to 114: barrel-vaulted brick, numbered doors, one gas bracket, a lamp on the floor | Act One / Act Two establishing |
-| `S1-ART-03` | Four stacks of numbered deal crates in a brick room, lamplight, no dust | The reveal image |
-| `S1-ART-04` | A hand's-eye still life: an open crate, a folded newspaper, two bills, a tide-table, a penny | Act Two, the reading |
-| `S1-ART-05` | Crate 102 alone against a wall, lid loose, empty, label visible | **The closing image.** Also the trailer's last frame |
+| 0:35 | Finch's double walks into the counting-house. | Ten minutes after they saw him dead. |
+| 0:55 | **The padlock.** If nobody has struck it, it falls off by itself, rusted through. | One clank, from the empty corridor. |
+| 1:05 | The slip comes out of the wall. | Wet ink. Act break. |
+| 1:30 | Two men come to the dead-house for Finch's body with a perfectly correct order, rubber-stamped. | Sergeant Tull is about to hand it over. |
+| 1:50 | The Returned begin to gather in Paradise Street. | Seven people standing in the fog. None of them has any breath. |
+| 2:05 | *"Somebody is in the cellar."* | The chase starts, wherever they are. |
+| 2:35 | The river comes up through the wharf's floor. | The siege. |
+| 2:58 | **Midnight.** Hythe comes to the door. | Everything stops. |
+
+**If the table stalls,** move the clock on one row and say what they hear.
 
 ---
 
 ## Handouts
 
-| ID | What | Print |
+| ID | What it is | When |
 |---|---|---|
-| `H1-A` | The 1794 banker's order + 100 renewal endorsements | A4, both sides, aged. The endorsements must look like one hand getting tired |
-| `H1-B` | The dock company's clearance instruction, Nov 1894 | A5, letterhead |
-| `H2-A` | Crate 3 inventory | A5, contents-list form |
-| `H2-B` | Crate 70 inventory | A5, **same form** — the horror is the comparison |
-| `H2-C` | Crate 101: the receipted bill | A5, a printed rent receipt |
-| `H3-A` | Shearing's reply | A5, handwritten face, laid paper |
-| `H3-B` | The label on crate 102 | **A card.** Small, in the hand, the last thing they hold |
+| `H1-A` | **The 1794 order**, with a hundred renewals down the back in one hand | Counting-house |
+| `H1-B` | **Hythe's instruction**, typewritten, rubber-stamped, one word added by hand | Counting-house |
+| `H1-C` | **The slip from the wall** | End of Act One |
+| `H2-A` | **Finch's note**, from his boot | Dead-house |
+| `H2-B` | **Shearing's certificate** | Shadwell |
+| `H2-C` | **The deed of possession**, stamped, with an empty signature line | Rotherhithe office |
+| `H3-A` | **Next Midsummer's letter** | The last thing in the game |
 
-**Prop worth the money:** an old copper penny for Act Two's coin beat (a replica
-1797 cartwheel penny is the nearest real coin). Put it in a player's palm. **If a
-player knows coins:** no copper penny was struck in 1794. Say they are right. It is
-one more thing wrong with it.
-
----
-
-## The Tangent
-
-*A bonus scene for a table that finishes early. Already written; run it after
-the vignettes.*
-
-**The chandler's cellar.** The site of crates 1–34, pulled down in 1828 and
-built over by a public house that is still there, two streets away, and open.
-The cellar is the pub's cellar now. It is a brick barrel-vault, it is dry, and
-it has no echo.
-
-The landlord will show them for the price of a drink. He mentions, because it
-is the only interesting thing about his cellar, that the brewery's draymen will
-not leave the hatch open, and that he has never got a straight answer as to
-why. There is nothing down there. There is a space against the far wall,
-roughly eight feet by twelve, where nothing has ever been stacked.
-
-Let the players stand in it. Then call time.
+Full text is at the end of this file. **Bring:** a small mirror, a real pen, some
+pennies, a pad of blank paper slips, and blotting paper if you can find any. **Put
+the mirror on the table at the start and say nothing about it.**
 
 ---
 
-## Open questions — **resolved for v1**
+## Introduction — *The Stairs* *(~15 minutes)*
 
-1. **Three inventory handouts or ten?** → **Three printed** (`H2-A`, `H2-B`,
-   `H2-C`), the rest answered from the **Drift Table**. Ten is better horror
-   and a real print cost; the Drift Table does the same work for free and
-   handles crates the players name that no handout anticipated.
-2. **Does Shearing's reply get a script or improv notes?** → **A script, in
-   full** (`H3-A`), plus improv rules for a second letter. The flatness risk is
-   real and is answered by making the letter *short and specific* and by never
-   reading it aloud — the players read it themselves.
-3. **Wapping, or a provincial port?** → **Wapping.** London is richer, the fog
-   is free, and the river is load-bearing: the tide-tables being eternally
-   correct is the scenario's one piece of consolation.
-4. **Is a gentle horror with no antagonist enough for 3h30?** → **One hard
-   beat, and it is a false alarm** (the dog, at 1:50, planted in Act One).
-   Its purpose is to establish that this game does not do jump scares, so that
-   the following hour of nothing is credible rather than merely empty.
+### Slot Zero
 
-### New open questions, raised by writing v1
+1. Safety: *"X-card's here, the door is always open. This one has drowning in it,
+   and dead people who don't stay put. Tap or say, and we move on."*
+2. Pitch each sheet in its one-line essence. Five minutes to choose.
+3. **Read each player their hook, privately or aloud, then start.**
 
-1. **Does the 9am Wednesday slot want a colder open?** Design intent 2 argues
-   the quiet is a courtesy to an arriving table. Untested. If the first playtest
-   drags in the first twenty minutes, the fix is to open *inside* the corridor
-   with the chisel already in hand and tell Act One's document work in
-   flashback — but that costs the clerical pleasure the whole game is built on.
-2. **Six sheets and one room.** Six investigators in an eight-by-twelve vault
-   is physically crowded, which is good, and conversationally crowded, which is
-   not. Watch whether the sort in Movement Two becomes four people working and
-   two people watching.
-3. **Is the split-four-ways ending too easy?** It is the ending most tables will
-   reach and it costs almost nothing. That may be correct — a shared, cheap,
-   permanent obligation is a fine note to end on — or it may need the
-   solicitor's searcher to point out that an undocumented perpetual charge
-   shared between four strangers is, legally, nothing at all.
+### The six hooks (one line each)
+
+| Character | Why you are here, and what is pulling at you |
+|---|---|
+| **Wharfinger** | You asked for vault 114 to be cleared. Since you did, your dog has not slept. |
+| **Bank's clerk** | You have a letter to close the account. Your junior, Toby Finch, asked to speak to you last night, and you told him it would keep. |
+| **Searcher** | You wrote the opinion that allows today. Clause nine is yours, nobody asked for it, and the dock company's agent has written twice to have it taken out. |
+| **Surveyor** | Vault 114 will not measure the same twice. |
+| **Journalist** | Three people in Wapping have told you, separately, that they have seen somebody they buried. You have a brother who was never found. |
+| **Lighterman** | Your family has a joke about Wapping Stairs. You were on the river at five this morning and you saw a man walk up them, out of the water. |
+
+### Opening (read aloud or paraphrase)
+
+> Ten in the morning, and so cold the fog has frozen on the ropes. There is ice in
+> the river, whole grey plates of it, grinding past Wapping Old Stairs. You are all
+> on your way to the same wharf, and you have all stopped for the same reason.
+>
+> The river police have a man on the end of a boathook. They bring him up the steps
+> on his back. He is young, he is wearing one shoe, and he has written something on
+> the palm of his hand.
+
+### What they can see
+
+- **The bank's clerk knows him.** It is Toby Finch. Nobody has to roll.
+- **On his right palm, in ink: `114 — DON'T SIGN`.**
+- His watch has stopped at **4.40**. `[CoC: Spot Hidden — he has a gold tooth, upper left, and ink on his right forefinger.]` **If nobody rolls well, say the tooth anyway.** You need it in twenty minutes.
+- **Sanity 0/1.**
+
+**Sergeant Amos Tull**, Thames Police. *Essence: thirty years of pulling people
+out, and he has started keeping a list of the ones he has pulled out twice.* He
+takes the body two hundred yards to the dead-house by the police station. He would
+be obliged if somebody came and signed for it later. He does not mention his list
+unless asked how many he gets.
+
+**Move on quickly.** Garrow's Bonded Wharf is next door, the stove is lit, and
+everyone is freezing.
+
+---
+
+## ACT ONE — *Vacant Possession* *(~55 minutes)*
+
+**Shape:** ten minutes of paper, then the dead man walks in, then the vault.
+
+| Scene | Clock | Job |
+|---|---|---|
+| 1. The paperwork | 0:15–0:35 | The order, the notice, the midnight deadline |
+| 2. Mr Finch, again | 0:35–0:45 | The first fright, and Rule 1 in plain sight |
+| 3. Vault 114 | 0:45–1:05 | The crates, the wall |
+| 4. The slip | 1:05–1:10 | Cliffhanger |
+
+### Location 1 — Garrow's Bonded Wharf
+
+**The counting-house.** First floor. A long table, a coal stove, a window gone
+white. Everyone's breath smokes even indoors.
+
+**The corridor.** Down one flight, level with the river. Forty feet of brick, doors
+on the left numbered 108 to 118. No echo. An iron **river gate** at the far end.
+
+**Vault 114.** Eight feet by twelve on the plan. One door, no window, a hasp and
+a rusted padlock.
+
+### Scene 1 — The paperwork
+
+Put `H1-A` and `H1-B` on the table and let them read. **No rolls for any of this:**
+
+- The order pays for "the vault numbered 114". The wharf was built in **1829**. The
+  order is dated **1794**.
+- It has paid for two other vaults numbered 114. One building was pulled down. One
+  burned.
+- A hundred renewals, one a year, **all in the same hand**.
+- **The account closes at midnight tonight** unless the payer proves he is alive.
+- The wharfinger may still let the vaults, singly, until Lady Day (`H1-B`).
+
+**Rolls buy extra:**
+
+- `[CoC: Law, or the searcher automatically — clause nine. Whoever takes possession of 114 must sign for it in person. A stamp will not do. The searcher put that in herself.]`
+- `[CoC: Spot Hidden on H1-B — one handwritten word at the foot, a scrawl nobody can read, sloping the wrong way.]` If somebody uses the mirror, it says **tonight**, and **it is the same hand as the order**. This is Revelation 7 an hour early. Let them have it.
+- `[CoC: Accounting on the bank's day-book — sixty-one dormancy marks, and every one follows a letter from an agent. Six different agents. Never two at once.]`
+- `[CoC: Psychology or a kind word to the wharfinger — his father kept copies of the receipts, and wrote "114 — do not let" inside his wharf book.]`
+
+**The obvious professional moves:**
+
+- **"I sign to close it now."** Closing takes effect at the end of the banking day,
+  which is midnight. It can be withdrawn until then. Down in the corridor, something
+  bangs once on a wall.
+- **"I put my own name on the order."** `[CoC: Law or Accounting — a new name replaces the old one.]` There are three hard knocks from below as the pen comes near the paper. **If they sign anyway,** go to *A new name in the room*, in Act Three. It is allowed. It is just early.
+- **"I prove the payer is alive."** Good. How? That is Act Two.
+- **"I send to the dock company for the agent."** A boy goes. He comes back at the
+  end of the scene: Leadenhall Street has never met Mr Hythe either. **All his
+  letters come from the company's office in Paradise Street, Rotherhithe** (it is on the
+  letterhead).
+
+### Scene 2 — Mr Finch, again *(HORROR 1 — 0:35)*
+
+Somebody knocks, politely, at the counting-house door.
+
+> "Good morning. I'm so sorry to be late. Finch, from Pethick's. The bank would
+> take it kindly, Mr Alder, if you'd sign this morning, and not wait."
+
+**Sanity 1/1D4.** He is damp at the cuffs. He is entirely pleasant. **He stays on
+the threshold and does not come in.**
+
+**What is wrong with him.** Give one to each player who looks. No roll:
+
+- He is the only person in the room whose **breath does not smoke**.
+- The gold tooth is on the **right**. The ink is on his **left** hand.
+- His coat buttons the wrong way.
+- He has both shoes.
+
+**What he does:**
+
+| If they... | Then... |
+|---|---|
+| ask him in | He is delighted. He cannot. The wharfinger **pays rent for these rooms**. *"I'm afraid it isn't convenient."* He puts up a hand and it flattens against nothing. |
+| tell him he is dead | *"Then one of us is mistaken, and I feel quite well."* |
+| ask who sent him | *"Mr Hythe. He'd come himself, but he doesn't care for the threshold."* |
+| pay him, or give him a pen | He pays the boy for a paper with a **penny on which the Queen faces the wrong way**. He signs with his left hand, back to front. |
+| go out and grab him | **He comes apart.** An empty suit of clothes, and eleven stone of river water going down the stairs, with ice in it. He is back tonight. |
+| do nothing | He bids them good morning and walks down the stairs into the fog. **He leaves wet prints. They stop at the river gate.** |
+
+**Do not let this run past ten minutes.** Then, from below, the dog starts barking.
+
+### Scene 3 — Vault 114
+
+The dog is standing outside 114 with her hackles up. She will not pass the door.
+
+**The padlock** takes one blow of the chisel. No roll. *"It has been waiting to
+come off."* From this moment the corridor floor is wet.
+
+> The door swings in. A hundred and one deal crates, stacked to the shoulder, no
+> dust on any of them. It is warmer than the corridor. Somewhere in here, a candle
+> has just been put out.
+
+**What they can find in fifteen minutes:**
+
+1. **The crates are a register.** Each holds one year of names in the same hand as
+   the order. Every line has the same shape: a name, a trade, the stair, the time
+   **went in**, the time **came up**. Answer any crate from the table below.
+2. **The room is too short.** The surveyor's tape says **eleven feet and one inch**.
+   The plan says twelve. `[CoC: any building skill, or the tape — the end wall is a single skin of brick, and it stands eleven inches out from where it should be.]` Eleven inches is about as wide as a man standing sideways.
+3. **The wall is warm.**
+4. **Knock on it, and it knocks back.** Same number of knocks. **Sanity 0/1.**
+
+#### The crates — answer any number they name
+
+*Crate number + 1793 = the year it starts, in June. So 1836 is crate 43.*
+
+| Crate | Year | What is on top |
+|---|---|---|
+| **1** | 1794 | One line: *"Shearing P., clerk, Wapping Old Stairs. Went in 11.40. **Came up 11.52. Came up 11.58.**"* Pinned to it, a waterman's receipt: *"Rec'd sixpence, one passenger out of the river. J. Rew."* |
+| **2–34** | 1795–1827 | Three or four names a year. Sailors, lightermen, a washerwoman. |
+| **35** | 1828 | *"We have been pulled down. I am at Rotherhithe."* |
+| **43** | 1836 | **Thirty-one names, one street, one night.** *"The rent was between houses. It was nine hours. I am sorry."* |
+| **44–95** | 1837–1888 | Three or four names a year. In one of them: *"Garrow J. the elder asked through the wall if I wanted anything. I asked for candles."* |
+| **96** | 1889 | Eleven names in one autumn, all after a warehouse came down in Bermondsey. **If the journalist is here:** *"Vayle A., 26, Limehouse Reach. Went in 2.10. Came up 2.31. The ring would not sit on the other hand. Pawned it, Poplar."* **Sanity 1/1D3 for her.** |
+| **97–100** | 1890–1893 | Five or six a year. It is rising. |
+| **101** | 1894 to now | Not finished. The last line is wet: *"Finch T., clerk, Wapping Old Stairs. Went in 4.40. Came up 4.55."* |
+
+**If somebody breaks the wall now:** no roll, two minutes. One brick comes out, and
+there is an eye behind it. **Sanity 1/1D4.** A whisper: *"Put it back. Put it back.
+He can hear a wall."* If they pull him out, he begins to age as they watch, a year
+for every breath, until they push him back in. Then go to Scene 4.
+
+### Scene 4 — The slip *(cliffhanger, 1:05)*
+
+> Between two courses of brick, at about the height of a man's hand, something
+> white comes out of the wall. It is a slip of paper. It comes out slowly, pushed
+> from the other side, and when you take hold of it, for a moment, it does not let
+> go.
+
+Give them `H1-C`. The ink smears. **Sanity 0/1. Stop there, and take the break.**
+
+### Clue Trail — Act One
+
+| # | Clue | How Found | What It Reveals | Type |
+|---|---|---|---|---|
+| 1 | `114 — DON'T SIGN` | **Automatic**, on the body | Someone died over the order | Essential |
+| 2 | Midnight deadline | **Automatic**, `H1-A` pinned notice | The clock | Essential |
+| 3 | The order is older than the wharf, in one hand | **Automatic**, `H1-A` | The payer is not a normal man | Essential |
+| 4 | Finch is alive and wrong way round | **Automatic**, he walks in | Rule 2 | Essential |
+| 5 | He cannot cross a rented threshold | **Automatic** if anyone asks him in | Rule 1, first showing | Optional here |
+| 6 | The agent's hand matches the order | Mirror, or Spot Hidden | Hythe is Shearing's double | Optional here |
+| 7 | The crates name the drowned who returned | **Automatic**, any crate | How many, how long | Essential |
+| 8 | A living man is behind the wall | **Automatic**, the slip | Shearing | Essential |
+| 9 | Write to him at Shadwell | **Automatic**, `H1-C` | Act Two, first door | Essential |
+
+**Fallbacks:** the notice is read aloud by Finch if nobody has read it. The slip
+comes at 1:05 whether or not they have opened a crate.
+
+### Pacing Note — Act One
+
+**Must be true before the break:** Finch has walked in, the vault is open, `H1-C`
+is in somebody's hand. **Late at 0:50?** Skip the day-book and the crates. Open the
+door, measure the wall, slip.
+
+---
+
+## ACT TWO — *The Wrong Way Round* *(~75 minutes)*
+
+**Shape:** two short visits on the north bank, run side by side. Then everybody goes
+under the river to Rotherhithe, and everybody runs back.
+
+| Scene | Clock | Who |
+|---|---|---|
+| 1. The dead-house, Wapping | 1:10–1:35 | Half the party |
+| 2. The receiving-house, Shadwell | 1:10–1:35 | The other half |
+| 3. Rotherhithe | 1:35–2:05 | Everyone |
+| 4. **ACTION: The Tunnel** | 2:05–2:25 | Everyone |
+
+**Three leads out of the break, all in plain sight:** the slip says Shadwell, the
+sergeant wants the body signed for, and the agent's letters come from Rotherhithe.
+**Suggest a split:** bank's clerk + journalist (or surveyor) to the dead-house,
+searcher + wharfinger to Shadwell. Cut between them every six minutes. **If they
+will not split,** do Shadwell first and let Tull bring Finch's note to the station.
+**If they go straight to Rotherhithe,** let them. Mrs Coe gives them Rule 1, and
+Shearing's certificate can be fetched afterwards.
+
+### Location 2 — The dead-house, Wapping *(HORROR 2)*
+
+A brick shed behind the police station. Slate slabs, a drain in the floor, ice on
+the inside of the window. Finch is under a sheet.
+
+**His effects** are in a tin: one shoe, a pocket-book turned to pulp, a season
+ticket. `[CoC: Spot Hidden, or anyone who picks up the shoe — a paper in the toe, folded small inside an oilskin tobacco pouch, and dry.]` It is **`H2-A`**. *Fallback: Tull has already found it and is waiting to see whether they are honest.*
+
+**Sergeant Tull's list.** Ask how many he gets, or show him any crate name. He has
+a notebook with nine names in it: people he took out of the river dead, and has
+since seen buying bread. He has told nobody. He is very glad to tell somebody.
+
+**Then the sheet moves.**
+
+> It is only his mouth. The rest of him is quite still, and quite dead. But his lips
+> are moving, and if you put your ear down close, there is a voice.
+
+**Sanity 1/1D4.** He says whatever his double is saying, across the river, right now:
+
+> *"...no, sir. They've opened it. No, he spoke to them... Yes, Mr Hythe. At high
+> water. All of them, yes, from the cellar. And the boy, sir? ...Tonight as well.
+> Very good."*
+
+- **If they answer him,** the lips stop. Then: *"Mr Alder? Where are you
+  speaking from?"* **He now knows they are at the dead-house.**
+- **If they keep listening,** they get one more line before 1:35: *"No, sir. Not a
+  scrap of blotting paper in the building. I looked."*
+- **If they want to bury him:** they can. It matters. **His double is gone from the
+  game**, and it is a clue to what Hythe's cellar is for.
+
+**The two men.** At 1:30 two quiet men in wet boots bring a rubber-stamped order for
+the body. Neither has any breath. They will not step over the sill, because the
+police pay a ground-rent. `[CoC: Law, Persuade, Intimidate, or simply asking them to come in and fetch it — the body stays.]` If it goes, Finch's double turns up twice in the siege.
+
+### Location 3 — The receiving-house, Shadwell *(HORROR 3)*
+
+A stationer's in a side street off the High Street, twenty minutes from the wharf in
+this fog. A bell on a spring. Behind the counter is a wall of a hundred and twenty numbered
+pigeon-holes.
+
+**Miss Dorcas Penhale**, 71. *Essence: has minded the holes for fifty years, and
+charges a penny a week, and does not ask.* Number 114 has been paid for, yearly, for
+as long as the shop has stood. Letters go in and slips come out. She has never seen
+who takes them. **"It's deeper than the others, dear."**
+
+**How it works.** They write a question. They push it into 114, up to the elbow.
+**A hand takes it.** It is warm, dry and careful. **Sanity 0/1.** Half a minute later
+a slip comes back.
+
+**Let them write whatever they like, on real slips. Answer what they actually
+asked.** He is precise, courteous, and never asks for anything.
+
+| If they ask... | He writes |
+|---|---|
+| who are you / are you all right | *"P. Shearing, clerk. I am quite well. Nobody has asked that before. Thank you."* |
+| what do they want / what is Hythe | *"He came up out of the river before I did. He is what I look like in a glass. There cannot be two of us for ever. When I stop, he starts."* |
+| how do you keep them out | *"I pay my rent. A place that is paid for is somebody's. They cannot come in. It need not be much. It need only be paid."* |
+| where is he | *"Rotherhithe. He burned the store and built on it. He keeps them in the cellar, the ones who went in."* |
+| how do we stop him | *"The name on the order is the name in the room. If it were his, the room would have him. But it must be in his own hand, the right way round, and he never leaves ink wet."* |
+| are you alive, how long | *"It is still the Friday. I have had a very long Friday."* |
+| can you prove you live | He fills in **`H2-B`**, the certificate, and signs it. |
+| what do you want | *"I had rather not say. People are kind, and then they are sorry."* |
+| can we get you out | *"Not while he is out. Thank you."* |
+
+**Anything else:** one honest sentence. If he does not know, he says so.
+
+**The second hand.** After the third answer, or as they turn to leave:
+
+> The hand that has hold of your wrist is a left hand. It is wet, and it is very
+> cold, and it has come out of number 113.
+
+**Sanity 1/1D3.** `[CoC: opposed STR against 60, once a round, or be pulled in to the shoulder and held against the shelves for 1D3.]` **Nobody pays for 113.** A penny on the counter, in Miss Penhale's hand, *"for one hundred and thirteen,"* and it lets go as if burned. If nobody thinks of it after two rounds, she does: *"Oh, for heaven's sake. Somebody give me a penny."* **This is where the table learns to fight.**
+
+### Getting to Rotherhithe
+
+The **East London Railway** goes under the river by Brunel's old tunnel. Shadwell,
+Wapping, Rotherhithe: one line, one sulphurous little steam train, three minutes in
+the dark. The Shadwell party and the Wapping party can meet on the same train.
+
+**Give them a half-minute of quiet here.** In the dark of the tunnel, somebody on the
+other line's track-side is standing quite still as the window goes past. Then
+another. **They have tickets, so nothing happens.** Do not explain.
+
+*If the lighterman takes them over by water instead:* `[CoC: Pilot (Boat) — three hundred yards of moving ice.]` A failure costs 1D3 and a soaking, not the crossing.
+
+### Location 4 — Paradise Street and Mr Hythe's office, Rotherhithe
+
+Seven in the evening. The ice has had the trains stopping and starting all
+afternoon. Dark, fog, frost on everything. **It is low water**, the one hour when you
+can see into Mr Hythe's cellar.
+
+**Mrs Tabitha Coe**, 67, at the lit doorway opposite. *Essence: the last person
+in Paradise Street who remembers it, and she has never once been a day behind with
+the rent.* She was eight in 1836. She will talk to anyone who looks at the office and
+does not go in.
+
+- *"They all went down to the river in the night, in their nightshirts, and they all
+  come back for breakfast. Mum put the kettle on with her wrong hand."*
+- *"Dad had paid Friday's rent on the house. She'd gone out of it. She couldn't get
+  back in."*
+- *"Thursdays she comes. That's her."*
+
+> Across the road, under the lamp, a woman of about thirty in a nightgown is watching
+> the house. She lifts her left hand and waves. There is ice in her hair.
+
+**Sanity 1/1D3.** Mrs Coe waves back. This is **Rule 1 again**, in a human voice.
+
+**The office.** *Thames & Eastern Dock Company. Rents and Clearances.* The door is
+locked and hinged on the wrong side. `[CoC: Locksmith, Mechanical Repair, STR, or the bell — the boy answers.]` **It is Hythe's own freehold, so nobody has paid for it and it is safe for nobody.**
+
+**Wilf Dace**, 14, office boy. *Essence: thinks he has a good place, and is starting to
+wonder.* Alive, warm, and his breath smokes. He has never seen Mr Hythe eat. He has
+been told to be at Wapping Old Stairs at four tomorrow morning, "for the
+experience". **If they take him with them, he is saved.** If they leave him, he is in
+Act Three.
+
+**Upstairs, three things to find** *(no rolls; one each if there is time)*:
+
+1. **Everything is the wrong way round.** The clock runs backwards. The ledgers open
+   from the back. The wall map has the Isle of Dogs on the wrong side.
+2. **A rack of rubber stamps and older brass ones.** Six agents, going back to 1804.
+   **There is not one sheet of blotting paper.** Every desk has a pot of sand.
+   *Wilf: "He won't have it in the building. He sacked a clerk for it."*
+3. **`H2-C`, the deed**, stamped, laid ready for tonight. The signature line is
+   empty. Beside it is a note: *"The woman's clause nine stands. Will sign. It binds
+   nobody."* It is in mirror writing. This is Rule 3 from his side.
+
+### The cellar *(HORROR 4 — the worst thing in the game)*
+
+Stone steps, going down. The cold comes up to meet them. The water at the bottom is
+black and has a skin of ice.
+
+> There are holes in the ice. They are about the size of a face, and there is a face in
+> every one. They are standing on the bottom, in rows, in the clothes they went in
+> wearing. There are more rows than the lamp can reach. All their lips are moving.
+
+**Sanity 1/1D6.** Five or more lost: INT roll.
+
+- They are cold, still and whole. **Their hearts are on the usual side.** These are
+  the originals. The doubles are the ones out walking.
+- **Mrs Coe's mother** is in the second row, in a nightgown.
+- **If the journalist is here, Alec Vayle is in the fourth row**, twenty-six years
+  old. He is dead and cannot be saved. **He can be brought home.** Tell her that
+  plainly if she asks.
+- *At four or five players with no journalist, put Finch's empty place at the end of
+  the front row, with his missing shoe in it.*
+
+**Then every mouth in the cellar stops, and starts again, together:**
+
+> **"Somebody is in the cellar."**
+
+Upstairs, the street door opens. **Go straight to the Tunnel.**
+
+*If nobody goes down:* the voices come up through the floorboards at 2:05, and the
+same line starts the chase. They lose the sight and keep the plot.
+*If they torch it or smash the ice:* the water takes the fire. A dozen eyes open.
+Go to the Tunnel, and somebody is caught on the platform.
+
+---
+
+### ACTION ONE: THE TUNNEL — GM quick-reference
+
+*2:05 to 2:25. Its own page. Run it from here, and run it fast.*
+
+**The problem.** The Returned are coming down Paradise Street from both ends. The
+station is a minute away. **The trains have stopped.** Ice has jammed the signals, and
+the porter is handing people's fares back. *Money returned is protection returned.*
+The only way home is on foot, along the track, under the river.
+
+> Thirteen hundred feet of brick, two tunnels side by side, with arches cut through
+> between them. It was built for carriages, and it is black with twenty-five years of
+> smoke. There is water running down the walls. Behind you, forty people are walking
+> down the platform ramp, and not one of them is out of breath.
+
+**The Lead.** Start at **1**. Start at **2** if they left the cellar quietly or took
+Wilf's back way. **If they lingered or fought, somebody is caught on the platform**
+before Stage 1.
+
+**Each stage:**
+
+1. Read the stage. Ask **two different players** what they do. They roll.
+2. **Two successes: Lead +1. One: no change. None: Lead −1.** A hard success counts
+   as two.
+3. **At Lead 0, somebody is caught.** See below. Then the Lead goes back to 1.
+
+Everybody else shouts, carries, or holds the lamp. **Rotate, so all of them roll at
+least once.**
+
+| Stage | What happens | Good rolls |
+|---|---|---|
+| **1. The platform** | The ramp, the porter, the gate being chained. *"You can't go down there, sir!"* | Fast Talk, Persuade, Intimidate, Dodge |
+| **2. Into the dark** | Sleepers slick with ice. The lamp shows ten feet. A shoe, a bonnet, a boot, set neatly along the rail. | DEX, Spot Hidden, Navigate, Jump |
+| **3. The wall** | **They are coming out of it.** Wherever water runs down the brick, there is a hand, then a sleeve. **Sanity 0/1.** | Dodge, Fighting, STR, Throw a lamp |
+| **4. The engine** | A light, dead ahead, on **your** line. A ballast engine, and it cannot see you. **Everybody** must get through a cross-arch into the other tunnel. | Each PC: DEX, Dodge or Jump. **Fail: 1D6. Fumble: 2D6.** Then the engine goes through the people behind you like a wave through a groyne. **Lead +1, free.** |
+| **5. The van** | The engine has stopped short of Wapping, with a guard's van behind it. The guard leans out. *"What the devil? This is a railway!"* | **No roll. See below.** |
+
+**The van is paid ground, if they pay.** They can climb on, and so can what is behind
+them, until somebody buys a fare. **A shilling for the lot, in the guard's hand, and
+the hands stop flat on the air an inch from the tailboard.** If nobody thinks of it,
+the guard does, because he is a railwayman: *"You'll pay your fares or you'll get
+off."*
+
+**Caught:** the PC is seized and their mouth and nose fill with river water, standing
+up, in the dry. `[CoC: CON each round. From the first failure, 1D6 a round.]` Freed by an
+opposed STR against 60, by a friend's Fighting (Brawl) or good idea, or by **a coin to
+anybody entitled to take one**. *Do not kill anyone here.* At 0 HP they are
+unconscious and carried, and wake for Act Three.
+
+**If they stay out of the tunnel:** the lighterman's barge, or any wherry they can
+hire, runs the same five stages. The landing stage, the dark, hands through the ice, a
+steamer dead ahead, and a ferryman who wants his fare.
+
+**Idle players get jobs:** one is Wilf, one is the guard, one describes a face in the
+wall.
+
+### Clue Trail — Act Two
+
+| # | Clue | How Found | What It Reveals | Type |
+|---|---|---|---|---|
+| 10 | Finch's note: one hand for ninety years, *hold it to a glass* | Dead-house, his shoe | Hythe is Shearing's double | Essential |
+| 11 | The corpse reports the plan | **Automatic**, dead-house | High water tonight, all of them | Essential |
+| 12 | **A paid place keeps them out** | **Automatic**, Shearing, 113, Mrs Coe, or the guard | Rule 1 | Essential |
+| 13 | **The name on the order is the name in the room** | Ask Shearing, or `H2-C`'s note | Rule 3 | Essential |
+| 14 | The certificate, `H2-B` | Ask Shearing to prove he lives | Buys time tonight | Optional, strong |
+| 15 | No blotting paper; sand on every desk | **Automatic**, the office | What he is afraid of | Essential |
+| 16 | The originals | The cellar | What burial would do | Optional |
+| 17 | The deed, `H2-C` | Hythe's desk | He will come in person and sign | Essential |
+
+**Fallbacks:** 10 and 11 come from Tull, who follows them to the station. 12 has four
+chances. 13, 15 and 17 come from Wilf, who has eyes: *"He's got a paper to sign tonight. He
+practised it. It comes out backwards."*
+
+### Pacing Note — Act Two
+
+**Must be true before Act Three:** they know Rule 1, and they know Hythe is coming to
+sign. **Cuts, in order:** the two men at the dead-house; the third find in the office;
+tunnel stage 2. **Never cut** the hand in 113, the cellar, or the van. **At 2:35, they
+are back at the wharf.** If they are mid-tunnel, the van brings them in.
+
+---
+
+## ACT THREE — *High Water* *(~40 minutes)*
+
+### The evening (3 minutes)
+
+They are back in Wapping by half past eight. The river turned at twenty to seven, and it
+is coming up. **Each player says one thing their character does before eleven.** No
+rolls. Say yes to anything sensible: fetch Shearing's certificate from Shadwell, have
+Tull find a curate and bury Finch, change a sovereign into pennies, put Wilf to bed in the
+wharfinger's rooms, tell the others what Hythe wrote about clause nine. **This is where the plan gets made.**
+Then it is a quarter past eleven, and the river is over the top step of Wapping Old
+Stairs.
+
+> The corridor floor is under an inch of water, and it is coming up, not in. Every
+> door from 108 to 118 is shut. Behind every door but one, somebody is knocking.
+
+**Say this out loud, so nobody has to guess the stakes:**
+
+- **113 and 115 share a wall with 114.** If either is open for long, they will come
+  through the brick, and there will be no room left to pay for.
+- The wharfinger has the receipt-book and may let any vault until Lady Day. **One coin,
+  one name, one vault.** *If the wharfinger is not here, whoever holds his keys and book
+  acts for him.*
+- **He cannot let the whole wharf.** The instruction says *singly*.
+- **There is one receipt-book and one pen, so one vault can be let each round.** They
+  have time to let **one** now, before Round 1.
+- **`H2-B`, if they have it,** goes to the bank's clerk. He signs across it, and the
+  account does not close at midnight. Without it, it does.
+
+---
+
+### ACTION TWO: HIGH WATER — GM quick-reference
+
+*2:38 to 2:58. Five rounds, about four minutes each. Its own page.*
+
+**Draw the corridor.** Eleven boxes in a row, 108 to 118. Mark 114. Put a coin on every
+box that is let.
+
+**Each round:**
+
+1. **Water** goes up one step.
+2. **Doors** burst, as listed, unless they are let.
+3. **Every open door** sends one of the Returned at the nearest PC. *Never have more
+   of them in the corridor than there are PCs.*
+4. **Everyone acts once.**
+
+| Round | Water | What bursts | Who comes out |
+|---|---|---|---|
+| **1** | Ankle | **118** and **110** | Strangers. A sailor, a washerwoman. |
+| **2** | Shin | **116** and **112** | **Toby Finch**, apologising. *(Not if his body was buried. If it was given up, he comes back in Round 3 as well.)* |
+| **3** | Knee | **115** | **Someone a PC knows.** See below. **Sanity 0/1D3** for that PC. |
+| **4** | Waist | **113** | Mrs Coe's mother, and Wilf if he was left behind. **He is alive and can be grabbed.** |
+| **5** | Chest | Nothing | Everything goes quiet. The water is as flat as glass. **Midnight.** |
+
+**What a PC can do with an action:**
+
+| Action | How it works |
+|---|---|
+| **Let a vault** | One PC writes, and that is their action. The new tenant only has to throw a coin. **No roll**, unless the writer has a hand on them: then DEX or Luck to keep the ink dry. **The door shuts by itself and stays shut.** Coin on the box. **Once a round.** Anything already in the corridor stays in the corridor. |
+| **Hold a door** | STR or Fighting. Holds it this round only. |
+| **Free somebody** | Opposed STR against 60, or Fighting (Brawl). |
+| **Read a name** | Call one of the Returned by the entry in Shearing's register: went in, came up. **It stops for a round, to listen.** `[CoC: Library Use or Spot Hidden to find it in time.]` |
+| **Save the lamp** | DEX. If the lamp goes, all rolls take a penalty die until it is relit. |
+| **Open the river gate** | Mechanical Repair, or STR hard. The water drops one step. **Once only.** |
+| **Get the order ready** | Penmanship, Accounting or Law, or no roll if a player says what they are doing and why. **See the trap, below.** |
+
+**The choice every round:** six doors burst and they can let five at most. Do they shut
+the door that is drowning somebody now, or the one that will bring the wall down later?
+**At four players the names run out too.** Good answers, all of which work: Sergeant Tull. Miss
+Penhale. Mrs Coe. Wilf. The absent uncle at Pledge & Loane. **The dog.** *(The river
+does not know what a dog is. It holds.)* A dead man's name does not work. Neither does
+"Mr Hythe": the coin comes back out under the door.
+
+**If they let 113 and 115 first** (clever tables will), the Returned stop trying the doors
+from Round 3 and **go for the tenants of those two vaults**. A tenant who drops to 0 HP or
+is dragged out through the river gate loses the let, and the door opens again. Tell the
+table the moment you see it happening: *"They're not looking at the rest of you."*
+
+**Counting it up at the end of Round 4:**
+
+- **113 and 115 both let or held:** the wall stands. Go to Hythe, on the players'
+  terms.
+- **Either one open:** the wall comes in. Everyone in 114 takes 1D6. **Peter Shearing
+  is standing there in the gap**, a thin man of 34 in a coat a hundred years out of
+  date, blinking at the light, and he has begun to age. Hythe arrives smiling. They can still
+  win. It is just harder: **Shearing has until the end of the scene.**
+
+**Caught:** as in the Tunnel. **From waist deep, the CON roll takes a penalty die.** A
+PC can die here, in Round 4 or 5, if everyone else chooses something else. Say so once,
+before it happens.
+
+**Falling back into 114 is always allowed.** They will be safe from the Returned, and
+the walls on both sides will be open.
+
+**Who comes for you — Round 3.** Pick one:
+
+| PC | The face in the water |
+|---|---|
+| Journalist | **Alec.** *"Lyddie. You've still got my ring."* He holds out the wrong hand. |
+| Wharfinger | One of his own lightermen, lost in '91, who asks if there is work tomorrow. |
+| Lighterman | John Rew, his great-grandfather, twenty-five years old, with the same badge, its number back to front. |
+| Bank's clerk | **Mrs Lound**, whose account he closed. He did not know she had gone into the river. She does not blame him. |
+| Surveyor | Someone in an old-fashioned coat, from a sealed room in Bermondsey. *"You left my chair."* |
+| Searcher | Her own reflection, a moment late. |
+
+---
+
+### Mr Hythe *(2:58, midnight)*
+
+> The water goes flat. The people in it stand aside, like people in church. Mr
+> Septimus Hythe comes down the corridor in a good black coat, and the water does not
+> move around him. He stops at the door of 114. He looks thirty-four. He has a deed
+> under his arm, and he takes off his hat.
+
+**Septimus Hythe.** *Essence: the most patient man in London, and he is one signature from
+the end of a very long job.* He is never angry. He admires good paperwork. **He
+cannot cross into 114 while it is let.**
+
+- **With the certificate:** the account is alive. He wants the bank's clerk to close
+  it anyway, and he has offers.
+- **Without it:** the clock strikes. The account is closed. The room is nobody's
+  until somebody signs for it, and he has the deed. The knocking in the wall has gone
+  very fast. *(A PC can throw down a coin and take 114 for the night. That keeps Hythe out
+  of it. It does not stop the years arriving on Shearing, who has until the end of the
+  scene.)*
+
+**Run it in this order:** his offers, then *The Choice* (below), then the pen. He will wait.
+He has waited a hundred years.
+
+**What he offers.** One each. **He means every one of them**, and everything he gives comes
+the wrong way round:
+
+| PC | "It could be put right." |
+|---|---|
+| Bank's clerk | Mrs Lound's money, back in her account by morning. |
+| Searcher | Her name on every opinion she ever wrote. |
+| Surveyor | Five measurements that agree. |
+| Wharfinger | The freehold of the wharf. |
+| Journalist | Alec, for Sunday dinner. |
+| Lighterman | Nobody in his family need ever fear the Stairs again. |
+
+**The trap.** He will sign the deed, because clause nine says he must and because he
+thinks it cannot hurt him.
+
+> He takes the pen in his left hand. He writes his name, from right to left, with
+> great care, and reaches into his pocket for the sand.
+
+**Now somebody presses the order face-down on the wet ink.**
+
+- **If they planned it** — someone holds the order ready, someone keeps him talking,
+  someone has the sand — **it works. No roll.**
+- **If they improvise:** `[CoC: DEX, Sleight of Hand or Penmanship, opposed by Hythe's 40.]` A failure smears it. **He can be made to sign again**, by the searcher, on a point of
+  law: *"That signature is illegible, Mr Hythe."*
+- **If nobody has worked it out,** a slip comes out of the wall into the nearest hand:
+  **BLOT IT.**
+- **If the account has already closed at midnight, this still works.** A new name makes it
+  a new order. It needs a coin with it, and somebody will have one.
+- **The bank's clerk must witness it.** His name goes under Hythe's. **That is the
+  moment his pen has been for.** *(If he will not, or cannot, any PC may.)*
+
+---
+
+### The Choice (lay it out, then get out of the way)
+
+**No roll decides this.**
+
+| Choice | What happens | What it costs |
+|---|---|---|
+| **1. Put Hythe's name on the order** | He reads it. *"Oh, that is very good."* He walks into 114 without being able to stop, and the wall closes. The Returned fall as water, all of them, at once. | **The rent must be paid for ever, or he gets out, finished, with the river behind him.** Somebody in this room now pays it. |
+| **2. Let it lapse** | Shearing has a hundred years in one breath. Hythe finishes. The river gives everyone back. **He keeps his promises, and lets the PCs walk away.** | Wapping. By morning you cannot tell who. |
+| **3. Keep Shearing where he is** *(needs `H2-B`)* | The order stands. The tide turns at 12.46. Hythe puts on his hat. *"Another year, then."* | Shearing goes back behind the wall. He says he does not mind. |
+| **4. Put a new name in the room** | A PC signs, and takes on the hundred years along with the room. The wall takes them, gently. Shearing steps out, 34 years old and free of them, into 1895. Hythe is still loose, and cannot finish while Shearing lives. | **That PC's day stops.** It will be Thursday 7 February, for as long as somebody pays. |
+
+**A new name in the room (if somebody signed in Act One):** they felt nothing. At the
+next door they try to walk out of, they find they would rather not. By Act Three they are
+behind the wall, writing slips, and **their player answers every question from inside it.**
+Shearing is out, and frightened, and joins the party. Everything else runs the same.
+
+**Endings players will invent, all good:**
+
+- **Split the rent.** A shilling a quarter each. The searcher can say that four
+  strangers and a promise are, in law, nothing at all. It works for exactly as long as
+  they keep it.
+- **Make the dock company pay.** It works until the dock company fails.
+- **Take the originals out of the cellar and bury them.** Tull and Mrs Coe will help.
+  It takes all spring. **Every burial undoes one of the Returned.** It is a fine
+  addition to Choices 1 and 3.
+
+**The new address. Do this in every ending where the rent goes on.** The wharf comes
+down in March. **Somebody has to write the next address on the back of the order.** The
+first cellar in Wapping Wall is still there, under a public house. It is dry, and has no
+echo, and there is a space against the far wall where nobody has ever stood a barrel. The
+landlord will take a shilling. **Let a player write it, on the real handout.**
+
+**If Shearing walks free (Choice 1):**
+
+> He is standing in a foot of water with his hat in his hands. "Is it still Friday?"
+> he says. It has been Friday for eight minutes. He thinks about that. "And then a
+> Saturday," he says. "I should like that."
+
+Hythe took the room and would not take the hundred years, so they are still Shearing's. He
+has the one day. They catch up with him on Saturday night, in a chair, in the
+warm, all at once and without any pain. **Let the players choose what he does with
+Saturday.**
+
+**If someone shoots or fights Hythe:** bullets go in like stones into a pond. He is
+polite about it. A punch or a pulled chain knocks him out of shape for one round, which is
+**long enough to grab the deed, the sand or his hand.** Forcing his wet pen across the
+paper is Choice 1 by violence: opposed STR against 75. It counts.
+
+### Pacing Note — Act Three
+
+**Hythe is at the door by 2:58, whatever round it is.** Running late? Skip Round 2.
+**The choice needs ten full minutes.** Take them from the siege.
+
+---
+
+## Epilogue *(~15 minutes)*
+
+Ask each player one question and let them finish the sentence.
+
+| PC | The question |
+|---|---|
+| Wharfinger | It is Lady Day, and the wall is coming down. Do you watch? |
+| Bank's clerk | Your report has a box marked *Reason*. What do you write? |
+| Searcher | Your uncle asks what happened with clause nine. What do you tell him? |
+| Surveyor | You are asked to cost another warehouse. There is a sealed room on the plan. |
+| Journalist | Eight hundred words. What is the first line? Who do you bring home? |
+| Lighterman | It is night, and you are at the top of the Stairs. Do you go down? |
+
+**Debrief,** then the last image.
+
+> It is Midsummer. A letter comes for whoever pays the rent.
+
+**Hand over `H3-A` face down.** In Choice 1 it is in mirror writing, and the mirror is
+still on the table. **Say nothing else. That is the end.**
+
+*In Choice 2,* there is no letter. Ask each player which hand their character is holding the
+pen in.
+*In Choices 3 and 4,* `H3-A` is right way round and signed by whoever is behind the wall.
+
+---
+
+## NPC Roster (GM quick sheet)
+
+| Who | Essence | Use |
+|---|---|---|
+| **Peter Shearing**, 34 | Kept his records in order for a century so as not to be a burden. | The wall, the pigeon-hole. Dry, exact, kind. Never asks for anything. |
+| **Septimus Hythe** | The most patient man in London, one signature from the end. | Letters until midnight. Then in person. Left-handed. |
+| **Toby Finch**, 22 | Dead on the slab; so sorry to be late. | The first fright, the listening corpse, Round 2. |
+| **Sgt Amos Tull**, 55 | Has a list of the ones he has pulled out twice. | Ally. Spare hands. A spare name for a vault. |
+| **Miss Dorcas Penhale**, 71 | Minds the holes and does not ask. | Shadwell. Teaches Rule 1. |
+| **Mrs Tabitha Coe**, 67 | Never a day behind with the rent. | Rotherhithe. Her mother comes on Thursdays. |
+| **Wilf Dace**, 14 | Thinks he has a good place. | Can be saved. Knows about the blotting paper. |
+| **Nance** | The wharfinger's dog. | Will not pass 114. Can be a tenant. |
+
+### The Returned — numbers
+
+| | STR | CON | SIZ | DEX | POW | HP | DB | Build | MOV |
+|---|---|---|---|---|---|---|---|---|---|
+| **Any of them** | 60 | 60 | 60 | 45 | 50 | 12 | none | 0 | 7 |
+| **Mr Hythe** | 75 | 90 | 65 | 60 | 90 | 15 | +1D4 | 1 | 8 |
+
+- **Fighting 50** (Hythe 60), one attack: **the hold.** On a success the target is
+  seized and starts to drown. `[CoC: CON each round; from the first failure 1D6 a round.]`
+- **Dodge 20.** They do not try to avoid things.
+- **At 0 HP** they come apart into water and old clothes, and are back on the next tide.
+- **Burying the original ends that one for good.**
+- **They cannot enter paid ground.** Hythe included.
+
+### Sanity budget
+
+| Source | Loss | Who |
+|---|---|---|
+| The body on the Stairs | 0/1 | All |
+| Finch walks in | 1/1D4 | All |
+| The wall knocks, then the slip | 0/1 twice | All |
+| The corpse speaks | 1/1D4 | Dead-house party |
+| The hand in 114, then the hand in 113 | 0/1, then 1/1D3 | Shadwell party |
+| Mrs Coe's mother | 1/1D3 | All |
+| The cellar | 1/1D6 | All who go down |
+| Hands from the tunnel wall | 0/1 | All |
+| The face you know | 0/1D3 | One PC |
+
+**Each PC: 4 at best. At worst 21 by either route, or 24 for the one with the face.** The
+journalist's crate can add 1/1D3, and breaking the wall early 1/1D4. Each pregen's
+keepsake gives 1 point back, once. **That is a real horror budget now. Do not add to it.**
+The cellar is the only single roll that can cost 5 or more.
+
+---
+
+## Handout texts
+
+**Print note:** where it says *mirror*, print the text flipped left to right.
+
+### `H1-A` — The order
+
+> *Messrs Pethick & Co., Bankers, Lombard Street.*
+>
+> *Friday, 13 June 1794.*
+>
+> *Pay to the keeper of the vault numbered 114, wherever that vault shall be, the rent
+> of it, on every quarter day, and do not stop.*
+>
+> *P. Shearing, clerk, of Wapping.*
+
+**On the back:** three addresses, one under another. *Chandler's cellar, Wapping Wall* —
+struck out, 1828. *Bonded store, Rotherhithe* — struck out, 1836. *Garrow's Wharf,
+Wapping.* Then a hundred renewals, one a year, one hand. **Leave a clear space at the
+foot, about four inches. The players will need it.**
+
+**Pinned to it, the bank's notice, 1895:**
+
+> *This account, being marked dormant, will be closed at midnight on Thursday, 7
+> February 1895, unless the payer shall before that hour certify under his own hand that
+> he is living.*
+
+### `H1-B` — Mr Hythe's instruction *(typewritten)*
+
+> *THAMES & EASTERN DOCK COMPANY. Rents and Clearances. Paradise Street, Rotherhithe.*
+>
+> *To Mr Garrow. Vault 114 is to be opened on the 7th inst. and its contents put on the
+> company's lighter at high water.*
+>
+> *You will remain wharfinger until Lady Day, with power to let the vaults, singly, as
+> heretofore. I should not trouble to use it.*
+>
+> *Our solicitors insist (their clause 9) that whoever takes possession of 114 shall sign
+> for it in person. I regard this as unnecessary, but it will be done.*
+
+**Rubber stamp:** *S. HYTHE, AGENT.* **Below it, one word by hand, in mirror writing, in
+the same hand as `H1-A`:** *tonight*
+
+### `H1-C` — The slip from the wall
+
+> *Is it still paid?*
+>
+> *Do not talk to me here. He can hear a wall. Write to me at Penhale's, Shadwell, number
+> 114. Put it in by hand.*
+>
+> *Do not let anybody in who has no breath.*
+
+### `H2-A` — Finch's note
+
+> *Mr Alder, I tried to tell you and I made a mess of it.*
+>
+> *I got out all the letters asking us to close 114. There are sixty-one. They are from
+> six different agents over ninety years, and all of them use a stamp. But some have a
+> word or two added by hand, and it is ONE HAND. I couldn't read it. Then I blotted my
+> own letter on top of one, and looked at the blotter.*
+>
+> *HOLD IT TO A GLASS, sir. It is the same hand as the order. It is him, only backwards.*
+>
+> *I am going down to Wapping tonight to tell them not to open it. I have written it on my
+> hand in case I lose this. T.F.*
+
+### `H2-B` — The certificate
+
+> *I, Peter Shearing, clerk, certify that I am living.*
+>
+> *P. Shearing. Friday, 13 June.*
+
+*If a player points at the date: the notice asks for his hand, not the right day. The bank's
+clerk may accept it. He has accepted worse.*
+
+### `H2-C` — The deed
+
+> *I take possession of the vault numbered 114, and of all that is in it, and of all that
+> it keeps out.*
+>
+> *Signed in person:* ______________________
+>
+> *Witness, for the bank:* ______________________
+
+### `H3-A` — Midsummer
+
+**Choice 1, printed in mirror writing:**
+
+> *Midsummer Day, 1895.*
+>
+> *Please continue the order for a further year.*
+>
+> *It is very quiet. I had not understood how quiet it would be. I wonder whether one of
+> you might write.*
+>
+> *S. Hythe*
+
+**Choice 3:** the same first line, right way round. *"I am quite well. Thank you for the
+candles. P. Shearing."*
+
+**Choice 4:** the same first line, right way round, signed with the PC's name. **Let
+their player write the rest.**
+
+---
+
+## Artwork (optional)
+
+The locations are now worth drawing. Direction: ink and wash, frost, lamplight, wet
+stone. **Never draw Hythe's face.**
+
+| ID | Subject |
+|---|---|
+| `S1-ART-01` | Wapping Old Stairs in freezing fog, ice floes, a boathook |
+| `S1-ART-02` | The corridor, doors 108 to 118, water on the floor |
+| `S1-ART-03` | Penhale's wall of pigeon-holes, one hand |
+| `S1-ART-04` | The cellar: black ice, round holes, a lamp |
+| `S1-ART-05` | The Thames Tunnel: twin arches, one light coming |
+
+---
+
+## The Tangent (if you finish early)
+
+**Saturday.** Peter Shearing's one free day, played for ten minutes. He has never seen a
+photograph, a railway or a Bank Holiday. He would like to see Tower Bridge, which opened
+last summer, and to post a letter himself. **Each player gives him one thing.**
 
 ---
 
 ## GM Notes (private)
 
-- **The scenario's failure mode is impatience** — the GM's, not the table's.
-  Ninety minutes of reading paper feels, from behind the screen, like nothing
-  is happening. Something is: they are building the drift. Do not add a noise.
-- **Let them be wrong about the loop for at least twenty minutes.** The
-  correction is the scenario's best structural move and it has to be earned.
-- **Shearing is not a ghost and is not a victim.** He is a competent clerk in
-  an impossible situation who has kept his records in order for a century and
-  has decided, on principle, not to be a burden. Play him as dignified. If he
-  reads as pitiable the ending stops working, because pity makes the decision
-  easy and the decision must not be easy.
-- **Nobody in this scenario is lying.** Every document is true. That is where
-  the horror comes from.
+- **Keep the drowned polite.** They apologise. They ask after your health. It is much worse
+  than snarling.
+- **Breath is your best prop.** Everyone alive is smoking with it all day. Mention it often,
+  and then once, don't.
+- **Let paying work every time it is reasonable.** The players will try things you have
+  not thought of: a cab, a pew, a penny in a chocolate machine. If money was taken for a place
+  by someone entitled to it, the answer is yes.
+- **They may solve the blotting paper by the break.** Good. The siege still has to be
+  held, and Hythe does not come until midnight.
+- **History:** the frost, the ice, the tunnel, its cross-arches and its steam trains are
+  real. The tide times are a fair guess for two days before a full moon. The dead-house,
+  Penhale's, the wharf and the Paradise Street night are invented.
 
 ---
 *Call of Cthulhu and Cthulhu by Gaslight © Chaosium Inc. Private convention play materials — not for sale or distribution.*

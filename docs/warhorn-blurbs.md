@@ -38,18 +38,19 @@ Each listing links the **16:9** cut; the vertical (`-vertical`) and square
 ## Slot 1 · Wed morning
 ### THE PERPETUAL ORDER
 **Call of Cthulhu — Gaslight** (1895) · 4–6 players · pregens provided
-*One location · quiet horror · no violence · a good first game of the con*
+*Paper mystery · doubles of the drowned · a chase and a siege · a good first game of the con*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/perpetual-order.mp4](https://web.oneoffgames.com/trailers/contingency-2027/perpetual-order.mp4)
 
 A banker's order has paid the rent on vault 114 at a Wapping bonded wharf every
 quarter since 1794. The wharf was built in 1829. The order has never missed a
 payment, nobody at the bank has ever met the man who signs it, and nobody has ever
-opened the door. Between you — wharfinger, bank's clerk, solicitor's searcher, surveyor —
-you have the authority to strike the padlock. Today it comes off.
+opened the door. This morning the river police pulled a young bank clerk out of the
+ice with *114 — DON'T SIGN* inked on his palm. Ten minutes later he knocked, and said
+he was sorry to be late. The account closes at midnight. High water is just after.
 
-**Content warnings:** claustrophobia, loss of identity, a drowning and an implied
-suicide in the backstory, quiet existential dread. No gore, no violence, no jump
-scares. Safety tools in use.
+**Content warnings:** drowning, dead bodies, doubles of dead people including
+relatives, claustrophobia, an implied suicide in the backstory, a child in danger,
+some violence, little gore. Safety tools in use.
 
 ---
 
