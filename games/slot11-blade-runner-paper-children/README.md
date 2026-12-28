@@ -23,7 +23,7 @@ the payoff on Saturday.
 **Status: v2.0 (2026-12-28).** Three action scenes (the Fire, the Vernon Yard, One Front Door), a rival after the list, eight skill-based clues, and the Voight-Kampff corrected to two dice. Dice odds checked on paper.
 **Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
-**Remaining prep:** a desk pass of v2.0 at six players · handouts and print pack to
+**Remaining prep:** a desk pass of v2.0 at four players · handouts and print pack to
 match v2.0 · new art listed at the end of the scenario.
 
 ---
