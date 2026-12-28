@@ -170,7 +170,7 @@ backstory. Drowning and near-drowning; mild violence. Safety tools in use.
 ## Slot 9 · Fri evening
 ### THE CURIOUS CASE OF MR PARKER'S DIARY
 **Vaesen — Nordic Horror Roleplaying** · 4–6 players · pregens provided
-*Mythic North · one parish · a document that reads you back · folk horror*
+*Mythic North · a runaway sledge, a break-in at a sawmill, a frozen lake at night · folk horror · a diary that reads you back*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/mr-parkers-diary.mp4](https://web.oneoffgames.com/trailers/contingency-2027/mr-parkers-diary.mp4)
 
 The Mythic North, February 1901. The Society sends you north to Hällvattnet, a

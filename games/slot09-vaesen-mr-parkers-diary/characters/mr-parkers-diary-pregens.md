@@ -1,5 +1,8 @@
 # MR PARKER'S DIARY — Pre-Generated Characters (6 sheets, plays at 4)
 
+**Status: v2 — matched to scenario v2.0, 2026-12-28.** Numbers are unchanged from the
+audited v1. Each sheet now has a clue and a crisis roll.
+
 Six members of the Society, built for an archival mystery that ends on a frozen
 lake at night. Three goals:
 
@@ -12,9 +15,8 @@ lake at night. Three goals:
 2. **A working party.** Six lanes, almost no overlap: **archive** (Etta),
    **physical evidence** (Oskar), **people and confession** (Brandt), **the ice
    and the lake** (Mats), **the diary itself** (Vivian), **the body that goes in
-   after you** (Teddy). The two set-pieces are audited against the roster: the
-   register hunt has three readers, the rotten-ice crossing has three bodies.
-   Nobody sits skill-dead in either.
+   after you** (Teddy). Each has a clue that they are the
+   best at, and something good to roll in all three action scenes.
 3. **Wired into the case.** Each sheet has a **Private** box. The case is a
    grievance about something owed and a parish that passed its problem to a
    stranger, so every private seam is a version of the same question —
@@ -33,7 +35,7 @@ completely and start on the way to the mystery"* (core p. 86). So:
   Society's six **offices** (core p. 85 — Guardian, Treasurer, Shadowmaker,
   Castle Master, Librarian, Custodian). Six offices, six sheets, no bookkeeping.
   The office is the reason this PC is the one who acts: the Librarian owns the
-  register hunt, the Shadowmaker owns the telegram to Härnösand, the Treasurer
+  register hunt, the Shadowmaker owns the break-in at the mill, the Treasurer
   pays for the sledges and the dean's clerk's "fee," the Guardian owns the ice,
   the Custodian owns the Fear and the Conditions, the Castle Master signed for
   the parcel.
@@ -52,10 +54,12 @@ completely and start on the way to the mystery"* (core p. 86). So:
   Precision); mental — ANGRY, FRIGHTENED, HOPELESS (penalise Logic and Empathy).
   Each costs **1 die**, and they stack. You always roll at least one die. A
   **fourth** of either type = **Broken** + a critical injury (core p. 40).
-- **Fear tests:** Logic *or* Empathy, your choice, **plus one die per PC present
-  (max +3)**. Broken or already-Terrified PCs don't count. Successes needed =
+- **Fear tests:** Logic *or* Empathy, your choice, **plus one die for each other
+  PC present (max +3)**. The whole table is there for every Fear test in this game, so add three. Broken or already-Terrified PCs don't count. Successes needed =
   the Fear value: 1 scary, 2 terrible *(dead children)*, 3 unbearable
   (core p. 68).
+- **Action scenes:** everybody rolls, and the table counts its sixes together. You need as
+  many sixes as there are players, and one more on the lake at night.
 - **Memento:** interact with it to **heal one Condition**. Explain how; the GM
   has final say (core p. 22). Six sheets = six Condition heals banked at the
   table. This is the roster's entire medical plan and it is deliberate.
@@ -106,6 +110,9 @@ Reassuring — ignore Conditions on LEARNING tests.)*
 
 **Advantage (pre-chosen):** *"I wrote to a colleague in Härnösand before we
 left."* → +2 dice to one LEARNING or MANIPULATION test, once.
+
+**Your clue:** clue 4, the burned register and the first piece of the name (Learning with Bookworm, 10 dice).
+**In a crisis, roll:** Vigilance 7, Investigation 7, Agility 4. At the telegraph, Learning 8.
 
 **Gear:** book collection, writing utensils, slide rule · travelling ink and
 blotter · spectacles she cannot read without · her own fair copy of Parker's
@@ -173,6 +180,9 @@ involved in. Focused — ignore Conditions on INVESTIGATION tests.)*
 **Advantage (pre-chosen):** *"I still have a telegraph clerk who owes me."* →
 +2 dice to one MANIPULATION or INVESTIGATION test, once.
 
+**Your clue:** clue 1, who posted the parcel (Investigation 8). In the mill office, clue 6 as well.
+**In a crisis, roll:** Vigilance 7, Investigation 8 for finding things in the dark, Stealth 5 for locks.
+
 **Gear:** magnifying glass · revolver *(Damage 2, range 0–1, bonus +2, RANGED
 COMBAT)* · lockpicks · binoculars · a dog-eared notebook of other people's
 addresses.
@@ -233,6 +243,9 @@ a +2 Advantage on one test; a good swap if the table is nervous.)*
 
 **Advantage (pre-chosen):** *"I was blessed at the chapel, and I let myself mean
 it."* → +2 dice to one OBSERVATION or INSPIRATION test, once.
+
+**Your clue:** clue 3, the four graves (Observation 8).
+**In a crisis, roll:** Inspiration 7 (keep them singing), Manipulation 7, Observation 8 for keeping count, Medicine 5.
 
 **Gear:** writing utensils · holy water · an old bible *(core p. 123)* ·
 a violin he plays badly and only when alone · communion kit in a tin.
@@ -295,6 +308,9 @@ if a player prefers it.)*
 
 **Advantage (pre-chosen):** *"I walked this ice in daylight first."* → +2 dice
 to one VIGILANCE or AGILITY test at Hällvattnet, once.
+
+**Your clue:** clue 2, the dam and the rotten ice (Vigilance with Bloodhound, 7 dice). You also get Kerstin Aho to open her door.
+**In a crisis, roll:** Vigilance 7 on ice, Medicine 7, Agility 6, Force 6.
 
 **Gear:** rifle *(Damage 2, range 1–3, bonus +2, RANGED COMBAT)* · hunting knife
 *(Damage 1, bonus +1, CLOSE COMBAT)* · hunting equipment · ice-chisel, twelve
@@ -363,6 +379,9 @@ deceiving to gain information. Wordsmith — ignore Conditions on INSPIRATION.)*
 
 **Advantage (pre-chosen):** *"I re-read every letter he sent me, on the sledge,
 in order."* → +2 dice to one INSPIRATION or LEARNING test, once.
+
+**Your clue:** clue 5, Kerstin's rhyme (Inspiration 8, Manipulation 7), and clue 7, Parker himself.
+**In a crisis, roll:** Inspiration 8 (call somebody back, calm a child), Manipulation 7, Observation 7.
 
 **Gear:** writing utensils and paper · opera glasses · a book collection reduced
 to three volumes for travel · nine months of Parker's letters in a ribboned
@@ -433,6 +452,9 @@ session. Tough as Nails — +2 FORCE fighting unarmed.)*
 steward, core p. 86. He gave you one piece of practical advice. You decide what it
 was when you spend the dice.)*
 
+**Your clue:** clue 8, what is caught in the sluice (Force 8, Agility 7).
+**In a crisis, roll:** Force 8, Agility 7, Close Combat 7.
+
 **Gear:** revolver *(Damage 2, range 0–1, bonus +2, RANGED COMBAT)* he has never
 fired · hurricane lamp · simple bandages · field kitchen · rope, crowbar and
 the two heaviest bags, because nobody asked anybody else.
@@ -467,145 +489,80 @@ kind who would say yes to anything, to be allowed to stay."
 
 ## Roster-level checks
 
-### Can this party read a parish register?
+### Who is best at what
 
-Yes, three ways, and the hinge never lives on one sheet.
-
-| Route to the 1893 name | Sheet | Pool |
+| Job | Best | Also good |
 |---|---|---|
-| The dean's visitation transcript, Härnösand | Etta, LEARNING + Bookworm | **10** |
-| The burning itself — Lind's legal file, the 1895 correspondence | Oskar, INVESTIGATION | **8** |
-| Kerstin Aho, who heard it and will not say it | Brandt, Confessor on OBSERVATION | **8** |
-| Parker, asked directly, through the diary | Vivian, Automatic Writing | **8** |
-| Kerstin will open her door at all | Mats, shared people, no roll | — |
+| Clue 1, the post office | Oskar, Investigation 8 | Etta 7, Vivian 6 |
+| Clue 2, the dam | Mats, Vigilance 7 *(ruling)* | Etta 7, Oskar 7 |
+| Clue 3, the churchyard | Brandt, Observation 8 | Vivian 7 |
+| Clue 4, the register: **HALL—** | Etta, Learning 10 | Vivian 6, Brandt 5 |
+| Clue 5, Kerstin's rhyme: **—VARD** | Vivian, Inspiration 8 | Brandt 7 |
+| Clue 6, Lind's office: **— I SUNDET** | Oskar 8, Etta 8 | Vivian 6 |
+| Clue 7, Parker | Vivian, Inspiration 8 | Anyone, by writing a question |
+| Clue 8, the sluice | Teddy, Force 8 | Mats 6 |
 
-### Can this party survive the ice?
+If the table misses a piece of the name, the telegram brings all of it, at a price.
+Nothing essential lives on one sheet.
 
-| On the crossing | Sheet | Pool |
-|---|---|---|
-| Reading the ice, following what is under it | Mats, VIGILANCE + Bloodhound *(ruling)* | **7** |
-| Going in after someone | Teddy, FORCE 8 / AGILITY 7, plus the line and the poles | **8 / 7** |
-| Not breaking | Teddy, Fear test with Loyal | up to **9** |
-| Pulling someone out of the water, after | Mats, MEDICINE 7 · Brandt, MEDICINE 5 | **7 / 5** |
-| Conditions, when they come | six mementos = six Condition heals | — |
+### In the action scenes
 
-Thinnest point: **Vivian, Physique 2**, who is also the sheet most likely to be
-standing closest to the hole. That is on purpose. Put the line in Teddy's hands.
+| Scene | Force | Quick feet | Eyes | Voice |
+|---|---|---|---|---|
+| The sledge, the mill, the crossing | Teddy 8, Mats 6 | Teddy 7, Mats 6 | Etta 7, Oskar 7, Mats 7 on ice | Vivian 8, Brandt 7 |
+
+Vivian has Physique 2 and is the sheet most likely to be walking into the water. That is on
+purpose. Put the rope in Teddy's hands.
 
 ### Party seams (GM reference)
 
-- **Oskar ↔ Lind, and the parents of 1897.** He wrote the report Lind wanted.
-  Lind will be pleased to see him in Act One, in front of everybody.
-- **Etta ↔ Ström.** He let something slip in those eleven pages. She has them in
-  her bag. Let her ask to reread them. The line is: *"The custom at the inlet was
-  kept every Michaelmas until the dam, and I would rather not write about it."*
-  (Clue 4. It says nothing about a name.)
-- **Brandt ↔ Ström.** Two priests who have each decided what to tell the
-  bereaved. Put them alone in the presbytery for four minutes.
-- **Brandt ↔ Kerstin.** Confessor gets her to explain *why* she will not say the
-  name. It does not get the name.
-- **Mats ↔ Kerstin.** Shared people, shared language. He is the key to her door
-  and the one person she will not perform for.
-- **Vivian ↔ Parker.** The whole scenario. He is courteous, he never threatens,
-  and he will mention the line in his letter of 2 October that she did not answer.
-- **Automatic Writing.** It is Vivian's handle on talking to Parker through the
-  diary, and **it must not be the only one**: he answers anybody who writes in the
-  diary and waits. The Talent buys reliability and extra successes. On a failure,
-  "possessed" or "a personality change" means Parker gets a turn at the table. Let
-  it happen. If Vivian is not in play, the GM offers the diary conversation.
-- **Teddy ↔ the recruitment.** He is already being shown around, by Parker. He is also
-  23 and sworn to someone. The ending "hand it on" has a volunteer at the table,
-  and nobody knows.
+- **Oskar ↔ Lind, and the parents of 1897.** He wrote the report that Lind wanted. Lind
+  shakes his hand on the bank in Act One, in front of everybody. On the crossing a child
+  knows him.
+- **Etta ↔ Ström.** He let something slip in those eleven pages. Let her ask to reread them.
+  The line is: *"The custom at the inlet was kept every Michaelmas until the dam, and I would
+  rather not write about it."* It says nothing about a name.
+- **Brandt ↔ Ström.** Two priests who have each decided what to tell the bereaved.
+- **Mats ↔ Kerstin.** Shared people, shared language. He is the key to her door.
+- **Vivian ↔ Parker.** He will mention the line in his letter of 2 October that she did not
+  answer.
+- **Automatic Writing.** It is Vivian's handle on Parker, and it is not the only one: he
+  answers anybody who writes in the diary and waits. If it fails, "possessed" or "a
+  personality change" means that Parker gets a turn at the table. Let it happen.
+- **Teddy ↔ the lake.** He is already being shown round it, by Parker. *Hand it on* and *Take
+  the post* both have a volunteer at the table, and nobody knows.
 
-### Split recommendations (nudge, don't force)
+### Split recommendations
 
-- **Act One — do not split.** One parish, one mill, one man everybody works for.
-  Give Oskar the works and the outflow, Mats the lake and the sledge road,
-  Brandt and Vivian the parish, Etta the presbytery, Teddy the baggage and
-  every door.
-- **Act Two, at six — 2+2+2.**
-  - **Etta + Teddy** → the presbytery and the mill's legal file. She reads, he
-    opens, lifts and carries, and Loyal keeps her rolling when it gets bad.
-  - **Vivian + Brandt** → Kerstin Aho's cottage. Confessor gets her talking;
-    if she will not talk, Automatic Writing asks Parker instead.
-  - **Oskar + Mats** → the dammed inlet by daylight, and the 1897 file. The man
-    who reads ground and the man who reads ice.
-- **At five — 2+2+1.** Drop Oskar (below). The lone PC is **Mats**, at the inlet
-  in daylight: it is outdoors, it is his, and it is the one Act Two scene with
-  no Fear test in it.
-- **At four — 2+2, and never 2+1.** **Etta + Teddy** / **Vivian + Mats**.
-  The reason is mechanical: Fear tests add one die per PC present (max +3), so a
-  PC alone in a Fear scene rolls a bare attribute. Two pairs, both nights.
-- **If the table insists on three ways at four players,** the lone PC is Mats,
-  for the reason above, and the GM should move that scene out of doors.
+- **Act One:** post office, dam or churchyard. Players choose. Helpers pass their sixes on.
+- **Act Two, at six:** Etta + Brandt to the presbytery · Vivian + Mats to the cottage ·
+  Oskar + Teddy to the sluice. **The mill and the crossing are played by everybody.**
+- **At five** (no Oskar): Brandt goes to the sluice with Teddy. **At four** (no Oskar or
+  Brandt): Etta + Teddy do the presbytery and then the sluice, Vivian + Mats the cottage.
 
 ### Player-count scaling
 
-**Drop order: Oskar first, then Brandt.** At four the table is
-**Etta · Mats · Vivian · Teddy** — register, ice, diary, body.
+**Drop order: Oskar first, then Brandt.** At four the table is **Etta · Mats · Vivian ·
+Teddy.** The three sheets that the diary has looked at are always in play for `H2-B`.
 
-- **Drop 1 — OSKAR THULIN (Private detective).** Goes first because his lane is
-  the most recoverable: Etta has INVESTIGATION 7 and takes the **Shadowmaker**
-  office as well as the Librarian's.
-  **What it costs:** (a) the Elementary safety valve — without it, the GM runs
-  the Act Two pacing note as written and **leans on the telegram**, which the
-  scenario guarantees at every player count. **Kerstin still does not say the
-  name straight.** Her refusal has exactly one ruling and it is Act Three's: a
-  player who genuinely persuades her gets it and she dies within the year.
-  Earlier drafts of this note told the GM to break her at four players; that was
-  wrong, and it cost the scenario its hardest ending;
-  (b) the 1897 guilt seam, which is the roster's sharpest. Recover it as a
-  *document*, not a confession: the "accidental" finding goes into Lind's legal
-  file in Oskar's hand, signed, and one of the parents recognises the name on
-  it. The parish accuses an absent man instead of a present one, which is
-  weaker, and is the actual price of the smaller table;
-  (c) the telegram to Härnösand. **At four players, stop making the table earn
-  it** — put it on the Countdown and have the clerk's reply arrive.
-- **Drop 2 — PASTOR BRANDT (Priest).** Costs the Confessor route into Kerstin.
-  **Her refusal does not have to break at all** — the name comes from the
-  **Härnösand reply**, which is guaranteed. Vivian's MANIPULATION 7 and Mats
-  being her kind of people buy her *company* at the inlet and everything she
-  will say short of the name; if a player does genuinely persuade her, apply
-  Act Three's ruling and its price. Also costs the four-children grief its
-  spokesman at the table: give those lines to **Pastor Ström**, who is already
-  praying about it and only needs permission to say what about.
-- **Walk-up +1 at seven?** Vaesen has no bolt-on sidekick rule and the
-  no-duplicate-archetype line (core p. 18) means a seventh needs a seventh
-  archetype. **Don't.** A walk-up plays **Doctor** (Logic/MEDICINE, Resources
-  4–6, talent *Army Medic* — +2 Fear tests when frightened by dead or damaged
-  human bodies, which is this scenario exactly), middle-aged, as the Society's
-  physician who came for the drowning and not for the diary. Build it on the
-  night only if you must; nothing in the roster is waiting for it.
+- **Without Oskar:** Etta takes clue 1 and the Shadowmaker's office. His report turns up in
+  Lind's cupboard, signed, and the parents remember "the man from the south who shook our
+  hands".
+- **Without Brandt:** Vivian takes clue 3, and Pastor Ström speaks for the children.
+- **A seventh?** Do not. Vaesen has no sidekick rule, and the table is full.
 
-### Nothing essential lives on one sheet — audited
+### The two blanks in `H2-B`
 
-| Essential | Sheets that reach it |
-|---|---|
-| The 1893 name | Etta, Oskar, Brandt, Vivian *(four routes)* |
-| That Lind burned the register | Oskar, Etta, Brandt |
-| That the 1894 works stopped the rite | Mats, Etta, Oskar |
-| Talking to Parker | Vivian *(handle)*, anyone *(writing in the diary and waiting)* |
-| Surviving the crossing | Mats, Teddy, plus six mementos |
-| A PC the diary has already looked at, for `H2-B` | Etta, Vivian, Teddy — **three of the four survivors of the drop order**, so the handout is never stranded |
-
-### Open question 1 from the outline, answered
-
-*How specific can `H2-B` — the page dated nine days ahead that describes the
-players — be, when pregens are chosen in the Introduction?*
-
-**Specific. Leave two blanks and fill them after selection.** This roster makes
-that safe: three of the six sheets are already marked *the diary has looked at
-you* (Etta copied it, Vivian corresponded with Parker, Teddy read it first and
-alone), and all three survive the drop order to four. Print `H2-B` with two
-gaps in Parker's hand and fill them in ink, at the table, in the Introduction — **Vivian** first if she is in play, then **Teddy**, then **Etta**.
-Nothing in the handout needs to hedge. Write exactly these words, which are also
-on the sheets:
+Fill them in ink, at the table, in the Introduction. **Vivian** first if she is in play, then
+**Teddy**, then **Etta**. Write exactly these words, which are also on the sheets:
 
 | Sheet | First blank: *One will have…* | Second blank: *One will be the kind who…* |
 |---|---|---|
 | **Vivian** | — | is told a sad thing and writes back about birds |
 | **Teddy** | read this alone for an hour, and told nobody | would say yes to anything, to be allowed to stay *(only if Vivian is not in play)* |
 | **Etta** | copied out these pages by hand, and told nobody | — |
+
+Whoever fills the second blank is also the one who writes the last page in Act Two.
 
 ---
 
@@ -636,14 +593,9 @@ Resources bands: **all six pass.**
   ice and following what is moving under it is a **GM ruling**, not rules text.
   It is flagged on his sheet and it is the one place this roster asks for a
   ruling rather than quoting one. Decide it in Slot Zero.
-- `[unverified]` **Which vaesen the ferryman actually is.** Outline open question
-  2 — the office described is closest to a **Näcken** given a psychopomp
-  function, but the core bestiary or *Mythic Britain & Ireland* may hold a
-  better fit. No sheet depends on the answer: nothing here is built to fight it,
-  and the weakness is a name spoken over water, not a stat line. The Fear value
-  assumed throughout is **2 (terrible — dead children)**, which is the printed
-  band this scenario sits in, but the creature's own Fear value is the
-  scenario's to set.
+- **The ferryman is our own vaesen,** made for this story, with Fear 2.
+- `[unverified]` **What a failed Fear test does.** The scenario uses a shortcut: mark one
+  mental Condition. Check it against core p. 68.
 - `[unverified]` **Steward Frisk's motive.** Teddy's Advantage leans on Frisk
   having taken him aside before the sledges left. The core book gives Frisk a
   knowing smile and no explanation (p. 86); what he told Teddy, if anything, is
@@ -656,14 +608,4 @@ Resources bands: **all six pass.**
 
 ---
 
-## Audit checklist (before v1)
-
-- [ ] Every PC has a reason to be in the scene at minute one
-- [ ] No essential clue reachable by only one PC
-- [ ] Each PC has one spotlight beat written into a named act
-- [ ] Stat lines checked against the actual rulebook, not from memory
-- [ ] Table reads at 4–6 players and at the drop-one size
-- [ ] Essence lines work read aloud in Slot Zero
-
----
 *Vaesen © Free League Publishing, based on the work of Johan Egerkrans. Private convention play materials — not for sale or distribution.*
