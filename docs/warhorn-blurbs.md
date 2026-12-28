@@ -94,7 +94,7 @@ tools in use.
 ## Slot 4 · Thu morning
 ### BLACK SUMMER: LAST FLIGHT OUT
 **The Walking Dead Universe RPG (modified)** · 4–6 players · pregens provided
-*Survival · downbeat · human antagonists · high lethality*
+*Survival and pursuit · downbeat · a broken bridge, a break-in, a run for the plane · high lethality*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/black-summer.mp4](https://web.oneoffgames.com/trailers/contingency-2027/black-summer.mp4)
 
 New York, six weeks after the fall. The army is still flying people out of an old

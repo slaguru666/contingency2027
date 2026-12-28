@@ -1,6 +1,7 @@
 # BLACK SUMMER: LAST FLIGHT OUT — Pre-Generated Characters (6 sheets, plays at 4–6)
 
-**Status: v1.** Six sheets, written. The Walking Dead Universe RPG, house-modified.
+**Status: v2, matched to scenario v2.0, 2026-12-28.** Numbers, talents and gear are
+unchanged from the audited v1. Each sheet now has a clue and a crisis roll. Six sheets. The Walking Dead Universe RPG, house-modified.
 
 New York City, six weeks after the fall. A flooded basement on the Lower East
 Side, ten miles of dead city, and an airfield in Brooklyn that stops at dawn.
@@ -14,8 +15,8 @@ Three goals:
 2. **A working party.** Six lanes, low overlap: endurance and the child (Rusk),
    ranged and the field (Boone), the market and the haggle (Marcu), medicine and
    reading people (Raman), lies and the journey (Mercer), eyes on the group
-   (Halloran). Act One is a Journey of three Challenges; Act Two is almost
-   entirely social; the set-piece is a crowd. Nobody is skill-dead in any of the
+   (Halloran). Act One is a run over a broken bridge; Act Two is a market
+   and a break-in; Act Three is a run for a plane. Nobody is skill-dead in any of the
    three.
 3. **Wired into the chit maths.** Every sheet's **Drive** and **Issue** are
    written about the chit, as the house rules require, and every **Private** box
@@ -87,8 +88,8 @@ order, because the only route to a fourth chit is on the sheet that drops first.
 the work.
 
 Sanity check on the other direction: at six, is one seat for six adults *too*
-cruel to play? No — because the forge route is live and Act Two is ninety
-minutes long. The table at six spends its time trying to *make more seats*,
+cruel to play? No — because the forge route is live and Act Two has
+the break-in for the stamp in it. The table at six spends its time trying to *make more seats*,
 which is hope, and fails or half-succeeds, which is Black Summer. The table at
 four spends its time deciding *who*, which is also Black Summer, faster.
 
@@ -139,12 +140,8 @@ roll.** Talent bonuses are a separate source and do stack with one gear bonus.
 
 Say this block to the table in one minute. A stand-in GM needs only this.
 
-**1. Runners, not walkers.** The dead are fast, near-silent, and arrive in
-seconds. Threat Level rises **in one step**, not gradually. **No PC stat
-changes.** What it means on your sheet: there is no safe distance, only a safe
-*situation*, and **noise is the only variable you control.** Boone's assault
-rifle is not a solution, it is a Threat Level.
-`[the Runner stat block itself is still to be written — see the scenario]`
+**1. Runners, not walkers.** The dead are fast, near-silent, and arrive in seconds. One
+success stops one. A gun always works and always brings another. No PC stat changes.
 
 **2. No Haven play.** No haven, no Capacity, no projects, no repairs. **Your gear
 is what is in your slots and nothing else.** Three archetype items each, listed
@@ -212,6 +209,9 @@ You must be able to explain, in the fiction, how you are damaged by it.
 > life.** It is the whole character in one mechanic and she will use it on
 > something to do with Mina.
 
+**Your clue:** clue 7, the children who are not on the list (Force 7 dice, or Manipulation 5). You roll two more dice on it.
+**In a crisis, roll:** Endure 8 dice (carry Mina), Force 7, Close Combat 7 +2 for the shovel. Add your Stress dice.
+
 **Gear:** **Shovel** `[house call — a shovel is not on the core weapon table;
 treat it as a **Big axe: Damage 2, Bonus +2, 1 slot**]` · **Bow and arrows**
 (Damage 1, Bonus +2, **Long** range, 1 slot — the only quiet ranged weapon on the
@@ -269,13 +269,15 @@ brutal acts of violence, or from committing them yourself.**
 > on the table — and it is also a diagnosis. He is the only PC who can watch
 > Act Three happen without paying for it.
 
+**Your clue:** clue 5, who is walking to the plane (Scout 5 dice, +2 for the binoculars). You roll two more dice on it.
+**In a crisis, roll:** Ranged Combat 8 dice +3 (very loud), Mobility 7, Stealth 7. Add your Stress dice.
+
 **Gear:** **Assault rifle** (Damage 2, Bonus +3, **Long** range, 1 slot) ·
 **Bayonet** (treat as **Knife: Damage 1, Bonus +2, ½ slot**) · **Binoculars**
 (**Scout +2**, ½ slot)
 > **Tell his player this in Slot Zero:** the rifle is the loudest object in New
-> York. Firing it in Act One does not solve a Challenge, it raises the Threat
-> Level in one step and brings Runners. The bayonet is the Act One weapon. The
-> rifle is for the wire, if at all.
+> York. It will always stop one Runner, and it will always bring another in the next
+> stage. In Act Three the noise does not matter any more.
 
 **Drive (chit):** *"I will put one thing right before dawn."*
 **Issue:** *"I know what is best."* *(Core Soldier option, p. 45.)*
@@ -326,6 +328,9 @@ skill so may take 3; Manipulation capped at 2 ✓)*
 > margin, and a **bottle of liquor** found in the market (**Manipulate +2**)
 > takes it to ten — but only one gear bonus per roll, so he cannot stack two
 > bottles.
+
+**Your clue:** clue 3, what happened to the price of a chit (Manipulation 6 dice, +2 when you haggle). You roll two more dice on it.
+**In a crisis, roll:** Close Combat 7 dice, Force 6, Manipulation 6. Add your Stress dice.
 
 **Gear:** **Big revolver** (as **Pistol or revolver: Damage 2, Bonus +2, Short**
 range, 1 slot) · **Lockpick** (**Stealth +2**) · **Stash of drugs and medicine** — his trade stock, and the one thing soldiers
@@ -378,6 +383,9 @@ wounded, tormented, or even Broken.**
 > **The most valuable talent on this roster** in a game where stress never
 > resets — and the reason she is the PC everyone wants beside them. She can look
 > at things. Nobody else can look at things for free.
+
+**Your clue:** clue 1, the family on the porch (Medicine 8 dice, +1 for your bag). You roll two more dice on it.
+**In a crisis, roll:** Medicine 8 dice, Leadership 7, Manipulation 7. Add your Stress dice.
 
 **Gear:** **Basic medical gear** (**Medicine +1**, 1 slot) · **Medications and drugs**, including one patient's supply of insulin
 `[unverified — not on the core gear-bonus table; narrative and trade item]` ·
@@ -436,6 +444,9 @@ when you lie.**
 > (Manipulate +2)** only helps a roll he makes *honestly* — the moment he lies,
 > he is rolling Stealth and the bottle is worth nothing.
 
+**Your clue:** clue 8, the marsh and the north fence (Survival 8 dice). You roll two more dice on it.
+**In a crisis, roll:** Survival 8 dice, Scout 7, Mobility 5, Stealth 5 (you also lie with Stealth). Add your Stress dice.
+
 **Gear:** **Pistol** (Damage 2, Bonus +2, **Short** range, 1 slot) ·
 **Handcuffs** · **D6 bottles of moonshine** (each: **Manipulate +2**, ½ slot —
 currency in the tent city)
@@ -491,6 +502,9 @@ them. In this way you may learn of both regular Issues and secret Issues.**
 > reveals an Issue, never a Private box.** On a success against Cal Mercer, Dez
 > learns *"if people get his name wrong, he lets them"* — and
 > then he has to do the work himself.
+
+**Your clue:** clue 4, why the line does not move (Scout 7 dice). You roll two more dice on it.
+**In a crisis, roll:** Ranged Combat 5 dice +2, Close Combat 6, Force 5, and the badge. Add your Stress dice.
 
 **Gear:** **Revolver** (Damage 2, Bonus +2, **Short** range, 1 slot) · **Riot
 gear** (**Armour Level 6** — when hit, roll 6 dice; each success reduces damage
@@ -593,11 +607,9 @@ Six sheets exist. **The game plays at four.**
     before the fence goes.
   - **Scout drops to 2** (Marcu, Mercer, Raman). **Mercer becomes the Act One
     engine** with Survival 3 + WITS 5 = **8 dice**, which puts the liar in the
-    spotlight for the whole Journey. That is excellent drama and the GM should
+    spotlight for the whole crossing. That is excellent drama and the GM should
     lean into it.
-  - **Nobody is idle during the set-piece.** The outline gives idle players the
-    crowd cards; at four there are no idle players, so **the GM runs the crowd
-    cards herself.** Budget for that.
+  - **Nobody is idle.** Everybody rolls in every stage.
 - **Boone's two unique contributions are both recoverable:**
   - *The field layout:* Mercer guided Marcu and Lia to the wire three days ago and knows the approach; the route map handout carries the rest.
   - *The orders to fire on the crowd:* Vasquez can say it. For the cancellation itself, **three independent routes survive** — see
@@ -620,14 +632,7 @@ Six sheets exist. **The game plays at four.**
 
 ## Split recommendations (nudge, don't force)
 
-**Act One — The Crossing.** At **six**, the outline splits the Journey into two
-tracks. Split on the water crossing, not before:
-
-| Table | Track A — the crossing | Track B — the long way round |
-|---|---|---|
-| **Six** | Rusk · Raman · Mina (the slow, precious group) + Marcu | Boone · Mercer · Halloran (the fast, quiet group) |
-| **Five** | Rusk · Raman · Marcu | Boone · Mercer |
-| **Four** | **Do not split Act One.** Four people, one child, three Challenges, one hour. Keep them together and let Mercer scout ahead within shouting distance. | — |
+**Act One and Act Three:** do not split. Everybody is on the bridge, and on the grass.
 
 **Act Two — The Line.** This is the long, social act and it wants the party
 moving in pairs through the tent city.
