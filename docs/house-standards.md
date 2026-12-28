@@ -60,6 +60,8 @@ Failure costs.
   stage every player says what they do and rolls once. **If at least half the
   players succeed, the stage is won.** If not, the party still gets through and
   pays the written price. It works the same at four players and at six.
+  Games where most single rolls succeed (ALIEN, The Dee Sanction) ask for more than
+  half.
 - **Failure moves the story on.** No stage repeats until it is passed.
 - **Six jobs.** Every action scene lists at least six different things to do.
 - **Aim for 8 to 10 rolls per player** over the session, not counting fear,

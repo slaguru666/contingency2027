@@ -1,6 +1,7 @@
 # THE FAVOUR — Pregens (7 agents, seat 4–6)
 
-**Status: v1 — pointer, not new writing.** The seven sheets are the finished
+**Status: v2 — matched to scenario v2.0, 2026-12-28.** The seven printed sheets are
+still used unchanged; this file says what each Agent does in this game. They are the finished
 **THE PRINCES BRIDE** agents, unchanged. **Source of truth for the sheets** is
 Tim's printed PDF, `dee-sanction-agent-sheets.pdf`, with the audit and wiring
 layer in `characters/princes-bride-pregens.md` — both in
@@ -32,8 +33,8 @@ see [`../playtest/the-favour-desk-1.md`](../playtest/the-favour-desk-1.md).
 > the rulebook, as **"Lack of Expertise"** — the GM's grounds for ruling a task
 > beyond an agent who has no relevant Ability. The *Princes Bride* audit used
 > the wrong word; the count of three and the Back Story pattern are right.
-> **An Ability that plainly covers an ordinary, unhurried task gives the fact
-> with no roll**, which in an archive scenario matters more than the dice.
+> The book lets an Ability that plainly covers an ordinary task succeed with no roll.
+> **For this game it gives a Step-Up instead**, so that players roll.
 
 **Sheet quirks kept:** the period spellings (*Intellectuall*, *Nervious*) are
 charm, not errors — the book spells them that way too.
@@ -42,38 +43,30 @@ charm, not errors — the book spells them that way too.
 
 ## Seat order
 
-**Written for five.** **Drop order at four: Thomas Lynton first** — healing is
-a luxury in a scenario with no combat to speak of. **Henry Poter is the seventh
-sheet, held for a walk-up.**
-
-**What a small table loses, stated so the GM is not surprised:**
-
-| Dropped | What stops being free |
-|---|---|
-| **Lynton** | The free reading of Anne's grave, if the Agents open it. Anyone else rolls Intellectuall |
-| **Henry Poter** (not dealt below seven) | **Ending 4's first named route.** Without him it depends on **the teaching** — Garratt asks once in Act Two and *any* agent may answer — and clue 17's other route is Agnes Fairweather, if she is dealt |
-| **Meg Alder** | Clue 7, the hinge, becomes an Intellectuall roll instead of automatic. **A Falter still delivers it**, so it cannot be lost |
-| **Robert Graves** | Clues 5 and 11 become Intellectuall rolls instead of free |
-
-**Nothing essential lives on one agent**, and that was checked rather than
-assumed at desk pass 1: every named route has a written alternate, and the
-system cannot lose a clue to a die.
+**Written for six.** Drop **Lynton** first, then **Agnes**. **Henry Poter is the seventh
+sheet, held for a walk-up.** Nothing essential lives on one Agent: a Falter always gives
+the core of a clue.
 
 ---
 
-## The agents — taglines and seams, re-pointed at this case
+## The Agents — taglines, clues and jobs
 
-Read the tagline aloud in Slot Zero. The seam is private.
+Read the tagline aloud in Slot Zero. **The clue is a Step-Up for that Agent.** Give each
+player their row on a card.
 
-| Agent | Slot Zero tagline (speak this) | Seam in THE FAVOUR |
-|---|---|---|
-| **Robert Graves**, scribe | "The forger who knows exactly how evidence is made." | **The 1581 deposition** — `H2-B`. He sees at once that it is false. No roll for clues 5 or 11. He can say how it was done and how long it took. He does not know who wrote it |
-| **Margaret "Meg" Alder**, miller's widow | "The widow who knows what grief makes people do." | **Judith Ollerenshaw**, and clue 7 — the scenario's hinge. Widow to widow, no roll. Judith was thirty-eight and stood near the ladder. She has waited six years for somebody to ask her what she saw |
-| **Agnes Fairweather**, herbalist | "The herbalist they almost hanged, sent to save another." | **What would have saved Anne.** Agnes was once held in a cell like Anne's, condemned as a witch. She lived because somebody the crowd could not ignore spoke up for her. Nobody spoke for Anne. Agnes also knows two of the old courtesies, and they are on her sheet: never give your true name, and every bargain must cost you something real. The second named route to clue 17 |
-| **Eleanor "Nell" Hawthorn**, unperson | "The unperson who can get into anywhere. Including a church cell." | **The cell Anne was held in**, beside the church, for six days, and the lock on the register chest. Nell has been locked in cells like it and can say what six days would be like |
-| **Father Ambrose Whitlock**, parish priest | "The priest who knows how faith curdles." | **Reverend Bartholomew Rye.** Rye signed the false deposition as a witness and wishes he had not. He will tell another priest what he would not tell anyone else. This opens scene 6 without threats |
-| **Thomas Lynton**, barber-surgeon | "The surgeon who can tell despair from devilry." | **Anne's grave**, if the Agents open it. He can say, gently, how she died and how she was buried. The body cannot show whether she was guilty. *(Step Unravelling once here — see GM Essentials.)* |
-| **Henry Poter**, harbour porter | "The dockhand who stole the wrong book — and learned the old rules." | **The old courtesies.** The Druids taught him two, and they are on his sheet: never say thank you, and never take a gift without giving something real in return. The first named route to clue 17, and to Ending 4. **Seventh sheet; held for a walk-up** |
+| Agent | Tagline (speak this) | Your clue | In a crisis | Your private stake in this case |
+|---|---|---|---|---|
+| **Robert Graves**, scribe | "The forger who knows exactly how evidence is made." | **5.** The witness paper of 1581 | Prove, plead, forge a paper on the spot (Intellectuall) | It is work as good as yours. Somebody hanged of it |
+| **Margaret "Meg" Alder**, miller's widow | "The widow who knows what grief makes people do." | **1.** Judith, widow to widow | Steady a crowd, haul a rope | Judith has waited six years to be asked. Who asked you? |
+| **Agnes Fairweather**, herbalist | "The herbalist they almost hanged, sent to save another." | **2.** The flowers on the grave | Speak the courtesies (Supernaturall) | You stood where Anne stood. Somebody spoke up for you |
+| **Eleanor "Nell" Hawthorn**, unperson | "The unperson who can get into anywhere. Including a church cell." | **3.** The church chest | Locks, ropes, theft: the tally stick is yours to steal | Anne spent six days in the cell by the church. You know what six days are |
+| **Father Ambrose Whitlock**, parish priest | "The priest who knows how faith curdles." | **4.** Reverend Rye | Say the words over the dead; hold a gate with a prayer | Rye signed a false paper. You hid a forbidden book. He will tell another priest |
+| **Thomas Lynton**, barber-surgeon | "The surgeon who can tell despair from devilry." | **6.** Anne's body, and the coin | Treat the hurt; pull people out | You have read bodies too late before |
+| **Henry Poter**, harbour porter *(spare)* | "The dockhand who stole the wrong book, and learned the old rules." | **7.** The mine | Strength, and two of the four courtesies | You touched the old things and lived |
+
+**The four courtesies:** never give your true name · never say thank you · never take a
+gift without giving something real · every bargain must cost you. Henry's sheet has two
+of them and Agnes's sheet has two.
 
 ---
 
@@ -89,7 +82,7 @@ Epilogue vignette to its rhyme:
 - **Nell / Anne in the cell** — people held where nobody looked.
 - **Whitlock / Rye** — priests with a secret in the church. Whitlock's was a
   forbidden book. Rye's is a false paper he signed.
-- **Lynton / the grave** — bodies read too late.
+- **Lynton / the grave** — a body read too late, and a coin found in time.
 - **Henry / the workings** — those who touched the old things and were not
   destroyed by it.
 
@@ -109,22 +102,6 @@ This case adds none of its own: **Anne Suddaby**, **Judith Ollerenshaw**,
 do not collide with any agent name.
 
 ---
-
-## Audit checklist
-
-- [x] Every PC has a reason to be in the scene at minute one
-- [x] No essential clue reachable by only one PC — **checked at desk pass 1,
-      route by route**
-- [x] Each PC has one spotlight beat written into a named act
-- [x] Stat lines checked against the actual rulebook, not from memory — the
-      agent shape, the Falter band and the Step ladder were all verified
-      against the published rulebook at desk pass 1
-- [x] Table reads at 4 players and at the drop-one size
-- [x] Essence lines work read aloud in Slot Zero
-- [x] **Done 2026-11-03:** "three Expertise" → **"three Abilities"** in the
-      source roster, `Continuum2026/characters/princes-bride-pregens.md`, and
-      in the iCloud copy, so both games say it. The sheets themselves never
-      used the word.
 
 ---
 *The Dee Sanction © All Rolled Up. Private convention play materials — not for

@@ -228,7 +228,7 @@ children. Safety tools in use.
 ## Slot 13 · Sun morning
 ### THE FAVOUR
 **The Dee Sanction** · 4–6 players · pregens provided
-*Historical horror · investigation · moral trap · no clean ending*
+*Historical horror · an opened grave, a descent into a mine, a hearing at dawn · no clean ending*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/the-favour.mp4](https://web.oneoffgames.com/trailers/contingency-2027/the-favour.mp4)
 
 Six months ago you left a witch finder standing at a crossroads with a list in
