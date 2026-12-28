@@ -150,7 +150,7 @@ conditions. Safety tools in use.
 ## Slot 8 · Fri afternoon
 ### VIVA VOCE
 **Call of Cthulhu 7e — 1920s** · 4–6 players · pregens provided
-*Classic Arkham · investigation only, no combat · the climax is a committee vote*
+*Classic Arkham · a river rescue, a raid on a printing press · the last choice is a vote*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/viva-voce.mp4](https://web.oneoffgames.com/trailers/contingency-2027/viva-voce.mp4)
 
 Miskatonic University, March 1927. Ardwin Pell has submitted a doctoral thesis of
@@ -163,7 +163,7 @@ worry you. The viva voce is at three o'clock, and the committee must vote.
 **Content warnings:** mental illness depicted with period attitudes and
 institutional indifference to it; involuntary committal; academic coercion and
 the power a committee holds over a young person's life; a suicide in the
-backstory. No combat. Safety tools in use.
+backstory. Drowning and near-drowning; mild violence. Safety tools in use.
 
 ---
 
