@@ -1,6 +1,6 @@
 # PAPER CHILDREN — pregenerated characters
 
-**Status: v1 — port, not new writing.** The four sheets are the finished
+**Status: v2 — matched to scenario v2.0, 2026-12-28.** The four sheets are the finished
 **AFTERIMAGE** sheets, in
 [`~/Git/Continuum2026/characters/afterimage-pregens.md`](../../slot02-blade-runner-afterimage/README.md)
 and its print pack. **This file is the pointer, not a second copy** — it says
@@ -39,21 +39,23 @@ disagrees with the AFTERIMAGE sheet, **the sheet wins.**
 
 ---
 
-## The 2+2 split for Act Two
+## Your clue and your job in a crisis
 
-**AFTERIMAGE's own split recommendations are for AFTERIMAGE's scenes. These are
-this case's.**
+**The clue is Advantage for that character:** a third die, the same as the lower one.
+Give each player their row on a card.
 
-- **Track A, Jax + Rick → the two interviews that are conversations.** Adeyemi in her
-  classroom and Oyelaran with his lawyer in the room. Jax gets them through the
-  door; Rick reads what they will not say.
-- **Track B, Sloane + Kael → the two that are not.** Vicario at the ambulance bay, where
-  the hardest interview in the scenario is conducted on a man who is busy; and
-  Lindqvist in East LA, watching a clock. **Put the two replicants on the two
-  suspects who are most sympathetic.** That is the point of the pairing, and
-  nobody has to say so.
-- **Teale (Act Two, late) is Jax's**, via the depot, whoever else is in the car.
-  Connections A (d12) reaches a freight dispatcher without a warrant.
+| Character | Your clue | In a crisis, roll |
+|---|---|---|
+| **Rick** | **1** the body, **3** the ledger | Observation, Firearms, Insight. You talk people down |
+| **Jax** | **4** the street, **7** finding Teale | Connections, Mobility, Manipulation. Somebody always owes you |
+| **Kael** | **8** making Moreno talk | Force, Mobility, Close Combat. You catch people who fall |
+| **Sloane** | **2** the cabinets, **6** the medical band | Tech, Medical Aid. The crane and the wounded are yours |
+
+## The two pairs in Act Two
+
+- **Jax and Rick:** Adeyemi in her classroom, and Oyelaran with his lawyer.
+- **Kael and Sloane:** Vicario at the ambulance bay, and Lindqvist watching a clock.
+  **Put the two replicants with the two people hardest to condemn.** Nobody has to say why.
 
 ---
 
@@ -62,8 +64,8 @@ this case's.**
 - **Rick ↔ the ledger.** Forty-one entries, thirty-one alive. He is the one who
   will count them out loud, and he has a daughter who does not pick up.
 - **Jax ↔ Teale.** Teale is not a monster and he is cooperative and he is a
-  freight dispatcher — one of Jax's own. The arrest is easy; that is the
-  trouble with it.
+  freight dispatcher — one of Jax's own. He hangs off a crane
+  before you can bring him in, and then he thanks you.
 - **Kael ↔ the Voight-Kampff.** She sits a baseline test (a different test,
   for registered replicants) every quarter and has passed every one. Sloane sits
   them too. The four suspects are older models than she is.
@@ -77,40 +79,12 @@ this case's.**
 
 ## What a missing seat costs
 
-**Nothing essential lives on one sheet**, which is checked:
+**Nothing essential lives on one sheet.** A failed clue roll still gives the core fact.
 
-- The ledger is **Automatic** on reading it and needs no skill.
-- Clue 6 has Sang's own cross-reference index as its fallback.
-- The ocular-implant scar is easiest for Sloane, and it is the cheap route that
-  costs no Shift.
-- The V-K is on **Insight**, which Rick (B/d10), Jax (C/d8) and Sloane (B/d10)
-  all have — it is not Rick's alone.
-- The ocular-implant route is `[BR: Medical Aid or Observation]`, which every
-  sheet can attempt and two can do well.
-- **At three players, cut Jax.** It costs the warrantless route to the depot,
-  so Teale comes in on a request rather than a conversation, and the four
-  clients take longer to reach. Give Rick the depot and move Act Two's cut list
-  up one.
-
----
-
-## Audit checklist
-
-- [x] Every PC has a reason to be in the scene at minute one
-- [x] No essential clue reachable by only one PC
-- [x] Each PC has one spotlight beat written into a named act
-- [x] Stat lines checked against the actual rulebook, not from memory —
-      **against the AFTERIMAGE sheets, which are themselves audited; the
-      letter-rating system and the push asymmetry were re-verified against the
-      core rulebook at desk pass 1**
-- [x] Table reads at 4 players and at the drop-one size
-- [x] Essence lines work read aloud in Slot Zero
-- [x] **Done 2026-11-03:** "Hand-to-Hand Combat B (d10)" on Kael's sheet now
-      reads **CLOSE COMBAT**, the skill's actual name — fixed at the source, in
-      `Continuum2026` v3.6, on the roster sheet, all four print sheets, the
-      pursuit-pool table and the GM console's NPC line, so both games got it at
-      once. **The `pwa/dist*` copies in that repo are build outputs and still
-      say the old name until it is rebuilt.**
+- **At three players, cut Jax.** Rick gets Advantage on clues 4 and 7, and two successes
+  win a stage.
+- **The Voight-Kampff is Empathy + Insight, two dice.** Read both letters off the sheet.
+- **The scar** is Medical Aid or Observation. Everybody can try. Two can do it well.
 
 ---
 *Blade Runner RPG © Free League Publishing & Alcon Entertainment. Private convention play materials — not for sale or distribution.*

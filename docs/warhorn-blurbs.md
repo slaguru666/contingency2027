@@ -188,17 +188,17 @@ reader directly and lands harder than people expect. Safety tools in use.
 ## Slot 11 · Sat afternoon
 ### PAPER CHILDREN
 **Blade Runner RPG** · 4 players · pregens provided
-*Investigation · procedural · the case is solved early and that is the point*
+*Investigation and pursuit · a fire, a freight yard, one front door · then the list is yours*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/paper-children.mp4](https://web.oneoffgames.com/trailers/contingency-2027/paper-children.mp4)
 
 A records clinician is dead on her own floor with a paper-knife in her neck and
-fourteen years of immaculate filing around her. Her killer will not be difficult;
-you will have a name by the end of the afternoon. The filing is the case, and it
+fourteen years of immaculate filing around her. You will have
+her killer by the end of the afternoon, if you can catch him. The filing is the case, and it
 is what she filed that you will not be able to give back.
 
 **Content warnings:** infant death as a records-and-grief theme (discussed, never
 depicted), institutional violence against people who have committed no crime, a
-murder scene. Safety tools in use.
+murder scene, a fire. Safety tools in use.
 
 *Same LAPD unit and the same four characters as AFTERIMAGE on Wednesday. A
 separate case — play either, or both, in any order.*
