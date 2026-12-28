@@ -2,8 +2,9 @@
 
 > *The rent has been paid since 1794. Something has been waiting for it to stop.*
 
-**Status: v2.0 — complete rewrite, 2026-12-28.** New plot, five locations, two
-action sequences, four horror scenes. Not yet playtested. The quiet one-room
+**Status: v2.1 — complete rewrite, 2026-12-28, with the fixes from
+[`desk pass 1`](../playtest/perpetual-order-v2-desk-1.md).** New plot, five locations,
+two action sequences, four horror scenes. Not yet run at a live table. The quiet one-room
 version is kept in
 [`superseded/perpetual-order-v1.1.md`](superseded/perpetual-order-v1.1.md).
 
@@ -215,7 +216,7 @@ fallback** is a slip from the wall in Act Three: *BLOT IT.*
 
 | Clock | What happens | How it is felt |
 |---|---|---|
-| 0:35 | Finch's double walks into the counting-house. | Ten minutes after they saw him dead. |
+| 0:30 | Finch's double walks into the counting-house. | Ten minutes after they saw him dead. |
 | 0:55 | **The padlock.** If nobody has struck it, it falls off by itself, rusted through. | One clank, from the empty corridor. |
 | 1:05 | The slip comes out of the wall. | Wet ink. Act break. |
 | 1:30 | Two men come to the dead-house for Finch's body with a perfectly correct order, rubber-stamped. | Sergeant Tull is about to hand it over. |
@@ -280,7 +281,7 @@ the mirror on the table at the start and say nothing about it.**
 
 - **The bank's clerk knows him.** It is Toby Finch. Nobody has to roll.
 - **On his right palm, in ink: `114 — DON'T SIGN`.**
-- His watch has stopped at **4.40**. `[CoC: Spot Hidden — he has a gold tooth, upper left, and ink on his right forefinger.]` **If nobody rolls well, say the tooth anyway.** You need it in twenty minutes.
+- His watch has stopped at **4.40**. `[CoC: Spot Hidden — he has a gold tooth, upper left, and ink on his right forefinger.]` **If nobody rolls well, say the tooth anyway.** You need it in fifteen minutes.
 - **Sanity 0/1.**
 
 **Sergeant Amos Tull**, Thames Police. *Essence: thirty years of pulling people
@@ -300,9 +301,9 @@ everyone is freezing.
 
 | Scene | Clock | Job |
 |---|---|---|
-| 1. The paperwork | 0:15–0:35 | The order, the notice, the midnight deadline |
-| 2. Mr Finch, again | 0:35–0:45 | The first fright, and Rule 1 in plain sight |
-| 3. Vault 114 | 0:45–1:05 | The crates, the wall |
+| 1. The paperwork | 0:15–0:30 | The order, the notice, the midnight deadline |
+| 2. Mr Finch, again | 0:30–0:40 | The first fright, and Rule 1 in plain sight |
+| 3. Vault 114 | 0:40–1:05 | The crates, the wall |
 | 4. The slip | 1:05–1:10 | Cliffhanger |
 
 ### Location 1 — Garrow's Bonded Wharf
@@ -347,7 +348,11 @@ Put `H1-A` and `H1-B` on the table and let them read. **No rolls for any of this
   letters come from the company's office in Paradise Street, Rotherhithe** (it is on the
   letterhead).
 
-### Scene 2 — Mr Finch, again *(HORROR 1 — 0:35)*
+### Scene 2 — Mr Finch, again *(HORROR 1 — 0:30)*
+
+**Interrupt them.** He comes while somebody is still reading. Do not wait for the paper to
+run out, and do not let it run past fifteen minutes: they need to remember which side the
+tooth was on.
 
 Somebody knocks, politely, at the counting-house door.
 
@@ -388,7 +393,7 @@ come off."* From this moment the corridor floor is wet.
 > dust on any of them. It is warmer than the corridor. Somewhere in here, a candle
 > has just been put out.
 
-**What they can find in fifteen minutes:**
+**What they can find in twenty minutes:**
 
 1. **The crates are a register.** Each holds one year of names in the same hand as
    the order. Every line has the same shape: a name, a trade, the stair, the time
@@ -491,7 +496,7 @@ since seen buying bread. He has told nobody. He is very glad to tell somebody.
 
 **Sanity 1/1D4.** He says whatever his double is saying, across the river, right now:
 
-> *"...no, sir. They've opened it. No, he spoke to them... Yes, Mr Hythe. At high
+> *"...at the river gate, sir, I listened. They've opened it. No, he passed them something... Yes, Mr Hythe. At high
 > water. All of them, yes, from the cellar. And the boy, sir? ...Tonight as well.
 > Very good."*
 
@@ -531,6 +536,7 @@ asked.** He is precise, courteous, and never asks for anything.
 | how do you keep them out | *"I pay my rent. A place that is paid for is somebody's. They cannot come in. It need not be much. It need only be paid."* |
 | where is he | *"Rotherhithe. He burned the store and built on it. He keeps them in the cellar, the ones who went in."* |
 | how do we stop him | *"The name on the order is the name in the room. If it were his, the room would have him. But it must be in his own hand, the right way round, and he never leaves ink wet."* |
+| how can you be here and in the wall | *"The order says, wherever that vault shall be. I find it is wherever it is paid for."* |
 | are you alive, how long | *"It is still the Friday. I have had a very long Friday."* |
 | can you prove you live | He fills in **`H2-B`**, the certificate, and signs it. |
 | what do you want | *"I had rather not say. People are kind, and then they are sorry."* |
@@ -543,7 +549,7 @@ asked.** He is precise, courteous, and never asks for anything.
 > The hand that has hold of your wrist is a left hand. It is wet, and it is very
 > cold, and it has come out of number 113.
 
-**Sanity 1/1D3.** `[CoC: opposed STR against 60, once a round, or be pulled in to the shoulder and held against the shelves for 1D3.]` **Nobody pays for 113.** A penny on the counter, in Miss Penhale's hand, *"for one hundred and thirteen,"* and it lets go as if burned. If nobody thinks of it after two rounds, she does: *"Oh, for heaven's sake. Somebody give me a penny."* **This is where the table learns to fight.**
+**Sanity 1/1D3.** `[CoC: opposed STR against 60, once a round, or be pulled in to the shoulder and held against the shelves for 1D3.]` Winning gets your arm back. **It does not make the hand go away.** It stays out, feeling along the shelf for the next person, until somebody pays. **Nobody pays for 113.** A penny on the counter, in Miss Penhale's hand, *"for one hundred and thirteen,"* and it lets go as if burned. If nobody has thought of it after two rounds, or when the hand finds Miss Penhale's sleeve, she does: *"Oh, for heaven's sake. Somebody give me a penny."* **This is where the table learns to fight.**
 
 ### Getting to Rotherhithe
 
@@ -569,9 +575,9 @@ the rent.* She was eight in 1836. She will talk to anyone who looks at the offic
 does not go in.
 
 - *"They all went down to the river in the night, in their nightshirts, and they all
-  come back for breakfast. Mum put the kettle on with her wrong hand."*
-- *"Dad had paid Friday's rent on the house. She'd gone out of it. She couldn't get
-  back in."*
+  come back for breakfast. Mrs Dunn next door put the kettle on with her wrong hand."*
+- *"Mum went with them. But Dad had paid the week's rent that night, on our house, and
+  she couldn't get back in. She stood on the step and asked. She was ever so polite."*
 - *"Thursdays she comes. That's her."*
 
 > Across the road, under the lamp, a woman of about thirty in a nightgown is watching
@@ -655,7 +661,8 @@ before Stage 1.
 1. Read the stage. Ask **two different players** what they do. They roll.
 2. **Two successes: Lead +1. One: no change. None: Lead −1.** A hard success counts
    as two.
-3. **At Lead 0, somebody is caught.** See below. Then the Lead goes back to 1.
+3. **The Lead never goes above 3.** They are fast, and what is behind them is not tired.
+4. **At Lead 0, somebody is caught.** See below. Then the Lead goes back to 1.
 
 Everybody else shouts, carries, or holds the lamp. **Rotate, so all of them roll at
 least once.**
@@ -665,10 +672,11 @@ least once.**
 | **1. The platform** | The ramp, the porter, the gate being chained. *"You can't go down there, sir!"* | Fast Talk, Persuade, Intimidate, Dodge |
 | **2. Into the dark** | Sleepers slick with ice. The lamp shows ten feet. A shoe, a bonnet, a boot, set neatly along the rail. | DEX, Spot Hidden, Navigate, Jump |
 | **3. The wall** | **They are coming out of it.** Wherever water runs down the brick, there is a hand, then a sleeve. **Sanity 0/1.** | Dodge, Fighting, STR, Throw a lamp |
-| **4. The engine** | A light, dead ahead, on **your** line. A ballast engine, and it cannot see you. **Everybody** must get through a cross-arch into the other tunnel. | Each PC: DEX, Dodge or Jump. **Fail: 1D6. Fumble: 2D6.** Then the engine goes through the people behind you like a wave through a groyne. **Lead +1, free.** |
+| **4. The engine** | A light, dead ahead, on **your** line. A ballast engine, and it cannot see you. **Everybody** must get through a cross-arch into the other tunnel. | Each PC: DEX, Dodge or Jump. **Fail: 1D6. Fumble: 2D6.** Then the engine goes through the people behind you like a wave through a groyne. **But everyone had to stop, and whatever the Lead was, it is now 1.** |
 | **5. The van** | The engine has stopped short of Wapping, with a guard's van behind it. The guard leans out. *"What the devil? This is a railway!"* | **No roll. See below.** |
 
-**The van is paid ground, if they pay.** They can climb on, and so can what is behind
+**The hands are on the tailboard when they reach it, however well the run went.** The van is
+paid ground, **if they pay.** They can climb on, and so can what is behind
 them, until somebody buys a fare. **A shilling for the lot, in the guard's hand, and
 the hands stop flat on the air an inch from the tailboard.** If nobody thinks of it,
 the guard does, because he is a railwayman: *"You'll pay your fares or you'll get
@@ -715,7 +723,7 @@ are back at the wharf.** If they are mid-tunnel, the van brings them in.
 
 ## ACT THREE — *High Water* *(~40 minutes)*
 
-### The evening (3 minutes)
+### The evening (5 minutes, from the cushion)
 
 They are back in Wapping by half past eight. The river turned at twenty to seven, and it
 is coming up. **Each player says one thing their character does before eleven.** No
@@ -766,6 +774,10 @@ box that is let.
 | **4** | Waist | **113** | Mrs Coe's mother, and Wilf if he was left behind. **He is alive and can be grabbed.** |
 | **5** | Chest | Nothing | Everything goes quiet. The water is as flat as glass. **Midnight.** |
 
+**They are not a horde. Give each one a line,** and let them say it while they hold somebody
+under. *"Excuse me. Is it still Thursday?" — "I only want to sit down." — "You're ever so
+warm." — "My wife will be wondering." — "Would you mind the door?"*
+
 **What a PC can do with an action:**
 
 | Action | How it works |
@@ -786,7 +798,7 @@ does not know what a dog is. It holds.)* A dead man's name does not work. Neithe
 "Mr Hythe": the coin comes back out under the door.
 
 **If they let 113 and 115 first** (clever tables will), the Returned stop trying the doors
-from Round 3 and **go for the tenants of those two vaults**. A tenant who drops to 0 HP or
+from Round 3 and **go for the tenants of those two vaults, with a bonus die**. A tenant who drops to 0 HP or
 is dragged out through the river gate loses the let, and the door opens again. Tell the
 table the moment you see it happening: *"They're not looking at the rest of you."*
 
@@ -799,7 +811,9 @@ table the moment you see it happening: *"They're not looking at the rest of you.
   date, blinking at the light, and he has begun to age. Hythe arrives smiling. They can still
   win. It is just harder: **Shearing has until the end of the scene.**
 
-**Caught:** as in the Tunnel. **From waist deep, the CON roll takes a penalty die.** A
+**Caught:** worse than the Tunnel, because the river is here. **1D3 at once from the
+cold**, then CON each round as before. **From waist deep, the CON roll takes a penalty
+die.** A
 PC can die here, in Round 4 or 5, if everyone else chooses something else. Say so once,
 before it happens.
 
@@ -830,23 +844,26 @@ the walls on both sides will be open.
 the end of a very long job.* He is never angry. He admires good paperwork. **He
 cannot cross into 114 while it is let.**
 
-- **With the certificate:** the account is alive. He wants the bank's clerk to close
-  it anyway, and he has offers.
+- **With the certificate:** the account is alive, so there is nothing for him to sign.
+  He wants the bank's clerk to close it anyway, and he has offers. **To spring the trap,
+  the clerk has to say yes.** *"The bank cannot close it until the room has a new
+  keeper, Mr Hythe. If you would sign first."* It is true, and Hythe respects it. **If no
+  player thinks of this,** he suggests it himself: he has the deed out already.
 - **Without it:** the clock strikes. The account is closed. The room is nobody's
   until somebody signs for it, and he has the deed. The knocking in the wall has gone
   very fast. *(A PC can throw down a coin and take 114 for the night. That keeps Hythe out
   of it. It does not stop the years arriving on Shearing, who has until the end of the
   scene.)*
 
-**Run it in this order:** his offers, then *The Choice* (below), then the pen. He will wait.
-He has waited a hundred years.
+**Run it in this order:** his offers, then *The Choice* (below), then the pen. He will wait,
+he has waited a hundred years, and he will stand back while they whisper.
 
 **What he offers.** One each. **He means every one of them**, and everything he gives comes
 the wrong way round:
 
 | PC | "It could be put right." |
 |---|---|
-| Bank's clerk | Mrs Lound's money, back in her account by morning. |
+| Bank's clerk | The widow whose account he closed, at her own front door, with every penny back. |
 | Searcher | Her name on every opinion she ever wrote. |
 | Surveyor | Five measurements that agree. |
 | Wharfinger | The freehold of the wharf. |
@@ -876,7 +893,9 @@ thinks it cannot hurt him.
 
 ### The Choice (lay it out, then get out of the way)
 
-**No roll decides this.**
+**No roll decides this. Offer 2, 3 and 4 out loud. Never offer 1.** It is the answer to the
+puzzle, and they should have the pleasure of saying it. If they are stuck, the slip from the
+wall says it for them.
 
 | Choice | What happens | What it costs |
 |---|---|---|
@@ -914,8 +933,7 @@ landlord will take a shilling. **Let a player write it, on the real handout.**
 
 Hythe took the room and would not take the hundred years, so they are still Shearing's. He
 has the one day. They catch up with him on Saturday night, in a chair, in the
-warm, all at once and without any pain. **Let the players choose what he does with
-Saturday.**
+warm, all at once and without any pain. **Saturday is the Epilogue.**
 
 **If someone shoots or fights Hythe:** bullets go in like stones into a pond. He is
 polite about it. A punch or a pulled chain knocks him out of shape for one round, which is
@@ -931,7 +949,16 @@ paper is Choice 1 by violence: opposed STR against 75. It counts.
 
 ## Epilogue *(~15 minutes)*
 
-Ask each player one question and let them finish the sentence.
+**One ending, in this order. Do not add to it.** The new address, then Saturday, then the
+letter.
+
+**Choice 1: Saturday.** Peter Shearing has one day. He has never seen a photograph, a
+railway or a Bank Holiday. He would like to see Tower Bridge, which opened last summer, and
+to post a letter himself. **Go round the table once. Each player says one thing their
+character gives him or shows him, and he asks them their question.** Then it is evening, and
+there is a chair by the stove, and he falls asleep in it. Say so, and stop.
+
+**Any other choice:** go round once and ask the question yourself.
 
 | PC | The question |
 |---|---|
@@ -942,12 +969,13 @@ Ask each player one question and let them finish the sentence.
 | Journalist | Eight hundred words. What is the first line? Who do you bring home? |
 | Lighterman | It is night, and you are at the top of the Stairs. Do you go down? |
 
-**Debrief,** then the last image.
+**Then the last image.** Debrief after it, never before.
 
 > It is Midsummer. A letter comes for whoever pays the rent.
 
 **Hand over `H3-A` face down.** In Choice 1 it is in mirror writing, and the mirror is
-still on the table. **Say nothing else. That is the end.**
+still on the table. Let them find the mirror themselves. **Say nothing else. That is the
+end.** *(If somebody asks "do we write back?", you have run it well. Do not answer.)*
 
 *In Choice 2,* there is no letter. Ask each player which hand their character is holding the
 pen in.
@@ -1124,9 +1152,9 @@ stone. **Never draw Hythe's face.**
 
 ## The Tangent (if you finish early)
 
-**Saturday.** Peter Shearing's one free day, played for ten minutes. He has never seen a
-photograph, a railway or a Bank Holiday. He would like to see Tower Bridge, which opened
-last summer, and to post a letter himself. **Each player gives him one thing.**
+**The cellar at Rotherhithe, in daylight.** Tull, Mrs Coe and a hired cart. The water has
+gone out of it. Every one of them is lying down now, and they have names, because Shearing
+kept the register. Read a few. Mrs Coe would like to be the one who does the second row.
 
 ---
 

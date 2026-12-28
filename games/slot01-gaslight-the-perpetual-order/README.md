@@ -12,13 +12,13 @@ High Water), four horror scenes and an antagonist.
 
 | File | What it is |
 |---|---|
-| [`scenarios/perpetual-order.md`](scenarios/perpetual-order.md) | **The scenario.** v2.0, self-contained, not yet playtested |
+| [`scenarios/perpetual-order.md`](scenarios/perpetual-order.md) | **The scenario.** v2.1, self-contained, one desk pass |
 | [`characters/perpetual-order-pregens.md`](characters/perpetual-order-pregens.md) | **Six pregens.** Sheets unchanged from v1.1; GM notes rewritten |
 | [`scenarios/superseded/perpetual-order-v1.1.md`](scenarios/superseded/perpetual-order-v1.1.md) | The old one-room version |
 | [`scenarios/the-perpetual-order-outline.md`](scenarios/the-perpetual-order-outline.md) | Outline of the **old** version. Design record only |
-| [`playtest/`](playtest/) | Desk passes 1 and 2, both of the **old** version |
+| [`playtest/`](playtest/) | `v2-desk-1` is the current version; the other two are of the **old** version |
 
-**Remaining prep:** desk pass 1 on v2.0 · new handouts, NPC cards and location art (the
+**Remaining prep:** desk pass 2, at six players · new handouts, NPC cards and location art (the
 v1.1 print pack no longer matches) · a new podcast, GM story video and phone summary.
 
 ---
