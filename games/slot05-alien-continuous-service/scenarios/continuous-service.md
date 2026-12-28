@@ -44,8 +44,10 @@ paper; **not yet run at a table.** The quiet version is kept in
 
 Every player says what they do and rolls once, on any skill that fits. **More
 than half succeed (4 of 6, 3 of 5, 3 of 4): the stage is won. Fewer: the party still
-gets through and pays the price printed there.** **Anyone who fails gains 1 Stress.**
-Players may push. Fear makes them better at this, until somebody panics.
+gets through and pays the price printed there.** Players may
+push, for 1 Stress each. **Anyone who rolls a 1 on a Stress die does not count as a
+success in the stage,** as well as making their panic roll. So the first scene is easy,
+and the last one is not.
 
 ### THE CREATURE — GM quick-reference
 
