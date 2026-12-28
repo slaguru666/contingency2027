@@ -1,8 +1,8 @@
 # CONTINUOUS SERVICE — Pre-Generated Characters (6 sheets, plays at 4–6)
 
-**Status: v1.1.** Six sheets, written, **plus the two survivor seats' agenda
-cards** (added at desk pass 1, 2026-11-03 — they were the scenario's one
-blocking gap). ALIEN RPG — **Cinematic play**.
+**Status: v2, matched to scenario v2.0, 2026-12-28.** Attributes, skills, talents and
+gear are unchanged from the audited v1. **Each character now has one agenda, not
+three.** Also here: the two survivor seats. ALIEN RPG, **Cinematic play**.
 
 The crew of the salvage tug **USCSS *Hawser***, boarding the ore hauler
 *Keelson* in high orbit over LV-871, 2186.
@@ -17,11 +17,9 @@ Three goals:
    (Oyelaran), cutting and machinery (Agbaje), flight and systems (Halabi),
    bodies and mercy (Pruitt), records and the ledger (Marchetti), eyes and the
    law (Cobb). Nobody sits skill-dead on either Act Two track.
-3. **Wired into the case.** This is Cinematic ALIEN, so the agendas are not
-   decoration — they are the scenario's engine. **Each sheet carries three
-   agendas, one per Act**, as the core rules require (p. 31). They are written
-   to collide. The collision map is at the end of this file and the GM should
-   read it before Act One.
+3. **Wired into the case.** Each sheet has **one hidden agenda** for the whole game,
+   one clue it is best at, and a job in every action scene. The core rules hand out a
+   new agenda in each act (p. 31); one is easier for new players and a convention slot.
 
 > **Errors fixed from previous versions:** none — this is v1, built from the
 > primed brief. The brief is superseded by this file.
@@ -95,6 +93,9 @@ Level increases by one each time. One roll covers one action, and it cannot stop
 a panic action. *(It works on your own crew. It does not work on Cobb or
 Marchetti, who do not work for you.)*
 
+**Your clue:** clue 5, why the purser does it (Command 8 dice, Manipulation 8 dice). Roll two extra dice on it.
+**In a crisis, roll:** Command 8 dice to keep people moving, Ranged Combat 3 +2 for the pistol, Piloting 3. Add your Stress dice.
+
 **Gear:** M4A3 Service Pistol (Bonus +2, Damage 1, Medium range, ½ weight, two
 reloads) · Seegson P-DAT (coordinate info for field teams — this is the thing
 the *Keelson*'s deck plans get loaded onto)
@@ -118,18 +119,9 @@ herself that is loyalty. She suspects he knows she could not afford it.
 - **What pays the debt:** The job pays only if the *Keelson* is towed. It pays nothing for a report on what you find.
 - **Tonight:** If towing this ship turns out to be wrong, do you still do it to save your crew's jobs?
 
-**AGENDAS** *(hidden; one handed out per Act)*
+**AGENDA** *(hidden; one card, handed out before play)*
 
-- **Act One:** *Get the tow rig onto the Keelson.* Push the others to stop
-  reading and start rigging. Attaching it is allowed before anyone has signed;
-  towing is not. Done when the GM says the rig is attached.
-- **Act Two:** *Let no report about the Keelson leave the ship.* Stop anyone
-  sending a message about what you find here, from either ship. Notes on paper do
-  not count unless they are sent. Done when the act ends and nothing has been sent.
-- **Act Three:** *Be the one who signs.* Whatever paper settles this ship tonight,
-  death certificates, a timesheet or a sale, you want your name on it, so that
-  nobody else decides how it is explained. Done when that paper has your signature
-  on it and nobody else's.
+- **Get your crew paid.** Leave tonight with something that settles the debt: the tow, or a sale. If you act on this at real risk, take a Story Point. *Clashes with: Agbaje, Pruitt.*
 
 **Playing Dessa:** give the order once, plainly, then wait — you do not repeat
 yourself · you touch people on the upper arm when you need them to move · you
@@ -157,6 +149,9 @@ Roughneck's key skills ✓)*
 Cinematic play, you may ignore all 💀 from a single roll.** (Which means: you
 push that roll anyway, and you do not panic.)
 
+**Your clue:** clue 6, the man in the crawlspace (Stamina 8 dice). Roll two extra dice on it.
+**In a crisis, roll:** Heavy Machinery 8 dice (+2 with the torch), Stamina 8, Close Combat 7. Add your Stress dice.
+
 **Gear:** Cutting Torch (**as a tool: Heavy Machinery +2**; **as a weapon: Damage
 3, Engaged range, armour piercing**; Power Supply 5, roll after every use) ·
 IRC Mk.50 Compression Suit (Armour Rating 2, Air Supply 5, **AGILITY −1**)
@@ -182,19 +177,9 @@ herself.
 - **Why you keep quiet:** The crew trust the rule. You don't want them to know it comes from fear.
 - **Tonight:** If someone else has to go in while you wait, can you let them?
 
-**AGENDAS** *(hidden; one handed out per Act)*
+**AGENDA** *(hidden; one card, handed out before play)*
 
-- **Act One:** *Be first in and last out.* Cut the lock and step aboard first. Go
-  first through every new door and leave each place last, even if it slows the
-  job. Done when the act ends and nobody has gone in ahead of you or come out
-  after you.
-- **Act Two:** *Find someone alive on this ship, in person.* A name on a screen or
-  a voice on a speaker does not count. Search the places nobody has checked,
-  however tight. Done when you are face to face with a living member of the
-  *Keelson*'s crew.
-- **Act Three:** *Leave nobody aboard the Keelson.* That means your own people and
-  any survivor you know about. Refuse any plan that needs someone to stay. Done
-  when the *Hawser* undocks with every one of them on board.
+- **Leave nobody behind.** Everyone living goes home on the *Hawser*: your crew and anybody you find. If you act on this at real risk, take a Story Point. *Clashes with: anyone whose plan needs somebody to stay.*
 
 **Playing Ruben:** put your hand flat on a bulkhead before you trust it · you
 speak in the imperative and only about work · when somebody says "we'll have to
@@ -225,6 +210,9 @@ Stress Level by one.
 Back of Your Hand** — +2 Piloting with one specific named craft, i.e. the
 Hawser.)*
 
+**Your clue:** clue 1, who has been using the lock (Comtech 7 dice, Piloting 8). Roll two extra dice on it.
+**In a crisis, roll:** Piloting 8 dice (from your uplink terminal), Comtech 7, Mobility 6. Add your Stress dice.
+
 **Gear:** **PR-PUT Uplink Terminal** (remote control of a spacecraft, on a
 Comtech roll — she can fly the *Hawser* from inside the *Keelson*; she
 has to connect it first) · IRC Mk.50 Compression Suit (Armour 2, Air Supply 5,
@@ -250,18 +238,9 @@ or simply agrees that a schedule is a schedule.
 - **Why you keep quiet:** You follow every procedure exactly so that nobody asks. You know the three names, and you will not say them tonight, even if someone asks.
 - **Tonight:** When it is time to undock, somebody will ask you to wait. Do you?
 
-**AGENDAS** *(hidden; one handed out per Act)*
+**AGENDA** *(hidden; one card, handed out before play)*
 
-- **Act One:** *Always have a way back to the Hawser.* Each time the
-  group moves on, ask the GM how many minutes away it is. Do not let anyone lock or
-  block the route behind you. Done when the act ends and that route is still open.
-- **Act Two:** *Connect your uplink terminal to the Hawser from inside the
-  Keelson.* Then you can fly the tug without walking back to it. It takes a
-  Comtech roll. Try to keep it secret. Done when the GM tells you the link is live.
-- **Act Three:** *Undock the Hawser at the contract hour, not early and not late.*
-  That is the time the contract sets for the tug to leave. The GM will tell the
-  whole table when it is. Go with or without the others.
-  Done when the *Hawser* undocks on time.
+- **The *Hawser* leaves on time, and you are on it.** You will not be trapped here. If you act on this at real risk, take a Story Point. *Clashes with: Agbaje.*
 
 **Playing Noor:** state the time out loud, unprompted, roughly every ten minutes
 · you stand nearest whichever door you came in by · you agree with plans
@@ -290,6 +269,9 @@ about to die from a critical injury.**
 *(Alternative on the same career, if the GM prefers: **Calming Presence** — once per
 Turn, in a relatively safe place, reduce another character's Stress Level by one.
 Cannot be used on yourself.)*
+
+**Your clue:** clue 3, how many really died (Medical Aid 8 dice, Observation 7). Roll two extra dice on it.
+**In a crisis, roll:** Medical Aid 8 dice (+2 with the medkit), Observation 7, Mobility 4. Add your Stress dice.
 
 **Gear:** Personal Medkit (**MEDICAL AID +2**) · Surgical Kit (**MEDICAL AID +1
 to prevent death**)
@@ -320,20 +302,9 @@ discussed this. It is simply how they work.
 - **Why you keep quiet:** People want a medic who puts saving them first.
 - **Tonight:** You may have to choose. Which do you mean?
 
-**AGENDAS** *(hidden; one handed out per Act)*
+**AGENDA** *(hidden; one card, handed out before play)*
 
-- **Act One:** *Count the crew yourself.* That means the *Keelson*'s crew. Do not
-  accept a number from a screen or a printout. Count only people, alive or dead,
-  that you have seen. Done when you have looked in the bunks, the galley and the
-  med bay and told the group your number, even if it is zero.
-- **Act Two:** *Do not leave anyone suffering.* Search for any of the *Keelson*'s
-  crew who are alive and in pain. If you find one, either treat them or help them
-  die. You decide which. Done when you have said your choice out loud and acted on
-  it.
-- **Act Three:** *Make sure the list is true.* Nobody living is filed as dead, and
-  nobody dead is filed as living. Do not sign a list that gets even one name
-  wrong. Done when a true list is filed. If the group files a false one, done when
-  you have said out loud which names are wrong and refused to sign it.
+- **The list must be true.** Nobody living is filed as dead, and nobody dead as living. If you act on this at real risk, take a Story Point. *Clashes with: Cobb, Marchetti.*
 
 **Playing Wen:** say the number out loud every time it changes · you touch a
 body before you talk about it · ask "what are you going to write?" before you
@@ -367,11 +338,11 @@ range, roll Manipulation; on a success the other character suffers the attack or
 hazard instead of you. +1 Stress. It is the single nastiest button in the core
 book and this scenario can absolutely hold it.)*
 
+**Your clue:** clue 2, the payroll and the manifest (Comtech 8 dice). Roll two extra dice on it.
+**In a crisis, roll:** Comtech 8 dice, Manipulation 8, Command 5, Observation 6. Add your Stress dice.
+
 **Gear:** **Data transmitter card with corporate clearance level** (this is what
 closes a payroll) · **Gold-plated pen**
-
-> **GM note:** Those two objects are for Act Three. Put them on the table in front
-> of her player in Act One and do not mention them again until then.
 
 **Signature item:** Her **letter of corporate authorisation**, signed by the
 Vice-President of Liabilities, whom she has never met. It says she may close
@@ -395,20 +366,9 @@ admit that she also likes her.
 - **Why you keep quiet:** You have told nobody, not the captain and not your own department. You want to find the answer first.
 - **Tonight:** You once looked at fourteen dead men and saw only the numbers. Will you do that again?
 
-**AGENDAS** *(hidden; one handed out per Act)*
+**AGENDA** *(hidden; one card, handed out before play)*
 
-- **Act One:** *Find out whether nine containers came aboard, or eight.* Find a
-  terminal and open the *Keelson*'s own cargo manifest. Do not tell anyone why you
-  want it. Done when you have read the number there yourself.
-- **Act Two:** *Protect the containers that are still sealed.* They are Company
-  property. Nobody opens, burns or jettisons one. Find out how
-  many are sealed and write it down. Done when the act ends and that number has not
-  gone down.
-- **Act Three:** *Close the payroll.* The Company owes this crew eleven years of
-  wages. You can close the account in two ways: all forty-one are filed as dead,
-  even if some are alive, or the ship and cargo are sold to someone else. If the *Keelson* burns up over
-  LV-871, you have failed. Done when all the deaths are filed, or the group agrees
-  out loud to sell, and you lay your clearance card on the table.
+- **Bring the Company's cargo out intact.** The seven sealed containers must not be opened or burned. You do not know what is in them. If you act on this at real risk, take a Story Point. *Clashes with: anyone who wants to burn the ship.*
 
 **Playing Celia:** write down what people say while they are still saying it ·
 agree with the last thing somebody said before disagreeing with all of it · when
@@ -444,6 +404,9 @@ one of:
 The GM must answer truthfully, but may be vague or incomplete.
 > Observation 3 + WITS 5 = **8 Base Dice**. Use this in every new room you search.
 
+**Your clue:** clue 4, how it moves about the ship (Observation 8 dice, Investigator). Roll two extra dice on it.
+**In a crisis, roll:** Ranged Combat 6 dice (+2 with the shotgun), Observation 8, Survival 6. Add your Stress dice.
+
 **Gear:** Armat Model 37A2 12-Gauge Pump Action (Bonus +2, **Damage 3**, **Short
 range only**, **armour doubled against it** — it is a terrible choice against
 anything armoured and a decisive one against a person, which is the point) ·
@@ -470,20 +433,9 @@ has ever asked him what he is going to write before he writes it.
 - **What scares you:** You have been a deputy for nineteen years, and there has always been someone senior to decide. Tonight you are the senior officer.
 - **Tonight:** Do you make the decision yourself, or hide behind the missing form?
 
-**AGENDAS** *(hidden; one handed out per Act)*
+**AGENDA** *(hidden; one card, handed out before play)*
 
-- **Act One:** *Decide whether this ship is abandoned.* Look first, and do not let
-  the captain rush you. This is only your opinion: you cannot sign for the salvage
-  while any of her crew are listed as on shift. Done when you have told the group
-  "she is abandoned" or "she is not", and given your reason.
-- **Act Two:** *Find out who files the timesheets.* Somebody has clocked in
-  forty-one people for eleven years. Is it a person or a computer program? Done
-  when you have written the answer in your notebook, with a name if there is one.
-- **Act Three:** *Get a dated death certificate for all forty-one names.* You will
-  not leave until it is done. The ship can only be towed if every name is filed as
-  dead, so anyone still alive needs a certificate too. You have forty blanks, so
-  use a Weyland-Yutani form for the last one. Done when the stack is signed, by you
-  or by someone else, and you have said the date of death out loud. One signature and one date can cover them all.
+- **Get a dated certificate for all forty-one names,** signed by you. For once, be the one who decides. If you act on this at real risk, take a Story Point. *Clashes with: Pruitt, Vos.*
 
 **Playing Harlan:** stand in a doorway and look at the whole room before you
 enter it · ask for a name and a date, every time, and write both down · you do
@@ -491,36 +443,21 @@ not raise the shotgun; you hold it like a tool you are carrying somewhere.
 
 ---
 
-## Agenda collision map (GM reference — read before Act One)
+## Agenda collisions (GM reference)
 
-*The scenario's open question "does the collision at 2:00 need written pairs?"
-was closed at desk pass 1 against this section: it does, and they are here.*
+Six agendas, all in play until the last scene. They meet at the lock in Act Three.
 
-The agendas are the scenario. This is what they do to each other.
+| Collision | What it looks like |
+|---|---|
+| **Agbaje ↔ anyone who plans to stay** | The safest ending needs somebody to stay aboard. He will not have it |
+| **Agbaje ↔ Halabi** | He wants to go back for Banks. She can hear the release counting down |
+| **Cobb ↔ Pruitt** | He wants forty-one certificates. Two of the forty-one are standing there |
+| **Oyelaran ↔ Pruitt** | The captain is paid only if every name is filed as dead |
+| **Marchetti ↔ everyone** | She is the only one who cannot accept burning the ship |
 
-| Act | Collision | What it looks like at the table |
-|---|---|---|
-| **1** | **Oyelaran ↔ Cobb** | She needs the hull rigged now; his signature is what makes the salvage lawful and he is deliberately slow. She has **Pull Rank** (Command 8 vs his Manipulation 4) and he is not in her organisation, so it does not work on him — *check that at the table; it is the first thing she will try.* |
-| **1** | **Pruitt ↔ Oyelaran** | "Count the crew yourself" versus "stop reading and start rigging." Low-stakes version of Act Three, played early so the table learns the shape. |
-| **1** | **Marchetti ↔ everyone** | She is looking for the ninth container on the cargo manifest and will not say why. Cobb's **Investigator** is the single most likely thing to catch her doing it. |
-| **2** | **Agbaje ↔ Halabi** | He is searching the crawls for a survivor. She is getting the uplink live so that she can fly the tug without walking back. He wants to go further in; she wants to be able to leave. They are Rivals on the sheet and this is why. |
-| **2** | **Marchetti ↔ Halabi** | Marchetti wants seven heavy containers kept safe, whatever it costs in time. Halabi wants to be able to leave at any moment. Marchetti is Halabi's Buddy, and tonight she is also the thing slowing her down. |
-| **2** | **Cobb ↔ Oyelaran** | He is finding out *who* files the timesheets and writing the answer down. She wants no report to leave the ship. His notebook becomes a report the moment he sends it. |
-| **2** | **Pruitt ↔ Agbaje** | Both are heading for Banks. He intends to carry him out. She may decide to treat him or to help him die. Neither has said so. |
-| **3** | **Cobb ↔ Marchetti** | **The centre of the scenario.** Two pens, two authorities, one crew list. He wants forty-one dated death certificates. She wants the payroll closed, by the same deaths or by a sale. They are each other's Rival and only one signature gets filed. |
-| **3** | **Agbaje ↔ Halabi** | Hard, unresolvable, and the table will feel it coming for ninety minutes. She undocks the *Hawser* at the contract hour (3:15 on the session clock; see Act Three in the scenario). He will not let anyone be left aboard. If one person is still inside, both cannot happen. |
-| **3** | **Pruitt ↔ Cobb and Marchetti** | The **Filed** ending requires two living people — Vos and Banks — to appear on a death list. Wen will not sign a list that gets even one name wrong. She is the friction on the cleanest ending. |
-| **3** | **Marchetti ↔ everyone** | **Burned** is the only ending she cannot accept, and it is the one a frightened table reaches for. If someone says "we put her into the atmosphere," she has Manipulation 8 and a reason. |
-
-**Achievability check (3h30).** Every agenda above resolves inside the act it
-belongs to, with one object or one sentence: a torch cut, a terminal read, a
-door opened, a name spoken, a form signed. None requires a subsystem, a chase or
-a rules lecture. **Hand each agenda to its player as a card at the start
-of its act, and never read it out to the table** (core rulebook p. 31) and award a Story Point at the end of the act
-for pursuing it at real cost — **and do not say why** (p. 213).
-
-**Story Points:** spend one for an automatic 6, before or after a roll; maximum
-three held at once (p. 61).
+**Story Points:** spend one for an automatic 6, before or after a roll; hold three at
+most (p. 61). Give one when a player pursues their agenda at real risk, no more than
+once in each act.
 
 ---
 
@@ -538,21 +475,12 @@ answer, so no player sits out:
    know things your dead character never did. First death takes Vos; second
    takes Banks. (At four players, the survivor seats matter more, not less —
    they are how a thinned table gets back to five mouths in the room.)
-3. **The GM hands you that survivor's agenda for the current Act**, in the same
-   format as the sheets above, within a minute — **the cards are written, below,
-   under *The Keelson's two survivors*.** You do not get a briefing; you get a
-   card and the floor.
-4. **If a PC turns on the party**, the core rule applies: *"play the current
-   scene to an end, and then turn the PC into an NPC"* (p. 213). Then the player
-   takes a survivor as above. PvP is on the table here and it has a written exit.
-5. **Both survivor seats carry their own three agendas** — below. The incoming
-   player gets a real card, not the dead PC's card re-pointed.
-
-**If the second death happens in Act One**, before anybody has been in the
-crawls, the player still takes Banks: they start as **a voice above the cargo
-spine that the rest of the table has not met**, they know exactly where they
-are, and they cannot be seen. Play the first scene from inside the crawl. It is
-the best version of this and it costs nothing.
+3. **The GM hands you that survivor's card** within a minute. You do not get a
+   briefing; you get a card and the floor.
+4. **If a third character dies**, take **Io Castellan**, the *Hawser*'s cook. The stats
+   are in the scenario.
+5. **If a character turns on the party**, play the scene to its end, and then that
+   character belongs to the GM (p. 213). The player takes a survivor.
 
 ---
 
@@ -586,24 +514,16 @@ Cycle 45, not yet filed**
 
 **What she knows that your dead character did not:**
 - **What happened:** From 5 to 13 April 2175 a creature that came out of the cargo killed thirty-nine of the forty-one crew. That is nine days. You locked yourself in your office. It has never got through that door. It is still aboard.
+- **Why it has to be you, here:** The payroll reader needs a live badge and a pulse, aboard this ship. It cannot be done from the tug.
 - **Why you file the timesheets:** It is not fraud. While the crew are listed as working, the ship is not abandoned, so nobody may tow her away. You file for the dead as well because thirty-nine deaths would bring a Company ship to look, and then a tow.
 - **Why a tow is dangerous:** She would be towed to a dock with eleven thousand people on it, and seven containers are still sealed.
 - **Who opened the cargo:** Captain Kessler opened containers 1 and 4 aboard, nine days after they were loaded and before anyone died. Kessler told you, but not why. Kessler is one of the dead. You have never written this down.
 - **Banks is alive:** Deck Chief Aurelio Banks slept in a med bay pod for ten years. You knew, and left him asleep because you thought he was safe there. For the last eleven months he has been hiding in the crawls. You have never opened your door to him, and you say so without being asked.
-- **What you don't know:** What is in the sealed containers, or where the bodies are. They were gone when you first came out to tidy. You made the beds and boxed the belongings.
+- **What you don't know:** What is in the sealed containers, or where the bodies are. They were gone when you first came out to tidy, in the first five weeks. You made the beds and boxed the belongings.
 
-**AGENDAS** *(hidden; one per Act, handed over when you take the seat)*
+**AGENDA** *(hidden; handed over when you take the seat)*
 
-- **Act One:** *Keep all forty-one names on shift.* Do not let anyone log a crew
-  member off, by accident or on purpose. Done when the act ends and the roster
-  still says 41 on shift.
-- **Act Two:** *Keep the seven sealed containers shut.* Argue, lie or lock doors
-  to stop anyone breaking a seal. Done when the act ends and all seven seals are
-  unbroken.
-- **Act Three:** *Get someone to take over from you.* You cannot do another eleven
-  years. Choose the person at the table who best understands why it matters,
-  and ask them to wake every ninety days and file the timesheets. Done when you
-  have asked them by name and they have answered yes or no.
+- **Find somebody to take over from you.** Choose the person who best understands why it matters, ask them by name, and accept their answer.
 
 **Playing Ileana:** answer the question that was asked and no more · you are
 courteous, not warm · you have had eleven years to assemble every argument and
@@ -641,17 +561,9 @@ master key for every hatch on the cargo spine**
 - **The danger of rescuing you:** Getting you out means opening the way to the aft lock, and the creature could follow. You tell people this.
 - **Vos did right:** She never opened her door to you. You do not blame her, and you say so without being asked.
 
-**AGENDAS** *(hidden; one per Act)*
+**AGENDA** *(hidden; handed over when you take the seat)*
 
-- **Act One:** *Get a promise that they will take you with them.* Agree to anything
-  that ends with you on another ship. Done when one of them says out loud that
-  you are leaving with them.
-- **Act Two:** *Prove you are worth carrying.* You cannot walk far, so be useful.
-  Every few minutes tell them something true about the ship, the cargo or the
-  creature. Done when they have acted on something you told them.
-- **Act Three:** *Do not let Vos be left here alone.* Either she leaves with
-  everyone else or somebody stays with her. Done when that has been agreed out
-  loud.
+- **Go home, and do not leave Vos here alone.**
 
 **Playing Aurelio:** talk — too much, fast, and gratefully · agree with the
 last person who spoke · never ask for anything directly · the one thing you
@@ -668,122 +580,38 @@ will not do is say a word against Ileana Vos.
   different name. Let Ruben get to him first if he goes for it; it is his scene.
 - **Halabi ↔ the lock.** Every time the party moves a bulkhead further in, tell
   her the minute count. Just the number. She will do the rest.
-- **Pruitt ↔ Banks.** Her twelve dice (Field Surgeon and Personal Medkit) are
-  for this one scene, and she will not fail that roll. The question is not
-  whether Aurelio Banks can be kept alive. It is what she thinks is right for him.
+- **Pruitt ↔ Pico.** If they bring the apprentice out, she is the one who knows what is
+  wrong with him. Give her a quiet minute to decide what to say.
 - **Pruitt ↔ the roster printout.** Put the forty-one names in her hands and let
   her read them aloud. She is the one who counts.
 - **Marchetti ↔ the ninth container.** The roster terminal also shows the ship's
-  own cargo manifest: nine containers, all listed as mineral samples. That
-  completes her Act One agenda. Nothing is special about the ninth. The Company's
+  own cargo manifest: nine containers, all listed as mineral samples. Nothing is special about the ninth. The Company's
   copy is a clerical error, not a conspiracy.
 - **Marchetti ↔ the payroll summary.** Hand her the accrued total before anybody
   else sees it. She will do arithmetic out loud and the table will hear a
   different horror than she does.
 - **Cobb ↔ Vos.** The purser is the only other person aboard who has spent
-  eleven years keeping a document true. Put them in a room. That is Act Two,
-  Track A, and it does not need a die roll.
+  eleven years keeping a document true. Put them in a room. That is Act Two, scene one.
 
 ---
 
 ## Player-count scaling
 
-Six sheets exist. **The game plays at four.**
-
-**Drop order: the Pilot (Halabi) first, then the Medic (Pruitt).**
-
-### At five — drop HALABI (Pilot)
-
-- **Why her first:** she is the only genuinely recoverable lane. **Oyelaran has
-  Piloting 1 (AGI 2 = 3 dice) and the ICC Commercial Flight Officer licence as
-  her signature item**, which is the written in-fiction cover; **Marchetti also
-  has Piloting 1**. The *Hawser* is docked, not manoeuvring.
-- **What it costs:** the **PR-PUT Uplink Terminal** leaves the table, so there
-  is no remote-flight option and someone must walk back to the tug to undock it.
-  This makes the game *tighter*, not looser. If the GM wants the option kept,
-  move the uplink terminal onto Oyelaran's gear line. Her agendas do not change.
-- **Oyelaran's Act Three card is replaced** by this one, which joins Halabi's to
-  her own. Halabi's Act One and Act Two agendas are not used.
-  *Sign the paper, and undock the Hawser at the contract hour.* Whatever
-  paper settles this ship tonight, death certificates, a timesheet or a sale, your
-  name goes on it, and the *Hawser* leaves on time. The GM will tell the whole
-  table when the contract hour is. Done when that paper has your signature on
-  it and nobody else's, and the *Hawser* undocks on time.
-- **The Agbaje ↔ Halabi collision in Act Three becomes Agbaje ↔ Oyelaran.**
-- **Buddy/Rival repairs:** Agbaje's Rival becomes **Marchetti**. Everyone else
-  is unchanged. Marchetti's key relationship names Halabi: tell her player that
-  Halabi is not on this job.
-
-### At four — drop HALABI and PRUITT (Pilot and Medic)
-
-- **Four sheets left:** Oyelaran, Agbaje, Marchetti, Cobb. Lanes: command and
-  people / cutting and machinery / records and the ledger / eyes and the law.
-  Keys: EMP, STR, WITS, WITS.
-- **Oyelaran uses the five-player Act Three card above.**
-- **Pruitt's three agendas move to Agbaje**, one per Act, beside his own. Hand
-  him Pruitt's cards exactly as written: *Count the crew yourself*, *Do not leave
-  anyone suffering*, *Make sure the list is true*. He holds two cards in every
-  act and may complete either or both.
-- **What it costs, stated plainly:** Banks' scene loses its specialist.
-  **Medical Aid drops to 1 across the table** (Marchetti and Cobb, 5 and 4 dice
-  respectively). **Move the Personal Medkit (+2) onto Agbaje's gear line.** And
-  then do not make the scene a roll — it was never supposed to be one. Wen's
-  twelve dice existed to prove that *keeping Banks alive is easy*; with her gone,
-  say so out loud instead. The scene is the decision, and the decision does not
-  need Medical Aid 3.
-- **Also lost:** the softest voice in the room. With Pruitt gone there is nobody
-  between Marchetti and Cobb in Act Three. **Expect the ending to come faster
-  and harder at four.** That is acceptable; note it in the playtest.
-- **Buddy/Rival repairs:** Agbaje — Buddy **Oyelaran**, Rival **Marchetti**.
-  Cobb — Buddy **Agbaje**, Rival **Marchetti** (unchanged). Oyelaran and
-  Marchetti unchanged. Cobb's key relationship names Pruitt: tell his player that
-  Pruitt is not on this job. Marchetti's still names Halabi: tell her player too.
-
-### Nothing essential lives on one sheet
-
-| Essential thing | Primary | Second route | Third route |
-|---|---|---|---|
-| Reading the roster terminal / payroll | Marchetti (Comtech 8) | Halabi (Comtech 7) | Anyone, Comtech 0 + WITS; or Cobb asks **Investigator** |
-| Cutting into the hull | Agbaje (HM 8 + torch +2) | Maintenance jack on any sheet (HM +1) | Vos opens the pressure door from inside, as a Countdown event |
-| Working out what happened in a room | Cobb (**Investigator**, Obs 8) | Pruitt (Obs 7) | Marchetti via the cargo record |
-| Reaching and stabilising Banks | Pruitt (12 dice) | Marchetti / Cobb, Medical Aid 1 | **Do not roll** — see the four-player note |
-| Authority to file | Cobb (Form 11-C) | Marchetti (clearance card) | Oyelaran as master of the *Hawser* |
-| Getting off the *Keelson* | Halabi (uplink + Piloting 8) | Oyelaran (licence + Piloting 1) | Marchetti (Piloting 1) |
+- **At five, drop Halabi.** Oyelaran has Piloting 1 and the licence. Give her the uplink
+  terminal. Agbaje's Rival becomes Marchetti.
+- **At four, drop Pruitt as well.** Give Agbaje the Personal Medkit. Cobb's Buddy
+  becomes Agbaje.
+- **Agendas do not move.** Four players means four agendas.
+- Where a sheet's key relationship names a missing character, tell that player they are
+  not on this job.
 
 ---
 
 ## Split recommendations (nudge, don't force)
 
-**Act One: do not split.** The walk is the whole act and it wants six torches in
-one corridor. Give Cobb the rooms (**Investigator**, one roll per Turn per
-location), Agbaje the locks and the deck, Marchetti the terminals, Pruitt the
-bunks and the galley, Halabi the ship's systems and the way back, Oyelaran the
-schedule she is losing.
-
-**Act Two splits into Track A (the purser's office — Vos) and Track B (the cargo
-spine — Banks and the containers).** Alternate in ~12-minute segments, each
-ending on a pull.
-
-| Table | Track A — the purser's office | Track B — the cargo spine |
-|---|---|---|
-| **Six** | Oyelaran · Marchetti · Cobb — the three authorities, which is where Vos's argument lands hardest | Agbaje · Pruitt · Halabi |
-| **Five** | Oyelaran · Marchetti · Cobb | Agbaje · Pruitt |
-| **Four** | Oyelaran · Marchetti | Agbaje · Cobb |
-
-**How a 2+2 becomes a 2+1** — a player steps out, arrives late, or dies and is
-between characters:
-
-> **The solo side is always Track A, the purser's office. Never the cargo
-> spine.** The office is a conversation with a sixty-one-year-old woman behind a
-> pressure door; a lone PC there is tense and survivable. A lone PC in the cargo
-> spine is a corridor with one torch in it and a creature in the scenario, and
-> that is not a split, it is an execution. If the table insists on a solo in the
-> spine, make the pull at the end of the segment a reason to come back.
-
-At **four**, nobody is idle during Act Two, so **the GM runs both tracks without
-a sidelined pair**. If the table is five or six and a pair is waiting, give them
-the handouts: the wake logs are forty minutes repeated forty-four times and
-reading them *is* a job.
+**Do not split for long.** Act One is one corridor. In Act Two, Oyelaran, Marchetti and
+Cobb can talk to Vos while the others find the way into Cargo; everybody goes on the
+Gantry.
 
 ---
 

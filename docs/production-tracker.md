@@ -22,7 +22,7 @@ regenerated from the corrected HTML.
 | 2 | Wed pm | AFTERIMAGE | 4 | ✔ | ✔ *(port)* | ✔ | ✔ | ✔ | ✔ ×6 *(source **v3.6.0**)* · ◐ port verified | ◐ **reprint required — 11 stale files, incl. the combined pack** | ◐ port |
 | 3 | Wed eve | THE SIX O'CLOCK SITTING *(Gaslight)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | n/a | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
 | 4 | Thu am | BLACK SUMMER | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
-| 5 | Thu pm | **CONTINUOUS SERVICE** *(ALIEN)* | 4–6 | ✔ | ✔ **v1.1** | ✔ **+ survivor cards** | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
+| 5 | Thu pm | **CONTINUOUS SERVICE** *(ALIEN)* | 4–6 | ✔ | ✔ **v2.0** | ✔ **+ survivor cards** | — | ✔ 5/5 | **v2.0 not yet played** *(desk 1–2 were v1)* | — | — |
 | 6 | Thu eve | THE LONDON PARTICULAR *(Gaslight)* | 4–6 | ✔ | ✔ **v2.0** | ✔ | — | ✔ 5/5 | **v2.0 not yet played** *(desk 1–2 were v1)* | — | — |
 | 8 | Fri pm | **VIVA VOCE** *(CoC 1920s)* | 4–6 | ✔ | ✔ **v2.0** | ✔ | — | ✔ 5/5 | **v2.0 not yet played** *(desk 1–2 were v1)* | — | — |
 | 9 | Fri eve | MR PARKER'S DIARY *(Vaesen)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |

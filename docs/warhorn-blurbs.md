@@ -111,7 +111,7 @@ execution, crowd crush, PvP possible. Safety tools in use.
 ## Slot 5 · Thu afternoon
 ### CONTINUOUS SERVICE
 **ALIEN RPG — Cinematic play** · 4–6 players · pregens provided
-*Sci-fi horror · one ship · high lethality · personal agendas*
+*Sci-fi horror · one ship · a decompression run, a fight on a gantry, a race for the lock · high lethality*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/continuous-service.mp4](https://web.oneoffgames.com/trailers/contingency-2027/continuous-service.mp4)
 
 The ore hauler *Keelson* stopped answering eleven years ago and has been sinking
