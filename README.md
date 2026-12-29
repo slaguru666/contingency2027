@@ -20,7 +20,7 @@ deliberately clear.
 |---|---|---|---|---|---|---|
 | 1 | Wed 27 | Morning | CoC — **Gaslight** (1895) | [**THE PERPETUAL ORDER**](games/slot01-gaslight-the-perpetual-order/) | 4 | **v1.1 — pass 2 run, fixes pending** |
 | 2 | Wed 27 | Afternoon | Blade Runner RPG | [**AFTERIMAGE**](games/slot02-blade-runner-afterimage/) | 4 | **Port — con-ready (source v3.6.0)** |
-| 3 | Wed 27 | Evening | CoC — **Gaslight** (1894) | [**THE SIX O'CLOCK SITTING**](games/slot03-gaslight-six-oclock-sitting/) | 4 | **v1.1 — pass 2 run, fixes pending** |
+| 3 | Wed 27 | Evening | CoC — **Gaslight** (1894) | [**THE SIX O'CLOCK SITTING**](games/slot03-gaslight-six-oclock-sitting/) | 6 | **v2.1 — full rewrite for six, desk pass 1 applied** |
 | 4 | Thu 28 | Morning | The Walking Dead Universe (modified) | [**BLACK SUMMER — Last Flight Out**](games/slot04-black-summer/) | 5 | **v1.1 — pass 2 run, fixes pending** |
 | 5 | Thu 28 | Afternoon | **ALIEN RPG** — Cinematic | [**CONTINUOUS SERVICE**](games/slot05-alien-continuous-service/) | 5 | **v1.1 — pass 2 run, fixes pending** |
 | 6 | Thu 28 | **Evening** | CoC — **Gaslight** (1896) | [**THE LONDON PARTICULAR**](games/slot06-gaslight-the-london-particular/) | 5 | **v1.1 — pass 2 run, fixes pending** |
@@ -154,9 +154,9 @@ A banker's order has paid the rent on vault 114 at a Wapping bonded wharf every 
 Los Angeles, 2037. A memory designer is dead and Rep-Detect has the case with a whisper attached: rogue replicant. Somebody wanted you to hear that word before you ever saw the room. Nobody here gets to be right. You only get to decide who pays.
 
 ### THE SIX O'CLOCK SITTING
-*Cthulhu by Gaslight (1894) · Wed evening · 4-6 players*
+*Cthulhu by Gaslight (1894) · Wed evening · 6 players*
 
-You have done eleven of these, and Mrs Veale will not be difficult. She isn't. By seven you have the cabinet, the thread and the whole shabby machine. What you do not have is how she knew the contents of a letter that was never posted.
+You have caught eleven fake mediums, and Mrs Veale will not be difficult. She isn't. Every trick in her house has been broken since September. The tricks are still happening, and tonight a lonely old man is going to ask one of them home.
 
 ### BLACK SUMMER: LAST FLIGHT OUT
 *Walking Dead Universe · Thu morning · 4-6 players*

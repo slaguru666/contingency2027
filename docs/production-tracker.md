@@ -20,7 +20,7 @@ regenerated from the corrected HTML.
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Wed am | THE PERPETUAL ORDER *(Gaslight)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | n/a | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
 | 2 | Wed pm | AFTERIMAGE | 4 | ✔ | ✔ *(port)* | ✔ | ✔ | ✔ | ✔ ×6 *(source **v3.6.0**)* · ◐ port verified | ◐ **reprint required — 11 stale files, incl. the combined pack** | ◐ port |
-| 3 | Wed eve | THE SIX O'CLOCK SITTING *(Gaslight)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | n/a | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
+| 3 | Wed eve | THE SIX O'CLOCK SITTING *(Gaslight)* | 6 | *(old)* | ✔ **v2.1 rewrite** | ✔ | ✔ | ✔ 7/7 | ◐ v2 desk 1 ✔ | ✔ | — |
 | 4 | Thu am | BLACK SUMMER | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
 | 5 | Thu pm | **CONTINUOUS SERVICE** *(ALIEN)* | 4–6 | ✔ | ✔ **v1.1** | ✔ **+ survivor cards** | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
 | 6 | Thu eve | THE LONDON PARTICULAR *(Gaslight)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | ✔ 5/5 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
@@ -32,6 +32,9 @@ regenerated from the corrected HTML.
 | 14 | Sun pm | **PROVENANCE** *(Outgunned)* | 4–6 | ✔ | ✔ **v1.1** | ✔ | — | ✔ 6/6 | ◐ desk 1 ✔ · **desk 2 run, fixes pending** | — | — |
 
 > ### Slots 1 and 3 stay art-free — settled 2026-11-02
+>
+> **Slot 3 changed on 2026-12-28.** Tim asked for more art, and the rewrite has seven
+> pictures. They live in the project files, not in git. What follows is the older decision.
 >
 > Both games are **deliberately art-free**, recorded in four places: both game
 > READMEs (*"no art pipeline"*, *"no art budget, no map"*), Slot 3's outline
@@ -112,9 +115,8 @@ block, which is the authority; this table is the index.
   Sanction and TWDU. Each needs its own rules refresher written, its own quick
   reference at the table, and its own pregen format. Budget for that; it does
   not show up in a count of twelve games.
-- **Two games need no art at all** — THE SIX O'CLOCK SITTING and THE PERPETUAL
-  ORDER, both Gaslight, both one location. Keep them that way; they are the
-  slate's ballast.
+- **THE SIX O'CLOCK SITTING no longer belongs with the art-free games.** From v2.0
+  (2026-12-28) it has two houses, four action scenes and seven pictures.
 - **Gaslight ×4 share a period** (Slots 1, 3, 8, 14), so build their handout
   furniture — letterheads, registers, ledger rules, type — once, together. They do
   **not** share a shape: Slot 1 is mobile and city-wide, the other three are each

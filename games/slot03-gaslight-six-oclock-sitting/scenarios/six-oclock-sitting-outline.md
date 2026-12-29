@@ -1,5 +1,8 @@
 # [Contingency 2027 — Slot 3] THE SIX O'CLOCK SITTING
 
+> **Superseded.** This is the outline of v1.1. The game was rewritten on 2026-12-28; see
+> [`six-oclock-sitting.md`](six-oclock-sitting.md).
+
 > *Every trick in this room is a trick. One thing is not, and she doesn't know which.*
 
 **Status:** outline (pre-v1).

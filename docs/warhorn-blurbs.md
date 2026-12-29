@@ -74,19 +74,18 @@ Saturday — play either, or both, in any order.*
 
 ## Slot 3 · Wed evening
 ### THE SIX O'CLOCK SITTING
-**Call of Cthulhu — Gaslight** (1894) · 4–6 players · pregens provided
-*One room · all conversation · no combat · slow burn*
+**Call of Cthulhu — Gaslight** (1894) · 6 players · pregens provided · new players welcome
+*A séance that goes wrong · a chase over the rooftops · something very kind in the dark*
 **Trailer (30s):** [https://web.oneoffgames.com/trailers/contingency-2027/six-oclock-sitting.mp4](https://web.oneoffgames.com/trailers/contingency-2027/six-oclock-sitting.mp4)
 
-You have done eleven of these for the Society. You know where the reaching-rod
-goes and what muslin looks like under a red lamp, and Mrs Veale will not be
-difficult. She isn't. By seven o'clock you have the cabinet, the thread, the
-confederate and the whole shabby machine. What you do not have is how she knew
-a dead soldier's regimental number, or the contents of a letter that was never
-posted.
+London, 1894. You catch fake mediums for a living, and Mrs Veale will not be difficult.
+She isn't. By six o'clock you have found the trick cabinet, the cut string and the man in
+the attic. Nobody has touched any of it since September. Then the lamps go down, and it all
+starts up by itself. A lonely old man asks the dark the question he has asked forty-one
+times before. Tonight it answers him. Then it asks if it can come home.
 
-**Content warnings:** bereavement and its exploitation, a son killed on campaign
-in the Sudan discussed at length, total darkness, grief played straight. Safety
+**Content warnings:** bereavement and its exploitation, dead children and parents, a son
+killed in war, a character lured towards a fatal fall, coal gas, optional darkness. Safety
 tools in use.
 
 ---

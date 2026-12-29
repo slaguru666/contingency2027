@@ -23,7 +23,7 @@ content. Session clock counts play time only and pauses for the break.
 |---|---|---|---|---|---|
 | 1 | Wed 27 | Morning | THE PERPETUAL ORDER | CoC — **Gaslight** (1895) | 4–6 |
 | 2 | Wed 27 | Afternoon | AFTERIMAGE | Blade Runner RPG | 4 |
-| 3 | Wed 27 | Evening | THE SIX O'CLOCK SITTING | CoC — **Gaslight** (1894) | 4–6 |
+| 3 | Wed 27 | Evening | THE SIX O'CLOCK SITTING | CoC — **Gaslight** (1894) | 6 |
 | 4 | Thu 28 | Morning | BLACK SUMMER — Last Flight Out | TWDU (modified) | 4–6 |
 | 5 | Thu 28 | Afternoon | CONTINUOUS SERVICE | **ALIEN RPG** — Cinematic | 4–6 |
 | 6 | Thu 28 | **Evening** | THE LONDON PARTICULAR | CoC — **Gaslight** (1896) | 4–6 |
@@ -96,7 +96,6 @@ distributed:
 |---|---|
 | **AFTERIMAGE** (2) | Finished. v2.2, three playtests, art complete. Port only |
 | **PAPER CHILDREN** (11) | Reuses AFTERIMAGE's pregens, sheets, portraits, chase quickref and console module. Only the case is new writing |
-| **THE SIX O'CLOCK SITTING** (3) | One room, three handouts, no art, no map, no set-piece page |
 | **THE PERPETUAL ORDER** (14) | One site, no art pipeline, no set-piece |
 | **THE FAVOUR** (13) | Reuses the *Princes Bride* agents and their written seams |
 

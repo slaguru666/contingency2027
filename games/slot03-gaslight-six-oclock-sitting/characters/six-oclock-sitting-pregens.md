@@ -1,112 +1,33 @@
-# THE SIX O'CLOCK SITTING — Pre-Generated Characters (6 sheets, plays at 4)
+# THE SIX O'CLOCK SITTING — Pre-Generated Characters (six sheets, six players)
 
-Built from the outline's four — conjuror, physician, shorthand writer, sceptical
-journalist — plus the believer at five and the photographer at six, with three
-goals:
+**For scenario v2.1 (2026-12-28).** The six sheets below are **unchanged** from v1.1, word for word
+and number for number, so printed copies are still good. The notes before and after them are new.
 
-1. **Rules-accurate.** Every sheet audits clean against *Call of Cthulhu* 7e
-   character creation: occupation skill points by the occupation's own formula,
-   Credit Rating inside the occupation's stated band, personal interest points at
-   INT × 2, derived stats computed rather than remembered (HP = (CON+SIZ)/10, MOV
-   by the STR/DEX/SIZ comparison with the age penalty, DB and Build off the
-   STR+SIZ table, SAN = POW, MP = POW/5). The audit math is printed on every
-   sheet.
-2. **A working party, in a conversation.** This is the slate's talk game: one
-   room, no chase, no fight, four hours of fictional time. **There is not a single
-   combat skill worth having on this roster**, and that is deliberate — a party of
-   brawlers is skill-dead in a Pimlico drawing room. The six lanes are
-   *mechanism* (Kite), *the body* (Mellis), *the record* (Wrenn), *the people*
-   (Pell), *the belief* (Carrow) and *the plate* (Hoby). Every one of them has
-   something to do while sitting still in the dark, which is the only test that
-   matters here.
-3. **Wired into the case.** Act Two's third and last true detail is addressed to
-   a player character, so each **Private** box carries a named person, a date and
-   one physical particular that has never been said aloud. The table below is the
-   GM's index to those six particulars. It is the only page the Keeper needs open
-   during the sitting.
+The **Private** box on each sheet is now how the players win. The voice tells each character a kind
+lie about it. Saying the truth out loud makes it stop.
 
----
+## What each of them is for
 
-## THE SIX PARTICULARS (GM index for Act Two's third detail)
+| # | Character | First search | On the roof | In the gas | Called | Shines when |
+|---|---|---|---|---|---|---|
+| 1 | **Kite**, conjuror | Cabinet | Over the slates. DEX 75 | The fire | At the sitting | He says *"that's a trick"*, and then it isn't |
+| 2 | **Mellis**, doctor | Mrs Veale | Back yards. First Aid 70 | Mrs Veale | In the ring | She notices Mr Rée is ill |
+| 3 | **Wrenn**, shorthand writer | The sitters' book | Over the slates. DEX 70 | The fire | In the ring | She reads back exactly what it said |
+| 4 | **Pell**, journalist | Trick 5, and the gas cock | Back yards. STR 60 | The windows | On the bridge | He asks the rude question, and breaks things |
+| 5 | **Carrow**, believer | Mr Rée | In the cab. Charm 55 | Mr Rée | In the ring, last | She knows how to hold a circle |
+| 6 | **Hoby**, photographer | Harmonium | Over the slates. DEX 70 | The gas | On the bridge | He decides when to use the one flash |
 
-Pick **one** and have it arrive in Mrs Veale's trance patter, unprompted, in the
-sitter's own words. Each one is on that player's own sheet, so they will know it. Nothing on this table has ever been spoken to another living
-person, so there is no ordinary way it could be known in that
-room.
+**Miss Carrow has MOV 4 and DEX 35.** She is never asked to run. The cab is hers, POW 80 is the best on
+the table, and the last ring is where she is strongest.
 
-| PC | Person, and when | The particular nobody has ever been told | The line, roughly |
-|---|---|---|---|
-| **Kite** | **Leonard Kite**, brother, d. 4 Nov 1871 | He took the plain gold ring off Leonard's finger before the undertaker came, and has hidden it in his hand in every performance since. It is in his left waistcoat pocket now. | *"He says you may keep the ring. He says you were always quick."* |
-| **Mellis** | **Clara Bowe**, aged 6, d. 19 Mar 1889 | She burned the day-book but kept one page — the dose, in her own hand, three grains where it should have read one. It is folded inside her watch-case. | *"One grain. It was meant to say one grain."* |
-| **Wrenn** | **Samuel Wrenn**, her father, d. 2 Jan 1892 | Notebook fourteen, page thirty-one: his last four words, taken down in her own shorthand and never written out or told to anyone. Her sheet asks the player to choose the four words in secret. | Mrs Veale's finger draws four shorthand strokes on the cloth. **Let Wrenn read them aloud herself.** You do not need to know the words. |
-| **Pell** | **Ruth Pell**, his mother, d. 1879 | At nineteen he sat with Mrs Sibbet of Camden and was told: *"she was not frightened at the end, and the window was open."* He found out six months later how it was done. He has never repeated the sentence. (Weakest of the six: Mrs Sibbet knew it too. If your table will say mediums swap notes, pick another.) | The sentence. Word for word. In Mrs Veale's voice. |
-| **Carrow** | **Thomas Veck**, her fiancé, drowned off Deal, 14 Sep 1859 | The last thing she ever said to him was unkind — *"then go, and don't write"* — and she has carried his ring on a ribbon for thirty-five years without once receiving anything at a sitting. | *"You may write now, Eustacia."* |
-| **Hoby** | **Ellen Hoby**, his daughter, aged 4, d. 11 Jun 1883 | He photographed her after she died, could not look at her face, and has never developed the plate. His wife knows about the plate. He has never told anyone what he is afraid of: that her eyes are open in it. | *"Her eyes are open in it. You always thought they might be."* |
+**The six kind lies** and the truths that answer them are in the scenario, under *The Six Calls*. Each
+one matches the Private box on the sheet.
 
-> **Keeper's restraint.** One of these, once, at the end of Act Two. Two is a
-> theme; three is a party trick. If the chosen player looks as though they would
-> rather not, take Carrow's — it is the gentlest of the six and she is the sheet
-> most likely to welcome it.
-
----
-
-## Design notes for this revision
-
-**The sixth seat — the outline's open question 4, answered.** The sixth seat is a
-**photographer retained by the Society**: plates, tripod, and one charge of
-magnesium flash powder. Three reasons.
-
-1. **It needs no justification in 1894.** Spirit photography was a live concern
-   of the Society for Psychical Research, and a photographer at a materialisation
-   sitting is what the Society would actually have sent.
-2. **It is the one lane nothing else covers:** physical evidence captured now and
-   developed later. The conjuror catches a trick and the trick is over; the
-   shorthand writer records what was said; the plate goes home in a box and is
-   still true on Friday. That is what gives the Epilogue teeth — **what is on the
-   plates outlives whatever the table decides.**
-3. **The flash is the hard beat a ninety-minute sitting in the dark needs,** and
-   it is not a jump scare. It is a decision with a cost: one charge, and firing it breaks
-   the trance for a few minutes. The sitting is the set-piece; the flash is the trigger the
-   players hold.
-
-It also solves the practical problem six players create in a conversation game.
-Five people talking over each other leaves a sixth with nothing; the plate seat
-has a continuous, silent, physical job — load, focus, wait, choose — so the
-player who does not want to fight for the floor still has a hand on the
-scenario's most consequential object.
-
-**Miss Carrow is promoted from the cast list.** The outline has her as an NPC
-believer. At five she becomes a player character, as written here, and her two NPC
-functions — witness and conscience — are exactly why the seat works. As a PC she comes
-at five with the investigators and has not sat with Mrs Veale before. At four
-she reverts to being the GM's, which is the clean fallback: see Player-count
-scaling.
-
-**A rejected candidate, recorded.** The other strong sixth was a plain-clothes
-Metropolitan officer, because exposure would then mean prosecution and Act Three
-would cost more. It is a genuinely good seat and it is not this one: it drags a
-talk game towards procedure, and the Society's letter already supplies all the
-institutional pressure Act Three can carry. Noted here rather than hedged.
-
-**One invented rule, flagged.** The **signature item** hook ("once per game, a
-moment with it restores 1 Sanity point") is a scenario rule, not core 7e. 7e lets
-the Keeper award Sanity for scenario milestones; this extends that to a small
-per-sheet award. Cut the line if you would rather not.
+**One invented rule:** the signature item gives 1 Sanity back, once a game. It is not in the core book.
 
 ---
 
 ## The sheets
-
-| # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
-|---|------|-----------------------------------------|--------------------|---------------|
-| 1 | **Mr Absalom Kite**, 46 — conjuror | *He has done every one of these tricks for money, which is why he is unbeatable at them.* | He found the trick in all eleven of the Society's exposures | Name a mechanism out loud, in trade terms, the moment he sees it |
-| 2 | **Dr Harriet Mellis**, 41 — physician | *She will tell you what the body is doing. She is less certain every year what that proves.* | The Society pays her to examine the medium | Tell a real trance from a false one, and look after anyone taken ill |
-| 3 | **Miss Ada Wrenn**, 26 — shorthand writer | *Verbatim. Not the sense of it — the words.* | The Society's recording clerk; she writes the transcript | Produce, afterwards, exactly what was said and in what order |
-| 4 | **Mr Gideon Pell**, 34 — journalist | *His column has called eleven mediums liars, and he has never softened one word of it.* | Writes the newspaper column that will tell the public | Break a person in conversation without raising his voice |
-| 5 | **Miss Eustacia Carrow**, 63 — the believer | *Nearly forty years of sittings and she has never once had a message.* | A Member of the Society, here tonight with the investigators | Speak up for the people who come to sittings because somebody died |
-| 6 | **Mr Septimus Hoby**, 37 — photographer | *Eleven plates, one charge of flash powder, and the whole evening to decide when.* | The Society pays him to photograph the sitting | Make a record of the room that nobody present can argue with afterwards |
-
----
 
 ## 1. MR ABSALOM KITE — Stage conjuror ("the Great Kardino") · 46
 
@@ -531,97 +452,22 @@ because somebody asks you to; fire it because you have decided.
 
 ---
 
-## Party seams (GM reference)
+## Playing them together (GM reference)
 
-- **Kite ↔ Mrs Veale.** Two professionals. He will catch everything and like her
-  anyway. Let him name a mechanism *kindly* once, early, and watch Pell's face.
-- **Mellis ↔ Mr Rée.** Her sheet does not name him, so that he stays unremarkable in
-  Act One; it says she thinks of all sitters as patients. The physician is the only one who will treat him as a
-  patient rather than evidence. When Act Three turns on what to do about Rée,
-  Mellis is the sheet that makes the cruel option expensive.
-- **Wrenn ↔ the transcript.** Hand her `H2-A` and make her fill it in live, in the
-  dark, by the shutter-lamp. The transcript is a player-made handout by the end of
-  Act Two and the single best prop in the game.
-- **Pell ↔ Carrow.** The scenario's argument, seated at the same table: the man
-  who was comforted by a fraud and the woman who has never been comforted at all.
-  Put them next to each other in the circle. Do not referee.
-- **Carrow ↔ Mrs Veale.** The believer is the only one who will say out loud that
-  the sitters came here because somebody died. That line is the scenario's thesis
-  and it should come out of a player's mouth, not the GM's.
-- **Hoby ↔ Act Two's end.** The flash is the hard beat. The plates are the
-  Epilogue: whatever the table decides to publish, develop, bury or burn, there are eleven plates in Pentonville and the Society has paid for them.
-  Plate seven is the one that matters.
-- **Hoby ↔ Wrenn.** The two recorders — one in strokes, one in silver — and
-  neither of them has ever read their own worst page. If one player seam pays off
-  tonight, make it this pair noticing each other.
+- **Kite and Mrs Veale.** Two professionals. He will like her, and she will like him.
+- **Mellis and Mr Rée.** She is the one who treats him as a patient.
+- **Pell and Carrow.** The man a fraud was kind to, and the woman nobody has ever sent a message.
+  Seat them together.
+- **Wrenn and Hoby.** Two people whose job is to record things, each with one thing they have never
+  looked at.
+- **What gets said in front of whom.** Dr Mellis may have to confess to a child's death with a
+  journalist on her left and a shorthand writer on her right. Do not soften that. Ask Pell and Wrenn,
+  in the Epilogue, what they did about it.
 
-## Split recommendations (nudge, don't force)
+## Fewer than six
 
-This is one room, so a "split" is a division of **attention**, not of the floor.
-
-- **Act One — Before (6 players, 3 × 2).** **Kite + Hoby** search the room and
-  the cabinet — he for mechanism, he for sightlines and where a tripod can
-  legally stand. **Mellis + Wrenn** take the four sitters, five minutes each,
-  which is where Rée stops being furniture. **Pell + Carrow** take Mrs Veale, one
-  pressing and one disarming, which is the most productive interrogation in the
-  game and the only one she will enjoy.
-  *The third thread is Hobbs under the floor.* Whichever pair goes looking for the
-  gas tap finds him, and he is the fastest route to the fact that neither of them
-  is doing it.
-- **Act Two — The Sitting. Do not split.** Six at one table, hands joined, lamps
-  down. The jobs divide instead: Kite on the medium's hands, Hoby on the
-  apparatus and the plate, Mellis on her pulse, Wrenn on the record, Pell on the
-  patter, Carrow on the sitters' faces. Run the trick ledger aloud and score it.
-- **Act Three — After.** Never split. Lamps up, two frightened strangers, six
-  people and a decision.
-- **At five, Act One becomes 2 + 2 + 1** with Carrow floating between the
-  interviews and Mrs Veale, which suits her.
-- **If a player steps out and 2 + 2 becomes 2 + 1:** put the remaining single on
-  the sitters, not the room. The room's findings can be delivered by Kite in one
-  sentence; a sitter nobody spoke to is a hole in Act Three.
-
-## Player-count scaling
-
-**Six is the written table. Four is the designed table.** The outline's quartet —
-conjuror, physician, shorthand writer, journalist — is the spine.
-
-- **At five, drop Hoby (6).** *What it costs:* the plates, the flash, and the
-  Epilogue's physical evidence. *Recovery:* the Society's photographer becomes an
-  NPC who sets up, takes his plates and leaves at the interval — the Keeper keeps
-  the plates and delivers them in the Epilogue as a sealed packet, which is
-  nearly as good and gives the table nothing to decide. Act Two then needs its
-  hard beat from elsewhere: use Kite's reaching-rod, produced and laid on the
-  table in the dark.
-- **At four, drop Carrow (5) as well.** *What it costs:* the conscience and the
-  in-room believer. *Recovery:* she reverts to being the NPC in the scenario, who has
-  sat with Mrs Veale before. Play her louder — she is at the table either way, and as an NPC she can
-  be aimed at whichever player is drifting.
-- **Nothing essential lives on one sheet.** Every mechanism is catchable by Kite
-  (Spot Hidden 70, Sleight of Hand 75) *or* Hoby (Spot Hidden 55, Mechanical
-  Repair 50) *or* Pell (Spot Hidden 57) *or* Wrenn (Spot Hidden 55, Listen 55).
-  Hobbs under the floor can be found by anybody who looks at the floor. The
-  medium's physical state is Mellis's lane but Carrow has seen four hundred
-  trances and First Aid 45. The record is Wrenn's, and at four players the GM's
-  trick ledger is the record. **The true details are delivered by the GM and need
-  no roll at all** — which is why no sheet can be the single point of failure for
-  the scenario's actual content.
-- **A walk-up seventh.** Do not add a sheet; a seventh in a séance circle has
-  nothing to hold. Seat them as a sitter — the Society sends observers — and give
-  them Hoby's or Carrow's sheet if a booked player has not arrived by ten past.
-- **Essence lines for Slot Zero**, in pitch order: Kite, Pell, Mellis, Wrenn,
-  Hoby, Carrow. Pitch Carrow last and pitch her warmly; she is the seat players
-  pass over and the best one at the table.
-
----
-
-## Audit checklist (before v1)
-
-- [ ] Every PC has a reason to be in the scene at minute one
-- [ ] No essential clue reachable by only one PC
-- [ ] Each PC has one spotlight beat written into a named act
-- [ ] Stat lines checked against the actual rulebook, not from memory
-- [ ] Table reads at 4–6 players and at the drop-one size
-- [ ] Essence lines work read aloud in Slot Zero
+Leave out **Hoby** first, then **Carrow**. The scenario has a table of the changes, under *With five or
+four players*. A seventh player can play **Hobbs** from the end of the roof onwards.
 
 ---
 *Call of Cthulhu and Cthulhu by Gaslight © Chaosium Inc. Private convention play materials — not for sale or distribution.*
