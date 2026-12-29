@@ -922,8 +922,10 @@ says. There was an old woman in Deptford before him. He never found out how she 
 > had two complaints. She has agreed to be examined.*
 >
 > *1. Find out how she does it.*
+>
 > *2. Sit through the whole of her six o'clock sitting, first to last. I cannot print half a
 > sitting.*
+>
 > *3. Let me have your report by Friday.*
 >
 > *The Society has no interest in the sitters.*
@@ -935,9 +937,13 @@ says. There was an old woman in Deptford before him. He never found out how she 
 > *What do we expect to find at Mrs Veale's? Tick when found.*
 >
 > ☐ *1. **The cabinet.** How do spirits get in and out?*
+>
 > ☐ *2. **The harmonium.** How does it play by itself?*
+>
 > ☐ *3. **A helper.** Where does he hide?*
+>
 > ☐ *4. **The ghost.** What is it made of?*
+>
 > ☐ *5. **The red lamp.** Who turns it down?*
 >
 > *Anything odd?* ______________________________
@@ -1004,7 +1010,7 @@ and complete record. ______"*
 >
 > *Show Mother the first page only.*
 >
-> *Your son,*
+> *Your son,*\
 > *Arthur*
 
 **On the back, in pencil, in a different hand:**
@@ -1021,12 +1027,15 @@ only be drawn from behind, or as an empty photograph frame.**
 
 | ID | Subject | Use |
 |---|---|---|
-| `S3-ART-00` | Number eleven, Cambridge Street | Introduction |
-| `S3-ART-01` | The drawing room: round table, eight chairs, cabinet, red lamp | Act One |
-| `S3-ART-02` | The cabinet, opened | Act One, trick 1 |
-| `S3-ART-06` | A man on a wet roof in the fog, boots round his neck | The Roof |
-| `S3-ART-07` | Eccleston Bridge: railings, steam, one old man arm in arm with nobody | The Bridge |
-| `S3-ART-08` | A dapple-grey rocking horse in a small dark bedroom | Act Three |
+| `S3-ART-10` | The maid runs out of number eleven | Introduction |
+| `S3-ART-11` | The drawing room: round table, eight chairs, cabinet, harmonium | Act One |
+| `S3-ART-12` | Hobbs on the roof, boots round his neck | The Roof |
+| `S3-ART-13` | The drawing room full of gas: the fire, the shutters | The Gas |
+| `S3-ART-14` | The bridge: railings, steam, one old man alone | The Bridge |
+| `S3-ART-15` | The table laid for eight, and the boy with no face | Number thirty |
+| `S3-ART-16` | A dapple-grey rocking horse in a small bedroom | Upstairs |
+
+All seven are drawn, and are in the print pack.
 
 ---
 *Call of Cthulhu and Cthulhu by Gaslight © Chaosium Inc. Private convention play materials — not for sale or distribution.*
