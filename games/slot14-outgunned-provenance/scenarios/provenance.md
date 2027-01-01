@@ -2,7 +2,11 @@
 
 > *They are not stealing it. They have the paperwork, the export licence and a clear moral case, and they are putting it back.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** The lorry chase is now the middle of the
+**Status: v2.1, 2027-01-01.** Small fixes to v2.0: what the dynamite is for, what clues 2
+and 6 buy you, the six lorries, and when the list is read. See *Changes in v2.1* at the
+foot.
+
+**v2.0 — action rewrite, 2026-12-28.** The lorry chase is now the middle of the
 game and not an optional extra. New rope bridge, new rolled dawn, eight skill-based
 clues, less file reading, and a reason why it has to be Thursday. Dice odds checked on
 paper; **not yet run at a table.** The quiet version is kept in
@@ -151,8 +155,9 @@ an old wrong.
 
 **His employers want more.** His report says that the niche "holds something". So the
 valley is to become a closed German research site. **Forty-one people live above it. The
-order of march has three empty lorries on it, marked "41 persons".** Ritter signed that
-page. He believes that they will be given houses.
+order of march has three empty lorries on it, marked "41 persons".** They are not the
+three already in the camp: **there are six in all.** Ritter signed that page. He believes
+that they will be given houses.
 
 **Hauptmann Degen**, 38, has eight men, two motorcycles, and a date in November when he
 goes home.
@@ -180,7 +185,7 @@ who by. **She has not seen the order.** Nuria is her granddaughter.
 |---|---|---|
 | 0:10 | Monday, 14:00 | The first sign: the lorry's engine stops on a hill |
 | 1:20 | Tuesday | Every goat in Sant Grau faces the same way |
-| 1:45 | Wednesday, dusk | Three empty lorries arrive at the camp |
+| 1:45 | Wednesday, dusk | Three more lorries arrive at the camp, empty. Six now |
 | 2:20 | Thursday, first light | The sun is coming up in the wrong place |
 
 ---
@@ -193,11 +198,11 @@ failure still gives the second column.
 | # | What the players learn | Where | Roll (best sheet) | Success adds | Failure costs |
 |---|---|---|---|---|---|
 | **1** | They are not digging. **They brought something** | The photograph; the rim | Focus+Detect (**anyone**) | A way down that is not the road: +1 on stage 1 of the Bridge | You lean out too far. The patrol sees you |
-| **2** | The crate holds **a reliquary**, a gilt box as wide as a man's arm is long | The camp | Focus+Know (**Konrad**) | He built that crate. **It opens from below** without a sound | Ritter recognises you, warmly |
+| **2** | The crate holds **a reliquary**, a gilt box as wide as a man's arm is long | The camp | Focus+Know (**Konrad**) | He built that crate. **It opens from below** without a sound: +1 on stage 1 of the Run | Ritter recognises you, warmly |
 | **3** | The file is **genuine.** Every page | Ritter's table, `H1` | Crime+Know (**Tasar**) | What it is worth, and that Ritter knows there will be a buyer in Berlin | You accuse him of a forgery. He is kind about it |
-| **4** | Three empty lorries on Thursday. **"41 persons"** | The order of march, `H5` | Focus+Know, Crime+Dexterity (**Dermot**) | You have the page itself. Someone in Act Three must read it | You are caught with it. 2 Grit |
+| **4** | Three more lorries on Thursday, empty. **"41 persons"** | The order of march, `H5` | Focus+Know, Crime+Dexterity (**Dermot**) | You have the page itself. Someone in Act Three must read it | You are caught with it. 2 Grit |
 | **5** | The niche was cut to hold one thing. **It is a lock** | The cliff, on the scaffold | Focus+Fix (**Serafín**) | Where three sticks would shut the road, and where they would bring the cliff down | A plank goes. 2 Grit |
-| **6** | On the back of the 1811 paper: ***removed for safety, by order, and not to be returned*** | `H2`, turned over: `H3` | Focus+Know (**Alícia**) | The date. **It is Thursday's date.** Ritter has read this line for six years as a formality | It takes an hour. A motorcycle is outside |
+| **6** | On the back of the 1811 paper: ***removed for safety, by order, and not to be returned*** | `H2`, turned over: `H3` | Focus+Know (**Alícia**) | She can put ***not to be returned*** in front of Ritter at the niche: **+1 on one roll to move him.** He has read that line for six years as a formality | It takes an hour. A motorcycle is outside |
 | **7** | It has been **open since 1811.** Putting the box back shuts it | Rosalía | Smooth+Speech (**Nuria**) | She will walk up on Thursday: one free success in Act Three | She says it once, to Nuria, in front of everybody, and goes back to her beans |
 | **8** | Degen does not care what is in the crate. **He wants to go home** | A cigarette with Degen | Smooth+Speech or Crime+Streetwise (**anyone**) | He can be dealt with: one free success in Act Three | He likes you. He counts his men again |
 
@@ -296,8 +301,10 @@ Three pairs, cutting between them, six or seven minutes a scene.
   somebody's hand. **When any player turns it over, say "you turn it over" and be quiet.**
 - **The scaffold: Serafín and Konrad,** hired for the day, because the packer never came.
 
-**At dusk three lorries arrive, empty.** `H5` has a line on it: *Thursday, 08:00. Clearance
-of site. 41 persons.* It has Ritter's signature. If he is asked: *"They will be found
+**At dusk three more lorries arrive, empty.** The three that were already here carry the
+survey: Degen, Ritter and the crate, the tools. These carry nothing. Say so, or the
+players will mix them up. `H5` has a line on it: *Thursday, 08:00. Clearance of site.
+3 further lorries, empty. 41 persons.* It has Ritter's signature. If he is asked: *"They will be found
 houses. I was assured."* He has never thought about it before. He will not think about it
 now.
 
@@ -318,6 +325,10 @@ turn.
 **Six jobs:** drive (Nerves+Drive) · lift (Brawn+Force) · shoot (Nerves+Shoot) · bring
 rocks down (Focus+Fix) · jump between lorries (Brawn+Stunt) · hold everyone's nerve
 (Smooth+Leadership).
+
+**The dynamite.** Serafín has three sticks, and he may use **one** here, for +1 on bringing
+rocks down. He will not use more: he has worked out what three would do to the road. What
+is left matters in Act Three, so write the number down.
 
 **If someone is taken,** Ritter gives them a blanket. They are at the niche at dawn with
 him, and can act there.
@@ -351,7 +362,8 @@ forty-one are at the niche anyway, with three lorries coming for them.
 | **3. The lock** | **All three signs at once.** The engines die. The light goes. Everybody turns to look up at the cliff, and this time they start to walk | You hold them back, and you have **a full minute** to choose | You hold them back, and you have **until somebody speaks** |
 
 **Six jobs:** haul the box (Brawn+Force) · mend and rig (Focus+Fix) · face Degen
-(Smooth+Speech) · read `H5` aloud so that his own men hear it (Focus+Know) · get people off
+(Smooth+Speech), or make Ritter call him off
+(the same roll, +1 with clue 6) · read `H5` aloud so that his own men hear it (Focus+Know) · get people off
 the road (Smooth+Leadership) · keep looking at your own feet (Nerves+Cool).
 
 ### The choice *(10 min)*
@@ -361,10 +373,15 @@ day."* He is correct. So is Rosalía. **One named player says what happens to th
 
 | Ending | What it takes | What it costs |
 |---|---|---|
-| **Put it back yourselves** | Two stages won, or a free success from clue 7 | The lock shuts, quietly, for the first time since 1811. **But Berlin has Ritter's map.** The road must be blown and Sant Grau abandoned tonight. Forty-one people join the walk north |
+| **Put it back yourselves** | Two of the three *First Light* stages won, or the free success from clue 7 | The lock shuts, quietly, for the first time since 1811. **But Berlin has Ritter's map.** The road must be blown (see below) and Sant Grau abandoned tonight. Forty-one people join the walk north |
 | **Let Ritter do it** | Step aside | The lock shuts, correctly, with a photograph. The valley is his. **Who gets into the three lorries?** A deal with Degen can empty them again. Without one, they are full by eight |
 | **Destroy it** | Serafín's dynamite, or a long drop | **Nobody can ever shut the lock now.** The engines stay dead. The light stays wrong. Everybody turns to look. **Cut there. Never say at what** |
 | **Take it away** | A lorry, or the Potez | The Germans follow the box, and the village is left alone. The lock stands open. It is your problem for ever: sold for rifles, buried, or catalogued |
+
+**Blowing the road.** With all three sticks and a success on clue 5, it just works. No roll.
+With fewer sticks, or without clue 5, Serafín rolls once for a Critical (Focus+Fix).
+**If he fails, the road still shuts,** but the goat path comes down with it, and the
+forty-one leave with what they are wearing.
 
 **Compromises players will invent:** put it back, and burn the file (Alícia must do it;
 Berlin still has a copy of the map, but not the proof) · put it back and tell Degen to
@@ -426,8 +443,8 @@ Contingency 2027.**
 |---|---|
 | `H1` | The provenance file: bill of sale, 1932 export licence, 1874 auction entry. Konrad's name is at the foot |
 | `H2` / `H3` | The 1811 requisition, front and back. **One sheet of paper** |
-| `H4` | Sant Grau's list. Forty-one names |
-| `H5` | The order of march. **Needs one new line:** *Thursday 13 October, 08:00. Clearance of site. 3 lorries, 41 persons. Signed, Ritter* |
+| `H4` | Sant Grau's list. Forty-one names. **Keep it back until the very end.** In Act Two, Nuria has the names on her slate |
+| `H5` | The order of march. The first three lorries by name, then the last line: *Thursday 13 October, 08:00. Clearance of site. 3 further lorries, empty. 41 persons. Signed, Ritter* |
 | `H6` | A map of the barranco. Optional |
 
 **Art to show:** `S14-ART-01` the riverbed from above (the rim) · `S14-ART-02` the scaffold
@@ -443,6 +460,17 @@ the rope bridge.
   signed page three without reading it properly.
 - **Never argue the players' case for them.** Rosalía states a belief. Ritter states facts.
 - **Pulp in the first two acts, quiet in the last ten minutes.** Do not hurry the list.
+
+## Changes in v2.1
+
+- **Dynamite.** One stick may be used in the Run. Fewer than three sticks, or no clue 5,
+  means a roll to shut the road in the first ending.
+- **Clue 2** gives +1 on stage 1 of the Run. **Clue 6** gives +1 with Ritter at the niche.
+  (The date, its old reward, had already been said over coffee.)
+- **Six lorries:** three at the camp from the start, three more on Wednesday, empty.
+- **The first ending** needs two of the three stages at the niche.
+- **The list** is held back until the end.
+- Still **not run at a table.**
 
 ---
 *Outgunned © Two Little Mice. Private convention play materials — not for sale or distribution.*
