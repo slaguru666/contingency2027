@@ -1,6 +1,6 @@
 # MR PARKER'S DIARY — Pre-Generated Characters (6 sheets, plays at 4)
 
-**Status: v2 — matched to scenario v2.0, 2026-12-28.** Numbers are unchanged from the
+**Status: v2.1 — matched to scenario v2.3, 2027-01-01.** Numbers are unchanged from the
 audited v1. Each sheet now has a clue and a crisis roll.
 
 Six members of the Society, built for an archival mystery that ends on a frozen
@@ -562,7 +562,11 @@ Fill them in ink, at the table, in the Introduction. **Vivian** first if she is 
 | **Teddy** | read this alone for an hour, and told nobody | would say yes to anything, to be allowed to stay *(only if Vivian is not in play)* |
 | **Etta** | copied out these pages by hand, and told nobody | — |
 
-Whoever fills the second blank is also the one who writes the last page in Act Two.
+**Somebody must play Vivian or Teddy,** because nobody else fits the second blank. If the
+players have left both out, ask one of them to swap.
+
+Whoever fills the second blank is also the one who writes the last page in Act Two, and the
+one who walks towards the water in Act Three. They still roll in that stage.
 
 ---
 
@@ -586,16 +590,18 @@ the single-mystery exemption that settles the headquarters question (p. 86).
 All six sheets were then re-checked by script against the budgets, caps and
 Resources bands: **all six pass.**
 
+**Checked on 2027-01-01, and played our own way on purpose:**
+
+- **Mats's Bloodhound on lake ice.** The book says only *"Gain +2 to VIGILANCE when tracking
+  your prey."* In this game it also covers reading ice, so he rolls 7 dice. Without the
+  ruling he rolls 5. Tell the table before you start.
+- **A failed Fear test.** By the book (core p. 68) you mark one mental Condition for each six
+  you are short, and you are Terrified: flee, freeze, faint or attack, for D6 rounds. We mark
+  one Condition, and the player says what they see.
+
 **Unverified — flag for the rules pass:**
 
-- `[unverified]` **Mats's Bloodhound on lake ice.** Printed Bloodhound is
-  *"+2 to VIGILANCE when tracking your prey."* Extending it to reading rotten
-  ice and following what is moving under it is a **GM ruling**, not rules text.
-  It is flagged on his sheet and it is the one place this roster asks for a
-  ruling rather than quoting one. Decide it in Slot Zero.
 - **The ferryman is our own vaesen,** made for this story, with Fear 2.
-- `[unverified]` **What a failed Fear test does.** The scenario uses a shortcut: mark one
-  mental Condition. Check it against core p. 68.
 - `[unverified]` **Steward Frisk's motive.** Teddy's Advantage leans on Frisk
   having taken him aside before the sledges left. The core book gives Frisk a
   knowing smile and no explanation (p. 86); what he told Teddy, if anything, is

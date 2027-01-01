@@ -2,7 +2,11 @@
 
 > *The last twenty pages are in his hand. He has been dead for four months.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** Three action scenes, eight clues opened by
+**Status: v2.3, 2027-01-01.** The shape under the ice now stays beside the character who walks
+on to the lake in Act Three. v2.2 (the same day) filled seven more gaps, mostly for players who do something
+else, and the plot is the same. v2.1 (the same day) filled five gaps and checked two rules
+against the core book.
+v2.0 was the action rewrite of 2026-12-28. Three action scenes, eight clues opened by
 skills, and a name that the players put together themselves. Dice odds checked on paper;
 **not yet run at a table.** The quiet version is kept in
 [`superseded/mr-parkers-diary-v1.md`](superseded/mr-parkers-diary-v1.md).
@@ -32,9 +36,12 @@ never carried across. Find the name, cross the lake at night, and decide who say
 - **Fear test:** Logic or Empathy, plus one die for each other player character with you,
   up to three. **Tonight all Fear tests have the whole table present, so always add
   three.** The thing in the lake is **Fear 2: you need two sixes.** Fall short, and mark
-  one mental Condition. *(House shortcut. Check the full result on core p. 68.)*
-- **Your Memento** heals one Condition, once. Tell people to use it. **An hour by a stove**
-  heals one more for everybody, at the break.
+  one mental Condition. *(This is a house rule, kinder and quicker than the book. On core
+  p. 68 you mark one Condition for each six you are short, so up to two here. You are also
+  Terrified: you choose to flee, freeze, faint or attack, for D6 rounds. Like any roll, it
+  can be pushed.)*
+- **Your Memento** heals one Condition, once. Tell people to use it. **A night by a
+  stove** heals one more for everybody. That happens once, at the break.
 
 **The stage rule for this game: count the sixes.** In an action scene everybody rolls
 something, and **the table needs as many sixes as there are players.** Spare sixes cover a
@@ -102,7 +109,7 @@ quiet. **One handout speaks to the players directly.** Say so in the safety line
 |---|---|---|
 | 0:00–0:15 | **Introduction** — The Parcel | Diary read, two blanks filled in ink, first Fear test rolled |
 | 0:15–1:10 | **Act One** — The Umeå Sledge | The lake road run, three clues found, the shape seen under the ice |
-| — | *Break, 10 min* | *Everybody heals one Condition by the stove* |
+| — | *Break, 10 min* | *Everybody heals one Condition. This is the only free heal in the game* |
 | 1:10–2:20 | **Act Two** — The Name in Three Pieces | The mill broken into, the diary taken back, a wire sent |
 | 2:20–2:55 | **Act Three** — The Old Inlet | The crossing made. Somebody has chosen |
 | 2:55–3:10 | **Epilogue** — What Happened to the Diary | One scene each |
@@ -187,7 +194,7 @@ Anyone may try. The named character is the best at it.
 | **4** | **Lind burned the 1893 register.** Every Michaelmas a name was spoken at the inlet | The presbytery, Pastor Ström | Learning (**Etta**) | The pen pressed through to the page beneath. A pencil rubbing shows **HALL—** | Ström breaks down. You have the scrap, and no letters |
 | **5** | **Only someone the water has noticed can say it.** That means a reader of the diary, or Kerstin | Kerstin Aho's cottage | Manipulation or Inspiration (**Vivian**). Mats gets the door open | Her rowing rhyme, with a word left out: **—VARD** | She stops in the middle of the verse and will not go on. **Frightened** |
 | **6** | **He did it because of a right of way.** A lawyer told him to | Lind's office, at night | Investigation or Learning (**anyone**) | The letter names the place as well as the custom: **— I SUNDET** | You have the letter, and you have knocked over the lamp |
-| **7** | **Parker is still there,** and he was asked, not taken | The diary, with a pen | Inspiration (**Vivian**), or **anyone** who writes a question | He tells you what the fare is, before you go: **the thing you would least like to lose** | He answers. It takes something out of you. **Exhausted** |
+| **7** | **Parker is still there,** and he was asked, not taken | The diary, with a pen | Inspiration (**Vivian**), or **anyone** who writes a question | He tells you what the fare is, before you go: **the thing you would least like to lose** | He answers, and it takes something out of you. **Exhausted.** He does not mention the fare. Kerstin does, on the ice |
 | **8** | **The children want to be carried.** They will climb on to anybody who is on the ice after dark | The sluice, by daylight | Force or Agility (**Teddy**) | Four small mittens frozen in the grating. **+1 die each on stage 2 of the crossing** for the table | The sluice board slips. **Battered** |
 
 **The puzzle.** Give each piece as a **slip of paper** with only those letters on it. When
@@ -196,12 +203,15 @@ the table feel clever. A player who guesses Hallvard from two pieces is right.
 
 **Fallbacks:** Ström will tell clue 5 if nobody visits Kerstin. Kerstin will tell clue 4.
 Parker answers any straight question honestly, about anything except what he wants.
+If nobody has learned about the fare, Kerstin tells them at the start of Act Three.
 
 ---
 
 ## Introduction — *The Parcel* *(~15 minutes)*
 
-**Slot Zero:** seating, safety line, choose characters in five minutes, *New to this?*. Then
+**Slot Zero:** seating, safety line, choose characters in five minutes, *New to this?*. **Make
+sure that somebody takes Vivian or Teddy,** because the second gap in the diary needs one of
+them. Then
 everybody stands for the Society's rite before a journey: two fingers to the heart, and a
 dried flower each.
 
@@ -225,6 +235,9 @@ play:
 | **Vivian** | — | is told a sad thing and writes back about birds |
 | **Teddy** | read this alone for an hour, and told nobody | would say yes to anything, to be allowed to stay *(only if Vivian is not in play)* |
 | **Etta** | copied out these pages by hand, and told nobody | — |
+
+Whoever is in the second gap also writes the last page in Act Two, and is the one who walks
+towards the water in Act Three.
 
 **Everybody rolls: Fear 2.** Logic or Empathy, plus three. Those who fall short say what they
 see on the page. *"All of you have read it now,"* you say. *"Remember that."*
@@ -253,6 +266,12 @@ Five days to pack, and four to travel. They will arrive on the date on the page.
 Combat, Stealth) · run and jump (Agility) · get the boy (Force, Medicine) · keep the others
 from panicking (Inspiration, Manipulation).
 
+**If they take the road instead.** Let them. Jonte shrugs and turns the sledges. Where the
+road runs along the shore, both horses stop, put their ears flat and look at the ice. Then
+they bolt, straight out on to it. Begin at stage 1. The players were careful, so **everybody
+has +1 die on stage 1.** After that the scene is the same, and Kerstin can still say *"You came
+across it."*
+
 **Jonte is alive because of them.** He works in Lind's office and runs the telegrams. He will
 do one thing for them, once, and he will not need to be asked.
 
@@ -275,11 +294,17 @@ says. "So did he. Come and see what you came across."*
 > dark shape underneath it. It is not swimming. It is where you are, in the way that a
 > reflection is. When you stop, it stops. When you step back, it steps back.
 >
-> It stays beside whichever of you was the first to read the last page.
+> You spread out along the bank, to see what it will do. It stays beside [name].
 
-*(That is Teddy, if he is in play. Only his player knows it.)*
+**The name is whoever is in the second gap in `H2-B`:** Vivian, or Teddy if she is not in
+play. That character writes the last page in Act Two and walks towards the water in Act
+Three, and this is the first sign that the lake has chosen them. Do not explain it. The
+players have the page, and can work it out.
 
-**Everybody rolls: Fear 2.** Then it is gone, and an old woman is looking at that one player,
+**If Teddy is in play and not in the second gap,** tell his player quietly that this is the
+lake in his dreams. What he says about it is up to him.
+
+**Everybody rolls: Fear 2.** Then it is gone, and an old woman is looking at that one character,
 kindly. *"Ah," she says.*
 
 **Take the break here.**
@@ -288,7 +313,8 @@ kindly. *"Ah," she says.*
 
 ## ACT TWO — *The Name in Three Pieces* *(~70 minutes)*
 
-Thursday 21 February. They have slept by a stove. **Everybody heals one Condition.** Then
+Thursday 21 February. They have slept by a stove. **Everybody heals one Condition.**
+This is the one from the break. Do not give it twice. Then
 snow, and grey light, and four people in this parish who are waiting to be asked.
 
 ### Three ways to go *(30 min)* — clues 4, 5, 7 and 8
@@ -349,6 +375,29 @@ a schoolmaster in Gävle who collects such things. You need never think of it ag
 
 **The wire always gets sent.** If they do not send it, Jonte does, after they have gone.
 
+**They have the diary, whatever they rolled.** If they lose stage 3, whoever went for the post
+bag still has it under their coat. What they lose is skin. The same goes for the lawyer's
+letter.
+
+**If they go and ask Lind openly.** He shows them up to the office himself, gives them a chair
+and refuses, courteously. Skip stage 1 and play his speech first. Then roll stage 2: while he
+talks, somebody has to get at the bag, the cupboard and the telegraph behind his back. The
+watchman sees strangers in the office and rings the bell, and they leave by the slide.
+
+**If they will not go to the mill at all.** First let Kerstin say what it means: *"It goes at
+seven. Then it is some other poor soul's."* If they still will not go, do not force them. At
+ten o'clock they find the diary on the floor of their room at the guest house, in a puddle,
+open at a new page. Four pairs of small wet footprints go out through the door. The children
+have brought it, as they did in November. Play *The last page* there. They have missed clue 6,
+so Jonte comes with the telegram in Act Three. You are half an hour early, so give the time to
+Parker's answers and to the crossing.
+
+**If somebody points a gun at the mill.** Nobody there fights. The watchman drops his lantern
+and shouts, and **stage 3 needs one more six,** or two more if they lost stage 1. Lind sits
+still and says, *"That is a poor way to ask for a book."* If somebody means to fire, stop and
+ask the player whether they are sure. If they are, the man is hit and lives, the shooter is
+**Hopeless,** and in the epilogue the Society has to answer for it.
+
 ### The last page *(10 min)* — clue 7
 
 A boat shed, a lantern, everybody out of breath. The diary falls open at a new page. **Give a
@@ -381,6 +430,11 @@ says. *"That's me."*
 > nothing else. Nobody talks. After a while you notice that you are all walking in step, and
 > a while after that you notice that the step is not yours. It is coming from underneath.
 
+**If nobody has learned what the name costs,** Kerstin says it now, over her shoulder, without
+slowing down: *"Whoever says it, he will want paying. And he will choose what."* If they ask
+her what he takes: *"The thing you would least like to lose."* They must know this before they
+reach the open water, or the choice at the end is not a fair one.
+
 ### ACTION — *The Crossing* *(20 min)*
 
 **On the lake at night the table needs one six more than there are players.** Everybody is on
@@ -402,13 +456,18 @@ others. *"I had six of my own," she says.* At five, she takes one.
 
 **If Oskar is here,** a child on his back says, *"You're the man who came."* Leave it there.
 
+**The walker still rolls.** In stage 3 the player who wrote the last page rolls like everybody
+else, and their sixes count. Any skill will do. Ask them to describe how they are fighting it:
+digging their heels in, holding on to the rope, saying their own name.
+
 **Broken on the ice?** They are on the rope and are pulled along. They roll one die, and
 **they can still speak.**
 
 **The boy on the ice.** If they do not have all three pieces, a lantern comes bouncing across
 the lake before stage 3. It is Jonte, running, with the telegram (**`H3-A`**), and it has the
 whole name on it. Then the ice goes under him. **Somebody gives up their roll in stage 3 to
-hold on to him.** If they do have all three pieces, he does not come.
+hold on to him.** That player cannot roll, so **the table needs one six fewer in stage 3.** Six
+players then need six sixes between five of them. If they do have all three pieces, he does not come.
 
 ### The choice
 
@@ -419,7 +478,14 @@ No dice. **Anyone who has read the diary can do any of these.** Give them time.
 | **Say his name** | The name, over open water, from a reader of the diary | **The fare.** The speaker drops their **Memento** in the water, and it is gone. So is what it was for: ask what they can no longer remember. *Read* The Ferryman *below* |
 | **Let Kerstin say it** | Somebody has to persuade her, honestly, out loud. She refuses three times | The Ferryman wants no fare from her. She will be dead by Christmas. She knows, and she says yes |
 | **Hand it on** | Turn round. Give the diary to Lind for the seven o'clock post | Your friend steps back from the edge. The children get down off your backs. **A schoolmaster in Gävle, whom you will never meet, gets a parcel** |
-| **Take the post** | One player says that they will stay | Parker goes free, and so do the four children. **That character does not come home.** They get the last line of the game |
+| **Take the post** | One player says that they will stay | Parker goes free, and so do the four children. **The Ferryman does not.** He still has no name, and the volunteer has Parker's old job. **That character does not come home.** They get the last line of the game |
+
+**If somebody says the whole name too early.** You have said *"Not here. Not indoors."* If they
+say it anyway, or say it on the ice before they reach the inlet, he hears it but cannot tell
+where it came from. There is one knock, from under the floor or under the ice, exactly below
+the speaker. Then nothing. The speaker is **Frightened.** Nobody is carried and no fare is
+taken, and the name works as it should when somebody says it over the open water at the inlet.
+Do not show him. This is a sound, not a sighting.
 
 **Others that players will think of:** *Burn the diary.* It burns. The last page is still in
 Etta's copy, in her handwriting. If Etta is not here, it is on the sheet that the player wrote.
@@ -454,7 +520,7 @@ and no use tonight. *Shoot it.* It looks at the hole, and then at you, and waits
 | **Name spoken** | Four sets of small footprints lead away across the snow and stop in the middle of the lake. The last twenty pages are blank. They were never written |
 | **Kerstin spoke** | The same. She makes everybody breakfast |
 | **Handed on** | The Society files a success. In August there is a letter from Gävle, asking what one should do about a diary |
-| **Post taken** | Parker's last entry thanks them by name. The next one is in a hand that they know |
+| **Post taken** | Parker's last entry thanks them by name. The next one is in a hand that they know. The diary is looking for readers again, because the Ferryman still has no name |
 
 One question each:
 
@@ -464,6 +530,22 @@ One question each:
 - **Mats:** You crossed the ice in the dark, and went back for people. What is in the ring now?
 - **Vivian:** In May you come back about a gravestone. What does it say?
 - **Teddy:** Somebody at the castle has put your name on a door. Do you still dream?
+
+**If the truth about 1897 has come out.** It changes nothing tonight: the nearest court is
+days away, and the mill opens at six. Use these in the epilogue, one or two lines each.
+
+- **Lind** does not deny it. He asks who will pay a hundred and forty men. If Oskar writes a
+  true report, or if somebody Lind respects shamed him, he opens the inlet in April, and the
+  saw stands idle for one evening every Michaelmas. If not, he stays as he is, and the parish
+  stops taking its hat off to him.
+- **Pastor Ström** says on Sunday, from the pulpit, that he held the door. Then he reads out
+  the four children's names. He offers to leave. Nobody asks him to.
+- **Oskar,** if he has confessed, is not forgiven on the bank, and nobody shouts. The mother
+  from the churchyard asks him to tell it again, slowly, and to write it down properly this
+  time. Then ask the player his question above. If he tells the parents earlier, on Wednesday
+  or Thursday, they listen and go home, and this happens on Friday morning all the same.
+- **The stones.** If the children were carried over, the parents have the names cut in the
+  spring. They have arrived.
 
 ### Closing (read aloud)
 
