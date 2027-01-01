@@ -1,6 +1,6 @@
 # THE SIX O'CLOCK SITTING — Pre-Generated Characters (six sheets, six players)
 
-**For scenario v2.2 (2027-01-01).** The six sheets below are the v1.1 sheets, number for number, with
+**For scenario v2.3 (2027-01-01).** The six sheets below are the v1.1 sheets, number for number, with
 **one sentence changed**: what Mr Hoby's flash does. Copies printed before 2027 say it "breaks the
 medium's trance". It does not, so reprint his sheet or cross that line out. The other five are still good.
 
