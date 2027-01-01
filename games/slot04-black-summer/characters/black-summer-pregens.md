@@ -1,6 +1,6 @@
 # BLACK SUMMER: LAST FLIGHT OUT — Pre-Generated Characters (6 sheets, plays at 4–6)
 
-**Status: v2, matched to scenario v2.0, 2026-12-28.** Numbers, talents and gear are
+**Status: v2.2, matched to scenario v2.2, 2027-01-01.** Numbers, talents and gear are
 unchanged from the audited v1. Each sheet now has a clue and a crisis roll. Six sheets. The Walking Dead Universe RPG, house-modified.
 
 New York City, six weeks after the fall. A flooded basement on the Lower East
@@ -99,7 +99,7 @@ four spends its time deciding *who*, which is also Black Summer, faster.
 |---|---|---|
 | **Buy one** | Marcu — **Fixer** talent, 8 dice when haggling | The market exists without him; the price is on the handout; anyone can offer the moonshine or the drug stash |
 | **Forge the blank** | Halloran — holds it, needs the stamp die from the hangar office | **Absent at five and at four.** At five, put the blank in the market at a very high price, with the stamp die still inside the wire. At four, leave it out |
-| **Be given one** | Raman — medical personnel may be being taken without chits (she does not know if it is true) | Vasquez offers a place to whoever he reads as most desperate |
+| **Be given one** | Raman — medical personnel may be being taken without chits (she does not know if it is true) | Ortiz proves the rumour at the ramp. Vasquez has no seat to give: he wants one |
 | **Steal one** | Mercer — Stealth 2, **Knows All the Tricks** | Boone knows which pocket a soldier keeps them in; or the crowd itself, during the set-piece |
 | **Learn the truth and trade it** | Marcu (the price of a chit collapsed early this afternoon) | Vasquez sells it, and Okonjo admits it. **Three independent routes to the truth** — see the table at the end. Boone left two days before the cancellation, so he does not know about it |
 
@@ -159,29 +159,17 @@ Summer night is one-way.
 
 ### Which means the epilogue is the real ending, and the Anchors are its only modifier
 
-Core rule, unchanged (pp. 26–27): if any **Breaking Point** happened during the
-session, you must **Handle Your Fear** at the end of it. Roll dice equal to
-**your WITS or your EMPATHY — your choice — plus 2 for each Anchor still alive
-and on your side.** You add **no stress dice**, and the roll **cannot be
-pushed.** One 6 and you held it together. Fail, and roll D6 on **Overwhelmed**:
+**Tonight's rule, as in scenario v2.2. It replaces the core book's.** Everybody rolls once,
+whatever happened to them. Dice equal to **your WITS or your EMPATHY, your choice, plus 2
+for each Anchor still alive and on your side.** No stress dice, and the roll **cannot be
+pushed.** One 6 and you are still yourself. Without one, the player says what is gone.
 
-| D6 | Overwhelmed |
-|---|---|
-| 1–2 | **You lose your Drive.** |
-| 3–5 | **You become Shattered.** |
-| 6 | **Your Issue changes, or you gain another one.** |
+*(The core book, pp. 26–27, asks for this roll only after a Breaking Point, and a failure
+goes to its Overwhelmed table. Neither is used tonight.)*
 
-**Breaking Points (core, p. 27):** an Anchor is killed or disappears · an Anchor
-turns against you or leaves you · you kill or brutally beat someone who cannot
-defend themselves · you are Broken by damage · **you accumulated 5 Stress at any
-point in the session** · something you built or struggled hard for is destroyed.
-
-> **Because stress does not reset, the five-stress Breaking Point will fire for
-> almost every character.** That is the design, not an accident. It means
-> **every surviving PC rolls at the epilogue**, and the only thing between them
-> and the Overwhelmed table is **how many of their two Anchors are still alive
-> and still on their side.** The downbeat ending is a number, not a speech —
-> and the number was decided, hours earlier, by how the table treated each
+> **Every PC rolls at the epilogue**, and the only thing that helps is **how many of their
+> two Anchors are still alive and still on their side.** The number was decided hours
+> earlier, by how the table treated each
 > other at the wire. **Say none of this to the players.**
 
 ---
@@ -554,8 +542,8 @@ through them. It used to be your job.
 
 Three things to notice before you run it:
 
-- **Mina is the NPC Anchor of two PCs.** If Mina dies, **two** Breaking Points
-  fire and two epilogue rolls lose +2 each. The child in danger is not just a
+- **Mina is the NPC Anchor of two PCs.** If Mina dies, two epilogue rolls lose 2
+  dice each. The child in danger is not just a
   content warning, it is the roster's load-bearing beam.
 - **Lia is the NPC Anchor of two PCs**, and Lia is already inside the wire, in
   the holding pen, which is not where the aircraft is. Marcu and Mercer took her there together three days ago. Both are now trying to get back to her, and neither has told the other.
@@ -669,8 +657,7 @@ between characters:
 - **Print-ready sheets** — `characters/character-sheets.html`, A4, one page per
   PC plus a table quick-reference page carrying: the core roll, push and stress
   dice, the "rolling a walker" rule, Health 3 / Broken, the four house rules, and
-  **the Handle Your Fear + Overwhelmed tables** (the players should not see those
-  until the epilogue — put them on the GM's side of the quick-ref).
+  the epilogue roll (on the GM's side: the players should not see it until the epilogue).
 
 ## Unverified / to confirm on a rules pass
 
@@ -705,7 +692,8 @@ gear bonuses p. 73. The following are **not** verified:
 - `[house call]` **The Anchors give no stress relief tonight and instead decide
   the epilogue's Handle Your Fear roll.** This follows from house modification 4
   (stress does not reset) removing the Anchors' only core mechanical function.
-  The Handle Your Fear maths itself is core and unmodified.
+  Since v2.2 everybody makes that roll, and the core
+  book's Overwhelmed table is not used.
 
 ---
 
