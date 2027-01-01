@@ -2,7 +2,9 @@
 
 > *They hanged her to pay a debt. She spoiled the coin. Now it has come for what it is owed.*
 
-**Status: v2.1, 2027-01-01.** Gaps closed since v2.0: the fear die, the four courtesies,
+**Status: v2.2, 2027-01-01.** New since v2.1: *If they go another way*, which says what
+happens if the players will not dig, accept the offer, will not go down the mine, or
+attack Winterbourne; and how long everybody sleeps. Gaps closed in v2.1: the fear die, the four courtesies,
 free successes, what opens the third ending, what happens if nobody chooses, who wrote
 the false paper, and names for the villagers. **v2.0 was the action rewrite, 2026-12-28.** New night exhumation, new descent into
 the mine, a rolled dawn hearing, eight skill-based clues, and something for every
@@ -38,7 +40,9 @@ is kept in [`superseded/the-favour-v1.md`](superseded/the-favour-v1.md).
   *(Table ruling: once steadied, you sit out the rest of the scene.)*
 - **Getting Hits back:** six to eight hours of sleep brings back all of them. Less than
   that brings back one for every two hours. A night's sleep also brings back one lost
-  size of the fear die. The best chance is between the grave and Saturday.
+  size of the fear die. **For this game:** after the grave, everybody who goes to bed
+  sleeps until eight and gets all of it back. Anyone who sits up gets nothing. There is no
+  time to sleep on Saturday night.
 - **One Fortune token each.** Spend it to re-roll any one throw, yours, a friend's or the
   GM's. It does not come back during the game. The GM may give an extra one for
   something splendid.
@@ -277,7 +281,7 @@ Doors close when they see Garratt.
 
 **Why dig tonight?** The rest of the names are down there. On Saturday the elders mean
 to move the body. Judith heard them. Garratt has brought a spade and would rather not
-use it himself.
+use it himself. **If they still will not dig,** see *If they go another way*.
 
 ### ACTION — *The Grave* *(25 min)*
 
@@ -314,7 +318,10 @@ hands.
 > back. Your master's never mentioned. I'm sorry for it. I would be glad if you thought
 > me wicked. It would be easier."*
 
-**Take the break here.**
+**If they say yes,** see *If they go another way*. The mine still happens.
+
+**Take the break here.** Then everybody who goes to bed sleeps until eight on Saturday
+morning: **all Hits back, and one lost size of the fear die.**
 
 ---
 
@@ -349,7 +356,7 @@ At dusk her door is open. Four elders, **Metcalfe, Dinsdale, Calvert and Thwaite
 taken her up the hill. She named the names,
 she has nobody, and there is a night left. **They mean to pay early.** Winterbourne did
 not agree to it. He will say which way they went, and tell them any courtesy they are
-still missing.
+still missing. **If they will not go up the hill,** see *If they go another way*.
 
 ### ACTION — *The High Workings* *(30 min)*
 
@@ -442,6 +449,96 @@ One picture each, keyed to what each Agent was condemned for:
 > a mown field. There are white flowers on a grave, and this time there is a name.
 
 *(If Anne was never cleared, stop at "white flowers on a grave.")*
+
+---
+
+## If they go another way
+
+Four things a table may do that the acts do not expect. **Every one of them still leads to
+the hearing, and no clue is lost.**
+
+### They will not dig on Friday
+
+**Garratt takes the spade and goes by himself.** He asks nobody twice. Judith sees his
+light and follows him. At one in the morning the two of them are at the Agents' door, muddy
+to the elbows, with the lead plate and the cracked coin. **The two grey men are coming up
+the lane behind them.**
+
+Play **stage 3 of the Grave only**, in the lane: everybody rolls **Unravelling**, then
+everybody rolls the stage, to get Garratt and Judith indoors and the door shut. The price
+is the same. Won or lost, they have the plate, and clue 6 in full. Then the knocking
+stops, and Winterbourne is at the door with the offer.
+
+**What it costs them:** Anne lies uncovered until morning, and the whole village knows who
+did it. On Sunday, stage 1 of the Hearing is **one Step-Down** for everybody.
+
+### They accept the offer
+
+**Let them. It works, and it is the first ending.** Winterbourne nods. He does not thank
+them, and a player may notice that. He asks them to keep Garratt in the village until
+Sunday. Garratt has heard it all through the wall. He does not run. He sharpens his pen
+and brings his ledger up to date.
+
+**Saturday and the mine still happen.** The offer is only a promise, and the rent is
+already owing. At noon there are five knocks. At dusk the four elders take Judith, because
+she can say eleven names out loud to a magistrate. They mean to pay early, whatever
+Winterbourne has agreed.
+
+**At the hearing** the Agents now want Garratt to hang by law, and nothing else to be
+said. Play the same three stages. If they lose *Small business*, Winterbourne names the
+Agents as his witnesses, and their names go into the record. Garratt confesses as always,
+the hand is held out, and **they may still change their minds.**
+
+### They will not go down the mine
+
+**First, Winterbourne comes to their door with a lantern.** *"I'm seventy-one. I can't
+get down the ladders."* That may be enough.
+
+**If they still will not, Garratt goes alone.** He takes the lantern, and the hill comes
+to the Agents instead. Play **one stage, the night in the village**: the knocking is under
+the floor of the house, then under the hearth, and a grey hand lifts the latch. Everybody
+there rolls **Unravelling**, then everybody rolls the stage.
+
+- **Win it:** the door holds until the sky turns grey. Raw's household is inside with
+  them, and the miners' row will listen on Sunday: **one free success in stage 2 of the
+  Hearing.**
+- **Price if lost:** the door holds, and each Agent who Faltered takes 1 Hit.
+
+At dawn Garratt walks down with Judith on his arm. **Judith is always saved.** He gave
+them the memory of a face for her, and he will not say whose. **The tally stick is still
+in the mine,** so the third ending needs two stages of the Hearing.
+
+This takes about fifteen minutes and not thirty. Ring the bell early.
+
+### They attack Winterbourne
+
+He is seventy-one and he does not fight back. **Nobody rolls.** Ask the player what they
+do, and let it happen. Then Adam comes in with the milk.
+
+**If he lives,** he is put to bed. He answers clue 8 from his pillow, and he still teaches
+the courtesies.
+
+**If he dies, it pays nothing.** The rent is a death *given by law*, and this is a murder.
+Something knocks once, under the floor, and goes on waiting. Mistress Harker at the
+alehouse says the missing courtesies, because she has counted knocks all her life. Clue 8
+comes from her as well.
+
+**Either way, the constable and a dozen men come for them.** Everybody rolls one stage.
+
+- **Win it:** they get away up the hill, and spend Saturday between the mine mouth and the
+  miners' row.
+- **Price if lost:** each Agent who Faltered takes 1 Hit, and they spend Saturday in the
+  cell beside the church, where Anne was held.
+
+**The clues come to them, in the cell or on the hill.** Rye brings the register (clues 3
+and 4), Garratt brings his ledger and the false paper (clue 5), and Raw tells them about
+the mine mouth (clue 7). Roll for each one as usual. At dusk Adam comes with the key, or
+with a lantern. He has read the false paper. *"They've taken Judith. I don't know who any
+of you are. I don't know who he is, either."* He shows them the way.
+
+**On Sunday** Calvert speaks for the village, and he is harder than Winterbourne. Every
+stage of the Hearing is **one Step-Down** for whoever struck the blow. If Winterbourne is
+dead, Cave also means to take that Agent to York for trial, whichever ending they choose.
 
 ---
 
