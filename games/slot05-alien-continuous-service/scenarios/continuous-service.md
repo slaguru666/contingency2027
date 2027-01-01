@@ -518,13 +518,13 @@ player asks.
 | **M. Oyelaran-Beck** | First officer of the *Keelson*, and one of the thirty-nine. Shares a name with the captain of the *Hawser*. **They are not related.** If a player asks, let Dessa decide how it feels to read it |
 | **The buyer** | Paid Kessler. No name, only an address, and it still answers (clue 7) |
 | **The contractor** | Loaded nine sealed containers and wrote "mineral samples". Says nine. The Company's copy says eight. That is a clerical error |
-| **The *Hawser*'s tow computer** | A calm voice. Asks CREW STATUS, and counts down twenty minutes |
+| **The tug's tow computer** | A calm voice. Asks CREW STATUS, and counts down twenty minutes |
 | **Lasalle Bionational** | Owns the *Hawser*. The captain is forty days behind on the lease |
 | **The Vice-President of Liabilities** | Signed Marchetti's letter. She has never met them |
 | **The investigator** | Assigned only if she burns. The last line of the game |
 | **Esteban Oyola** | The rigger Agbaje sent into a hold on the *Corvina*. Dead eleven years |
-| **Three people on the *Sheaf*** | Halabi undocked without them |
-| **Two people on the *Antwerp*** | Pruitt listed them as dead. They were alive |
+| **Three people on the liner Sheaf** | Halabi undocked without them |
+| **Two people on the Antwerp** | Pruitt listed them as dead. They were alive |
 | **Cobb's father** | A marshal too. Certified a man who walked in four months later |
 
 ---
