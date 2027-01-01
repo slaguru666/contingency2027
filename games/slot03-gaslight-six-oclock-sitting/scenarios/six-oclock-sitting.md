@@ -2,8 +2,9 @@
 
 > *Every trick in this house has been broken since September. The tricks are still happening.*
 
-**Status: v2.1 — complete rewrite for six players, 2026-12-28, with the fixes from
-[`desk pass 1`](../playtest/six-oclock-sitting-v2-desk-1.md).** Two houses and the streets
+**Status: v2.2 — six gaps filled, 2027-01-01** (listed under *What is new in v2.2*). The story has
+not changed since v2.1, the complete rewrite for six players with the fixes from
+[`desk pass 1`](../playtest/six-oclock-sitting-v2-desk-1.md). Two houses and the streets
 between them, four action scenes, one simple question. Not yet run at a live table. The
 one-room version is kept in
 [`superseded/six-oclock-sitting-v1.1.md`](superseded/six-oclock-sitting-v1.1.md).
@@ -99,6 +100,18 @@ before she falls down the steps? DEX, all six.
 3. **It is simpler.** Five tricks instead of ten. One sitter instead of four. Three rules.
 4. **All six matter.** The voice calls each character once, by name.
 5. **The letter works now.** Mr Rée has never seen the second page.
+
+### What is new in v2.2
+
+Six things the last version left out. No scene, clue or number has changed for six players.
+
+1. **A failed POW roll against the voice** now has a result in all three places. See *The Six Calls*.
+2. **Mr Hoby's flash** blinds people and shows them the ninth pair of hands. His sheet no longer
+   says it breaks a trance, because Mrs Veale is never in one.
+3. **The ring has a seating plan,** so nobody has to rely on Mr Rée to hold on.
+4. **Mrs Veale and Hobbs stay in Cambridge Street** for Act Three.
+5. **Reading the page** has a number for four and five players.
+6. **Mrs Veale in the explosion** costs the group one Late mark, not one each.
 
 ---
 
@@ -514,7 +527,8 @@ people, six places to be.** They choose their own jobs.
   that floor, half for a successful DEX. Mrs Veale loses her front windows and the cabinet.
   Everybody lives. Nobody has eyebrows. **If all the jobs are done early, stop there.**
 - **If Mrs Veale is still in there** when it goes up, she is badly hurt, and Dr Mellis has to
-  stay with her for five minutes. Give everybody one **Late** mark (see below).
+  stay with her for five minutes. The group takes **one Late mark between them**, not one each
+  (see below).
 - **If anybody fires the flash or strikes a match in the gas,** ask them once if they are
   sure. Then it goes up at once.
 
@@ -543,6 +557,10 @@ Then:
 - **The address** is in the sitters' book, and Mrs Veale knows it by heart. Thirty, Ebury Street.
   Ten minutes' walk, over the railway. **He has not gone straight there.** He is showing the boy
   the old places on the way: the sweet shop, the school gate. They can still catch him.
+
+**Mrs Veale and Hobbs stay here.** The cab holds six, and she is in no state to stand up. Hobbs puts
+his blanket round her. *"You go on, dears. He never listened to me."* They are in Cambridge Street
+for the rest of the night, and you see them again in the epilogue.
 
 **Hand over `H2-B`, the three rules.** Say it is what Miss Wrenn has written down. Ask:
 *"What do you do?"* The answer is *go after him*. If they dither, a gas lamp goes out at the
@@ -576,7 +594,7 @@ rails, a long drop, steam coming up through the fog, and trains going under ever
 - **Ask: "Do you go to them?"**
 - **They say no, and say the hard truth out loud** (or make the POW roll)**:** it stops. Like shutting a door. Say those
   words. That is Rule 3, and now they have seen it work.
-- **They go, or they cannot find the words:** they are over the railings before they know it,
+- **They go, or the POW roll fails and they cannot find the words:** they are over the railings before they know it,
   and there is a train coming. **One round for everybody else: two successes** to catch hold.
   If that fails they drop on to the signal gantry below: 1D6 HP, and it takes a while to get them
   back. **Either way, 1 Late.** The steam clears and there was nobody there.
@@ -618,6 +636,15 @@ sheet.** You never read it out for them.
 - **Then it is a roll: POW, to get the words out.** Saying something true first gives a **bonus
   die**, and saying *the* hard truth means they **do not need to roll at all.** This is the one
   time tonight that talking beats the dice. Tell them so.
+- **If the POW roll fails, the words will not come.** They have not chosen to believe it, so there is
+  no Sanity to gain. What it costs depends on where they are:
+
+| Where | The POW roll fails |
+|---|---|
+| **The sitting** | It finishes what it was saying, and they have to sit there and hear it. Nothing else is lost. Then it turns back to Mr Rée |
+| **The bridge** | They are over the railings. Everybody else has one round to catch them, and it is 1 Late either way |
+| **The ring** | Their hand comes open by itself and **a lamp goes out**. Then it moves on |
+
 - **Any hard, true thing will do.** They need not read out the whole box. *"I wasn't there"* is
   enough. If a player's own invention is better, take it.
 - **The kindness is real, and tempting.** A character who chooses to believe it **gains 1D4
@@ -711,6 +738,10 @@ out of a closed ring.** Miss Carrow knows this. She has sat in four hundred. If 
 of it, tell her player. **Seven chairs, with Mr Rée in the ring.** *(If the table is happy to,
 really hold hands. It is very good.)*
 
+**Put Mr Kite on one side of Mr Rée and Mr Pell on the other.** Mr Rée cannot hold on to anybody, and
+those two have been called already, so nobody will need him to. Everyone else sits where they like.
+Miss Carrow will see the sense in it: *"Somebody strong each side of him, please."*
+
 It walks round the outside, behind their chairs, and **it calls the last three**. For each one:
 
 1. **Something happens to the room.**
@@ -722,7 +753,8 @@ It walks round the outside, behind their chairs, and **it calls the last three**
 3. **It says the kind thing.** Mellis, then Wrenn, then **Carrow last**: she has waited
    thirty-five years to hear it. Sanity **1/1D3** for the one it speaks to.
 4. **They answer.** The hard truth, or the POW roll: it stops, and moves on. The kind lie: they gain 1D4
-   Sanity, let go of the hand beside them, and **a lamp goes out**.
+   Sanity, let go of the hand beside them, and **a lamp goes out**. A failed POW roll: the words will
+   not come, they let go, and **a lamp goes out**, with no Sanity to show for it.
 
 **The first three have jobs too.** They were called already and they know how it feels. Any of
 them can spend their go helping: *"Tell it, Doctor. It's all right. I did."* The one being held
@@ -756,7 +788,7 @@ Say plainly what they can do. **Then be quiet, and let them argue. It is the gam
 
 | If they… | The roll |
 |---|---|
-| **Read him the page** | Read it in three pieces. Between them the house shakes itself to bits, and **the other five hold the ring:** STR, POW, CON, anything. **Three successes in all, or one more lamp goes out** (never the last) |
+| **Read him the page** | Read it in three pieces. Between them the house shakes itself to bits, and **the other five hold the ring:** STR, POW, CON, anything. **Three successes in all, or one more lamp goes out** (never the last). With four or five players, two successes |
 | **Give the kind answer** | Listen, all six, on the front step. **Success:** through the door, the boy is trying on *your* voice, very quietly. Sanity 0/1 |
 | **Take it away** | The one who asked rolls POW. **Success:** you can feel where it ends and you begin. **Failure:** you cannot. Everyone else rolls Psychology to notice |
 
@@ -860,7 +892,7 @@ bad?"*
 | Scene | Rounds | What they need | If they fail |
 |---|---|---|---|
 | **The Roof** | 3 | 4 successes a round; win two rounds | The gutter goes. Two successes to save him |
-| **The Gas** | 3 | Fire 3 · Gas 2 · Windows 2 · Mrs Veale 1 · Mr Rée 1 | Choking, CON or 1D3. Fire still lit at the end: 1D6, DEX for half |
+| **The Gas** | 3 | Fire 3 · Gas 2 · Windows 2 · Mrs Veale 1 · Mr Rée 1 | Choking, CON or 1D3. Fire still lit at the end: 1D6, DEX for half. Mrs Veale still inside: 1 Late for the group |
 | **The Bridge** | 1 for the cab, then 1 each call | Cab 3. Each rescue 2 | Late marks. Spill 1D3; gantry 1D6 |
 | **The Boy's Room** | up to 3, then 3 calls | Down: 2 a round. Up: 4 in all. Ring: one of the two neighbours. Reading: 3 of 5 | A lamp goes out |
 
@@ -894,7 +926,8 @@ The numbers above are for six. The candles always start at six.
 | **Cab** | 3 successes | 2 successes |
 | **Bridge** | One call: Pell | One call: Pell |
 | **Upstairs / downstairs** | Two go up, three stay down. Upstairs needs 3 | Two and two. Upstairs needs 3, downstairs needs 1 a round |
-| **Ring** | The same three | Mellis and Wrenn |
+| **Ring** | The same three. Kite and Pell still sit either side of Mr Rée | Mellis and Wrenn. Kite on one side of Mr Rée, Miss Carrow on the other, and Pell next to her. Nobody needs a roll from her |
+| **Reading the page** | 2 successes, from the other four | 2 successes, from the other three |
 
 ---
 

@@ -7,14 +7,14 @@ maximum, 3h20 planned) · two houses, a roof and a railway bridge · four action
 
 | File | What it is |
 |---|---|
-| [`scenarios/six-oclock-sitting.md`](scenarios/six-oclock-sitting.md) | **The scenario, v2.1.** A complete rewrite, 2026-12-28. Self-contained |
-| [`characters/six-oclock-sitting-pregens.md`](characters/six-oclock-sitting-pregens.md) | **Six pregens.** The sheets are unchanged from v1.1, so printed copies are still good. The GM notes are new |
+| [`scenarios/six-oclock-sitting.md`](scenarios/six-oclock-sitting.md) | **The scenario, v2.2.** A complete rewrite, 2026-12-28, with six gaps filled on 2027-01-01. Self-contained |
+| [`characters/six-oclock-sitting-pregens.md`](characters/six-oclock-sitting-pregens.md) | **Six pregens.** One sentence on Mr Hoby's sheet changed in v2.2 (what his flash does). Printed copies of the other five are still good |
 | [`playtest/six-oclock-sitting-v2-desk-1.md`](playtest/six-oclock-sitting-v2-desk-1.md) | Desk pass 1 of v2, at six players. Nine faults, all fixed |
 | [`scenarios/superseded/six-oclock-sitting-v1.1.md`](scenarios/superseded/six-oclock-sitting-v1.1.md) | The old one-room version |
 | [`scenarios/six-oclock-sitting-outline.md`](scenarios/six-oclock-sitting-outline.md) | The outline of the old version |
 | [`playtest/six-oclock-sitting-desk-1.md`](playtest/six-oclock-sitting-desk-1.md), [`-2`](playtest/six-oclock-sitting-desk-2.md) | Desk passes of the old version |
 
-**Status:** v2.1. Print pack and pictures done (project files, `six-oclock-sitting-v2/`). **Next:** a live
+**Status:** v2.2. Print pack and pictures done (project files, `six-oclock-sitting-v2/`). **Next:** a live
 table.
 
 **Out of date, still telling the v1.1 story:** the podcast and its script, the graphic novel, the GM

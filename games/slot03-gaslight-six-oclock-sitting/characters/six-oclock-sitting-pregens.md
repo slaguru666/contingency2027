@@ -1,7 +1,8 @@
 # THE SIX O'CLOCK SITTING — Pre-Generated Characters (six sheets, six players)
 
-**For scenario v2.1 (2026-12-28).** The six sheets below are **unchanged** from v1.1, word for word
-and number for number, so printed copies are still good. The notes before and after them are new.
+**For scenario v2.2 (2027-01-01).** The six sheets below are the v1.1 sheets, number for number, with
+**one sentence changed**: what Mr Hoby's flash does. Copies printed before 2027 say it "breaks the
+medium's trance". It does not, so reprint his sheet or cross that line out. The other five are still good.
 
 The **Private** box on each sheet is now how the players win. The voice tells each character a kind
 lie about it. Saying the truth out loud makes it stop.
@@ -415,8 +416,8 @@ weddings, and — because it pays and because somebody must — the dead.
 their holders · **one charge of magnesium flash powder, in a sealed tin** · a
 dark cloth · a changing-bag · a pocket tape, for noting where he set the tripod
 **The flash:** one charge only. It fills the room with white light for about a
-quarter of a second and leaves everyone blind for about ten seconds. *Firing it
-breaks the medium's trance.* Hoby chooses when. Nobody else can. Without it he
+quarter of a second and leaves everyone blind for about ten seconds. *In that
+quarter of a second, everyone sees what is really there.* Hoby chooses when. Nobody else can. Without it he
 can only take pictures while the lamps are up. No plate can be developed until
 he is back at his studio.
 
