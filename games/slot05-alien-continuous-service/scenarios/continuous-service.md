@@ -2,7 +2,7 @@
 
 > *Forty-one people have been clocked in for eleven years. Something else has been aboard just as long.*
 
-**Status: v2.2 — action rewrite, 2026-12-28.** The creature now hunts. New
+**Status: v2.3 — action rewrite, 2026-12-28.** The creature now hunts. New
 decompression run, new fight on the cargo gantry, a rolled race for the lock, eight
 skill-based clues, and **one agenda each instead of three.** Dice odds checked on
 paper; **not yet run at a table.** *Gaps closed 2027-01-01 (v2.1): why they cannot run
@@ -10,7 +10,8 @@ back to the tug, suits for everybody, the air in Act Two, where clue 8 is, what 
 success does, three chances to calm down, Pico's lines, and every
 minor name in the cast list. Closed the same day (v2.2): what is in the containers, what
 a cracked one does, players who will not attach the tow rig, the ways round the locked
-door, who can tell which clue, and a closing notice for each ending.* The quiet version is kept in
+door, who can tell which clue, and a closing notice for each ending. v2.3 gives burning the
+ship a price even when nobody has to die for it.* The quiet version is kept in
 [`superseded/continuous-service-v1.md`](superseded/continuous-service-v1.md).
 
 > **This file is self-contained** with
@@ -489,8 +490,21 @@ spoken aloud now. "Who's signing?"**
 |---|---|---|
 | **File the deaths** | One signature on the pad | She is salvage. You are paid. She is towed to a port with eleven thousand people and seven containers. Vos will not sign. She will not stop you either |
 | **File the timesheet** | **Somebody stays aboard**, every ninety days, alone | The ship is safe for as long as they last. Clause fourteen ruins the rest of you. Vos will do it if nobody else will. She has perhaps two years left |
-| **Burn her** | Somebody goes back to Engineering and holds the reactor open until she falls | It ends. Whoever holds it does not come back, unless stage 2 was won: then there is just time to run |
+| **Burn her** | Somebody goes back to Engineering and holds the reactor open until she falls | It ends. Whoever holds it does not come back, unless stage 2 was won: then there is just time to run. **Either way it ruins the crew:** no wages, and they lose the *Hawser*. See below |
 | **Sell her** | Clue 7, and a call to the buyer | You are rich. Somewhere, in about two years, this happens to somebody else |
+
+**If they talk about burning her,** say the price before anybody goes, whether or not stage 2
+was won. Let the captain say it first. If she keeps quiet, the tow computer says it for her,
+on everybody's radio:
+
+> *No vessel, no fee. The lease on the* Hawser *is forty days in default. On loss of the
+> tow, the vessel returns to Lasalle Bionational, and the crew's contracts will be sold
+> to another company. Please confirm.*
+
+So nobody is paid, the captain loses her tug, and the crew's work contracts are sold
+with no say in it. The Company has also lost a ship and her cargo, and its investigator starts
+with the names on the *Hawser*'s log. Then ask: **"Who's going back?"** They can still do
+it. It may still be right.
 
 **If container 7 is open,** say so before they choose:
 
