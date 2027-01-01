@@ -2,7 +2,9 @@
 
 > *Four hundred pages on the drainage of the Miskatonic valley. At three o'clock he will read you the last one aloud.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** New river rescue, new raid on the
+**Status: v2.1, 2027-01-01.** v2.0 with its gaps closed: which reading order is
+dangerous, a full list of the copies, what it means to step in for somebody, and
+what every lost roll does. v2.0 was the action rewrite of 2026-12-28: new river rescue, new raid on the
 University Press, a rolled viva, eight skill-based clues, and a vote for every
 player. Dice odds checked on paper; **not yet run at a table.** The quiet version
 is kept in [`superseded/viva-voce-v1.md`](superseded/viva-voce-v1.md).
@@ -31,8 +33,8 @@ is kept in [`superseded/viva-voce-v1.md`](superseded/viva-voce-v1.md).
 - **Drowning:** roll CON each round. From the first failure, take 1D6 each round
   until you can breathe.
 - **Mechanics inline:** `[CoC: Skill — what it does]`
-- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:25 the
-  bell rings for the viva, whatever is unfinished.**
+- **The clock counts play time.** Pause it for the break. **Hard rule: aim to ring
+  the bell for the viva at 2:20. At 2:25 it rings whatever is unfinished.**
 - **Safety:** mental illness, committal, drowning and near-drowning, people acting
   against their own will. Say the tool in use during seating.
 
@@ -40,9 +42,16 @@ is kept in [`superseded/viva-voce-v1.md`](superseded/viva-voce-v1.md).
 
 | # | The rule | What the players can do with it |
 |---|---|---|
-| **1** | **Reading it in order opens your ears.** The river starts to make sense. | Spot the affected: they go quiet near running water and finish each other's sentences. |
+| **1** | **Reading it in the order it is bound opens your ears.** That order is chapters 1 to 8, then 15, then 9 to 14. The river starts to make sense. | Spot the affected: they go quiet near running water and finish each other's sentences. |
 | **2** | **Out of order, it is only hydrology.** | Shuffle it, swap pages, read it backwards. It loses its hold. |
 | **3** | **Read aloud to the end, it is an invitation.** The water comes. | Stop the reading, or change what is read. |
+
+**"In order" always means the order of the bound book,** not the order of the
+chapter numbers. Pell did not choose it. It is the order of Amory's notes, and he
+kept it because the argument "seemed to want it". The typed copy, the carbon and the
+printed copies all follow it. When the abstract asks for "the order given", it means
+this one. The page Pell reads aloud is the last page of chapter 14, which is the last
+page of the book.
 
 ### The everybody-rolls stage
 
@@ -160,10 +169,10 @@ them to come closer. The last page, read aloud to a room, asks it to come to the
 | Play clock | Fiction | What everybody notices |
 |---|---|---|
 | 0:15 | 10.30 am | The river is over the lower path. It has not rained upstream |
-| 0:50 | Noon | The Sanatorium telephones: **Hark has gone out of a window** |
+| 0:50 | Noon | **Hark goes out of a window.** If the players are at the Sanatorium, they hear the crash. If nobody went, it telephones Ott |
 | 1:30 | 1.30 pm | A boy delivers a poster: *Mr Pell's Viva, Public Welcome. Free Copies* |
 | 1:50 | 2 pm | You can hear the presses from the library, in perfect time with the rain |
-| 2:20 | 3 pm | The bell. Forty people are waiting quietly outside the hall |
+| 2:20 (2:25 at the latest) | 3 pm | The bell. Forty people are waiting quietly outside the hall |
 
 ---
 
@@ -176,14 +185,15 @@ character gets a bonus die.** A failure still gives the middle column.
 |---|---|---|---|---|---|
 | **1** | The bound copy's chapters are **not in the order of the abstract**. The order was chosen to do something to the reader | The department | Mathematics or Library Use (**Hallowes**) | **Rule 2:** break the order and it stops working | You read too far. Sanity 0/1D3, and the tap in the corner says your name |
 | **2** | The bibliography cites **a book by Hark dated 1928**, next year | The department | Spot Hidden or Law (**Veale**) | It was not there in January. Pell added it after a dream | Lyle walks in and tidies the page away. You must ask Pell himself |
-| **3** | Hark is not raving. He is **answering somebody**, and leaves gaps for the replies | The Sanatorium | Medicine or Psychology (**Ott**) | Warmth and loud noise bring him back to himself for a minute at a time | Hark hears you talking about the river. Stage 1 of the Weir starts with him already on the wall |
+| **3** | Hark is not raving. He is **answering somebody**, and leaves gaps for the replies | The Sanatorium | Medicine or Psychology (**Ott**) | Warmth and loud noise bring him back to himself for a minute at a time | Hark hears you talking about the river. Stage 1 of the Weir starts with him already on the wall, and **needs one more success** |
 | **4** | The four sentences give **a place**: the old Garrison Brook, which runs **under the examination hall** | Hark's page, any map | Geology or Navigate (**Keel**) | You reach the hall early in Act Three: one free success there | It takes an hour. Move the Countdown on one line |
-| **5** | Copy 1 was lent to **a man with a signet ring**. The ring's seal is pressed into the damp slip. It is **the Dean's** | Library desk | Library Use or Spot Hidden (**Crowder**) | He took it to the **University Press** | The Dean's porter overhears. Stage 1 of the Press has the doors locked |
+| **5** | Copy 1 was lent to **a man with a signet ring**. The ring's seal is pressed into the damp slip. It is **the Dean's** | Library desk | Library Use or Spot Hidden (**Crowder**) | He took it to the **University Press** | The Dean's porter overhears. The Press has its doors locked, and **stage 1 there needs one more success** |
 | **6** | Dr Sze read it **out of order** and is well. She cannot hear water | Sze's office | Psychology or Charm (anyone) | She will come to the viva: one free success there | She breaks down first. She tells you, but she will not come |
 | **7** | Amory's notes: **"It does not want describing. It wants reading out."** | North stack | Occult, History or Library Use (anyone) | **Rule 3**, plainly. And: *it goes to whoever finishes* | The box is full of water. Sanity 1/1D4 as the ink moves |
 | **8** | The brook under the hall has **a sluice**, and its wheel is in the hall's boiler room | Calloway's survey sheets, or the porter | Engineering or Mechanical Repair (**Calloway**) | It opens with the right tool, which you now have: one free success there | You find it in the dark, by falling in. 1D3 damage |
 
-**Fallbacks:** if nobody goes to the Sanatorium, Ott is telephoned with clue 3. If
+**Fallbacks:** if nobody goes to the Sanatorium, it telephones Ott at 0:50 with clue 3,
+and the players meet Hark on the river road: start the Weir at stage 2. If
 nobody goes to the library, the poster (Countdown 1:30) gives clue 5.
 
 ---
@@ -267,7 +277,7 @@ is running like a boy, down the lawns, over the river road, to the weir.
 |---|---|---|---|
 | **1. The grounds** | Wet lawns, a spiked wall, two attendants who have stopped to listen to the gutters | You are close enough to shout | He gains a lead. One player of the GM's choice takes 1D3 from the wall |
 | **2. The river road** | A coal truck, a flooded road, the plank walk along the weir, breaking up | You reach the plank walk together | The plank goes. **One player is in the river** (whoever failed worst) |
-| **3. The water** | Hark stands to his chest in brown water, still writing on the surface with one finger. The current has hands in it | Hark is out, and anyone else too | Everybody who went in takes 1D6. Hark comes out, but his pages go down the river to the Press |
+| **3. The water** | Hark stands to his chest in brown water, still writing on the surface with one finger. The current has hands in it | Hark is out, and anyone else too | Everybody who went in takes 1D6. Hark comes out, but his pages go down the river to the Press, where the printers fish them out and read them. **Stage 1 of the Press needs one more success** |
 
 **Six jobs:** run (CON) · take the truck or an ambulance (Drive Auto) · swim
 (Swim, or STR on a rope) · hold the rope or the plank (STR) · talk him round
@@ -335,6 +345,10 @@ steam or fire (Engineering, Luck) · drive (Drive Auto) or jump for the van (DEX
 | **Printers** (one per player) | HP 11 · Fighting 40%, 1D3, or a grab (STR 60 to break) · stop when hurt, deafened or scalded |
 | **Dean Trowbridge** | HP 12 · Fighting 30% · Persuade 75%: a player he targets rolls POW or loses their action agreeing with him |
 
+**Locked doors and wet pages.** If clue 5 was failed or Hark's pages came down the
+river, stage 1 needs one more success than usual. If both happened, it is still only
+one more.
+
 **If the van gets away or is caught, the bell rings either way.** The Dean, if
 caught, asks politely whether he may still attend.
 
@@ -366,13 +380,21 @@ some fight the water, some examine Pell.
 |---|---|---|---|
 | **1. "How much"** | Water comes up between the floorboards. The doors swell shut. The audience stands and hums | Pell pauses, puzzled, and looks at the table | The water is at the knee. Anyone who failed takes 1D3 from furniture on the move |
 | **2. "Which way"** | The carafe overflows and does not stop. The audience tries to hold you still, kindly | Pell hears himself. He is frightened, and wants help | Waist deep. One examiner is under the table: drowning rule, and somebody must go in |
-| **3. "It remains only to"** | The windows are green. There is a shape in the water the size of the room. **Sanity 1/1D8** | The reading stops. The water waits | It stops one word short. **The river takes one person who has read it** unless a player steps in: roll POW, and lose 1D10 Sanity either way |
+| **3. "It remains only to"** | The windows are green. There is a shape in the water the size of the room. **Sanity 1/1D8** | The reading stops. The water waits | It stops one word short. **The river takes one person who has read it**, unless a player steps in (see below) |
 
 **Six jobs:** turn the sluice wheel (STR, Mechanical Repair; clue 8) · fire the
 boiler for heat and noise (Engineering, Luck) · **examine Pell on the science**
 (Geology, Engineering, Mathematics) · **show him what it did** (Persuade, Medicine,
 Hark's page) · shuffle his pages (DEX, Fast Talk, Library Use) · hold the audience or
 the door (STR, Intimidate, Fighting) · write the minute backwards (Veale, Shorthand).
+
+**Stepping in.** The river reaches for the Dean if he is in the hall, and for Agnes
+Thurlow if he is not. If neither is there, it is somebody in the audience. It never
+takes Pell, because he is still needed, and it only reaches for a player's character
+if that player agrees. Nobody steps in: that person walks into the water and is not
+seen again. Somebody steps in: **both of them live.** The one who stepped in loses
+1D10 Sanity and rolls POW. On a success, that is all. On a failure, they can hear the
+river from now on, and their epilogue should show it.
 
 **Free successes** from clues 4, 6 and 8 are spent here, one per stage. If copies
 reached the audience, each stage needs **one more** success.
@@ -394,7 +416,23 @@ ends. Lyle, soaked and apparently unaware of it, asks for the committee's decisi
 Pell agreed, ending 2 if he did not. **If somebody attacks Pell,** the reading stops
 and the vote still happens: Lyle insists.
 
-**Who was in charge of the copies?** Any left unpulped are the last line.
+### The copies
+
+There are seven. Tick them off as they go. Players will forget the carbon.
+
+| # | The copy | Where it is | How it goes |
+|---|---|---|---|
+| **1** | The examiners' bound copy | On the department table, then in front of the players at the viva | They destroy it themselves |
+| **2** | The carbon, loose in a folder | Hallowes has had it since February. With four players it is on the department shelf | Somebody has to remember it |
+| **3** | Library copy 1 | The Dean has it. It leaves with him in the van | Winning stage 3 of the Press |
+| **4** | Library copy 2 | In Agnes Thurlow's bag, beside her crate | She gives it up once she has stopped reading |
+| **5** | The two hundred printed copies | The Press, then the van | Winning stage 3 of the Press. If the Dean got away, they are in forty laps and under the chairs |
+| **6** | The proofs, and the type they were printed from | The Press | Winning stage 2 of the Press |
+| **7** | Pell's own draft | In his satchel, under the table at the viva | He tears it up himself in the first ending. In the others he keeps it |
+
+**Every copy is destroyed** only when all seven are gone. So that needs the first
+ending, or the last one if the players then take the satchel. Amory's box and Hark's
+pages are not copies. Neither has the last page.
 
 ---
 
@@ -417,7 +455,7 @@ Ask each player for one picture of their character a month later. Prompts:
 
 Then hand over the third slip, `H3-B`, and say nothing: *14 March. Pell, A. One
 copy.* It is signed in a hand somebody at the table will recognise. **Leave it out
-if every copy was destroyed.** They have earned a clean ending.
+if all seven copies are gone.** They have earned a clean ending.
 
 ---
 
@@ -443,6 +481,14 @@ Clue bonuses and stage targets need no other change: half the table is half the 
 | **Dean Merrick Trowbridge**, 61 | *Charming, generous, no longer alone in his head.* Wants everyone to read it | The Press |
 | **Agnes Thurlow**, 23 | *Has never enjoyed a book so much.* | The Press |
 | **Prof. Bertram Lyle**, 63 | *Skims everything, which is why he is safe.* Wants to finish by four | Department, the Chair |
+| **Corliss Amory**, drowned 1851 | *A surveyor who learned to read a river.* Wanted to write the last page | His box, in the north stack |
+| **The department clerk** | *Soaked, and worried about the files.* Wants somebody to stop the water | The burst pipe |
+| **Two Sanatorium attendants** | *They have stopped to listen to the gutters.* They want nobody to shout | The Sanatorium grounds |
+| **The Dean's porter** | *Hears everything and repeats it to the Dean.* Wants to be useful | The library, if clue 5 is failed |
+| **The hall porter** | *Has kept that boiler going for years.* Wants a dry floor. Knows the sluice | The examination hall |
+| **The boy with the poster** | *Wet, cheerful, paid by the sheet.* Wants to finish his round | Wherever the players are at 1:30 |
+| **Eleven printers** | *Strong, gentle, and nobody blinks.* They want her to finish reading | The Press |
+| **The audience**, forty of them | *They stand up at the same moment.* They want to hear the end | The viva |
 
 ---
 
@@ -457,6 +503,7 @@ Clue bonuses and stage targets need no other change: half the table is half the 
 | `H2-C` | Amory's last entry |
 | `H3-A` | Pell's closing page, unfinished |
 | `H3-B` | The third slip |
+| `COPIES` | GM only: the seven copies, to tick off |
 
 **Art to show:** `S8-ART-01` examination room (Act Three) · `S8-ART-02` the bound
 thesis (Introduction) · `S8-ART-03` Hark at the window (Act One) · `S8-ART-04` the
