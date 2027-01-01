@@ -1,6 +1,6 @@
 # THE FAVOUR — Pregens (7 agents, seat 4–6)
 
-**Status: v2 — matched to scenario v2.0, 2026-12-28.** The seven printed sheets are
+**Status: v2 — matched to scenario v2.1, 2027-01-01.** The seven printed sheets are
 still used unchanged; this file says what each Agent does in this game. They are the finished
 **THE PRINCES BRIDE** agents, unchanged. **Source of truth for the sheets** is
 Tim's printed PDF, `dee-sanction-agent-sheets.pdf`, with the audit and wiring

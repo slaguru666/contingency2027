@@ -2,7 +2,9 @@
 
 > *They hanged her to pay a debt. She spoiled the coin. Now it has come for what it is owed.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** New night exhumation, new descent into
+**Status: v2.1, 2027-01-01.** Gaps closed since v2.0: the fear die, the four courtesies,
+free successes, what opens the third ending, what happens if nobody chooses, who wrote
+the false paper, and names for the villagers. **v2.0 was the action rewrite, 2026-12-28.** New night exhumation, new descent into
 the mine, a rolled dawn hearing, eight skill-based clues, and something for every
 Agent to do. Dice odds checked on paper; **not yet run at a table.** The quiet version
 is kept in [`superseded/the-favour-v1.md`](superseded/the-favour-v1.md).
@@ -34,8 +36,13 @@ is kept in [`superseded/the-favour-v1.md`](superseded/the-favour-v1.md).
   Favour** each, used as printed on the sheet.
 - **For this game, an Ability gives a Step-Up, not a free answer.** Players like to
   roll. *(A table ruling. The book lets a plain Ability succeed with no roll.)*
-- **Unravelling** starts at d8. Step it at the two places marked **Unravelling**, and
-  nowhere else.
+- **Unravelling** is the fear die. It starts at d8. At the two places marked
+  **Unravelling**, and nowhere else, every Agent who is there rolls theirs. **On a 1 or 2
+  it drops one size** (d8 to d6, then d4) and the player says how the fear shows.
+  Anything else, they hold their nerve. *(Table ruling: leave out the book's table of
+  effects, to keep the scene moving.)*
+- **A free success** is earned from a clue. Spend it once, in the scene it names, after
+  the dice are down: **it counts as one more success for that stage.**
 - **Mechanics inline:** `[DEE: Resource — what it does]`
 - **The clock counts play time.** Pause it for the break. **Hard rule: at 2:20 the
   church bell rings and you go to Act Three.**
@@ -52,7 +59,8 @@ well: say what.
 
 ### THE PAID — GM quick-reference
 
-The two earlier victims, hanged about 1520 and 1551. They were accepted as payment, so
+The two earlier victims: **John Askew**, hanged about 1520, old, with long white hair, and
+**Tobias Kell**, hanged in 1551, who is bald. They were accepted as payment, so
 they work for it now, **as its bailiffs.** Grey as lead, rope-necked, courteous, very
 strong. They do not hate anybody. They have come to collect.
 
@@ -195,11 +203,17 @@ second column.
 | **5** | The witness paper from 1581 is **a forgery**, and a good one | `H2-B` | Intellectuall (**Graves**) | You can prove it to a magistrate: one free success in Act Three | Garratt has to point it out himself. *"I did see that word. I went on."* |
 | **6** | Anne had **a lead coin under her tongue**. It is cracked through | The open grave | Intellectuall or Supernaturall (**Lynton**) | A cracked coin is a payment refused. **It is worth something to whoever sent it** | The coin burns you with cold. 1 Hit |
 | **7** | The thing has **come down as far as the low houses** | The mine mouth, the miners' row | Physicall or Intellectuall (**Henry**, or anyone) | The way in and out: one free success in the Mine | A rung gives. 1 Hit |
-| **8** | **It can be bargained with**, if you bring it something real | Ezra Winterbourne | Intellectuall (anyone) | The bargain is cut on **a tally stick**, kept in the mine. Whoever holds it can change the terms | He tells you because he has decided that you will not be leaving |
+| **8** | **It can be bargained with**, if you bring it something real | Ezra Winterbourne | Intellectuall (anyone) | The bargain is cut on **a tally stick**, kept in the mine. Whoever holds it can change the terms | He tells you because he has decided that you will not be leaving. **Either way, he teaches the four courtesies, or any that are missing** |
 
 **Fallbacks:** if Judith is never asked, she comes to the grave that night. If nobody
 opens the chest, Rye brings the book. If Winterbourne is never pressed, his offer covers
 clues 4 and 8.
+
+**The four courtesies must be known before the mine.** Agnes's sheet has two and Henry's
+has the other two, so a table without Henry can miss half of them. Clue 2 gives all four
+on a success. If any are still missing, **Winterbourne says them in his kitchen**, as his
+father taught them to him. If nobody goes to the kitchen, he says them at dusk, when he
+points the way up the hill.
 
 ---
 
@@ -264,7 +278,7 @@ awake.
 | Stage | What is happening | Win it | Price if lost |
 |---|---|---|---|
 | **1. Digging** | Stony ground, a shallow box, a watchman's light going round the church | You are down to the lid, and unseen | The watchman shouts. Lanterns come out of the alehouse |
-| **2. The box** | She is small. In her hands is a folded sheet of lead. **Unravelling: step it.** Then something knocks on the coffin, **from below** | You have the plate, and the coin if you looked | The floor of the grave goes. One Agent is in it to the waist with something holding their ankles: 1 Hit |
+| **2. The box** | She is small. In her hands is a folded sheet of lead. **Unravelling: everybody at the grave rolls it.** Then something knocks on the coffin, **from below** | You have the plate, and the coin if you looked | The floor of the grave goes. One Agent is in it to the waist with something holding their ankles: 1 Hit |
 | **3. The chase** | Villagers with torches on one side. On the other, coming down the hill in no hurry, **two tall grey men with ropes round their necks** | You get clear, with Anne laid back decently, and nobody can swear it was you | You get clear, but someone is recognised, and each Agent who Faltered takes 1 Hit |
 
 **Six jobs:** dig (Physicall) · keep watch or lead the watchman astray (Intellectuall) ·
@@ -306,11 +320,15 @@ Split into two or three groups. Five short scenes, six or seven minutes each.
 - **Reverend Rye** (clue 4). He signed as a witness in 1581. *"They told me it was the law.
   It was. That's the worst of it."*
 - **Garratt's ledger** (clue 5). `H2-A`: fees in a steady hand, verdicts in a shaking one.
-  He goes through the forged paper line by line, like a craftsman with a bad joint.
+  He goes through the forged paper line by line, like a craftsman with a bad joint. **If
+  they ask who wrote it:** Rye did, at Winterbourne's kitchen table. The miner, Christopher
+  Peacock, cannot read. He put his cross where he was told, and his debt was cancelled.
 - **The mine mouth** (clue 7). The boards are new. They lie on the grass, broken
   outwards. Bare footprints, going both ways.
 - **Winterbourne's kitchen** (clue 8). He will tell them all of it if they ask him
-  straight. He has a son who does not know.
+  straight, **and he teaches them any of the four courtesies they do not have**: *"My
+  father made me say them every night, like a prayer. I never said them to my own lad."*
+  His son **Adam**, 35, comes in with the milk, and does not know.
 
 **Garratt asks one thing** in a quiet moment: *"At Faversholme there was meadowsweet on a
 sill, in October. How ought a man to speak to whatever left it?"* If an Agent teaches him
@@ -318,9 +336,11 @@ the courtesies, **note it.** It opens an ending.
 
 ### Judith
 
-At dusk her door is open. Four elders have taken her up the hill. She named the names,
+At dusk her door is open. Four elders, **Metcalfe, Dinsdale, Calvert and Thwaite**, have
+taken her up the hill. She named the names,
 she has nobody, and there is a night left. **They mean to pay early.** Winterbourne did
-not agree to it. He will say which way they went.
+not agree to it. He will say which way they went, and tell them any courtesy they are
+still missing.
 
 ### ACTION — *The High Workings* *(30 min)*
 
@@ -328,7 +348,7 @@ not agree to it. He will say which way they went.
 |---|---|---|---|
 | **1. The ladders** | Eighty feet of wet rungs. The elders are coming up as you go down, and will not meet your eye. One of them has your rope | You are down, with light and rope | You are down. The rope is cut above you, and each Agent who Faltered takes 1 Hit |
 | **2. The drowned level** | Black water to the chest, then to the roof for a body's length. **Something takes hold of your hand to help you through** | You are through with one lamp dry | One Agent comes up in the wrong place, alone, in the dark, next to somebody breathing. 1 Hit |
-| **3. The counting floor** | A chamber as neat as a chapel. Tally marks on every wall. Judith is on a stone, unharmed, with a lead coin on her tongue. The Paid stand on either side. Behind them is a passage, and it is knocking. **Unravelling: step it** | **Judith is free, and the tally stick is yours** | Judith is free. The stick stays, **or** someone snatches it and gives it something: a year of their life, the memory of a face, their true name |
+| **3. The counting floor** | A chamber as neat as a chapel. Tally marks on every wall. Judith is on a stone, unharmed, with a lead coin on her tongue. The Paid stand on either side. Behind them is a passage, and it is knocking. **Unravelling: everybody there rolls it** | **Judith is free, and the tally stick is yours** | Judith is free. The stick stays, **or** someone snatches it and gives it something: a year of their life, the memory of a face, their true name |
 
 **Six jobs:** climb and carry (Physicall) · light and rope (Intellectuall) · swim or hold
 breath (Physicall) · treat the hurt (Lynton) · bargain with the Paid (Supernaturall) ·
@@ -377,13 +397,18 @@ evidence, for four pounds six shillings, and I knew it."* The hand is still held
 |---|---|---|
 | **Garratt** | Always | He walks to them by himself. Quiet for thirty years. The village feeds you before you ride. You were each condemned for something very like this |
 | **The eleven names** | You have the list | It takes those who paid for Anne. Some are old and guilty. Two were children. It is exact, and you wrote it out |
-| **Nothing. Clear her, out loud, and tear up the bargain** | You have the tally stick, or two stages won | Anne is cleared and written down. The grey men look at the page, and **they cannot touch her or anyone wronged like her**, so they lie down. The debt is broken. So is the hill: the lead is finished and the village will starve or leave. **Dee's name was spoken** |
-| **A new bargain, politely** | You have the courtesies. Someone goes up the hill to make it: an Agent, or **Garratt, if he was taught** | It takes something real from whoever speaks, and it is theirs to name: a voice, a memory, never going home. It holds as long as they live |
+| **Nothing. Clear her, out loud, and tear up the bargain** | You have the tally stick, **or** you won at least two of the three stages of the Hearing | Anne is cleared and written down. The grey men look at the page, and **they cannot touch her or anyone wronged like her**, so they lie down. The debt is broken. So is the hill: the lead is finished and the village will starve or leave. **Dee's name was spoken** |
+| **A new bargain, politely** | You have the four courtesies (everybody should, by now). Someone goes up the hill to make it: an Agent, or **Garratt, if he was taught** | It takes something real from whoever speaks, and it is theirs to name: a voice, a memory, never going home. It holds as long as they live |
 
 **Compromises players will invent:** clear her in the register and not aloud (Dee is
 content, Garratt is not, and the hand is still out) · one Agent takes all of it on
 themselves (it works, and the epilogue is theirs) · get Cave to adjourn (the hand does
 not adjourn).
+
+**If nobody will choose:** the Paid wait, and they never get angry. Knock once on the table
+and ask, *"Who pays?"* Knock again: the grip tightens, or the hand comes a little nearer.
+**On the third knock they take whoever they are holding.** If they are holding nobody, the
+hand closes on Garratt.
 
 **If somebody attacks Cave:** he has four men. The Agents end up in the cell that held
 Anne, and the hand closes on Garratt.
@@ -431,7 +456,37 @@ One picture each, keyed to what each Agent was condemned for:
 | **Judith Ollerenshaw**, 44 | *Has waited six years to be asked* | Her house; the mine |
 | **Rev. Bartholomew Rye** | *Wants to have been somewhere else in 1581* | The church |
 | **Sir Marmaduke Cave** | *Not corrupt. Busy* | Sunday |
-| **The Paid** | *Were owed as well, once.* | The hill |
+| **The Paid**: John Askew and Tobias Kell | *Were owed as well, once.* | The hill |
+
+### The rest of the village
+
+Use them for a face in a doorway, a voice in the crowd or a pair of hands at the wall.
+**Nobody here is a monster.** The first eleven are the households that Anne named, in her
+order.
+
+| # | Who | What 1581 got them | In play |
+|---|---|---|---|
+| 1 | **Metcalfe**, 65, the low farm | A lease | One of the four elders. The one who cannot meet your eye on the ladders |
+| 2 | **Dinsdale**, 62, the lime kiln | A debt cancelled | One of the four elders. He has your rope |
+| 3 | **Raw**, 30, a miner, the miners' row | His father's debt cancelled | He has heard it under the floor. He will talk about the mine mouth |
+| 4 | **Calvert**, 60, the high pasture | A grazing right | One of the four elders, and the hardest |
+| 5 | **Mistress Harker**, 50, the alehouse | A lease | She counts the knocks under her breath |
+| 6 | **Sedgwick**, 55, the smithy | A daughter married | He nailed the boards over the mine, and he found them broken outwards |
+| 7 | **Thwaite**, 68, the dale foot | A grazing right | One of the four elders. He wants to stop, and will not say so |
+| 8 | **Christopher Peacock**, 45, a miner, the miners' row | A debt cancelled | His cross is on the false paper. He cannot read it |
+| 9 | **Hird**, 17, the beck side | A lease | Was eleven in 1581. His parents are dead |
+| 10 | **Kitching**, 16, the church lane | Her sister married | Was ten in 1581. Her father paid, and he is dead |
+| 11 | **Ezra Winterbourne** | A grazing right | See above |
+
+| Who | In play |
+|---|---|
+| **Adam Winterbourne**, 35, Ezra's son | Cheerful, kind, and knows nothing. He should find out on Sunday, in front of everybody, or from his father |
+| **The constable** | Leads the men from the alehouse on Friday night. He is brave until he sees the grey men |
+| **The watchman** | Goes round the church with a light. Easily led astray, and glad to be |
+| **Cave's four men** | Bored, armed, and not from here. They are the only people on Sunday who do not know what is coming down the hill |
+
+**Hird and Kitching are the "two who were children"** in the second ending. Let the players
+meet one of them before Sunday.
 
 ---
 
@@ -442,7 +497,8 @@ One picture each, keyed to what each Agent was condemned for:
 | `H1-A` | Dee's one line |
 | `H2-A` | Garratt's ledger, two pages |
 | `H2-B` | The forged witness paper. *"Thereupon"*, twice, from a miner |
-| `H2-C` | The register: three names, *pd. £4 6s* |
+| `H2-C` | The register: John Askew, Tobias Kell, Anne Suddaby, each *pd. £4 6s* |
+| `COURTESIES` | The four courtesies, on a card. Give it out as soon as they know all four |
 | `H2-D` | **Eleven ruled lines**, to fill in at the table |
 | `H2-E` | The lead plate |
 
