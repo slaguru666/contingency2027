@@ -32,8 +32,17 @@ is kept in [`superseded/the-favour-v1.md`](superseded/the-favour-v1.md).
   against you, the next smaller.
 - **A Falter is never "nothing happens".** You get what you wanted and it costs you: a
   Hit, a noise, a witness, a broken tool.
-- **3 Hits each.** At none, you are out of the scene. **One Fortune token and one
-  Favour** each, used as printed on the sheet.
+- **3 Hits each. At none, you are dying.** Each moment without help, roll a d6: on 1 to
+  3, mark it, and the third mark is death. A friend who spends a moment and succeeds at
+  **Intellectuall** steadies you. If the friend Falters, roll that d6 again at once.
+  *(Table ruling: once steadied, you sit out the rest of the scene.)*
+- **Getting Hits back:** six to eight hours of sleep brings back all of them. Less than
+  that brings back one for every two hours. A night's sleep also brings back one lost
+  size of the fear die. The only chance is between the grave and Saturday.
+- **One Fortune token each.** Spend it to re-roll any one throw, yours, a friend's or the
+  GM's. It does not come back during the game. The GM may give an extra one for
+  something splendid.
+- **One Favour each.** A small magic that works once, with no roll.
 - **For this game, an Ability gives a Step-Up, not a free answer.** Players like to
   roll. *(A table ruling. The book lets a plain Ability succeed with no roll.)*
 - **Unravelling** is the fear die. It starts at d8. At the two places marked
