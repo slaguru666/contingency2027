@@ -2,10 +2,12 @@
 
 > *It does not hate you. It only wants to be where the breath is.*
 
-**Status: v2.1, 2027-01-01.** v2.0 (2026-12-28) was the action rewrite: a chase
+**Status: v2.2, 2027-01-01.** v2.0 (2026-12-28) was the action rewrite: a chase
 through the fog, a raid on the works, a rolled finale on the water, and eight
 skill-based clues. v2.1 makes the action stages possible to lose, and settles the
-loose ends listed in [Changes in v2.1](#changes-in-v21). Dice odds checked on paper;
+loose ends listed in [Changes in v2.1](#changes-in-v21). v2.2 answers what happens when
+the players go another way: see [Changes in v2.2](#changes-in-v22). Dice odds checked
+on paper;
 **not yet run at a table.** The quiet version is kept in
 [`superseded/london-particular-v1.md`](superseded/london-particular-v1.md).
 
@@ -53,6 +55,12 @@ and cough brown. `[Sanity 1/1D4 the first time.]` A wet cloth and charcoal (clue
 gives a bonus die, and so do Benjamin's respirators (clue 8). **The two do not add
 up.** If the players have both, then in Act Three each player rolls with one bonus
 die, and may re-roll one failed breath. It cannot be shot or struck.
+
+**How long a breath lasts.** In an action stage, one roll covers the whole stage.
+Anywhere else, one roll lasts about a minute. Somebody who stays in the cold line for
+another minute rolls again **with a penalty die**, and so on for each minute after
+that. (A bonus die from cloth or a respirator cancels the penalty.) Ten breaths in
+clear air and they start afresh.
 
 ### The everybody-rolls stage
 
@@ -120,7 +128,9 @@ standards, on purpose: with that rule this party would win nearly every stage.
 | 2:55–3:10 | **Epilogue** *(15)* | One line each, then the certificate |
 
 **Planned content is 3:10.** The other twenty minutes are for a full table of six.
-**If late:** skip the lighterman (clue 4: Benjamin says it), then stage 1 of the Works.
+**If late:** skip the lighterman (saves about 7 minutes; Benjamin says clue 4), then
+stage 1 of the Works (saves about 10; start them inside the hall). If you skip the
+lighterman they still get the launch: Mull has the key, and his four men will crew it.
 
 ### Where the dice are (per player, table of six)
 
@@ -287,6 +297,12 @@ shouts it.
 **Nell is always saved.** She has a page of Edward Hollis's delivery notes stuck to
 her boot. They have been blowing down from the wharf all week.
 
+**If nobody goes after her,** the constable does. Wherever the players are waiting,
+she comes running out of the fog with her lamp, and the cold line is behind her. He
+crawls out last, coughing brown. He lives, but he cannot say a word. Everybody rolls
+breath, and you go straight to stage 3: the only way is up. Her boot still has the
+note on it.
+
 ### Break
 
 From the roof, over the top of the fog, you can see two chimneys on the River Lea.
@@ -325,10 +341,26 @@ place.*
 carboys if the works is kept out of it. 512 men. He asks for a hand on it. They may
 promise, refuse, or lie.
 
-**Who the three were:** people caught out on the marshes, one each winter, before
-Edward took over. They are not the four on the map, and not the two workmen of 1893.
-All nine names are on his list. If a player asks who they were, the names are yours
-to make up.
+- **If they promise, or lie,** he believes them. He shakes hands, and gives his list of
+  names to the person whose hand he shook.
+- **If they refuse,** he does not bargain. *"No. I don't suppose I should, either."* He
+  tells them about the cellar and the respirators just the same, because four people
+  are dead. But he will not come in the boat, and he puts the list into the hand of
+  whoever said no: *"Then you had better have this."* If the table needs another pair
+  of hands on an oar, it is one of Mull's men.
+
+Either way **the list (`H2-D`) is now in somebody's pocket**, ready for the last scene.
+
+**The names on his list.** Nine people. Benjamin can say the first five without
+looking.
+
+| Who | When, and how |
+|---|---|
+| **George Sallow** and **William Rudd**, workmen | The night of 3 November 1893, at the retort, when it was made |
+| **Amos Tull**, eel-catcher | January 1894. He was out on the marsh before light |
+| **Hannah Pike**, laundress | February 1895. She took the short way home across the marsh |
+| **Daniel Frayne**, railway watchman | December 1895. He had a fire in his hut |
+| **Mary Pargeter, Samuel Adey, Thomas Wicks, Mr Coyne** | This winter, after Edward took over. The four on the map |
 
 ### Scene 3: ACTION — *The Retort House* *(30 min)*
 
@@ -338,7 +370,7 @@ out. The night shift is on bonus, and Edward has told them there are saboteurs a
 | Stage | What is happening | Win it | Price if lost |
 |---|---|---|---|
 | **1. The yard** | Dogs, a wall, a gatekeeper with a rattle, stokers with shovels | You are in the retort house before the alarm | The rattle goes. 1D4 each to those who failed, and one extra stoker in stage 2 |
-| **2. The fires** | A long hall of furnace doors. One stoker each. Heat, ladders, a flue damper wheel twenty feet up | **Both stacks die.** The glow goes out of the sky | You kill one stack; the other blows its door. 1D6 burns to one player |
+| **2. The fires** | A long hall of furnace doors. One stoker each. Heat, ladders, a flue damper wheel twenty feet up | **Both stacks die.** The glow goes out of the sky | Both stacks still go out, but the second one blows its furnace door off doing it. 1D6 burns to one player |
 | **3. The cellar** | With the fires out the hall cools, and the thing comes down the dead chimney after the last warm air in the building: you. The carboys are glass, waist high, a two-man lift | All three carboys are on the cart | **One carboy smashes.** Everybody rolls breath. You have two |
 
 **Six jobs:** fight (Fighting, Dodge) · climb to the damper (Climb, DEX) · talk the
@@ -349,7 +381,20 @@ open (Chemistry, Luck) · carry the glass (STR, CON).
 | Who | Stats |
 |---|---|
 | **Stokers** (one per player) | HP 12 · Fighting 45%, 1D3 + 1D4 · stop at half HP, or when they see the frost on the furnace doors |
-| **Edward** | HP 11 · Fighting 35%. Comes in during stage 3 |
+| **Edward** | HP 11 · Fighting 35%, 1D3. Comes in during stage 3 |
+| **Two yard dogs** | HP 6 each · Bite 40%, 1D4 · they stop for thrown food, a hard blow, or the cold line, which they feel before people do |
+| **The gatekeeper** | HP 10 · Fighting 30%, 1D4 (a stick) · he wants to spin the rattle, not fight. One hit or one good lie stops him |
+
+These are for a player who insists on a fight. The stage is still one roll each. The
+**constable** in Act One is HP 12, Fighting 45%, truncheon 1D6, and he does what Mull
+tells him. **Benjamin** has HP 9 and does not fight.
+
+**One furnace left open** as a decoy is not a stack burning. Its smoke goes nowhere.
+
+**If a stack is still burning at 2:25,** because they ran out of time or never went
+in, go to Act Three anyway. The smoke is still feeding the thing, so **stage 1 of the
+Basin needs one more success than usual.** The night shift puts the stack out itself at
+first light, when men start to drop.
 
 **Edward sees it.** The breath of the man beside him goes out like a candle. If
 somebody saves the stoker (First Aid), Edward carries a carboy himself. *"Say I
@@ -391,6 +436,20 @@ Meteorology, POW) · pour (DEX, Chemistry) · keep a decoy fire burning on the l
 **Free successes** from clue 2 are spent here. **If only two carboys came,** stage 1
 has none: it is finding the way, and nothing more.
 
+**If they come with no carboys,** because it is 2:25 and the glass is still in the
+cellar, or because they never went to the works, they get **one.** It is waiting at the
+lock on a handcart, packed in straw. Edward has brought it, with frost in his hair:
+*"There wasn't time for the others."* (If Edward is dead, it is a stoker.) Stages 1 and
+2 pour nothing. They are finding the way and holding on. The one carboy is in
+somebody's hands at the end of stage 3, and by itself **it is not enough:** see the rule
+under the four endings.
+
+**Nunn's ampoule** (attempt nine, 1895) is a near miss. It is not the thing, and it is not
+Benjamin's reagent. If she breaks it in the open air it goes off like a flare: hot,
+white, and gone in a few seconds. The thing turns to it, because it is warm. That is
+**one free success in any one action stage.** It costs her 1D3 burns, and she no longer
+has a signature item to steady her. It cannot make a second thing.
+
 ### The choice *(8–10 min)*
 
 The sun comes in over the warehouse roof, and for the first time anybody has ever
@@ -406,8 +465,9 @@ somebody's pocket. What do you do?**
 | **Do not pour. Let it sink** | Always | It sleeps in the mud till next winter. Someone must run the chimneys and keep the list. Benjamin offers the weather glass to one player by name |
 | **Keep it.** A stoppered jar of it, for science | Always. Usually Nunn | It is over in London. It is not over |
 
-**If stages 1 and 2 were both lost,** the last carboy is not enough alone. Somebody can stay in the boat and hold it there with their own breath until
-the sun is up: roll CON, and lose 2D6 HP. They may live.
+**If stages 1 and 2 were both lost, or there was only ever one carboy,** the last
+carboy is not enough alone. Somebody can stay in the boat and hold it there with their
+own breath until the sun is up: roll CON, and lose 2D6 HP. They may live.
 
 **If somebody shoots a Hollis:** the choice still stands, but nobody alive knows how
 to steer it. Cross out the third ending.
@@ -422,7 +482,7 @@ One picture each, a month later. Prompts:
 - **Shand:** the fourth certificate. **What does she write?**
 - **Mull:** the next foggy night, his hand on the door.
 - **Crale:** the headline, or the blank space where it would have been.
-- **Nunn:** what is in the ampoule now.
+- **Nunn:** what is in the ampoule now. If she broke it: what she carries instead.
 - **Larke:** whether Mr Coyne's family ever learned who set him down there.
 
 ### Closing (read aloud, adapt)
@@ -466,11 +526,30 @@ Hand Shand's player `H1-B` again, and a pencil. The game ends when it is signed.
 | `H2-A` | The fog register, five lines |
 | `H2-B` | Edward's firing order, with his father's note |
 | `H2-C` | Benjamin's three rules |
+| `H2-D` | Benjamin's list of nine names |
 
 **Art to show:** `S6-ART-01` Blackfriars Bridge (Introduction) · `S6-ART-02` Limehouse
 Causeway (the chase) · `S6-ART-03` the chimneys (the break) · `S6-ART-04` the river
 from the launch · `S6-ART-05` the Basin (Act Three). **Still to draw:** the retort
 house; the rooftops above the fog.
+
+---
+
+## Changes in v2.2
+
+Nothing in the main line of the story has changed. These are answers for when the
+players do something else.
+
+- **No carboys at 2:25:** Edward brings one to the lock. One is not enough alone.
+- **A stack still burning:** stage 1 of the Basin needs one more success. Losing stage 2
+  of the Works now plainly puts out both stacks.
+- **They refuse Benjamin's price:** he tells them everything anyway, and stays behind.
+- **Nobody goes after Nell:** the constable does, and the fog comes to the players.
+- **Breath:** one roll for a stage, or for a minute. Then a penalty die.
+- **Numbers** for the dogs, the gatekeeper, the constable and Benjamin.
+- **Five names** for the earlier dead, and a new handout, `H2-D`, Benjamin's list.
+- **Nunn's ampoule:** one free success, once, and 1D3 burns.
+- **If late:** how many minutes each cut saves.
 
 ---
 
