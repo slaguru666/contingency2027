@@ -7,7 +7,8 @@ action sequences, four horror scenes. v2.1 had the fixes from
 [`desk pass 1`](../playtest/perpetual-order-v2-desk-1.md). **v2.2 closes four gaps found
 while making the learning page:** paying is now clearly not the same as signing, a good
 run in the Tunnel earns something, the evening has its own five minutes, and every small
-part is in the roster. Not yet run at a live table. The quiet one-room
+part is in the roster. It also now says why Shearing can safely die on the Saturday in
+Choice 1. Not yet run at a live table. The quiet one-room
 version is kept in
 [`superseded/perpetual-order-v1.1.md`](superseded/perpetual-order-v1.1.md).
 
@@ -156,8 +157,9 @@ wanted ever since to bring the rest up with it.
 
 **But it is not finished.** There can only be one of a man. While the real
 Shearing lives, his double is only half here. It can bring others back one at a
-time, on cold tides, and no more. On the day Shearing dies, the river can give
-back everyone it has ever had.
+time, on cold tides, and no more. On the day Shearing dies, the double is whole,
+and he can bring up everyone the river has ever had. **It is the double who does
+it, so he has to be out in the world that day.** Choice 1 works because he is not.
 
 **Shearing found the rule that saved him by accident.** The double followed him
 home and could not cross his threshold, because he had paid his rent. So he paid
@@ -973,6 +975,13 @@ landlord will take a shilling. **Let a player write it, on the real handout.**
 Hythe took the room and would not take the hundred years, so they are still Shearing's. He
 has the one day. They catch up with him on Saturday night, in a chair, in the
 warm, all at once and without any pain. **Saturday is the Epilogue.**
+
+**Why his death is safe this time.** Hythe needs Shearing dead, and he needs to be out in
+the world when it happens. Now he is the one in the paid room. While the rent is paid it
+stays Friday in there, so the Saturday when Shearing dies never comes for him. If the rent
+ever stops, it comes all at once, and he walks out finished. That is why somebody has to
+keep paying. **If a player asks,** Shearing knows: *"When I stop, he starts. But it will
+not be Saturday where he is, so long as somebody pays."*
 
 **If someone shoots or fights Hythe:** bullets go in like stones into a pond. He is
 polite about it. A punch or a pulled chain knocks him out of shape for one round, which is
