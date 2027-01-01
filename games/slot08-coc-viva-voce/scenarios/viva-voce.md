@@ -2,8 +2,10 @@
 
 > *Four hundred pages on the drainage of the Miskatonic valley. At three o'clock he will read you the last one aloud.*
 
-**Status: v2.1, 2027-01-01.** v2.0 with its gaps closed: which reading order is
-dangerous, a full list of the copies, what it means to step in for somebody, and
+**Status: v2.2, 2027-01-01.** v2.2 adds *When the players surprise you*: what
+happens if they never go to the Press, if you cut the van, if they try to stop the
+viva early, and if somebody drops to 0 Hit Points. v2.1 settled which reading order
+is dangerous, listed the copies, and said what it means to step in for somebody and
 what every lost roll does. v2.0 was the action rewrite of 2026-12-28: new river rescue, new raid on the
 University Press, a rolled viva, eight skill-based clues, and a vote for every
 player. Dice odds checked on paper; **not yet run at a table.** The quiet version
@@ -32,6 +34,8 @@ is kept in [`superseded/viva-voce-v1.md`](superseded/viva-voce-v1.md).
   temporary insanity.
 - **Drowning:** roll CON each round. From the first failure, take 1D6 each round
   until you can breathe.
+- **At 0 Hit Points** a character is unconscious, not dead. See *When the players
+  surprise you*.
 - **Mechanics inline:** `[CoC: Skill — what it does]`
 - **The clock counts play time.** Pause it for the break. **Hard rule: aim to ring
   the bell for the viva at 2:20. At 2:25 it rings whatever is unfinished.**
@@ -109,7 +113,9 @@ hard success counts as two. Ask for the description first and the roll second.
 | 2:55–3:10 | **Epilogue** *(15)* | One line each, then the slip |
 
 **Planned content is 3:10.** The other twenty minutes are for a full table of six.
-**If late:** cut clue 6 (Sze says it), then the third stage of the Press.
+**If late:** cut clue 6 (Sze says it), then the third stage of the Press (stage 2
+then decides who has the copies). If the Weir starts late, begin it at stage 2, the
+river road.
 
 ### Where the dice are (per player, table of six)
 
@@ -194,7 +200,10 @@ character gets a bonus die.** A failure still gives the middle column.
 
 **Fallbacks:** if nobody goes to the Sanatorium, it telephones Ott at 0:50 with clue 3,
 and the players meet Hark on the river road: start the Weir at stage 2. If
-nobody goes to the library, the poster (Countdown 1:30) gives clue 5.
+nobody goes to the library, the poster (Countdown 1:30) gives clue 5. If nobody opens
+Amory's box, Agnes Thurlow gives them rule 3 when she stops reading: *"It wants
+reading out, to the end. It comes to whoever finishes."* If they miss that too, Pell
+says it proudly as he stands up to read, and tells them he is quoting Mr Amory.
 
 ---
 
@@ -349,6 +358,10 @@ steam or fire (Engineering, Luck) · drive (Drive Auto) or jump for the van (DEX
 river, stage 1 needs one more success than usual. If both happened, it is still only
 one more.
 
+**If you cut the van,** stage 2 decides. Stop the presses, and the van never leaves:
+the printed copies and the Dean's own copy are pulp or yours. Lose stage 2, and the
+Dean gets away with them.
+
 **If the van gets away or is caught, the bell rings either way.** The Dean, if
 caught, asks politely whether he may still attend.
 
@@ -433,6 +446,21 @@ There are seven. Tick them off as they go. Players will forget the carbon.
 **Every copy is destroyed** only when all seven are gone. So that needs the first
 ending, or the last one if the players then take the satchel. Amory's box and Hark's
 pages are not copies. Neither has the last page.
+
+---
+
+### When the players surprise you
+
+| If | Then |
+|---|---|
+| **They never go to the Press** | The presses at 1:50 are the nudge. If they still stay away, it counts as losing the van. At the bell the Dean arrives with two hundred copies, and Agnes Thurlow comes with him, with copy 2 in her bag. Every stage of the viva needs one more success. The proofs and the type are still at the Press, so that copy is not destroyed |
+| **They burn or hide the bound copy** | Let them, and tick it off. The viva still goes ahead, because Pell reads from his own draft |
+| **They take Pell's draft as well** | If the printed copies got to the hall, he borrows one. If not, he says the last page from memory and gets words wrong. Each stage of the viva needs one fewer success, but always at least one |
+| **They tell Pell the truth before three** | He is worried about Prof. Hark, but he cannot believe it of his own thesis. He wants to hear it from the whole committee. Whoever told him gets a bonus die in the viva to *show him what it did* |
+| **They ask Lyle to cancel** | He will not. The notice has gone up, and he would like to finish by four |
+| **They keep Pell away, or lock the hall** | The river opens the doors at three. Somebody who is affected stands up and reads instead: the Dean if he is there, then Agnes, then one of the audience. Run the three stages as written. Lyle still calls the vote, but the first ending is shut unless somebody fetches Pell to agree to it |
+| **Somebody drops to 0 Hit Points** | They are unconscious, not dead. Do not count them when you work out half the table. First Aid wakes them with 1 Hit Point. Until then the player can run Dr Sze, Lyle or a porter. They wake in time to vote |
+| **They drop to 0 in the water** | Another player spends their stage roll to pull them out. If nobody does, the river puts them on the bank when the scene ends. They wake with 1 Hit Point and lose 1D10 Sanity. It does not keep a player's character unless that player agrees |
 
 ---
 
