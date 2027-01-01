@@ -1,6 +1,6 @@
 # CLOSING WEEKEND — pregenerated characters
 
-**Status: v2.1 — matched to scenario v2.1, 2027-01-01.** Numbers are unchanged from the
+**Status: v2.2 — matched to scenario v2.2, 2027-01-01.** Numbers are unchanged from the
 audited v1. Each counsellor now has a clue and a crisis roll. Six counsellors plus four
 second characters. Call of
 Cthulhu 7e, modern rules · Camp Loon Point, upstate New York · Saturday
@@ -168,7 +168,7 @@ Nothing else changes — not a stat, not a relationship, not a piece of gear.
 | 2 | **Bobbie Ferrante**, 19 · waterfront director, 2nd summer | *Owns the lake. Pulled four kids out of it alive this summer, and pulled Marcy out dead in July.* | She pulled Marcy out of the lake on 18 July; she signed the waterfront log "clear" for the hour Marcy died | Get into and under the water — the boathouse crawlspace, the boats, the thing in four feet of lake |
 | 3 | **Darla Quist**, 22 · senior counsellor, nursing student, camp health office | *The nearest thing this camp has to a doctor. She did the first aid on Marcy in July.* | She dictated the drowning report; Denny typed it, and suggested the time she put in it | Read a body and say what actually happened to it, and work the health office drugs cabinet |
 | 4 | **Jonah Prye**, 20 · camp office assistant, 3rd summer | *Files everything, reads everything, and has never once been asked what he thinks.* | He read the incident log cover to cover in June, out of boredom, and saw nothing | Work the office: the log, the reports, the handwriting, the files, the keys, the Apple IIe |
-| 5 | **Marisol "Sol" Reyes**, 18 · arts & crafts and photography, 1st summer | *Took the June staff photo. Nine people. One of them is holding something behind his leg.* | She took a second photo a moment later, never printed | Produce an image — the Polaroid, the contact sheets, the craft-shed darkroom — and notice what is in a frame |
+| 5 | **Marisol "Sol" Reyes**, 18 · arts & crafts and photography, 1st summer | *Took the June staff photo. Eight people. One of them is holding something behind his leg.* | She took a second photo a moment later, never printed | Produce an image — the Polaroid, the contact sheets, the craft-shed darkroom — and notice what is in a frame |
 | 6 | **Dougie Vanzetti**, 19 · mess hall, drives the wagon, 2nd summer | *Put Nair in the shampoo on Thursday and will absolutely say "I'll be right back."* | In August he dared Tad to quit in front of everyone. Nine days later Tad quit | Hold the table's mood up for ninety minutes, drive the wagon, and talk anybody into anything |
 
 ---
@@ -443,7 +443,7 @@ report. Jonah never drops — he is in the 4-player core.
 
 ## 5. MARISOL "SOL" REYES — 18 · arts & crafts and photography, first summer
 
-*Took the June staff photo. Nine people. One of them is holding something behind his leg.*
+*Took the June staff photo. Eight people. One of them is holding something behind his leg.*
 **Your line:** *"Did anyone else just hear that?"*
 
 | STR | CON | SIZ | DEX | APP | POW | INT | EDU |
@@ -483,7 +483,7 @@ you have to hold it while it does.**
 *(Once per session, with it in hand and said out loud what it means to her, take
 a **bonus die** on one roll.)*
 
-**Key memory:** June, the staff photo on the dock. You counted to three
+**Key memory:** June, the staff photo outside the mess hall. You counted to three
 twice, because somebody moved.
 **Who you knew before June:** Nobody. This is your first summer, and you met
 everyone here in June. **Bobbie**, the waterfront director, taught you the dock
@@ -898,7 +898,7 @@ Marcy.
 
 - **What you know:** Marcy was alive at 4.40 on 18 July. The call lasted four minutes and was ordinary family talk. She was not upset, and she did not say where she was going next.
 - **What you believe:** Somebody here was careless and lied to cover it up. You do not think it was murder.
-- **What you do not know:** Who wrote the report. Nobody has signed it.
+- **What you do not know:** Who chose the time. The report is signed by Darla Quist, from the health office. The note at the bottom is in somebody else's handwriting.
 - **Tonight:** You have promised yourself you will be fair. Can you be, once you know who it was?
 
 **Playing Peter:** state the document, then wait · you are polite until you are

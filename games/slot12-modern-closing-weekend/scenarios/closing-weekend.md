@@ -2,7 +2,8 @@
 
 > *Camp Loon Point shuts for good on Monday. Some of you stayed for one more night.*
 
-**Status: v2.1 — gaps closed, 2027-01-01** (v2.0 action rewrite, 2026-12-28). The comedy is
+**Status: v2.2 — answers for when the players do something else, 2027-01-01** (v2.1 closed the
+first gaps the same day; v2.0 action rewrite, 2026-12-28). The comedy is
 now a set of dares with dice in them, the hunt is a proper action scene, the last walk is rolled, and there are eight
 skill-based clues. In v2.1 he gets people more often, so the deaths that the game promises
 now happen; the odds come from 15,000 simulated hunts. **Not yet run at a table.** The quiet
@@ -162,8 +163,13 @@ himself.
 
 **Denny is at the party until nine,** helpful and sober, fetching wood. He slips away twice:
 ten minutes at sunset, *"for firewood"*, when he tries the mask on by the trees, and two
-minutes at 8.50. **He is the one they send to look at the fuse box.** At 8.50 he rang the sheriff
-to complain about the noise. Some part of him wanted to be stopped.
+minutes at 8.50, when he swaps a fuse for one that will not last and rings the sheriff to
+complain about the noise. **He is the one they send to look at the fuse box**, and he takes the
+rest of the fuses with him. Some part of him wanted to be stopped.
+
+**He could take it off himself.** Any wearer can, at any time. The mask talks them out of it. In
+the bad years it stopped when there was nothing left of the summer to promise, and they sat
+down where they were. The name ends it sooner, because it is somebody else's voice.
 
 ### Timeline
 
@@ -185,7 +191,7 @@ to complain about the noise. Some part of him wanted to be stopped.
 |---|---|---|
 | 0:45 | Sunset. Denny has gone for firewood | Somebody is standing between cabin four and the trees, not doing anything |
 | 1:00 | 9 pm | The lights go out. Denny says that he will go |
-| 1:20 | 9.40 | The telephone. Not dead: **cut** |
+| 1:20 | 9.40 | The telephone. Not dead: **cut**. The camp truck is across the road |
 | 1:45 | 11 pm | The distributor cap is gone from every car that was left alone |
 | 2:20 | 1 am | Cabins one and six are on fire |
 
@@ -280,7 +286,9 @@ he says.
 
 - At the fire, ask who wants to walk off into the trees. **The first two who say yes, go.**
 - Ask them, quietly, which would like to die first: *"You'll be back after the break as
-  somebody else."* If both or neither, the lower Luck roll stays behind.
+  somebody else."* If both or neither, whoever does worse on a Luck roll stays behind.
+- **Nobody wants to go?** Denny needs a flashlight. Everybody rolls Luck, and the two worst
+  go. Anyone who says a plain no to dying first is passed over, and the next worst goes.
 - The lights go out. Denny says that he will look at the fuse box.
 - One of the two comes back.
 
@@ -302,7 +310,7 @@ a door handle turns.
 
 - **The office:** Jonah and Darla. The telephone, the log, the two reports.
 - **The boathouse:** Bobbie and Sol. A crawlspace, a beam, and an empty place where
-  something has been lying.
+  something has been lying. **They pass the fuse box on the way back,** for clue 8.
 - **The kitchen and the cars:** Russ and Dougie. Hollis has coffee on. *"Sit down. You'll
   want to be sitting down."*
 
@@ -405,6 +413,41 @@ One picture each, for the character you ended with.
 > Tuesday the ninth is clear and bright. The boathouse comes down before ten. By lunchtime
 > there is a flat place by the water where the first building at Camp Loon Point stood for
 > sixty-three years. Somebody has left a cooler on the beach. The lake is exactly the same.
+
+---
+
+## If they do something else
+
+What the players are most likely to try that the scenes above do not expect.
+
+### In Act One
+
+| If they… | Then |
+|---|---|
+| **Go over to the figure by cabin four** | Nobody is there. The grass is pressed flat where two feet stood for a long time. They cannot catch him: he is not running, and he is farther off than he should be. A moment later Denny calls from the fire pit. If Sol took a Polaroid, it shows a tall shape with something flat and pale where the face should be. It does not say who |
+| **Go to the woodpile to find Denny** | The barrow is there, half full, and he is not. Then he walks out of the trees with an armful. *"The dry stuff's farther in."* Say no more than that |
+| **Accuse Denny, or keep hold of him, before nine** | He is not angry. He asks what he is supposed to have done. If they mean the photograph, it was a bit of old board. **When the lights go out, he is gone.** No roll, and nobody is hurt by it. If they shut him in the walk-in, he left by the hatch, like the raccoon. They were right: once there is a body, this counts as one of the three clues that say who it is |
+| **Go with him to the fuse box** | If one person goes, ask them quietly if they would like to die first. **That is the first body.** If more go, his flashlight goes out ahead of them, and he is not there. Go on to the first body |
+
+### In Act Two
+
+| If they… | Then |
+|---|---|
+| **Will not split up** | Let them. They go round together: the kitchen, the office, the boathouse, ten minutes each. They will not finish. **At 1:45 the hunt starts anyway.** Hollis comes along and tells clues 4 and 5 as they walk. The spares carry 2, 4, 5 and 7 |
+| **Put the fuses back** | The lights come on all over the camp. At 1:45 he cuts the main cable, and the hunt starts in the dark |
+| **Leave somebody with Prine's cruiser** | It counts as a car left alone as soon as nobody is in it. **If somebody stays with it, it still runs:** one free success in the hunt. That person gets no clue scene. It is on the camp side of the truck, so it cannot drive out |
+| **Try to leave before 1:45** | **Trying to leave starts the hunt, with stage 3, Run.** He is on the road in front of them. Win it, and they are at Niamh's car and could go: play it as in *He Walks*, but what they see in the mirror is one light, moving in the camp. Anyone who stays or turns round plays Hide and Hold next. Lose it, and everybody does. The nearest telephone is twenty minutes past the gate, and nobody can be here before daylight |
+
+### Saying his name early
+
+- **Before nine** it is only his name. He has not put the mask on yet.
+- **Shouted from a distance, or through a door,** he stops for one breath. Everybody sees it. **One
+  free success in that stage,** once in the night. It is not enough: it has to be to his face, with one true
+  thing.
+- **If somebody walks out to him in the hunt and does it properly, let it work.** Play *Ten feet*
+  there and then, with whoever goes along. Afterwards he sits down where he is. Cabins one and six are
+  already burning, so play *The fire*, leave out *The dock*, and go to *The choice*. The game ends early,
+  and it will be the story they tell.
 
 ---
 
