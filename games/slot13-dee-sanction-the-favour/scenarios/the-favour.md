@@ -432,7 +432,7 @@ One picture each, keyed to what each Agent was condemned for:
 > The road goes south between the grey walls. Behind you are nineteen houses, a church and
 > a mown field. There are white flowers on a grave, and this time there is a name.
 
-*(If Anne was never cleared, leave off the last six words.)*
+*(If Anne was never cleared, stop at "white flowers on a grave.")*
 
 ---
 
