@@ -431,7 +431,7 @@ One picture each. **Say what each of them did with the page.**
 | **The man called Daniel Teale** | Pasadena. Only heard about | He lives on Aaron's brother's name. He has a job and a dog, and he has done nothing |
 | **Mrs Abara** | Above the clinic | Bad hip, locked door. She has to be carried out of the fire |
 | **Her three lodgers, and her brother** | Above the clinic | The rest of the five upstairs. One of them owns the cat |
-| **The noodle seller** | Soto Street | Clue 4. He comes back in Jax's epilogue |
+| **The noodle seller** | Soto Street | Clue 4, and Jax's epilogue |
 | **The locksmith** | Soto Street | Clue 4 |
 | **The records clerk**, or the depot office | On the phone | Clue 7. If the roll fails, the clerk rings Teale |
 | **Oyelaran's lawyer** | Beside Oyelaran | Says what Oyelaran should not have to |
