@@ -418,7 +418,7 @@ One picture each, for the character you ended with.
 
 ## If they do something else
 
-What the players are most likely to try that the scenes above do not expect.
+What the players are most likely to try that the scenes do not expect.
 
 ### In Act One
 
@@ -440,7 +440,7 @@ What the players are most likely to try that the scenes above do not expect.
 
 ### Saying his name early
 
-- **Before nine** it is only his name. He has not put the mask on yet.
+- **At the party, before nine,** it is only his name. The mask is not on his face.
 - **Shouted from a distance, or through a door,** he stops for one breath. Everybody sees it. **One
   free success in that stage,** once in the night. It is not enough: it has to be to his face, with one true
   thing.
