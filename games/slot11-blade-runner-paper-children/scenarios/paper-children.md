@@ -26,8 +26,8 @@ at a table.** The quiet version is kept in
 - **System crash-course:** Blade Runner RPG. Every attribute and skill is a letter:
   **A = d12, B = d10, C = d8, D = d6.** Roll **two dice, attribute and skill. 6 or more
   on either die is a success.** 10 or more on one die is two.
-- **Pushing:** if you fail, re-roll every die that is not showing a 1. Each **1** then
-  costs you a point of **damage** (Strength or Agility) or **stress** (Intelligence or
+- **Pushing:** if you fail, re-roll every die that is neither a success nor a 1.
+  **Successes and 1s stay on the table.** Each **1** showing after the push costs you a point of **damage** (Strength or Agility) or **stress** (Intelligence or
   Empathy). **Humans push once. Replicants push twice, and always take stress.** Say it
   once, as a rules note, and never mention it again.
 - **Advantage** (help, good position): add a third die, the same as your lower one.
