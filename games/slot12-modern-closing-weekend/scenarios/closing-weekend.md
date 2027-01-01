@@ -2,9 +2,10 @@
 
 > *Camp Loon Point shuts for good on Monday. Some of you stayed for one more night.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** The comedy is now a set of dares with dice
-in them, the hunt is a proper action scene, the last walk is rolled, and there are eight
-skill-based clues. Dice odds checked on paper; **not yet run at a table.** The quiet
+**Status: v2.1 — gaps closed, 2027-01-01** (v2.0 action rewrite, 2026-12-28). The comedy is
+now a set of dares with dice in them, the hunt is a proper action scene, the last walk is rolled, and there are eight
+skill-based clues. In v2.1 he gets people more often, so the deaths that the game promises
+now happen; the odds come from 15,000 simulated hunts. **Not yet run at a table.** The quiet
 version is kept in [`superseded/closing-weekend-v1.md`](superseded/closing-weekend-v1.md).
 
 > **This file is self-contained** with
@@ -34,8 +35,9 @@ version is kept in [`superseded/closing-weekend-v1.md`](superseded/closing-weeke
 - **The clock counts play time.** Pause it for the break. **Hard rule: at 2:20 the cabins
   are burning and you go to Act Three.**
 - **Safety:** graphic slasher violence against young adults; stalking; drink and drugs;
-  period attitudes. **Your first character will probably die.** They are 18 to 22, not
-  children. Say the tool in use during seating, and then this:
+  period attitudes. **One of you is certain to lose a first character, and most tables lose
+  two or three.** They are 18 to 22, not children. Say the tool in use during seating, and
+  then this:
 
 > *"There is a killer, and he is not one of your characters. Nobody is playing a traitor.
 > Everything on your sheet is yours."*
@@ -44,19 +46,26 @@ version is kept in [`superseded/closing-weekend-v1.md`](superseded/closing-weeke
 
 Every player says what they do and rolls once. **In daylight at least half must succeed.
 After dark, more than half (4 of 6, 3 of 5, 3 of 4).** A hard success counts as two people.
-Win the stage and you are fine. Lose it and you still get through, **and he gets one of
-you.**
+Win or lose, you get through. **In the hunt and on the dock he takes his price from the
+people who failed: one of them if you won the stage, all of them if you lost it.** If
+nobody failed, he gets nobody.
 
 ### HE GETS ONE OF YOU — GM quick-reference
 
 He walks. He never runs. He is always closer than he should be. **You cannot beat him in a
 fight.**
 
-- **When a stage is lost,** pick the player who failed by most. Before you choose, any
-  player who failed may step forward instead.
+- **Stage won:** he gets **one** person who failed. Pick whoever failed by most, unless
+  another player who failed would rather step forward.
+- **Stage lost:** he gets **everybody** who failed.
 - **The first time he gets you, it is a near miss:** 1D6 damage, and you lose whatever you
   were holding.
 - **The second time, you are dead.** Describe it together. Make it good.
+- **Never more than one death in a stage.** If it would be two, the one who failed by most
+  dies. The others get away by an inch, unhurt, and are still on their last chance.
+- **Out of hit points counts as the second time.** That goes for the fire as well.
+- **The near miss in clue 8 counts** as that character's first.
+- **Keep a tick by each name.** A new character starts with no tick.
 - **Hitting him works for a moment.** Any hard success with a weapon puts him down for the
   rest of that stage. **He gets up. Twice.** A third time would kill him, and he is
   nineteen.
@@ -138,8 +147,8 @@ together.
 **The mask** is split plywood and canvas, bound with wire, cut flat across the eyes. It
 lies in the crawlspace under the boathouse, and it is older than the camp. **It does not
 possess you. It persuades you.** It always makes the same argument, in your own voice:
-**the summer must not end.** Eleven people have worn it since 1931. **Every one of them
-took it off.**
+**the summer must not end.** Eleven people wore it between 1931 and 1979. **Every one of
+them took it off.** Denny is the twelfth.
 
 **It comes off when somebody says the wearer's name to his face, close enough to be
 heard, with one true thing about him.** In 1954 it was somebody's brother.
@@ -151,9 +160,10 @@ himself.
 
 **On Tuesday the bulldozers come.** There is no next summer. So nobody may leave tonight.
 
-**Denny is at the party until nine,** helpful and sober, fetching wood. **He is the one
-they send to look at the fuse box.** At 8.50 he rang the sheriff to complain about the
-noise. Some part of him wanted to be stopped.
+**Denny is at the party until nine,** helpful and sober, fetching wood. He slips away twice:
+ten minutes at sunset, *"for firewood"*, when he tries the mask on by the trees, and two
+minutes at 8.50. **He is the one they send to look at the fuse box.** At 8.50 he rang the sheriff
+to complain about the noise. Some part of him wanted to be stopped.
 
 ### Timeline
 
@@ -173,7 +183,7 @@ noise. Some part of him wanted to be stopped.
 
 | Play clock | In the story | What everybody notices |
 |---|---|---|
-| 0:45 | Sunset | Somebody is standing between cabin four and the trees, not doing anything |
+| 0:45 | Sunset. Denny has gone for firewood | Somebody is standing between cabin four and the trees, not doing anything |
 | 1:00 | 9 pm | The lights go out. Denny says that he will go |
 | 1:20 | 9.40 | The telephone. Not dead: **cut** |
 | 1:45 | 11 pm | The distributor cap is gone from every car that was left alone |
@@ -194,8 +204,11 @@ gives the second column.
 | **4** | The camp has had a **bad year every seven to nine years since 1931** | The incident log, `H2-A` | Library Use or Accounting (**Jonah**) | Every one of them ended with somebody **sitting on the ground, crying** | It takes too long. The door handle turns |
 | **5** | In 1954 **his brother called to him, and he took it off** | Hollis; the clipping, `H2-B` | Charm or Fast Talk (**Dougie**) | The whole rule: **the name, to his face, and one true thing.** One free success in Act Three | Hollis tells you, and then says that he has known for seven years |
 | **6** | The cable was cut and the cars were stripped **by somebody who knows this place** | The pole; the wagon | Mechanical or Electrical Repair (**Russ**) | You can make one engine run. One free success in the hunt | The horn goes off. It does not stop |
-| **7** | Under the boathouse: **eleven sets of initials cut in a beam, and a fresh one. D.V.** | The crawlspace, from the water | Swim, Climb or Stealth (**Bobbie**) | How to get in and out unseen. One free success in the hunt | Tad is under there. He has been there for a week. Sanity 0/1 |
-| **8** | **Denny is not missing.** His jacket is folded on the fuse box, and the fuses are in the pocket | The fuse box | Listen, Track or Natural World (**anyone**) | He is behind you, and you know it before he moves. He lets you go | He is behind you. A near miss |
+| **7** | Under the boathouse: **eleven sets of initials cut in a beam, and a fresh one. D.V.** | The crawlspace, from the water | Swim, Climb or Stealth (**Bobbie**) | You see Tad's sneakers in time, and you do not have to look at the rest. You know how to get in and out unseen. One free success in the hunt | You put your hand on Tad. He has been there for a week. Sanity 0/1 |
+| **8** | **Denny is not missing.** His jacket is folded on the fuse box, and the fuses are in the pocket | The fuse box | Listen, Track or Natural World (**anyone**) | He is behind you, and you know it before he moves. He lets you go | He is behind you. A near miss, and it counts as your first |
+
+**Tad is under the boathouse whether the roll succeeds or fails.** The roll decides how
+close they get before they know.
 
 **Fallbacks:** Prine asks who rang at 8.50 (Denny did). Hollis has clues 4 and 5. Niamh has
 7. Peter has 2. **So every death makes the table cleverer.** If nobody has worked out who
@@ -248,8 +261,14 @@ kitchen timer. **Everyone who succeeds at a dare gains 1D6 Luck.**
 **Six jobs:** swim · drive · climb and balance · hide (Stealth) · cheat (Sleight of Hand,
 Fast Talk) · patch people up (First Aid).
 
-**Denny** keeps time, holds towels, and wins nothing. Let somebody notice that he has the
-best afternoon of anyone. *"Can we go again?"*
+**Denny** keeps time for the first two dares, holds towels, and wins nothing. Let somebody
+notice that he has the best afternoon of anyone. *"Can we go again?"*
+
+**Just before Ghost, send him away.** He looks at the sky, says *"We'll want more wood than
+that,"* and goes off with the barrow. Somebody else counts at the flagpole. **Denny and the
+figure by cabin four are never in view together.** He is back at the fire pit with a full
+barrow as the game ends. If anyone asks, he was at the woodpile, and nobody can say that he
+was not.
 
 ### The bonfire *(15 min)* — clues 1 and 2
 
@@ -291,13 +310,14 @@ a door handle turns.
 
 ### ACTION — *He Walks* *(30 min)*
 
-He has finished waiting. **From here he gets one of you whenever a stage is lost.**
+He has finished waiting. **From here he gets somebody in every stage: one of those who
+failed if you win it, all of those who failed if you lose it.** Keep the ticks.
 
-| Stage | What is happening | Win it | Price if lost |
+| Stage | What is happening | Win it: he gets **one** who failed | Lose it: he gets **all** who failed |
 |---|---|---|---|
-| **1. Hide** | Cabin three. Bunks, shutters, one torch between you. Footsteps on the porch, in no hurry. **They stop outside every door** | He goes past. You see the mask, sideways, through a shutter | He opens the right one. **He gets one of you** |
-| **2. Hold** | The mess hall. Tables against the doors, a gas range, a walk-in that latches from inside, forty feet of knives. He starts on the door with a fire axe | You hold it until he stops. Then it is quiet, which is worse | He was never at that door. **He gets one of you** |
-| **3. Run** | The gate. Niamh's Volkswagen is on the other side of it, and it starts. The camp truck is across the road. He is on the road as well, walking, **and he is in front of you** | You are at the car, engine running. You could go. **Somebody is still back there** | You are cut off and driven back to the lake. **He gets one of you** |
+| **1. Hide** | Cabin three. Bunks, shutters, one torch between you. Footsteps on the porch, in no hurry. **They stop outside every door** | He goes past. You see the mask, sideways, through a shutter. An arm comes in through the last one | He opens the right one |
+| **2. Hold** | The mess hall. Tables against the doors, a gas range, a walk-in that latches from inside, forty feet of knives. He starts on the door with a fire axe | You hold it until he stops. Somebody was standing too close to the service hatch | He was never at that door |
+| **3. Run** | The gate. Niamh's Volkswagen is on the other side of it, and it starts. The camp truck is across the road. He is on the road as well, walking, **and he is in front of you** | You are at the car, engine running. You could go. **Somebody was last, and did not get past him cleanly** | You are cut off and driven back to the lake |
 
 **Six jobs:** barricade (STR, Mechanical Repair) · keep silent (Stealth) · hear him first
 (Listen) · hit him (Fighting, Firearms) · drag somebody clear (First Aid, Dodge) · drive,
@@ -324,7 +344,7 @@ has an epilogue, and may take a spare character.
 | Stage | What is happening | Win it | Price if lost |
 |---|---|---|---|
 | **1. The fire** | Sparks in the pines, a gas tank by cabin four, and Hollis or somebody else still inside | Everybody is out, and nobody is behind you | Everybody is out. **1D6 burns** to each one who failed |
-| **2. The dock** | Forty feet of old planks. He comes to meet you. Somebody has to get the axe away from him, or keep him looking at them | The axe is in the lake | **He gets one of you** |
+| **2. The dock** | Forty feet of old planks. He comes to meet you. Somebody has to get the axe away from him, or keep him looking at them | The axe is in the lake. **He gets one who failed** | You are past the axe, and he still has it. **He gets all who failed** |
 | **3. Ten feet** | You have to keep walking. **Every player who is with you tells him one true thing about this summer,** and rolls the skill that goes with it: Charm, Psychology, First Aid, Swim, anything they can justify | He has stopped. He is listening. **Somebody can say it** | He has stopped. The axe is up. **Whoever says it has to say it from underneath** |
 
 **Six jobs:** go into a burning cabin (CON, Dodge) · use the lake (Swim) · take the axe
@@ -334,7 +354,8 @@ remember something good.
 **Then somebody says "Denny." No roll.** It must be a person who can also say one true
 thing about him. Counsellors can. Hollis can. **A stranger can too, if one of the dead or
 the living told them something.** If stage 3 was lost, the speaker takes 1D6 first, and
-says it anyway.
+says it anyway. **If that is the last of their hit points, they say it, it works, and then
+they die.**
 
 > He stops. He takes it off the way you take off a baseball cap. He is nineteen, and he is
 > crying. *"It's Tuesday,"* he says. *"On Tuesday it's just going to be* Tuesday." Then he
@@ -393,7 +414,7 @@ One picture each, for the character you ended with.
 |---|---|
 | **6** | As written |
 | **5** | No Russ. Dougie or Niamh can do clue 6 |
-| **4** | No Bobbie either. Anyone can swim under the boathouse. **He gets nobody on the first lost stage: it is always a near miss** |
+| **4** | No Bobbie either. Anyone can swim under the boathouse. **Even when a stage is lost, he gets only one of those who failed** |
 
 If a counsellor is not in play, they went home on Monday.
 
@@ -435,8 +456,14 @@ the bonfire (Act One) · `S12-ART-04` the crawlspace · `S12-ART-03` the mask (A
 - **Do not hint in Act One.** Laugh with them. Let Denny be useful.
 - **He waits.** When someone walks towards him and talks, he does not flinch, or tilt his
   head, or lift the axe. He waits.
-- **Eleven wearers, eight bad years.** Three of them took it off before anybody was hurt.
-  If a player works that out, let them have it.
+- **Eleven wearers before Denny, and seven bad years before this one.** So four of them took
+  it off before anybody was hurt. If a player works that out, let them have it.
+- **The last wearer was J. Amsden, in 1979.** It is on the last bad line of the log, and
+  Hollis was here.
+- **How many die.** In 15,000 simulated hunts for each size of table, with nobody spending
+  Luck, at least one person died in Hide, Hold, Run or the dock in more than 8 games out of
+  10, and the average was one or two. Spending Luck brings that down to between 6 and 8 games
+  in 10. The first body is on top of that.
 - **Do not choose who survives.**
 
 ---

@@ -1,6 +1,6 @@
 # CLOSING WEEKEND — pregenerated characters
 
-**Status: v2 — matched to scenario v2.0, 2026-12-28.** Numbers are unchanged from the
+**Status: v2.1 — matched to scenario v2.1, 2027-01-01.** Numbers are unchanged from the
 audited v1. Each counsellor now has a clue and a crisis roll. Six counsellors plus four
 second characters. Call of
 Cthulhu 7e, modern rules · Camp Loon Point, upstate New York · Saturday
@@ -600,8 +600,8 @@ forward instead of stalling it.
 
 ## The handover — designed to put a player back in the game inside 90 seconds
 
-1. **Death lands.** It is the second time he gets that character;
-   the player saw it coming. **The first body, at the end of Act One, is the
+1. **Death lands.** It is the second time he gets that character, or they are out of
+   hit points; the player saw it coming. There is never more than one death in a stage. **The first body, at the end of Act One, is the
    exception:** a volunteer with no dice, who always takes **Prine** at the break.
 2. **The GM slides the top sheet over immediately**, face up, without comment,
    and keeps running the scene for the others. The player starts reading at once.
@@ -761,7 +761,7 @@ drowned you carried every meal over to her, and she never asked you to.
 
 **Private (do not share):** The deaths in the log were not accidents. You have known since 1979, and told nobody.
 
-- **What you know:** You believe that in each bad year the killer was somebody from the camp, wearing a mask from under the boathouse. In 1979, your first summer here, you know it was. The killer was a staff member called R. Keeler.
+- **What you know:** You believe that in each bad year the killer was somebody from the camp, wearing a mask from under the boathouse. In 1979, your first summer here, you know it was. The killer was a staff member called J. Amsden. He was found on the beach, sitting down, crying.
 - **What you do not know:** Who is wearing it this year. Russ and Denny were both sent under the boathouse in June, so you have been watching them both since. You have no proof.
 - **How it ended in 1954:** There is a newspaper clipping about it in the office files. You have read it. If nobody finds it, ask the GM what you remember.
 - **Tonight:** Do you tell them everything, including that you could have warned them last week?
