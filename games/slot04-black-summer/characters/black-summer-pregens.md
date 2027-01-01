@@ -69,7 +69,7 @@ five." It is:
 
 And there is a **fourth object**: Dez Halloran's **stamped blank** — a chit body
 with a real stamp, no name and no photograph, taken off a dead corporal eleven days ago, on the first day of the airlift. It is worth everything and nothing, because the **stamp die that validates
-a name is inside the processing tent**. It is a route, not a chit, and the route
+a name is in the office in the old hangar, inside the wire**. It is a route, not a chit, and the route
 runs through the wire. It is on his sheet and nowhere else.
 
 ### What each table size does to the squeeze
@@ -98,7 +98,7 @@ four spends its time deciding *who*, which is also Black Summer, faster.
 | Route | Primary | Fallback |
 |---|---|---|
 | **Buy one** | Marcu — **Fixer** talent, 8 dice when haggling | The market exists without him; the price is on the handout; anyone can offer the moonshine or the drug stash |
-| **Forge the blank** | Halloran — holds it, needs the stamp die from the tent | **Absent at five and at four.** At five, put the blank in the market at a very high price, with the stamp die still inside the wire. At four, leave it out |
+| **Forge the blank** | Halloran — holds it, needs the stamp die from the hangar office | **Absent at five and at four.** At five, put the blank in the market at a very high price, with the stamp die still inside the wire. At four, leave it out |
 | **Be given one** | Raman — medical personnel may be being taken without chits (she does not know if it is true) | Vasquez offers a place to whoever he reads as most desperate |
 | **Steal one** | Mercer — Stealth 2, **Knows All the Tricks** | Boone knows which pocket a soldier keeps them in; or the crowd itself, during the set-piece |
 | **Learn the truth and trade it** | Marcu (the price of a chit collapsed early this afternoon) | Vasquez sells it, and Okonjo admits it. **Three independent routes to the truth** — see the table at the end. Boone left two days before the cancellation, so he does not know about it |
@@ -531,7 +531,7 @@ not giving up. He has never seen a picture of Hollis.
 **Private (do not share):** You have a blank chit, and nobody else knows.
 
 - **What it is:** A real chit with a real Army stamp, but no name and no photograph. You took it from a dead corporal eleven days ago.
-- **What it needs:** The validation die, which is inside the processing tent. You know exactly where.
+- **What it needs:** The Army's second stamp. It is in the office in the old hangar, inside the wire. You know exactly where.
 - **Why you keep quiet:** If you show it, everyone will argue about whose face goes on it. You already know your answer: yours.
 - **Tonight:** Do you put it on the table, or keep it for yourself?
 
@@ -585,7 +585,7 @@ Six sheets exist. **The game plays at four.**
 - **What it costs, stated plainly:** the **stamped blank leaves the table**, and
   with it the **PvP detector**. So: (a) **move the blank into the chit market** as
   an item for sale at a price nobody can comfortably pay, with the stamp die
-  still inside the tent — the forge route survives, it just costs money instead
+  still in the hangar office — the forge route survives, it just costs money instead
   of a conversation; and (b) **nobody can read the group any more**, so Mercer
   is markedly likelier to get away with it. The table becomes more paranoid and
   less informed. That is a fair trade, not a loss.
@@ -637,7 +637,7 @@ Six sheets exist. **The game plays at four.**
 **Act Two — The Line.** This is the long, social act and it wants the party
 moving in pairs through the tent city.
 
-| Table | Pair 1 — the market | Pair 2 — the processing tent / Vasquez | Pair 3 |
+| Table | Pair 1 — the market | Pair 2 — the wire / Vasquez | Pair 3 |
 |---|---|---|---|
 | **Six** | Marcu · Mercer | Boone · Halloran | Rusk · Raman (+ Mina) |
 | **Five** | Marcu · Mercer | Boone · Raman | Rusk (+ Mina) — **solo, see below** |

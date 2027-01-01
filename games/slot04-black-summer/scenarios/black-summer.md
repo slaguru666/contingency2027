@@ -2,7 +2,11 @@
 
 > *The plane leaves at dawn. There are three chits, and there are more of you than that.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** New bridge crossing, new break-in through
+**Status: v2.1, 2027-01-01.** Six gaps closed: pushing after a mess-up, where the stamp
+is, THE LINE at the start of Act Three, what the Major says, the empty seats, and chits
+with the wrong face.
+
+**v2.0 — action rewrite, 2026-12-28.** New bridge crossing, new break-in through
 the wire, a three-stage run for the plane, eight skill-based clues, and the crowd now
 moves because of what the players do. Dice odds checked on paper; **not yet run at a
 table.** The quiet version is kept in
@@ -25,7 +29,8 @@ table.** The quiet version is kept in
 - **Pushing:** if you fail, say what you do differently, **gain 1 Stress**, and roll again
   every die that is not a 6.
 - **A 1 on a Stress die is a mess-up.** You may still succeed, but something goes wrong:
-  lose 1 Health, or lose something you are carrying. The player chooses.
+  lose 1 Health, or lose something you are carrying. The player chooses. **You cannot push
+  a roll that has a mess-up in it.**
 - **Health is 3.** At 0 you are Broken, and somebody must carry you.
 - **Once a night, call on your Drive:** two extra dice, before you roll.
 - **Stress never goes down tonight.**
@@ -95,6 +100,9 @@ warning is always something else: birds, a dog, a door.
 **More seats can be won tonight:** Dez's blank, if someone steals the stamp; Mrs
 Adeyemi's, for insulin; Dr Raman's, if the rumour about doctors is true. **It is never
 enough for everybody.**
+
+**Mrs Adeyemi's two chits have the wrong faces on them, hers and her dead husband's.** For
+anybody else they are a gamble, exactly like chit C. Only Dez's blank can be made right.
 
 ---
 
@@ -290,11 +298,19 @@ Pairs, cutting between them, six or seven minutes each: **the market** (Teddy, C
 | **4** | Is pressing | The barriers bend. Somebody small goes down, and is picked up |
 | **5** | **Is gone** | Over the wire, all of them |
 
-**Only the players' choices and dice move it. There is no timer.** Up 1: a lost stage from
+**Only the players' choices and dice move it.** There is no timer. The one exception is the
+birds at 2:20. Up 1: a lost stage from
 here on, a gunshot, one family told. Up 2: the crowd told aloud. **Down 1:** anyone who
 does something calm and ordinary where the crowd can see it, and succeeds at Leadership or
 Manipulation. **Down 2, once:** Okonjo walks out and speaks to them herself. **It cannot
-pass 4 before Act Three.**
+pass 4 before Act Three, and the birds cannot take it past 4 either.**
+
+**What the Major says.** She will do it if a player asks her to. She asks for patience, and
+she does not mention the planes. She will not lie to them. If a player shouts the truth
+over her, that is the crowd told: up 2.
+
+> *"It will be light soon. Stay where you are until it is. When you can see the ground in
+> front of you, I will come out here and tell you where to walk."*
 
 ### ACTION — *Through the Wire* *(30 min)*
 
@@ -320,8 +336,9 @@ and lie (Manipulation; Cal rolls Stealth) · face the Major (Leadership) · stop
 > hundred times since lunch. I would be glad if you could show me where it's wrong. Go on.
 > You count."*
 
-**With the stamp, Dez's blank is a real chit** for one named person. Photograph and name
-go on it at the table.
+**With the stamp, Dez's blank is a real chit** for one named person. The Army's instant
+camera is on the same desk. Take the picture in the hangar, and draw the face and write
+the name at the table.
 
 **"Let's just walk north."** Say plainly that it is one of the endings, and that it is
 easy now and hard later.
@@ -337,7 +354,9 @@ easy now and hard later.
 > floodlight on the north tower swings round, and stops, and does not move again. Out on
 > the apron an engine catches. And four thousand people lift up their heads.
 
-**THE LINE goes up 1.** Ask, before the first stage: **does anybody tell them?**
+**THE LINE goes up 1, but not past 4.** The crowd never breaks before the players have done
+something. After this, a lost stage, a gunshot or the truth said aloud can take it to 5.
+Ask, before the first stage: **does anybody tell them?**
 
 ### ACTION — *The Grass* *(15–18 min)*
 
@@ -363,8 +382,13 @@ swamped. The thirty seconds become ten.
 adult. Two sisters, one chit between them. They were in front of you.
 
 - **Chit C:** Ortiz reads the back aloud. *"Pruitt, H."* **Noor is six feet away.** To
-  pass on it: Stealth or Manipulation, and she hears.
+  pass on it: Stealth or Manipulation, and she hears. Fail, and he hands it back and looks
+  at the next person.
+- **Either of Mrs Adeyemi's chits:** the same roll. The name on the back is ADEYEMI.
 - **Dr Raman:** the rumour is true. *"You a doctor? Get on. Just you."*
+- **"There are nine empty seats. Why can't we all go?"** Ortiz does not bend, and there is no
+  roll for it. *"If I take one without a chit, I have to tell four thousand people why not
+  them."* Doctors are the only exception.
 - **Taking a chit** (only if the table said yes): both roll Force or Mobility. More 6s has
   it. Nobody comments.
 
@@ -432,6 +456,23 @@ One question, then stop: **"Was the Major right?"**
 | **Hollis Pruitt** | The face on chit C | The stairs on Rivington Street |
 | **Mrs Adeyemi** | *Two chits, one sister* | The market |
 | **The Tatum brothers** | *Deal properly, and collect properly* | The market; the wire |
+
+### Smaller parts
+
+| Who | What they are for | Where |
+|---|---|---|
+| **The man from upstairs** | Shouts that the Army stops flying at dawn. He is the Runner a moment later | The basement |
+| **The grandfather** | Infected hand, silent radio. Will not leave. Clue 1 | The porch on Flatbush |
+| **The boy at the window** | Upstairs, watching the road. He saw you coming | The porch on Flatbush |
+| **The nurse** | Knows that the children are not on the list. Clue 7 | The wire |
+| **Mrs Adeyemi's sister** | Needs the insulin | The tent city |
+| **The man reading aloud** | How the crowd looks when THE LINE is at 1 | The line |
+| **The patrol, and the dog** | Two soldiers, and a dog that remembers you | The fence |
+| **The bitten guard** | The price of losing the pen | The pen |
+| **The fifty-two children** | Not on the list. Lia is one of them | The pen |
+| **The soldiers' families** | What the last plane is really for. Clue 5 | The apron |
+| **The boy of eleven** | A chit, and no adult | The ramp |
+| **The two sisters** | One chit between them | The ramp |
 
 ---
 
