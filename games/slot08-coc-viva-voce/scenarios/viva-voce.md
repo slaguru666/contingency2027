@@ -2,7 +2,8 @@
 
 > *Four hundred pages on the drainage of the Miskatonic valley. At three o'clock he will read you the last one aloud.*
 
-**Status: v2.2, 2027-01-01.** v2.2 adds *When the players surprise you*: what
+**Status: v2.3, 2027-01-01.** v2.3 says why the river does not come when Agnes reads
+on at the Press. v2.2 added *When the players surprise you*: what
 happens if they never go to the Press, if you cut the van, if they try to stop the
 viva early, and if somebody drops to 0 Hit Points. v2.1 settled which reading order
 is dangerous, listed the copies, and said what it means to step in for somebody and
@@ -341,7 +342,7 @@ you, with a ring on his finger and river water to his ankles.
 | Stage | What is happening | Win it | Price if lost |
 |---|---|---|---|
 | **1. The door** | The Dean talks; printers with ink rollers close in. They are strong and gentle, and they walk you towards the loading dock, which is over the river | You are inside | You are inside, with 1D4 bruises each for those who failed |
-| **2. The presses** | Flying belts, hot lead, a cylinder press that could take an arm. Thurlow is nine pages from the end | The machines stop. She stops with them and bursts into tears | She reads on. **Everyone rolls Sanity 1/1D6** as the floor drains answer her |
+| **2. The presses** | Flying belts, hot lead, a cylinder press that could take an arm. Thurlow is nine pages from the end | The machines stop. She stops with them and bursts into tears | She reads on. **Everyone rolls Sanity 1/1D6** as the floor drains answer her. She stops one page short, because the Dean takes the last page out of her hand |
 | **3. The van** | The Dean has gone, in a delivery van with the finished copies, along the flooded river road to the hall | You catch it. The copies are pulp or yours | He arrives first. Forty people will be holding a copy in Act Three |
 
 **Six jobs:** wreck the machine (Mechanical Repair, STR) · fight (Fighting, Dodge) ·
@@ -353,6 +354,12 @@ steam or fire (Engineering, Luck) · drive (Drive Auto) or jump for the van (DEX
 |---|---|
 | **Printers** (one per player) | HP 11 · Fighting 40%, 1D3, or a grab (STR 60 to break) · stop when hurt, deafened or scalded |
 | **Dean Trowbridge** | HP 12 · Fighting 30% · Persuade 75%: a player he targets rolls POW or loses their action agreeing with him |
+
+**Why the river does not come here.** Agnes never reads the last page aloud, so rule 3
+is not met. If nobody stops her, the Dean does. He lifts the page out of her hand and
+says, kindly, *"Not this one, my dear. This one is for Mr Pell, at three o'clock, with
+everybody listening."* He takes it with him to the van. The printed copies are complete.
+The same thing happens if the players never come to the Press.
 
 **Locked doors and wet pages.** If clue 5 was failed or Hark's pages came down the
 river, stage 1 needs one more success than usual. If both happened, it is still only
