@@ -14,16 +14,16 @@ the payoff on Saturday.
 | File | What it is |
 |---|---|
 | [`scenarios/paper-children-outline.md`](scenarios/paper-children-outline.md) | Synopsis, design intent, plot truth, act skeleton, open questions |
-| [`scenarios/paper-children.md`](scenarios/paper-children.md) | **The scenario, v2.2.** Action rewrite of 2026-12-28, gaps closed 2027-01-01 |
+| [`scenarios/paper-children.md`](scenarios/paper-children.md) | **The scenario, v2.3.** Action rewrite of 2026-12-28, gaps closed 2027-01-01 |
 | [`scenarios/superseded/paper-children-v1.md`](scenarios/superseded/paper-children-v1.md) | The earlier, quieter version, kept for reference |
 | [`characters/paper-children-pregens.md`](characters/paper-children-pregens.md) | **Pointer to the four shared AFTERIMAGE sheets** &mdash; essences, this case's hooks, each character's clue and crisis job, what a missing seat costs |
 | [`playtest/paper-children-desk-1.md`](playtest/paper-children-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, two criticals and six more findings (all addressed) |
 | [`playtest/paper-children-desk-2.md`](playtest/paper-children-desk-2.md) | Desk pass 2 &mdash; Act Two stress re-run at four players, V-K run twice with no re-rolls. **Both Shifts burned, nothing learned &mdash; the scenario working as designed.** Four-item fix list, one critical (not yet applied) |
 
-**Status: v2.2 (2027-01-01).** Three action scenes (the Fire, the Vernon Yard, One Front Door), a rival after the list, eight skill-based clues, and the Voight-Kampff corrected to two dice. Dice odds checked on paper.
+**Status: v2.3 (2027-01-01).** Three action scenes (the Fire, the Vernon Yard, One Front Door), a rival after the list, eight skill-based clues, and the Voight-Kampff corrected to two dice. Dice odds checked on paper.
 **Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
-**Remaining prep:** a desk pass of v2.2 at four players · new art listed at the end of the scenario.
+**Remaining prep:** a desk pass of v2.3 at four players · new art listed at the end of the scenario.
 
 ---
 *Blade Runner RPG © Free League Publishing & Alcon Entertainment. Private

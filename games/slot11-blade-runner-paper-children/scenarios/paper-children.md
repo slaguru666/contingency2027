@@ -2,7 +2,7 @@
 
 > *Every suspect has a perfect human identity. One of them was born in 1999 and died in 2000.*
 
-**Status: v2.2 — more gaps answered, 2027-01-01.** What changed is listed at the end. v2.0 was the
+**Status: v2.3 — the ledger spread follows the page, 2027-01-01.** What changed is listed at the end. v2.0 was the
 action rewrite of 2026-12-28: new runner at the clinic, new fire, a
 pursuit through a freight yard, a race to one front door, eight skill-based clues, and
 the Voight-Kampff roll corrected to two dice. Dice odds checked on paper; **not yet run
@@ -281,6 +281,12 @@ for his name, for the report. **Esteban Vicario.**
 
 **He is the second name on `H1-A`.** Let a player find it.
 
+**Then say this aloud:** *"The evidence van is not coming through that. The ledger is under
+your coat, and nobody has logged it. As far as the department knows, it burned."* From here
+on, **the ledger and its spread go wherever the torn page goes.** If somebody wants to log
+the ledger before the call, warn them first: that puts the four clients in the file,
+whatever happens to the page.
+
 **Take the break here.**
 
 ---
@@ -375,7 +381,11 @@ Twenty past four. **Captain Alma Reyes**, pleasant and busy. She collects finish
 > What happens after that isn't a decision anybody makes. It's just what the system does
 > with a name. Is it complete?"*
 
-**A named player must answer her, aloud.**
+**A named player must answer her, aloud.** Remind them what they are holding: the ledger, with
+four names and addresses, and the page, with all thirty-one. **Neither has been logged. One
+answer covers both.** If the page is filed, so is the ledger. If the page was lost, the
+ledger burned on Soto Street. If the page goes to the lawyer, the ledger goes with it. If they
+keep the page back to warn people, they keep the ledger back too.
 
 | Ending | What it takes | What it costs |
 |---|---|---|
@@ -506,6 +516,14 @@ draw:** the fire on Soto Street; the container on the hook.
 - **Vicario is not a saint.** He is a tired man who is good at his work.
 - **Keep the page on the table** where everyone can see it.
 - **Never tell them what the right answer is.** Reyes would like to go home.
+
+---
+
+## What changed in v2.3
+
+- The ledger spread no longer undoes the ending. The ledger comes out of the fire unlogged,
+  and it goes wherever the torn page goes, so the answer to Reyes decides for the four
+  clients as well.
 
 ---
 
