@@ -1,6 +1,6 @@
 # PAPER CHILDREN — pregenerated characters
 
-**Status: v2 — matched to scenario v2.0, 2026-12-28.** The four sheets are the finished
+**Status: v2 — matched to scenario v2.1, 2027-01-01.** The four sheets are the finished
 **AFTERIMAGE** sheets, in
 [`~/Git/Continuum2026/characters/afterimage-pregens.md`](../../slot02-blade-runner-afterimage/README.md)
 and its print pack. **This file is the pointer, not a second copy** — it says
@@ -47,7 +47,7 @@ Give each player their row on a card.
 | Character | Your clue | In a crisis, roll |
 |---|---|---|
 | **Rick** | **1** the body, **3** the ledger | Observation, Firearms, Insight. You talk people down |
-| **Jax** | **4** the street, **7** finding Teale | Connections, Mobility, Manipulation. Somebody always owes you |
+| **Jax** | **4** the street, **7** the phone call that finds Teale | Connections, Mobility, Manipulation. Somebody always owes you |
 | **Kael** | **8** making Moreno talk | Force, Mobility, Close Combat. You catch people who fall |
 | **Sloane** | **2** the cabinets, **6** the medical band | Tech, Medical Aid. The crane and the wounded are yours |
 
