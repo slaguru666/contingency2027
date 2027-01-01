@@ -1,6 +1,6 @@
 # THE LONDON PARTICULAR — Pre-Generated Characters (6 sheets, plays at 4)
 
-**Matched to scenario v2.0, 2026-12-28.** The numbers are unchanged from v1. New on
+**Matched to scenario v2.2, 2027-01-01.** The numbers are unchanged from v1. New on
 each sheet: the clue that character owns, and what to roll in a crisis.
 
 Built from the outline's five — Meteorological Office clerk, police surgeon,
