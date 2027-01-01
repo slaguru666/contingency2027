@@ -16,17 +16,17 @@ returning pregens' seams are the routes through it.
 | File | What it is |
 |---|---|
 | [`scenarios/the-favour-outline.md`](scenarios/the-favour-outline.md) | Synopsis, design intent, plot truth, act skeleton, returning-pregen seams, open questions |
-| [`scenarios/the-favour.md`](scenarios/the-favour.md) | **The scenario, v2.0.** Action rewrite of 2026-12-28 |
+| [`scenarios/the-favour.md`](scenarios/the-favour.md) | **The scenario, v2.1.** Action rewrite of 2026-12-28, with its gaps closed on 2027-01-01 |
 | [`scenarios/superseded/the-favour-v1.md`](scenarios/superseded/the-favour-v1.md) | The earlier, quieter version, kept for reference |
 | [`characters/the-favour-pregens.md`](characters/the-favour-pregens.md) | **Pointer to the seven shared *Princes Bride* agents** &mdash; taglines, each Agent's clue and job in this case, seat and drop order |
 | [`playtest/the-favour-desk-1.md`](playtest/the-favour-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, six findings (all addressed) and **both Dee Sanction rules items closed against the book** |
 | [`playtest/the-favour-desk-2.md`](playtest/the-favour-desk-2.md) | Desk pass 2 &mdash; Act Two stress re-run at four players. **The safest clue engine on the slate, verified: two Falters, two clues delivered.** 66 of 75 minutes. Five-item fix list, **two criticals** (not yet applied) |
 
-**Status: v2.0 (2026-12-28).** Two action scenes (the Grave, the Mine), a rolled dawn hearing, eight skill-based clues, and a clue and a job for every Agent. Dice odds checked on paper.
+**Status: v2.1 (2027-01-01).** Two action scenes (the Grave, the Mine), a rolled dawn hearing, eight skill-based clues, and a clue and a job for every Agent. Dice odds checked on paper.
 **Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
-**Remaining prep:** a desk pass of v2.0 at six players · handouts and print pack to
-match v2.0 · new art listed at the end of the scenario.
+**Remaining prep:** a desk pass of v2.1 at six players · new art listed at
+the end of the scenario. The printed handouts match v2.1.
 
 ---
 *The Dee Sanction © Paul Baldowski / All Rolled Up. Private convention play
