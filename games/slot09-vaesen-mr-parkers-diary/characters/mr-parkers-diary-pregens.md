@@ -1,6 +1,6 @@
 # MR PARKER'S DIARY — Pre-Generated Characters (6 sheets, plays at 4)
 
-**Status: v2.1 — matched to scenario v2.2, 2027-01-01.** Numbers are unchanged from the
+**Status: v2.1 — matched to scenario v2.3, 2027-01-01.** Numbers are unchanged from the
 audited v1. Each sheet now has a clue and a crisis roll.
 
 Six members of the Society, built for an archival mystery that ends on a frozen

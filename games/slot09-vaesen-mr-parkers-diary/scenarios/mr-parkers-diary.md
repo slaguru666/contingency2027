@@ -2,7 +2,8 @@
 
 > *The last twenty pages are in his hand. He has been dead for four months.*
 
-**Status: v2.2, 2027-01-01.** Seven more gaps are filled, mostly for players who do something
+**Status: v2.3, 2027-01-01.** The shape under the ice now stays beside the character who walks
+on to the lake in Act Three. v2.2 (the same day) filled seven more gaps, mostly for players who do something
 else, and the plot is the same. v2.1 (the same day) filled five gaps and checked two rules
 against the core book.
 v2.0 was the action rewrite of 2026-12-28. Three action scenes, eight clues opened by
@@ -293,11 +294,17 @@ says. "So did he. Come and see what you came across."*
 > dark shape underneath it. It is not swimming. It is where you are, in the way that a
 > reflection is. When you stop, it stops. When you step back, it steps back.
 >
-> It stays beside whichever of you was the first to read the last page.
+> You spread out along the bank, to see what it will do. It stays beside [name].
 
-*(That is Teddy, if he is in play. Only his player knows it.)*
+**The name is whoever is in the second gap in `H2-B`:** Vivian, or Teddy if she is not in
+play. That character writes the last page in Act Two and walks towards the water in Act
+Three, and this is the first sign that the lake has chosen them. Do not explain it. The
+players have the page, and can work it out.
 
-**Everybody rolls: Fear 2.** Then it is gone, and an old woman is looking at that one player,
+**If Teddy is in play and not in the second gap,** tell his player quietly that this is the
+lake in his dreams. What he says about it is up to him.
+
+**Everybody rolls: Fear 2.** Then it is gone, and an old woman is looking at that one character,
 kindly. *"Ah," she says.*
 
 **Take the break here.**

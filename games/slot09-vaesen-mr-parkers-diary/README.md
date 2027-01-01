@@ -9,13 +9,13 @@ frozen lake at night · a name to put together from three pieces.
 | File | What it is |
 |---|---|
 | [`scenarios/mr-parkers-diary-outline.md`](scenarios/mr-parkers-diary-outline.md) | Synopsis, design intent, plot truth, act skeleton, open questions |
-| [`scenarios/mr-parkers-diary.md`](scenarios/mr-parkers-diary.md) | **The scenario, v2.2.** Action rewrite of 2026-12-28, with twelve small gaps filled on 2027-01-01 |
+| [`scenarios/mr-parkers-diary.md`](scenarios/mr-parkers-diary.md) | **The scenario, v2.3.** Action rewrite of 2026-12-28, with thirteen small gaps filled on 2027-01-01 |
 | [`scenarios/superseded/mr-parkers-diary-v1.md`](scenarios/superseded/mr-parkers-diary-v1.md) | The earlier, quieter version, kept for reference |
 | [`characters/mr-parkers-diary-pregens.md`](characters/mr-parkers-diary-pregens.md) | **Six pregens**, audited against Vaesen creation, with the Mementos and the drop order |
 | [`playtest/mr-parkers-diary-desk-1.md`](playtest/mr-parkers-diary-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, three criticals and five more findings (all addressed) |
 | [`playtest/mr-parkers-diary-desk-2.md`](playtest/mr-parkers-diary-desk-2.md) | Desk pass 2 &mdash; Act Two stress re-run at four players. **The act is fixed: 62 of 70, eight minutes of real slack, neither cut needed.** Five-item fix list, one critical and **unresolvable without the Vaesen core book** (not yet applied) |
 
-**Status: v2.2 (2027-01-01).** Three action scenes (Across, the Mill at Night, the Crossing), eight skill-based clues, and a name in three pieces. Dice odds checked on paper.
+**Status: v2.3 (2027-01-01).** Three action scenes (Across, the Mill at Night, the Crossing), eight skill-based clues, and a name in three pieces. Dice odds checked on paper.
 **Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
 **Remaining prep:** a desk pass of v2.0 at six players · handouts and print pack to
