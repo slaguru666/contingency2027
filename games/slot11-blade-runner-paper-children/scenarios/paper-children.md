@@ -2,7 +2,7 @@
 
 > *Every suspect has a perfect human identity. One of them was born in 1999 and died in 2000.*
 
-**Status: v2.1 — gaps closed, 2027-01-01.** What changed is listed at the end. v2.0 was the
+**Status: v2.2 — more gaps answered, 2027-01-01.** What changed is listed at the end. v2.0 was the
 action rewrite of 2026-12-28: new runner at the clinic, new fire, a
 pursuit through a freight yard, a race to one front door, eight skill-based clues, and
 the Voight-Kampff roll corrected to two dice. Dice odds checked on paper; **not yet run
@@ -33,7 +33,7 @@ at a table.** The quiet version is kept in
 - **Advantage** (help, good position): add a third die, the same as your lower one.
 - **Mechanics inline:** `[BR: Skill — what it does]`
 - **The clock counts play time.** Pause it for the break. **Hard rule: at 2:20 Jax's
-  phone rings and you go to Act Three.**
+  phone rings and you go to Act Three.** With three players, it is Rick's phone.
 - **Safety:** infant death as records and grief, **never shown**; violence by institutions
   against people who have done nothing; a murder scene; a fire. **Retiring somebody
   sympathetic is possible.** Say the tool in use during seating.
@@ -47,6 +47,19 @@ two people, once per stage.
 
 **Two limits.** In any one stage, **each job can be done by only one player.** And **nobody
 may push in the third stage of a scene:** there is no time left for a second try.
+
+### When Health or Resolve runs out
+
+This is a short rule for this table, and it replaces critical injuries and breakdowns.
+
+- **At 0 Health you are down. At 0 Resolve you have frozen.** You take no more rolls in
+  this stage, and your roll counts as failed.
+- **Getting somebody back is a job**, like the other six: Medical Aid for Health, Insight or
+  Manipulation for Resolve. A success counts towards the stage, and puts them back on 1.
+- **When the scene ends** they are back on 1 anyway, and they carry a mark of it: a limp, a
+  shake, a gap in what they remember. Ask the player which.
+- **The dice never kill a player's character in this game.** If a player wants their
+  character to die on the hook or on Grace's stairs, that is theirs to offer, not yours.
 
 ### The Voight-Kampff — quick-reference
 
@@ -176,7 +189,7 @@ retired within the week.
 | 0:25 | 09:15 | A small key in the wall by the desk, and a clock face with one hand, near ten. *(Leave this out if clue 3 failed.)* |
 | 0:45 | 10:00 | A click, in every cabinet at once |
 | 1:30 | 13:00 | Dex Moreno has been asking for the same four people |
-| 2:20 | 15:35 | Jax's phone: *"Those two men you asked about. They're on Grace's street."* |
+| 2:20 | 15:35 | Jax's phone: *"Those two men you asked about. They're on Grace's street."* (With three players, Rick's phone.) |
 
 ---
 
@@ -245,6 +258,8 @@ Let two work inside and two on the street, then swap.
 - **The key.** Beside the desk. Turning it now does nothing. It wanted turning by her,
   with her thumb.
 
+**If they win clue 3, say the note aloud:** *"A.T. again. No."* It is not printed on `H1-A`.
+
 ### ACTION — *Ten O'Clock* *(25 min)*
 
 Every cabinet lights at once, white and hissing. **There are five people asleep or slow
@@ -309,7 +324,7 @@ and a stamped envelope in his hand.
 | Stage | What is happening | Win it | Price if lost |
 |---|---|---|---|
 | **1. The lanes** | Driverless trucks, forty tonnes each, that do not stop for people | You keep him in sight | One of you is clipped: 2 damage. He reaches the cranes |
-| **2. The stacks** | Up the containers, five high, wet steel. **The two brokers are here as well, and one has a gun.** They want the page, not him | They are down or gone | They get close enough to **photograph half of it.** Nine names are loose |
+| **2. The stacks** | Up the containers, five high, wet steel. **The two brokers are here as well, and one has a gun.** They want the page, not him | They are down or gone | They get close enough to **photograph half of it.** Nine names are loose: numbers 2 to 10 on `H3-A` |
 | **3. The hook** | Teale is on a container hanging from a crane, forty metres over the rail line. He holds the page out into the wind **in his left hand.** *"Somebody has to know!"* | **You bring him in, and the page with him** | You save one easily. **The other costs you** 2 damage and 1 stress, or let it go |
 
 **Six jobs:** run and climb (Mobility) · stop a broker (Close Combat, Firearms, Force) ·
@@ -374,13 +389,20 @@ Twenty past four. **Captain Alma Reyes**, pleasant and busy. She collects finish
 
 **Compromises players will invent:** burn the page and tell Teale (he knows all
 thirty-one by heart, so somebody has to ask him to keep quiet) · file it whole and warn them first (both costs) · pocket it (the file goes in
-incomplete, and the Epilogue treats that as a choice) · let Teale post it.
+incomplete, and the Epilogue treats that as a choice) · let Teale post it (see *If they
+surprise you*).
 
 **If somebody retires one of the four:** it is lawful. Write that person's epilogue last,
 and flat.
 
 **If brokers have nine names or Grace's face:** those people must be moved tonight or
 lost, whatever the players file.
+
+- **The nine** are numbers 2 to 10 on `H3-A`, Priya Ashworth to Hiro Glass. A wet thumb
+  covered number 1, and the brokers have her address already. On the night of warnings, the
+  first nine people reached are these nine. With any other ending, each player may roll once:
+  **three of the nine are moved for each roll that succeeds.**
+- **Grace** needs no roll. Somebody has to go back to her door tonight and tell her, aloud.
 
 ---
 
@@ -406,7 +428,24 @@ One picture each. **Say what each of them did with the page.**
 | Players | Change |
 |---|---|
 | **4** | As written |
-| **3** | Cut **Jax**. Rick gets Advantage on clues 4 and 7. **Two successes win a stage.** Rick sees Adeyemi and Oyelaran in one scene, and makes the phone call |
+| **3** | Cut **Jax**. Rick gets Advantage on clues 4 and 7. **Two successes win a stage.** Rick sees Adeyemi and Oyelaran in one scene, and makes the phone call. **At 2:20 it is Rick's phone that rings.** The caller is whoever gave them clue 4, because Rick left a number. In the Act Three opening, read "Rick's phone" and "they were asking about" |
+
+---
+
+## If they surprise you
+
+| If they | What happens |
+|---|---|
+| **Let Moreno go** in the first scene | He is in the Nineteenth Hole, not in the cells, and he owes them one. **Whoever questions him for clue 8 has Advantage,** even if it is not Kael |
+| **Buy the photograph back,** or take his phone | He sells it happily, for his rent. It is only a copy. He sent it at two minutes past eight, and it cannot be unsent. Act Three does not change |
+| **Arrest one of the four** in Act Two | It is lawful, and it needs no roll. They sit in a cell. That name is on the custody sheet, so **that person is retired within the week unless somebody lets them out before eight.** Reyes says thank you. They still get their scene, across a table |
+| **Arrest Grace** | She asks for one thing: to be at home at four. Somebody has to drive her. Play Act Three with Grace in the back of the car. At the third stage there is no knife: she has to decide whether to walk up her own stairs with them |
+| **Warn one of the four** in Act Two | No roll. The client believes them. **Nobody runs today:** Adeyemi has a lesson to finish, Vicario a shift, Oyelaran a lawyer, and Grace has to be at home at four. Act Three does not change. They are among the four already reached if the players spend the night warning people |
+| **Tell Reyes that brokers have the addresses** | *"Then they'll be quicker than we are. I can put a car outside four doors at eight tomorrow. I only need to know who lives there. Who lives there?"* She means it kindly. **Anyone they name is in the file.** No car comes tonight |
+| **Send ordinary police to Grace's street** | Two officers read the warrant, and it looks real to them. They let the three men go up |
+| **Split up** at 2:20 | Only the people who go can roll. Anyone who stays away counts as a failure in every stage, but takes no damage or stress |
+| **Never go to Grace at all** | Do not show it. At four o'clock a neighbour rings. Grace has been taken, and was retired on the way. **Pilar is safe:** the neighbour met her at the corner shop, and she is staying there tonight. Go straight to the call. Reyes already knows: *"Somebody private closed one for us this afternoon."* Grace's epilogue comes last, and flat. In the closing, the door is not open |
+| **Let Teale post the page** | It is in the newspapers on Friday. The department reads newspapers. All thirty-one are public, and the players have saved nobody, but the whole city has watched it happen. Some neighbours hide people. Some ring the number. Teale is not the only one who knows any more, and it does not help him |
 
 ---
 
@@ -467,6 +506,20 @@ draw:** the fire on Soto Street; the container on the hook.
 - **Vicario is not a saint.** He is a tired man who is good at his work.
 - **Keep the page on the table** where everyone can see it.
 - **Never tell them what the right answer is.** Reyes would like to go home.
+
+---
+
+## What changed in v2.2
+
+These answer the questions that the scenario left open. None of them has been played yet.
+
+- What happens at 0 Health or 0 Resolve, and that the dice never kill a player's character.
+- With three players, Rick's phone rings at 2:20.
+- The nine loose names are numbers 2 to 10 on `H3-A`, and there is a roll to move them.
+- A new table, *If they surprise you*: letting Moreno go, arresting or warning a client,
+  telling Reyes about the brokers, splitting up, never going to Grace, and letting Teale post
+  the page.
+- The note in the ledger is spoken, because it is not on the handout.
 
 ---
 
