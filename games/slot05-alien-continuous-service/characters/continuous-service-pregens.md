@@ -1,6 +1,6 @@
 # CONTINUOUS SERVICE — Pre-Generated Characters (6 sheets, plays at 4–6)
 
-**Status: v2.1, matched to scenario v2.1, 2027-01-01.** Attributes, skills and talents
+**Status: v2.1, matched to scenario v2.2, 2027-01-01.** Attributes, skills and talents
 are unchanged from the audited v1. Gear is too, except that the four characters without a
 suit now have a light one. **Each character now has one agenda, not
 three.** Also here: the two survivor seats. ALIEN RPG, **Cinematic play**.
