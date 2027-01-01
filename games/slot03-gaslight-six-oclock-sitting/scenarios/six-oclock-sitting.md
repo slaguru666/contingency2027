@@ -560,7 +560,8 @@ Then:
 
 **Mrs Veale and Hobbs stay here.** The cab holds six, and she is in no state to stand up. Hobbs puts
 his blanket round her. *"You go on, dears. He never listened to me."* They are in Cambridge Street
-for the rest of the night, and you see them again in the epilogue.
+for the rest of the night, and you see them again in the epilogue. *(If a seventh player is playing
+Hobbs, he squeezes into the cab and takes a chair in the ring. It has no line for him tonight.)*
 
 **Hand over `H2-B`, the three rules.** Say it is what Miss Wrenn has written down. Ask:
 *"What do you do?"* The answer is *go after him*. If they dither, a gas lamp goes out at the

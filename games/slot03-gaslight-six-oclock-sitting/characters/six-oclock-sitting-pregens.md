@@ -468,7 +468,8 @@ because somebody asks you to; fire it because you have decided.
 ## Fewer than six
 
 Leave out **Hoby** first, then **Carrow**. The scenario has a table of the changes, under *With five or
-four players*. A seventh player can play **Hobbs** from the end of the roof onwards.
+four players*. A seventh player can play **Hobbs** from the end of the roof onwards, and then
+he goes to Ebury Street with the others.
 
 ---
 *Call of Cthulhu and Cthulhu by Gaslight © Chaosium Inc. Private convention play materials — not for sale or distribution.*
