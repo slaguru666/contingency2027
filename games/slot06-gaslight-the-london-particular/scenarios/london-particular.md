@@ -2,10 +2,11 @@
 
 > *It does not hate you. It only wants to be where the breath is.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** New chase through the fog, new raid
-on the works, a rolled finale on the water, and eight skill-based clues. The sum at
-the end is gone. Dice odds checked on paper; **not yet run at a table.** The quiet
-version is kept in
+**Status: v2.1, 2027-01-01.** v2.0 (2026-12-28) was the action rewrite: a chase
+through the fog, a raid on the works, a rolled finale on the water, and eight
+skill-based clues. v2.1 makes the action stages possible to lose, and settles the
+loose ends listed in [Changes in v2.1](#changes-in-v21). Dice odds checked on paper;
+**not yet run at a table.** The quiet version is kept in
 [`superseded/london-particular-v1.md`](superseded/london-particular-v1.md).
 
 > **This file is self-contained** with
@@ -30,8 +31,8 @@ version is kept in
   and 1D4 on a failure. Lose 5 or more in one go: roll INT, and a *success* means
   temporary insanity.
 - **Mechanics inline:** `[CoC: Skill — what it does]`
-- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:25 the
-  sky turns grey and you go to Act Three.**
+- **The clock counts play time.** Pause it for the break. The sky turns
+  grey at 2:20. **Hard rule: by 2:25 you are in Act Three, whatever is unfinished.**
 - **Safety:** death by suffocation, a child among the dead (in the past, never on
   screen), a child in danger (she can always be saved), industrial poverty. Say the
   tool in use during seating.
@@ -49,13 +50,26 @@ version is kept in
 You never see it. You feel a band of air, six feet wide, colder than the rest, that
 tastes of tar. **Anyone in it holds their breath: roll CON.** On a failure, take 1D6
 and cough brown. `[Sanity 1/1D4 the first time.]` A wet cloth and charcoal (clue 1)
-gives a bonus die. It cannot be shot or struck.
+gives a bonus die, and so do Benjamin's respirators (clue 8). **The two do not add
+up.** If the players have both, then in Act Three each player rolls with one bonus
+die, and may re-roll one failed breath. It cannot be shot or struck.
 
 ### The everybody-rolls stage
 
 Every player says what they do and rolls once, on any skill or characteristic that
-fits. **At least half succeed: the stage is won. Fewer: the party still gets through
-and pays the price printed there.** A hard success counts as two.
+fits. **More than half succeed: the stage is won. Half or fewer: the party still
+gets through and pays the price printed there.**
+
+| Players | Successes needed |
+|---|---|
+| 6 | **4** |
+| 5 | **3** |
+| 4 | **3** |
+
+A hard success counts once, the same as any other. A free success from a clue counts
+as one. Six players on their best skills win about four stages in five; on middling
+skills, a little over half. This is harder than the shared rule in the house
+standards, on purpose: with that rule this party would win nearly every stage.
 
 ---
 
@@ -131,13 +145,13 @@ the marshes. He told nobody, because the works employs 512 men.
 
 He also made **three glass carboys of a reagent** that breaks it down. He has never
 used them. They must be poured into the thickest part of the fog, from close by,
-**by four or more people in a boat, in the cold line, holding their breath.** He is
+one after another in the same place, **by four or more people in a boat, in the cold line, holding their breath.** He is
 ill, and there was never anybody he could ask.
 
 In September his son **Edward** took over. He thinks his father's rules about the
 chimneys are superstition. He fires them for production, at the wrong times, and he
 has been walking the thing up the river into the city. **Tonight he will fire both
-stacks at ten for a Thursday order, in the thickest fog of the winter.**
+stacks at ten, for an order due next Thursday, the 17th, in the thickest fog of the winter.**
 
 At first light the fog will thin from the open places inwards. **The last pocket will
 be Limehouse Basin**: dock water with high warehouses on four sides. For half an
@@ -152,7 +166,7 @@ until the next fog.
 | 14 Nov 1896 | **Mary Pargeter**, Bow |
 | 23 Nov | **Samuel Adey**, lighterman, off Wapping Stairs, about 3 am |
 | 6 Dec | **Thomas Wicks**, nine, Limehouse Causeway |
-| Fri 11 Dec, before 6 am | **Mr Coyne**, clerk, Blackfriars Bridge |
+| Fri 11 Dec, about 1 am | **Mr Coyne**, clerk, Blackfriars Bridge. Found about six |
 | **Fri 11 Dec, 7.30 am** | **Play begins** |
 | Sat 12 Dec, about 7.15 am | First light |
 
@@ -167,7 +181,7 @@ until the next fog.
 | 0:50 | 5 pm | A constable runs up: **cab horses are dropping in Limehouse Causeway** |
 | 1:10 | 10 pm | Both of Hollis's chimneys light up, red on the belly of the fog |
 | 1:50 | 2 am | Bells are being rung on the river. The hospital at Poplar is full |
-| 2:20 | 6.30 am | Grey. A wind. The fog is thinning from the hills down |
+| 2:20 | 6.30 am | Grey. A wind. The fog is thinning from the hills down. Start moving them to the river |
 
 ---
 
@@ -185,8 +199,8 @@ players mark everything on it.
 | **4** | Adey's moored boat has a **brown tide-line that stops dead** at the clear air by the wall | Wapping Stairs | Spot Hidden or Pilot Boat (**Mull**) | **Rule 1**, and the police launch is yours for the night | The mooring gives. Somebody gets a soaking: 1D3 and a very cold day |
 | **5** | Horses feel the cold line **before people do** | Any cab rank, or Dorcas | Animal Handling or Drive Carriage (**Larke**) | **A warning.** Once per action scene, one player re-rolls a failure | A horse bolts. Lose the cab until after the break |
 | **6** | The residue is from **Hollis & Son's 1893 process** | Nunn's notebook, the jar | Chemistry or Library Use (**Nunn**) | You know there is **something that breaks it down**, before Benjamin tells you | The sample boils over. 1D4 burns |
-| **7** | Edward fires both stacks **at ten, for a Thursday order**. The smoke is dragging the thing into the city | The wharf office | Accounting, Fast Talk or Stealth (anyone) | A plan of the works: one free success there | Edward sends the stokers a warning. Stage 1 of the Works is a fight |
-| **8** | **Three carboys**, and why they have never been used | Benjamin Hollis | Persuade or Psychology (anyone) | He will come with you, and says where he keeps the respirators: bonus die on every breath roll in Act Three | He tells you between coughs, and collapses. Somebody must carry him |
+| **7** | Edward fires both stacks **at ten, for an order due next Thursday**. The smoke is dragging the thing into the city | The wharf office | Accounting, Fast Talk or Stealth (anyone) | A plan of the works: one free success there | Edward sends the stokers a warning. Stage 1 of the Works is a fight |
+| **8** | **Three carboys**, and why they have never been used | Benjamin Hollis | Persuade or Psychology (anyone) | He will come with you, and says where he keeps the respirators: bonus die on every breath roll in Act Three (with clue 1 as well, see *The cold line*) | He tells you between coughs, and collapses. Somebody must carry him |
 
 **Fallbacks:** if the players skip Bow, Pargeter comes to the bridge. If they never
 connect the works, Nunn knows Hollis's letterhead on Edward's delivery notes, which
@@ -212,9 +226,9 @@ five minutes. Read the *New to this?* card. Then start over a body.
 Handling), pull a child clear (DEX), clear the footway (Intimidate), save the body
 and the evidence (Spot Hidden), see to the driver (First Aid), read the wind (POW).
 
-- **At least half succeed:** nobody is hurt, and the driver is alive in the road,
+- **More than half succeed:** nobody is hurt, and the driver is alive in the road,
   coughing brown. He says, "It got up on the box beside me. It was *cold*."
-- **Fewer:** he is alive but cannot speak, and one player takes 1D3.
+- **Half or fewer:** he is alive but cannot speak, and one player takes 1D3.
 - **Either way:** the horses will not face the river, and the fog slides off
   downstream against the breeze.
 
@@ -246,7 +260,7 @@ scene ends with a mark on the map.
   Lay `H2-A` beside the map:
 
 > **FOG REGISTER.** *14 Nov, Bow: dense. · 23 Nov, Wapping, 3 a.m.: dense. ·
-> 6 Dec, Limehouse: very dense. · 11 Dec, Blackfriars, 5 a.m.: very dense. ·*
+> 6 Dec, Limehouse: very dense. · 11 Dec, Blackfriars, 1 a.m.: very dense. ·*
 > ***11 Dec, tonight: GENERAL. Densest of the winter. No lift before first light.***
 
 ### ACTION — *The Causeway* *(20–25 min)*
@@ -290,8 +304,8 @@ weather glass and 'don't fire the north stack, Edward'. He's a frightened old ma
 with a bad chest, and I love him, and he's wrong."* He will not put out the fires for
 a story. He has a penalty clause.
 
-`H2-B`, on works paper: *BOTH STACKS, 10 p.m. to 8 a.m. Thursday order. E.H.* Under
-it, in an older hand: *Not in fog. For God's sake, Edward. — B.H.*
+`H2-B`, on works paper: *BOTH STACKS, 10 p.m. to 8 a.m. Thursday order. E.H.* (The
+order is due next Thursday, 17 December. They are working ahead.) Under it, in an older hand: *Not in fog. For God's sake, Edward. — B.H.*
 
 ### Scene 2: Benjamin *(15–20 min)* — clues 6 and 8
 
@@ -299,16 +313,22 @@ A sickroom over the counting house, with a weather glass, a window on the chimne
 and a list of names. He knows Miss Nunn's handwriting. He is relieved to be caught.
 
 > *"I've kept it off the streets for three years with a stoker's rota. Three dead in
-> three years, and I know their names. You want to know why I never finished it?
+> three years, out on the marshes, and I know their names. Now four in a month. You want to know why I never finished it?
 > Because it wants four pairs of hands in a boat, right in it, with your breath held.
 > Who was I going to ask?"*
 
 **`H2-C`, the process sheet:** three lines of his writing. *It goes to breath. It
-stops in clear air. Pour it where it is thickest, and all three together.*
+stops in clear air. Pour it where it is thickest, one after another, in the same
+place.*
 
 **His price, said now so that Act Three is not a surprise:** the players may have the
 carboys if the works is kept out of it. 512 men. He asks for a hand on it. They may
 promise, refuse, or lie.
+
+**Who the three were:** people caught out on the marshes, one each winter, before
+Edward took over. They are not the four on the map, and not the two workmen of 1893.
+All nine names are on his list. If a player asks who they were, the names are yours
+to make up.
 
 ### Scene 3: ACTION — *The Retort House* *(30 min)*
 
@@ -354,7 +374,8 @@ asked, and a good answer from the players is right **even if it is another dock*
 
 ### ACTION — *The Basin* *(15 min)*
 
-**Each stage pours one carboy.** Two boats: the launch and a lighter. All of the
+**Each stage pours one carboy,** and the scene stops with the last one still in
+somebody's hands. Two boats: the launch and a lighter. All of the
 thing is here, and it is colder than anything you have ever felt. **Sanity 1/1D6.**
 
 | Stage | What is happening | Win it | Price if lost |
@@ -450,6 +471,21 @@ Hand Shand's player `H1-B` again, and a pencil. The game ends when it is signed.
 Causeway (the chase) · `S6-ART-03` the chimneys (the break) · `S6-ART-04` the river
 from the launch · `S6-ART-05` the Basin (Act Three). **Still to draw:** the retort
 house; the rooftops above the fog.
+
+---
+
+## Changes in v2.1
+
+- **Action stages** need more than half the table to succeed, and a hard success
+  counts once. Before, six players on their best skills won about 99 stages in 100.
+- **The jars** are poured one after another. `H2-C` used to say "all three together",
+  which did not match the Basin.
+- **Mr Coyne** died about 1 a.m., which is when Larke set him down. `H2-A` used to
+  say 5 a.m.
+- **Cloth and respirators** do not stack. Having both gives one re-roll.
+- **The clock:** grey at 2:20, in Act Three by 2:25.
+- **Benjamin's three dead** were on the marshes, before this winter.
+- **The Thursday order** is due on Thursday 17 December.
 
 ---
 

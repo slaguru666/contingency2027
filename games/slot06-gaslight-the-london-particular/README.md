@@ -9,13 +9,13 @@ action scenes · eight skill-based clues · a deadline at dawn.
 | File | What it is |
 |---|---|
 | [`scenarios/the-london-particular-outline.md`](scenarios/the-london-particular-outline.md) | Synopsis, design intent, plot truth, act skeleton, open questions |
-| [`scenarios/london-particular.md`](scenarios/london-particular.md) | **The scenario, v2.0.** Action rewrite of 2026-12-28 |
+| [`scenarios/london-particular.md`](scenarios/london-particular.md) | **The scenario, v2.1.** Action rewrite of 2026-12-28, with fixes of 2027-01-01 |
 | [`scenarios/superseded/london-particular-v1.md`](scenarios/superseded/london-particular-v1.md) | The earlier, quieter version, kept for reference |
 | [`characters/london-particular-pregens.md`](characters/london-particular-pregens.md) | **Six pregens**, audited against 7e creation |
 | [`playtest/london-particular-desk-1.md`](playtest/london-particular-desk-1.md) | Desk pass 1 &mdash; GM chair, full session, seven-item fix list (all applied) |
 | [`playtest/london-particular-desk-2.md`](playtest/london-particular-desk-2.md) | Desk pass 2 &mdash; the **Limehouse pursuit** stress re-run at four players, window woman as NPC, cut 2 taken. The set-piece and the window-woman fix hold completely; **the pursuit is scheduled after the beat the act is said to end on.** Four-item fix list (scheduling and `Crale (4)` fixes applied; the other two still open) |
 
-**Status: v2.0 (2026-12-28).** Two action scenes (the Causeway, the Retort House), a rolled finale on the water, eight skill-based clues, and no sum to solve. Dice odds checked on paper.
+**Status: v2.1 (2027-01-01).** Two action scenes (the Causeway, the Retort House), a rolled finale on the water, eight skill-based clues, and no sum to solve. Dice odds checked on paper.
 **Not yet run at a table.** Desk passes 1 and 2 describe v1 and no longer apply.
 
 **Remaining prep:** a desk pass of v2.0 at six players · handouts and print pack to
