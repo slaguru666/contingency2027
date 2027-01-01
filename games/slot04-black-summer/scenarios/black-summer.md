@@ -2,7 +2,15 @@
 
 > *The plane leaves at dawn. There are three chits, and there are more of you than that.*
 
-**Status: v2.0 — action rewrite, 2026-12-28.** New bridge crossing, new break-in through
+**Status: v2.2, 2027-01-01.** Nine more gaps closed: bites, the Tatums' favour, the
+sergeant, how Vasquez ends, the wrong side of the wire, what a failed clue costs later,
+which clues Vasquez covers, lost stages and THE LINE, and shooting in The Grass.
+
+**v2.1, 2027-01-01.** Six gaps closed: pushing after a mess-up, where the stamp
+is, THE LINE at the start of Act Three, what the Major says, the empty seats, and chits
+with the wrong face.
+
+**v2.0 — action rewrite, 2026-12-28.** New bridge crossing, new break-in through
 the wire, a three-stage run for the plane, eight skill-based clues, and the crowd now
 moves because of what the players do. Dice odds checked on paper; **not yet run at a
 table.** The quiet version is kept in
@@ -25,8 +33,10 @@ table.** The quiet version is kept in
 - **Pushing:** if you fail, say what you do differently, **gain 1 Stress**, and roll again
   every die that is not a 6.
 - **A 1 on a Stress die is a mess-up.** You may still succeed, but something goes wrong:
-  lose 1 Health, or lose something you are carrying. The player chooses.
-- **Health is 3.** At 0 you are Broken, and somebody must carry you.
+  lose 1 Health, or lose something you are carrying. The player chooses. **You cannot push
+  a roll that has a mess-up in it.**
+- **Health is 3.** At 0 you are Broken, and somebody must carry you. One Medicine roll gets
+  you back to 1. **If a Runner took the last point, it is a bite:** see *Bites*.
 - **Once a night, call on your Drive:** two extra dice, before you roll.
 - **Stress never goes down tonight.**
 - **Mechanics inline:** `[TWDU: Skill — what it does]`
@@ -52,6 +62,21 @@ warning is always something else: birds, a dog, a door.
   always works, and **a gun always brings another,** in the next stage.
 - **You cannot stop three.** You leave.
 - **When one arrives, ask: "What are you leaving behind?"**
+
+### Bites
+
+**A bite is when a Runner takes somebody's last Health.** A mess-up, a fall or the river is
+never a bite. Nothing else in this scenario bites a player's character.
+
+- **There is no cure, but there is time.** Nobody bitten tonight dies before sunrise. They
+  are Broken, they can be got walking again, and **their player keeps playing to the end.**
+- **An arm or a leg can be cut off,** in the same scene: one Medicine roll. Success, and
+  they live, but they are Broken until morning and must be carried. Failure, and they are
+  still bitten. *(A ruling for tonight, not from the rulebook.)*
+- **At the ramp, Ortiz looks at hands and necks as well as faces.** He does not take anybody
+  who is bitten, doctor or not. Hiding it is one Stealth roll.
+- **In the epilogue** they roll like everybody else, and their picture is their last one.
+- **No printed price ever falls on Mina.** She is hurt only if the players leave her.
 
 ---
 
@@ -96,6 +121,9 @@ warning is always something else: birds, a dog, a door.
 Adeyemi's, for insulin; Dr Raman's, if the rumour about doctors is true. **It is never
 enough for everybody.**
 
+**Mrs Adeyemi's two chits have the wrong faces on them, hers and her dead husband's.** For
+anybody else they are a gamble, exactly like chit C. Only Dez's blank can be made right.
+
 ---
 
 ## Session Timing Guide
@@ -110,7 +138,7 @@ enough for everybody.**
 | 2:55–3:10 | **Epilogue** *(15)* | One picture each |
 
 **Planned content is 3:10.** Twenty minutes in hand for a full table of six. **If late:**
-Vasquez finds them and tells clues 5, 6 and 7 for nothing.
+Vasquez finds them and tells clues 5, 6, 7 and 8 for nothing: the facts, without the extras.
 
 ### Where the dice are (per player, table of six)
 
@@ -191,15 +219,27 @@ gives the second column.
 |---|---|---|---|---|---|
 | **1** | The field's radio has been **silent since midday** | The porch on Flatbush | Medicine (**Dr Raman**) | The family gives you their van's last fuel: one free success in Act Three | They close the door. Something heard you knocking |
 | **2** | Soldiers have been **leaving the field on foot** | Boot prints, a dropped helmet | Scout (**anyone**) | A soldier's jacket and a password | You follow them too far. Everyone gains 1 Stress |
-| **3** | The price of a chit **fell by two thirds at lunchtime** | The market board, `H2-A` | Manipulation (**Teddy**) | Who is selling the truth: **Vasquez**, at the east end | The Tatum brothers want a favour. They will collect it at the wire |
+| **3** | The price of a chit **fell by two thirds at lunchtime** | The market board, `H2-A` | Manipulation (**Teddy**) | Who is selling the truth: **Vasquez**, at the east end | The Tatum brothers want a favour. They will collect it at the wire: see below |
 | **4** | The line **has not moved for hours**, but they are still stamping | The line | Scout (**Dez**) | When the guards change: one free success going through the wire | You were seen counting |
 | **5** | Soldiers' **families** are being walked to the plane in the dark | The east wire | Scout, with binoculars (**Boone**) | How many seats are empty: **nine** | A soldier knows Boone's face |
 | **6** | **The airlift was cancelled at 12:14 today** | Vasquez, `H3-A` | Manipulation or Leadership (**anyone**) | He gives you the paper itself | He tells you anyway, and he tells the next man too. **The Line +1** |
 | **7** | The children in the pen **are not on the list** | A nurse at the wire | Manipulation or Force (**Dana**) | She will leave a gate unlocked: one free success for the pen | She starts to cry, loudly. **The Line +1** |
 | **8** | **The north fence will go tonight** | The marsh side | Survival (**Cal**) | A dry way through the marsh. Walking north becomes safe | Something on the other side of the wire looks at you |
 
-**Fallbacks:** Vasquez cannot keep quiet, and covers 5, 6 and 8. The Major will say 6 and
-7 to anyone who asks her.
+**Fallbacks:** Vasquez cannot keep quiet, and covers 5, 6, 7 and 8. The Major will say 6
+and 7 to anyone who asks her.
+
+### What a failed clue costs later
+
+Use each one once, and only if they failed that roll.
+
+| Clue | When it comes back | What happens |
+|---|---|---|
+| **1** | They leave the porch | A Runner is on the steps. One success stops it. If nobody gets one, somebody loses 1 Health |
+| **3** | The fence, before stage 1 | **The Tatums' favour.** They want tonight's passenger list from the hangar office, to learn whether the chits they sell are any good. Somebody uses their job in stage 2 to find it, and that roll does not count towards the stage. Say no, or come out without it, and the brothers say aloud whose side you are on: THE LINE goes up 1. If they get the list, they read it, shut the stall, and tell nobody |
+| **4** | Before they leave the line | The man next to you has been counting too. He asks, loudly, what it means. Calm him (Leadership or Manipulation) or THE LINE goes up 1 |
+| **5** | The apron, stage 3 | A soldier shouts Boone's name and tells him to get back in the line with the others. Boone answers before he rolls. With no Boone, the soldier knows Cal, who has brought people here before |
+| **8** | The pen, stage 3 | What looked at you is the Runner that comes through the fence. It goes for whoever failed the roll |
 
 ---
 
@@ -290,11 +330,20 @@ Pairs, cutting between them, six or seven minutes each: **the market** (Teddy, C
 | **4** | Is pressing | The barriers bend. Somebody small goes down, and is picked up |
 | **5** | **Is gone** | Over the wire, all of them |
 
-**Only the players' choices and dice move it. There is no timer.** Up 1: a lost stage from
-here on, a gunshot, one family told. Up 2: the crowd told aloud. **Down 1:** anyone who
+**Only the players' choices and dice move it.** There is no timer. The one exception is the
+birds at 2:20. Up 1: a lost stage from
+here on (any stage, and only once for each, even where the table prints it again), a
+gunshot, one family told. Up 2: the crowd told aloud. **Down 1:** anyone who
 does something calm and ordinary where the crowd can see it, and succeeds at Leadership or
 Manipulation. **Down 2, once:** Okonjo walks out and speaks to them herself. **It cannot
-pass 4 before Act Three.**
+pass 4 before Act Three, and the birds cannot take it past 4 either.**
+
+**What the Major says.** She will do it if a player asks her to. She asks for patience, and
+she does not mention the planes. She will not lie to them. If a player shouts the truth
+over her, that is the crowd told: up 2.
+
+> *"It will be light soon. Stay where you are until it is. When you can see the ground in
+> front of you, I will come out here and tell you where to walk."*
 
 ### ACTION — *Through the Wire* *(30 min)*
 
@@ -306,7 +355,7 @@ them.
 | Stage | What is happening | Win it | Price if lost |
 |---|---|---|---|
 | **1. The fence** | Floodlight, a patrol of two, wire that sings when you touch it, sleet | You are inside, and nobody turned round | You are inside. A dog knows it, and THE LINE goes up 1 |
-| **2. The hangar** | The stamp, the lists and the order are in the office. **So is Major Okonjo, sitting in the dark, wide awake** | You have the stamp, and she lets you finish what you came to say | You have the stamp. She has called for the sergeant, quite politely |
+| **2. The hangar** | The stamp, the lists and the order are in the office. **So is Major Okonjo, sitting in the dark, wide awake** | You have the stamp, and she lets you finish what you came to say | You have the stamp. She has called for the sergeant, quite politely. **It is Vasquez.** THE LINE goes up 1 |
 | **3. The pen** | Fifty-two children in a wire pen, and Lia counting soldiers. **The fence behind them opens like a zip, and a Runner is through it** | It is down before it reaches them. **You mend the gap** | It is down. A guard is bitten. The gap is tied up with a belt. THE LINE goes up 1 |
 
 **Six jobs:** cut wire (Tech, Force) · go quietly (Stealth, Mobility) · wear the jacket
@@ -320,8 +369,14 @@ and lie (Manipulation; Cal rolls Stealth) · face the Major (Leadership) · stop
 > hundred times since lunch. I would be glad if you could show me where it's wrong. Go on.
 > You count."*
 
-**With the stamp, Dez's blank is a real chit** for one named person. Photograph and name
-go on it at the table.
+**If she calls the sergeant,** Vasquez comes in, sees who it is, and has to do his job. He
+walks the party out across the field, past the pen, where everybody in the line can see
+them. He has left his post and cannot go back to it, so he stays with them for stage 3. He
+does not take the stamp.
+
+**With the stamp, Dez's blank is a real chit** for one named person. The Army's instant
+camera is on the same desk. Take the picture in the hangar, and draw the face and write
+the name at the table.
 
 **"Let's just walk north."** Say plainly that it is one of the endings, and that it is
 easy now and hard later.
@@ -337,7 +392,25 @@ easy now and hard later.
 > floodlight on the north tower swings round, and stops, and does not move again. Out on
 > the apron an engine catches. And four thousand people lift up their heads.
 
-**THE LINE goes up 1.** Ask, before the first stage: **does anybody tell them?**
+**THE LINE goes up 1, but not past 4.** The crowd never breaks before the players have done
+something. After this, a lost stage, a gunshot or the truth said aloud can take it to 5. **Shooting
+Runners at the fence does not move it now,** because everybody can see why. A shot on the
+apron still does.
+Ask, before the first stage: **does anybody tell them?**
+
+### Danny Vasquez, before the first stage
+
+What he does now depends on whether anybody has told him, and meant it, that it is not his
+fault. That takes no roll.
+
+- **Somebody did:** he goes to the fence. That is one free success in stage 1 of The Grass.
+  At sunrise he is at the gap, alive, waving people through it and saying "next".
+- **Nobody did:** he leaves his rifle on the grass and is gone before the fence breaks. He is
+  alive, but he does not count as Boone's Anchor in the epilogue.
+
+**Can he have a seat?** Not on another man's chit. Ortiz has worked beside him since the
+airlift began, and knows his face. Only Dez's blank will do it, stamped, with Vasquez's own
+name and picture. Then he boards, and nobody gets the free success.
 
 ### ACTION — *The Grass* *(15–18 min)*
 
@@ -354,8 +427,17 @@ somebody else get there, or to hold the fence, rolls together.
 (Ranged Combat) · carry (Endure) · keep a path open (Leadership) · talk to a soldier who
 has an order (Manipulation, the badge) · run ahead and stop the ramp (Mobility).
 
+**The wrong side of the wire.** Choose somebody who failed the roll, never Mina. Ask at once:
+**who waits?**
+
+- **Somebody waits:** they all get there, and the time at the ramp drops one step. A minute
+  becomes thirty seconds. Thirty seconds become ten.
+- **Nobody waits:** that character still rolls in stage 3. If the stage is won, they reach
+  the ramp last, when everybody else has chosen. If it is lost, the ramp is up before they
+  get there, and they are on the grass at sunrise.
+
 **If THE LINE reaches 5,** the crowd is on the apron too. Ortiz has to take off or be
-swamped. The thirty seconds become ten.
+swamped. However long they had, it is now ten seconds. Play any stages that are left.
 
 ### At the ramp *(10 min)*
 
@@ -363,8 +445,13 @@ swamped. The thirty seconds become ten.
 adult. Two sisters, one chit between them. They were in front of you.
 
 - **Chit C:** Ortiz reads the back aloud. *"Pruitt, H."* **Noor is six feet away.** To
-  pass on it: Stealth or Manipulation, and she hears.
+  pass on it: Stealth or Manipulation, and she hears. Fail, and he hands it back and looks
+  at the next person.
+- **Either of Mrs Adeyemi's chits:** the same roll. The name on the back is ADEYEMI.
 - **Dr Raman:** the rumour is true. *"You a doctor? Get on. Just you."*
+- **"There are nine empty seats. Why can't we all go?"** Ortiz does not bend, and there is no
+  roll for it. *"If I take one without a chit, I have to tell four thousand people why not
+  them."* Doctors are the only exception.
 - **Taking a chit** (only if the table said yes): both roll Force or Mobility. More 6s has
   it. Nobody comments.
 
@@ -388,7 +475,8 @@ own seat, or without one.
 
 **One last roll each.** Wits or Empathy, your choice, plus 2 dice for each of your two
 Anchors who is alive and still on your side. No Stress dice, no push. **One 6 and you are
-still yourself.** Without one, the player says what is gone.
+still yourself.** Without one, the player says what is gone. Everybody rolls, whatever
+happened to them tonight.
 
 One picture each. **Say what you did with the chit.**
 
@@ -432,6 +520,23 @@ One question, then stop: **"Was the Major right?"**
 | **Hollis Pruitt** | The face on chit C | The stairs on Rivington Street |
 | **Mrs Adeyemi** | *Two chits, one sister* | The market |
 | **The Tatum brothers** | *Deal properly, and collect properly* | The market; the wire |
+
+### Smaller parts
+
+| Who | What they are for | Where |
+|---|---|---|
+| **The man from upstairs** | Shouts that the Army stops flying at dawn. He is the Runner a moment later | The basement |
+| **The grandfather** | Infected hand, silent radio. Will not leave. Clue 1 | The porch on Flatbush |
+| **The boy at the window** | Upstairs, watching the road. He saw you coming | The porch on Flatbush |
+| **The nurse** | Knows that the children are not on the list. Clue 7 | The wire |
+| **Mrs Adeyemi's sister** | Needs the insulin | The tent city |
+| **The man reading aloud** | How the crowd looks when THE LINE is at 1 | The line |
+| **The patrol, and the dog** | Two soldiers, and a dog that remembers you | The fence |
+| **The bitten guard** | The price of losing the pen | The pen |
+| **The fifty-two children** | Not on the list. Lia is one of them | The pen |
+| **The soldiers' families** | What the last plane is really for. Clue 5 | The apron |
+| **The boy of eleven** | A chit, and no adult | The ramp |
+| **The two sisters** | One chit between them | The ramp |
 
 ---
 
