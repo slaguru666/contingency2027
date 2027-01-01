@@ -1,7 +1,8 @@
 # CONTINUOUS SERVICE — Pre-Generated Characters (6 sheets, plays at 4–6)
 
-**Status: v2, matched to scenario v2.0, 2026-12-28.** Attributes, skills, talents and
-gear are unchanged from the audited v1. **Each character now has one agenda, not
+**Status: v2.1, matched to scenario v2.1, 2027-01-01.** Attributes, skills and talents
+are unchanged from the audited v1. Gear is too, except that the four characters without a
+suit now have a light one. **Each character now has one agenda, not
 three.** Also here: the two survivor seats. ALIEN RPG, **Cinematic play**.
 
 The crew of the salvage tug **USCSS *Hawser***, boarding the ore hauler
@@ -91,7 +92,7 @@ Marchetti, who do not work for you.)*
 
 **Gear:** M4A3 Service Pistol (Bonus +2, Damage 1, Medium range, ½ weight, two
 reloads) · Seegson P-DAT (coordinate info for field teams — this is the thing
-the *Keelson*'s deck plans get loaded onto)
+the *Keelson*'s deck plans get loaded onto) · Light pressure suit (an hour of air, no armour)
 **Signature item:** Her **ICC Commercial Flight Officer licence**, laminated and
 twenty-two years old. The photograph is of her, but so young she hardly knows the face.
 *(Once per Act: look at it, reduce Stress one step. Slow action.)*
@@ -267,7 +268,7 @@ Cannot be used on yourself.)*
 **In a crisis, roll:** Medical Aid 8 dice (+2 with the medkit), Observation 7, Mobility 4. Add your Stress dice.
 
 **Gear:** Personal Medkit (**MEDICAL AID +2**) · Surgical Kit (**MEDICAL AID +1
-to prevent death**)
+to prevent death**) · Light pressure suit (an hour of air, no armour)
 > **Your best roll.** Saving someone who is about to die: Medical Aid 3 +
 > EMPATHY 5 = **8 Base Dice**, +2 Field Surgeon, +2 Personal Medkit = **12
 > dice**. *You may only use the gear bonus from one piece of gear on a roll (core
@@ -335,7 +336,7 @@ book and this scenario can absolutely hold it.)*
 **In a crisis, roll:** Comtech 8 dice, Manipulation 8, Command 5, Observation 6. Add your Stress dice.
 
 **Gear:** **Data transmitter card with corporate clearance level** (this is what
-closes a payroll) · **Gold-plated pen**
+closes a payroll) · **Gold-plated pen** · Light pressure suit (an hour of air, no armour)
 
 **Signature item:** Her **letter of corporate authorisation**, signed by the
 Vice-President of Liabilities, whom she has never met. It says she may close
@@ -403,7 +404,7 @@ The GM must answer truthfully, but may be vague or incomplete.
 **Gear:** Armat Model 37A2 12-Gauge Pump Action (Bonus +2, **Damage 3**, **Short
 range only**, **armour doubled against it** — it is a terrible choice against
 anything armoured and a decisive one against a person, which is the point) ·
-Hi-beam Flashlight (removes the effect of darkness in a zone)
+Hi-beam Flashlight (removes the effect of darkness in a zone) · Light pressure suit (an hour of air, no armour)
 **Also carried, as ordinary kit, not a signature item:** a Colonial
 Administration pad of **Form 11-C, Certificate of Death (Off-World)**. It holds
 forty blanks. The *Keelson*'s crew list has forty-one names.
