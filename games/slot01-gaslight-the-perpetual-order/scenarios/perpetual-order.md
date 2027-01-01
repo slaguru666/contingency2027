@@ -2,9 +2,12 @@
 
 > *The rent has been paid since 1794. Something has been waiting for it to stop.*
 
-**Status: v2.1 — complete rewrite, 2026-12-28, with the fixes from
-[`desk pass 1`](../playtest/perpetual-order-v2-desk-1.md).** New plot, five locations,
-two action sequences, four horror scenes. Not yet run at a live table. The quiet one-room
+**Status: v2.2 — 2027-01-01.** v2 was a complete rewrite: new plot, five locations, two
+action sequences, four horror scenes. v2.1 had the fixes from
+[`desk pass 1`](../playtest/perpetual-order-v2-desk-1.md). **v2.2 closes four gaps found
+while making the learning page:** paying is now clearly not the same as signing, a good
+run in the Tunnel earns something, the evening has its own five minutes, and every small
+part is in the roster. Not yet run at a live table. The quiet one-room
 version is kept in
 [`superseded/perpetual-order-v1.1.md`](superseded/perpetual-order-v1.1.md).
 
@@ -33,8 +36,8 @@ version is kept in
 - **Drowning:** roll CON each round. From the first failure, take 1D6 each round
   until you can breathe.
 - **Mechanics inline:** `[CoC: Skill — what it does]`
-- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:35
-  go to Act Three, whatever is unfinished.**
+- **The clock counts play time.** Pause it for the break. **Hard rule: at 2:30 go to
+  the evening, whatever is unfinished, and at 2:35 the river comes up.**
 - **Safety:** say the tool in use during seating. Drowning, bodies, and dead
   relatives are all on screen in this version.
 
@@ -45,6 +48,17 @@ version is kept in
 | **1** | **A place that is paid for is somebody's.** The Returned cannot cross into it. | Pay for things. A coin, a named place, and someone entitled to take the money. |
 | **2** | **The river gives people back the wrong way round.** Left is right. | Spot them. Read their writing in a mirror. |
 | **3** | **The name on the order is the name in the room.** It must be in the holder's own hand, the right way round. | Win. See Act Three. |
+
+### Paying is not signing (say this before anybody picks up the pen)
+
+- **Anybody can pay the rent.** It takes money, and nobody's name goes on anything. A
+  player who wants to keep the order going can simply send Pethick's the next quarter.
+- **Whoever signs the order takes the room.** The name on it is the tenant, and the
+  tenant is the one behind the wall. That is Rule 3.
+- **The bank's clerk and the searcher both know the legal half of this.** It is on their
+  sheets: a new name on the order takes the vault as well as the bill. So if a player
+  reaches for the pen, tell them that much, out loud, before they write. What they do
+  next is up to them.
 
 ### Paid ground — GM quick-reference
 
@@ -90,6 +104,19 @@ place and the time are named aloud. One action. No roll, unless a hand is on you
    threshold, the pigeon-hole, the guard's van) before the siege depends on it.
 4. **End on a decision.** The siege buys the right to choose. It does not choose.
 
+### New to this? (read aloud, or hand out)
+
+> It is February 1895, in the docks of east London, and so cold that there is ice in the
+> Thames. You have all come to the same old warehouse by the river to help empty one
+> locked room. Its rent has been paid for a hundred years, and nobody has ever seen who
+> pays it. You are clerks, surveyors and river people. None of you is a fighter. You are
+> good at noticing things, and at paperwork, and today that matters.
+>
+> **Rules:** To do something hard, roll two ten-sided dice for a number from 1 to
+> 100. **Low is good:** you want your skill or less. If you fail, you may try harder
+> once, and risk something worse. Frightening things cost Sanity. Your sheet says
+> what you are best at, and what only you know.
+
 ---
 
 ## Session Timing Guide
@@ -100,13 +127,18 @@ place and the time are named aloud. One action. No roll, unless a hand is on you
 | 0:15–1:10 | **Act One — Vacant Possession** *(55)* | The drowned man has walked in; the vault is open; **the slip has come out of the wall** |
 | — | *break, 10 min* | On the slip |
 | 1:10–2:25 | **Act Two — The Wrong Way Round** *(75)* | Dead-house and Shadwell done by 1:35; Rotherhithe by 2:05; **out of the tunnel by 2:25** |
-| 2:25–2:35 | *cushion* | Overruns live here and nowhere else |
+| 2:25–2:30 | *cushion* | Overruns live here and nowhere else |
+| 2:30–2:35 | **The evening** *(5)* | Every player has said one thing. **They have a plan.** |
 | 2:35–3:15 | **Act Three — High Water** *(40)* | The siege ends by 2:58; Hythe at the door; the choice made |
 | 3:15–3:30 | **Epilogue** *(15)* | One line each, then the last handout |
 
-**Planned content is 3:20 against a 3:30 budget.** Act Three gets ten minutes
+**Planned content is 3:25 against a 3:30 budget.** Act Three gets ten minutes
 more than the house standard because it holds a set-piece *and* a decision, so
-its hard start is **2:35, not 2:45**.
+the evening starts at **2:30** and the siege at **2:35, not 2:45**.
+
+**If you get to the evening late, still give it its five minutes.** It is where the plan is
+made, and a siege without a plan is only dice. Take the time back by cutting Round 2.
+Hythe still comes at 2:58.
 
 ---
 
@@ -222,6 +254,7 @@ fallback** is a slip from the wall in Act Three: *BLOT IT.*
 | 1:30 | Two men come to the dead-house for Finch's body with a perfectly correct order, rubber-stamped. | Sergeant Tull is about to hand it over. |
 | 1:50 | The Returned begin to gather in Paradise Street. | Seven people standing in the fog. None of them has any breath. |
 | 2:05 | *"Somebody is in the cellar."* | The chase starts, wherever they are. |
+| 2:30 | Evening. The tide has turned. | One thing each, and the plan. |
 | 2:35 | The river comes up through the wharf's floor. | The siege. |
 | 2:58 | **Midnight.** Hythe comes to the door. | Everything stops. |
 
@@ -341,7 +374,8 @@ Put `H1-A` and `H1-B` on the table and let them read. **No rolls for any of this
 - **"I sign to close it now."** Closing takes effect at the end of the banking day,
   which is midnight. It can be withdrawn until then. Down in the corridor, something
   bangs once on a wall.
-- **"I put my own name on the order."** `[CoC: Law or Accounting — a new name replaces the old one.]` There are three hard knocks from below as the pen comes near the paper. **If they sign anyway,** go to *A new name in the room*, in Act Three. It is allowed. It is just early.
+- **"I put my own name on the order."** There are three hard knocks from below as the pen comes near the paper. Then say it plainly, no roll, and let the clerk or the searcher be the one who knows it: *"Whoever signs this takes the vault, not just the bill. You can pay the rent without signing anything."* **If they sign anyway,** go to *A new name in the room*, in Act Three. It is allowed. It is just early.
+- **"I'll pay the rent myself."** Good, and nobody has to sign for it. It keeps the next quarter paid. It does not stop the account closing tonight, because the notice asks for proof that the payer is living, not for money.
 - **"I prove the payer is alive."** Good. How? That is Act Two.
 - **"I send to the dock company for the agent."** A boy goes. He comes back at the
   end of the scene: Leadenhall Street has never met Mr Hythe either. **All his
@@ -663,6 +697,9 @@ before Stage 1.
    as two.
 3. **The Lead never goes above 3.** They are fast, and what is behind them is not tired.
 4. **At Lead 0, somebody is caught.** See below. Then the Lead goes back to 1.
+5. **A good run pays off at the engine.** If the Lead is **3** when the engine comes,
+   everybody rolls Stage 4 with a **bonus die**. They were far enough ahead to see the
+   light early. Tell them so: it is what they ran for.
 
 Everybody else shouts, carries, or holds the lamp. **Rotate, so all of them roll at
 least once.**
@@ -672,7 +709,7 @@ least once.**
 | **1. The platform** | The ramp, the porter, the gate being chained. *"You can't go down there, sir!"* | Fast Talk, Persuade, Intimidate, Dodge |
 | **2. Into the dark** | Sleepers slick with ice. The lamp shows ten feet. A shoe, a bonnet, a boot, set neatly along the rail. | DEX, Spot Hidden, Navigate, Jump |
 | **3. The wall** | **They are coming out of it.** Wherever water runs down the brick, there is a hand, then a sleeve. **Sanity 0/1.** | Dodge, Fighting, STR, Throw a lamp |
-| **4. The engine** | A light, dead ahead, on **your** line. A ballast engine, and it cannot see you. **Everybody** must get through a cross-arch into the other tunnel. | Each PC: DEX, Dodge or Jump. **Fail: 1D6. Fumble: 2D6.** Then the engine goes through the people behind you like a wave through a groyne. **But everyone had to stop, and whatever the Lead was, it is now 1.** |
+| **4. The engine** | A light, dead ahead, on **your** line. A ballast engine, and it cannot see you. **Everybody** must get through a cross-arch into the other tunnel. | Each PC: DEX, Dodge or Jump, **with a bonus die if the Lead is 3**. **Fail: 1D6. Fumble: 2D6.** Then the engine goes through the people behind you like a wave through a groyne. **But everyone had to stop, and whatever the Lead was, it is now 1.** |
 | **5. The van** | The engine has stopped short of Wapping, with a guard's van behind it. The guard leans out. *"What the devil? This is a railway!"* | **No roll. See below.** |
 
 **The hands are on the tailboard when they reach it, however well the run went.** The van is
@@ -716,14 +753,16 @@ practised it. It comes out backwards."*
 
 **Must be true before Act Three:** they know Rule 1, and they know Hythe is coming to
 sign. **Cuts, in order:** the two men at the dead-house; the third find in the office;
-tunnel stage 2. **Never cut** the hand in 113, the cellar, or the van. **At 2:35, they
+tunnel stage 2. **Never cut** the hand in 113, the cellar, or the van. **At 2:30, they
 are back at the wharf.** If they are mid-tunnel, the van brings them in.
 
 ---
 
 ## ACT THREE — *High Water* *(~40 minutes)*
 
-### The evening (5 minutes, from the cushion)
+### The evening (2:30, five minutes of its own)
+
+**Do not skip this, even if you are late.** If you are, cut Round 2 instead.
 
 They are back in Wapping by half past eight. The river turned at twenty to seven, and it
 is coming up. **Each player says one thing their character does before eleven.** No
@@ -942,7 +981,8 @@ paper is Choice 1 by violence: opposed STR against 75. It counts.
 
 ### Pacing Note — Act Three
 
-**Hythe is at the door by 2:58, whatever round it is.** Running late? Skip Round 2.
+**Hythe is at the door by 2:58, whatever round it is.** Running late? Skip Round 2, not
+the evening.
 **The choice needs ten full minutes.** Take them from the siege.
 
 ---
@@ -994,7 +1034,33 @@ pen in.
 | **Miss Dorcas Penhale**, 71 | Minds the holes and does not ask. | Shadwell. Teaches Rule 1. |
 | **Mrs Tabitha Coe**, 67 | Never a day behind with the rent. | Rotherhithe. Her mother comes on Thursdays. |
 | **Wilf Dace**, 14 | Thinks he has a good place. | Can be saved. Knows about the blotting paper. |
-| **Nance** | The wharfinger's dog. | Will not pass 114. Can be a tenant. |
+| **Nance** | The wharfinger's dog, a scruffy terrier. | Will not pass 114. Can be a tenant. |
+
+### The small parts
+
+Everybody else who is mentioned, in the order they turn up. Most are one line at the table.
+**Names marked \* are new in v2.2.** Use them or make up your own.
+
+| Who | Essence | Use |
+|---|---|---|
+| **John Rew**, 25 in 1794 | Pulled Shearing out, and charged him sixpence. | The receipt in crate 1. The lighterman's great-grandfather. His double comes for Rew in Round 3: *"That's my badge you've got."* |
+| **Mr Garrow the elder** | Knew there was a man in the wall, asked if he wanted anything, and brought him candles. | The wharfinger's father. In the crates, and in the wharf book: *114, do not let.* |
+| **Jem**\*, 11 | Will run anywhere for a penny. | The boy they send to the dock company. Finds out that Leadenhall Street has never met Mr Hythe. Finch's double pays him with the wrong-way-round penny. |
+| **Mr Pledge** | Signs what his niece writes, and reads it in the cab. | The searcher's uncle. Never on stage. His name works for a vault. |
+| **Mr Loane** | Knows who really writes the opinions, and is always kind about it. | The uncle's partner. Never on stage. |
+| **The two quiet men** | Wet boots, good manners, a perfectly correct order. | The dead-house, 1:30. They want Finch's body: *"We can wait, Sergeant. We don't feel the cold."* They cannot step over the sill. |
+| **Mrs Lyle**\*, about 30 | Came home for breakfast in 1836 and has been on the step ever since. | Mrs Coe's mother. She waves from under the lamp. Round 4. *"I only want to see how she's grown."* |
+| **Mrs Dunn** | Put the kettle on with the wrong hand. | Next door in 1836. Only in Mrs Coe's story, and in crate 43. |
+| **Alec Vayle**, 26 | The brother who never came home. | Crate 96, the fourth row of the cellar, Round 3: *"Lyddie. You've still got my ring."* |
+| **Mr Fitch**\*, the porter | Sorry about the ice, and giving everybody their money back. | Rotherhithe station. Tunnel stage 1. *"You can't go down there, sir!"* |
+| **Mr Stroud**\*, the guard | Would not let the Queen ride without a ticket. | The van. If nobody else thinks of it, he makes them pay. His name works for a vault. |
+| **The sailor** | Would like to sit down. | Round 1, vault 118. *"Excuse me. Is it still Thursday?"* |
+| **The washerwoman** | Worried about somebody's sheets. | Round 1, vault 110. *"You're ever so warm."* |
+| **Mrs Hesper Lound** | Lost everything by the rules, and does not blame him. | The widow whose account the bank's clerk closed. Round 3, and Hythe's offer. *"It's quite all right, Mr Alder. You did write."* |
+| **Tom Askew**\* | Wants to know if there is work tomorrow. | The wharfinger's lighterman, lost in '91. Round 3. |
+| **The man from Bermondsey** | Had a room like Shearing's, until somebody pulled it down. | Behind the sealed wall in 1889. Round 3, for the surveyor. *"You left my chair."* |
+| **The curate** | Cold, young, and does not ask why it has to be tonight. | The evening, if they bury Finch. |
+| **The landlord in Wapping Wall** | Will let a dry corner for a shilling and no questions. | The Epilogue, if they use the first cellar. He is entitled to take the money. |
 
 ### The Returned — numbers
 

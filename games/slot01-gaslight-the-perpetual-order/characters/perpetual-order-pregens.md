@@ -1,7 +1,8 @@
 # THE PERPETUAL ORDER — Pre-Generated Characters (6 sheets, plays at 4)
 
-> **Works with scenario v2.0.** The six sheets below are unchanged, so printed copies
-> are still good. The GM sections after them were rewritten on 2026-12-28. Each player
+> **Works with scenario v2.2.** Three sheets changed on 2027-01-01, so **reprint Garrow,
+> Alder and Pledge**: Alder's and Pledge's now say that whoever signs the order takes the
+> vault too, and Garrow's dog is a terrier, as in the comic. The other three are unchanged. Each player
 > also gets a one-line hook at the start, which is in the scenario.
 
 Built from the outline's cast — the wharfinger, the bank's clerk, the solicitor's
@@ -19,8 +20,8 @@ searcher, the surveyor, plus the newspaperman at five — with three goals:
    the river. **Nobody on this roster is a fighter**, and since scenario v2.0 that is the
    point: they hold off the drowned with rent receipts.
 3. **Wired into the case.** Every sheet carries a **Private** box, and every
-   Private box is a question the order will force in Act Three. The order needs a
-   name, a signature and an account. Four of these six have all three.
+   Private box is a question the order will force in Act Three. The order takes
+   the name of whoever signs it, and any of these six could pick up the pen.
 
 > **Design notes for this revision.** The roster deliberately runs *five paper
 > people and one waterman*. A game whose horror is clerical needs a table that
@@ -49,7 +50,7 @@ searcher, the surveyor, plus the newspaperman at five — with three goals:
 | # | Name | Essence (the italic line on the sheet) | Hook into the case | Only they can |
 |---|------|-----------------------------------------|--------------------|---------------|
 | 1 | **Mr Josiah Garrow**, 44 — wharfinger | *Eleven years of walking past vault 114, always a little too fast.* | His family's name is over the gate, and he runs the wharf | Give anyone access to the building, and say what is odd about the 114 corridor |
-| 2 | **Mr Edwin Alder**, 31 — bank clerk, dormant accounts | *The quietest man in the room is holding the only pen that matters.* | Pethick's Bank sent him to close the account that pays for vault 114; it takes his signature | Trace the order through a century of bank records, and sign to end it or pass it to a new payer |
+| 2 | **Mr Edwin Alder**, 31 — bank clerk, dormant accounts | *The quietest man in the room is holding the only pen that matters.* | Pethick's Bank sent him to close the account that pays for vault 114; it takes his signature | Trace the order through a century of bank records, and sign to end it or put it in a new name |
 | 3 | **Miss Honoria Pledge**, 29 — searcher of records | *She knows more law than most solicitors, and the law will not let her be one.* | Pledge & Loane act for the dock company; she wrote the legal opinion that allows today's clearance | Follow the number 114 back through the two earlier buildings |
 | 4 | **Mr Thomas Scarrow**, 38 — surveyor to the dock company | *He trusts a measurement more than he trusts a witness.* | He costed the demolition for the dock company, and vault 114 is on his list | Measure the vault, date the brickwork, and take the padlock off with his own chisel |
 | 5 | **Mrs Lydia Vayle**, 35 — journalist | *She came to write up a demolition and heard of something better: a rent paid since 1794.* | Came to write about the demolition, and heard about the rent on vault 114 | Read old newspapers fast and spot what does not belong |
@@ -89,7 +90,7 @@ day, and nothing put by.
 
 **Gear:** the wharf keyring, forty-one keys, none of which fits the padlock on
 vault 114 · a bull's-eye lantern · a tide-table for February · a dog, Nance, a
-lurcher bitch, who will walk the corridor as far as the door of 114 and never
+scruffy terrier, who will walk the corridor as far as the door of 114 and never
 past it
 
 **Signature item:** His father's wharf book, 1868–1879. Inside the back cover,
@@ -186,10 +187,11 @@ today you could do it again.
 - **Why you keep quiet:** The bank says you did nothing wrong, and nobody has
   ever mentioned it to you. You have slept badly for four years.
 - **What you can do today:** Your signature can close the account that pays for
-  vault 114. The order can also be passed to a new payer, who must give a name,
-  a signature and a bank account.
-- **Today:** Do you close it because the rules say so? And if somebody asks you
-  to become the new payer yourself, what do you say?
+  vault 114. The order can also be put in a new name. The bank's rule is that
+  whoever signs it takes the vault as well as the bill. Anybody may pay the rent
+  without signing anything.
+- **Today:** Do you close it because the rules say so? And if somebody wants to put
+  their own name on the order, do you warn them?
 
 **Playing Edwin Alder:** ask to see the document before you discuss it · never
 raise your voice and never give way on a figure · when the table wants you to
@@ -259,13 +261,13 @@ entirely your work, and it has your uncle's name on it.
 
 - **What happened:** You wrote every word. Your uncle skimmed it in a cab and
   signed it. If it is wrong, he takes the blame.
-- **What you know:** The bank's order can be passed to a new payer. That person
-  must give a name, a signature and a bank account. The payments would then be
-  theirs to make, with no end date.
+- **What you know:** The bank's order can be put in a new name. Whoever signs it
+  becomes the tenant of vault 114, with no end date. Paying the rent is a separate
+  thing. Anybody can do that, and they sign nothing.
 - **Why you keep quiet:** You have your own bank account, and nobody at the firm
-  knows. So you could be that person.
-- **Today:** You have never been allowed to sign anything important. Would you
-  sign this? Is it because it is right, or because it would finally be yours?
+  knows. So you could pay that rent yourself.
+- **Today:** You have never been allowed to sign anything important. If a paper
+  needs a name on it, will you want it to be yours, and will you read it first?
 
 **Playing Honoria Pledge:** go to the document, not the argument · when somebody
 sums up your search wrongly, correct them politely and exactly · you are used to
@@ -486,6 +488,9 @@ the Stairs.
 
 ## Party seams (GM reference) — rewritten for scenario v2.0
 
+- **Alder and Pledge ↔ the pen.** Both sheets say that whoever signs the order takes the
+  vault, and that anybody can pay without signing. If a player is about to sign, prompt
+  one of these two to speak up.
 - **Alder ↔ Toby Finch.** The drowned man is his junior, who asked to talk last night
   and was told it would keep. Alder's sheet does not mention Finch, so **read him his
   hook at the start** (scenario, *The six hooks*). It is his pen that witnesses the
