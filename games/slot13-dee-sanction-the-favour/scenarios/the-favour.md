@@ -38,7 +38,7 @@ is kept in [`superseded/the-favour-v1.md`](superseded/the-favour-v1.md).
   *(Table ruling: once steadied, you sit out the rest of the scene.)*
 - **Getting Hits back:** six to eight hours of sleep brings back all of them. Less than
   that brings back one for every two hours. A night's sleep also brings back one lost
-  size of the fear die. The only chance is between the grave and Saturday.
+  size of the fear die. The best chance is between the grave and Saturday.
 - **One Fortune token each.** Spend it to re-roll any one throw, yours, a friend's or the
   GM's. It does not come back during the game. The GM may give an extra one for
   something splendid.
